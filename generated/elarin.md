@@ -1,6 +1,6 @@
-# Elarin → English · review edition
+# Elarin → English · v1.0
 
-Status applies to the analysis. Only the owner can approve entries.
+The owner approved these entries for the private edition.
 
 Look up words regardless of case. Source capitals are preserved. In sentences, capitalize the first word and names.
 
@@ -10676,7 +10676,6 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L017"></a>Solsen|/ˈsol.sen/|Astronomy|L017|accepted|
 |<a id="L5037"></a>solshuson|/sol.ˈʃu.son/|star myth|L5037|accepted|
 |<a id="L2750"></a>solsorin|/sol.ˈso.ɾin/|star cluster|L2750|accepted|
-|<a id="L022"></a>Soltala|/sol.ˈta.la/|Interstellar travel|L022|unresolved|
 |<a id="L11099"></a>soltenai|/sol.ˈte.nai̯/|star map|L11099|accepted|
 |<a id="L3622"></a>solul|/ˈso.lul/|heirloom|L3622|accepted|
 |<a id="L2498"></a>solumin|/so.ˈlu.min/|view (scenery)|L2498|accepted|

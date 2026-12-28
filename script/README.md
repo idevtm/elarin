@@ -42,4 +42,4 @@ Choose **one** desktop build, [TrueType](fonts/ElarinOrbit.ttf) or [OpenType CFF
 
 Latin capitals use a compact leading mark. Native text uses the full A16 mark before the lowercase glyph. There are no discretionary ligatures. A01–A35 use private code points U+E001 through U+E023 by numeric ID, except space and LF which stay ordinary whitespace. Transfer native text with the font. Without it, private characters can appear as boxes or unrelated signs. Use Latin for interchange. Only precomposed é is supported.
 
-From the repository root, pipe UTF-8 text through `python3 tools/native.py` or back through `python3 tools/native.py --reverse`. Line endings normalize to LF. Rebuild fonts and worksheets with `python3 tools/typeface.py` in a Python environment containing FontTools, Brotli, Shapely and ReportLab. Run `node tests/keyboard.cjs` to cross-check the browser conversion against every stored corpus example.
+From the repository root, pipe UTF-8 text through `python3 tools/native.py` or back through `python3 tools/native.py --reverse`. Line endings normalize to LF.

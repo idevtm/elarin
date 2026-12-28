@@ -6,7 +6,7 @@ Each active ID counts once. Context means a linked, analyzed corpus example. A s
 |---|---:|---:|---:|---:|
 |core|5000|0|0|762|
 |compound|10000|0|0|10000|
-|unresolved|0|0|1|0|
+|unresolved|0|0|0|0|
 
 ## Competing boundaries
 

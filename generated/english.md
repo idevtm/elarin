@@ -1,4 +1,4 @@
-# English → Elarin · review edition
+# English → Elarin · v1.0
 
 Look up words regardless of case. Source capitals are preserved. In sentences, capitalize the first word and names.
 
@@ -6690,7 +6690,6 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |interrogative determiner|toralnusuthur|[L8021](elarin.md#L8021)|
 |interrupt|thesavi|[L890](elarin.md#L890)|
 |intersection|luskai|[L558](elarin.md#L558)|
-|Interstellar travel|Soltala|[L022](elarin.md#L022)|
 |interval (music)|shukan|[L3368](elarin.md#L3368)|
 |interval between buses|nokaoshushi|[L9692](elarin.md#L9692)|
 |interval between trains|tavinoshushi|[L9693](elarin.md#L9693)|

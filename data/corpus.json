@@ -199,16 +199,6 @@
     ]
   },
   {
-    "id": "U11",
-    "origin": "sketch",
-    "sources": [
-      "E11"
-    ],
-    "status": "unresolved",
-    "text": "Ke ti nara?",
-    "english": "What is your name?"
-  },
-  {
     "id": "U12",
     "origin": "sketch",
     "sources": [
@@ -300,42 +290,6 @@
     ],
     "rules": [
       "G07"
-    ]
-  },
-  {
-    "id": "U16",
-    "origin": "sketch",
-    "sources": [
-      "P01"
-    ],
-    "status": "unresolved",
-    "text": "Vaelora silen arunai.\nEn thira, en saura, en velai.\nNoren althéa miran eshal,\ntalorien ven asa lunara.\n\nAelin mora, kaelin sera.\nIvara na solem, ivara na teren.\nElunai, elunai,\nsa vira eternai.",
-    "english": "The universe breathes in silence.\nIn darkness, in light, in time.\nCountless stars illuminate the void,\ncarrying the memory of creation.\n\nEverything changes, everything remains.\nWe belong to the stars, we belong to the earth.\nTogether, together,\nbeyond eternity.",
-    "segments": [
-      "P01.1",
-      "P01.2",
-      "P01.3",
-      "P01.4",
-      "P01.5",
-      "P01.6",
-      "P01.7",
-      "P01.8"
-    ]
-  },
-  {
-    "id": "U17",
-    "origin": "sketch",
-    "sources": [
-      "T01"
-    ],
-    "status": "unresolved",
-    "text": "En aruna, mi sera alen tera. Aera vira silen, lunara miran elen, e solai thira ven noran. Mi sena ne ke vira asa, ma mi sena ke vi tala. Vi es elari, vi es mirai, vi es sauren en vaelora.",
-    "english": "In the morning, I stand upon the earth. The sky breathes quietly, the moon shines gently, and stars disappear into darkness. I do not know why life exists, but I know that we move forward. We are thinkers, we are lights, we are sparks in the universe.",
-    "segments": [
-      "T01.1",
-      "T01.2",
-      "T01.3",
-      "T01.4"
     ]
   },
   {

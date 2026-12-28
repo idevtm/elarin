@@ -13,5 +13,3 @@ Translate before consulting anyone else's reading. Use the [guide](start.md), [r
 > Eran nora mi ra vena ena sol.  
 > Ira aruna mi ra sira ena rima ta ti.  
 > Lunae mi e ti lu lena sai ena rima elunai.
-
-[Compare reader results](reader-results.md#m3) after translating both versions.

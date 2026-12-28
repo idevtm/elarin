@@ -1,4 +1,4 @@
-# Analyzed examples · review edition
+# Analyzed examples · v1.0
 
 GEN marks possession, LOC a location and ALL a destination or recipient. PST marks past and FUT future.
 COP links a subject to a description or identity. NEG negates a predicate. Q marks a yes/no question.

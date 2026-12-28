@@ -4165,7 +4165,6 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[Sol](elarin.md#L001)|/sol/|Star|
 |[Solmir](elarin.md#L013)|/ˈsol.miɾ/|Starlight|
 |[Solsen](elarin.md#L017)|/ˈsol.sen/|Astronomy|
-|[Soltala](elarin.md#L022)|/sol.ˈta.la/|Interstellar travel|
 |[sora](elarin.md#L055)|/ˈso.ɾa/|family|
 |[sorae](elarin.md#L107)|/so.ˈɾa.e/|listen|
 |[soraen](elarin.md#L130)|/so.ˈɾa.en/|forward|
