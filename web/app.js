@@ -1,0 +1,156 @@
+"use strict";
+const $=s=>document.querySelector(s), view=$("#view");
+const words=new Map(DATA.words.map(w=>[w.id,w])), records=new Map(DATA.corpus.map(r=>[r.id,r]));
+const sorted=[...words.values()].sort((a,b)=>a.form.localeCompare(b.form));
+const safe=s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");
+const rich=s=>safe(s).replace(/\*\*(.*?)\*\*/g,"<strong>$1</strong>").replace(/\*([^*]+)\*/g,"<em>$1</em>").replaceAll("`","");
+const wrap=s=>'<div class="panel narrow">'+s+'</div>';
+const topic=w=>w.topic||"Founding and core vocabulary";
+const example=r=>'<blockquote>'+safe(r.text)+'<br><span class="muted">'+safe(r.english)+'</span></blockquote>';
+const familyLinks=ids=>'<div class="links">'+ids.map(id=>'<button data-entry="'+id+'">'+safe(words.get(id).form)+'</button>').join("")+'</div>';
+const heading=s=>$("h1").textContent=s;
+let state={cards:{},scores:{},lesson:0};
+function warn(){ $("#notice").textContent="Browser storage unavailable. Progress lasts for this session." }
+try{Object.assign(state,JSON.parse(localStorage.getItem("elarin.v1")||"{}"))}catch{warn()}
+function save(){try{localStorage.setItem("elarin.v1",JSON.stringify(state))}catch{warn()}}
+function listen(id){return ""}
+function dictionary(id){
+ heading("Dictionary");
+ view.innerHTML='<div class="tools"><input type="search" aria-label="Search" placeholder="Search Elarin or English…"><select aria-label="Topic" id="topic"><option value="">All topics</option>'+
+ [...new Set(sorted.map(topic))].sort().map(t=>'<option>'+safe(t)+'</option>').join("")+
+ '</select><select id="group" aria-label="Family"><option value="">All entries</option><option value="compound">Compounds</option><option value="core">Core</option><option value="unresolved">Unresolved</option></select></div><p id="count" class="muted" aria-live="polite"></p><div class="grid"><div class="list"></div><article class="panel"></article></div>';
+ const search=$("input"), list=$(".list"), detail=$("article");
+ function show(w){
+   list.querySelector(".selected")?.classList.remove("selected");
+   if(!w){detail.textContent="No match. Try another word or clear your filters.";return}
+   list.querySelector('[data-id="'+w.id+'"]')?.classList.add("selected");
+   const related=sorted.filter(x=>x.parts?.includes(w.id));
+   const examples=DATA.corpus.filter(r=>r.words?.includes(w.id));
+   detail.innerHTML='<div class="row"><small>'+w.id+' · '+w.status+'</small><button id="deck"></button></div><h2>'+safe(w.form)+'</h2><div class="pron">'+w.ipa+'</div>'+listen(w.id)+
+   '<div class="art" aria-label="Orbit writing">'+toNative(w.form)+'</div><h3>'+rich(w.senses.join(" · "))+'</h3><p class="muted">'+safe(topic(w))+' · '+w.family+'</p>'+
+   (w.parts?.length?'<small>Built from</small>'+familyLinks(w.parts):"")+
+   (w.synonym?'<small>Proposed synonym</small>'+familyLinks([w.synonym]):"")+
+   (related.length?'<small>Word family</small>'+familyLinks(related.map(x=>x.id)):"")+
+   (examples.length?'<hr><small>In use</small>'+examples.slice(0,4).map(example).join(""):"");
+   const deck=$("#deck");
+   function refresh(){deck.textContent=state.cards[w.id]?"Remove from review":"+ Add to review"}
+   refresh();
+   deck.onclick=()=>{if(state.cards[w.id])delete state.cards[w.id];else state.cards[w.id]={due:0,level:0};save();refresh()};
+ }
+ function filter(preferred){
+   const q=search.value.toLowerCase().trim().normalize(),cat=$("#topic").value,group=$("#group").value;
+   function rank(w){
+     const fields=[w.form,w.id,...w.senses,...(w.id==="L044"?["my","your"]:[])].map(v=>v.toLowerCase());
+     if(!q)return 0;
+     if(fields.includes(q))return 0;
+     if(fields.some(t=>t.startsWith(q)))return 1;
+     return fields.some(t=>t.includes(q))?2:3;
+   }
+   const matches=sorted.filter(w=>(!cat||topic(w)===cat)&&(!group||group===w.family))
+     .map(w=>[w,rank(w)]).filter(x=>x[1]<3).sort((a,b)=>a[1]-b[1]).map(x=>x[0]);
+   $("#count").textContent=matches.length+(matches.length===1?" entry":" entries");
+   list.innerHTML=matches.map(w=>'<button data-id="'+w.id+'"><b class="word">'+safe(w.form)+'</b><span>'+rich(w.senses[0])+'</span></button>').join("");
+   list.scrollTop=0;
+   show(matches.find(w=>w.id===preferred)||matches[0]);
+   if(preferred&&$(".selected"))list.scrollTop=$(".selected").offsetTop-list.offsetTop;
+ }
+ list.onclick=e=>{const btn=e.target.closest("[data-id]");if(btn)show(words.get(btn.dataset.id))};
+ search.oninput=$("#topic").onchange=$("#group").onchange=()=>filter();
+ filter(id||"L019");
+}
+function grammar(){
+ heading("Grammar");
+ view.innerHTML=wrap('<p>Open a rule to compare examples.</p>'+DATA.rules.map(r=>'<details><summary>'+r.id+' · '+rich(r.text.split(". ")[0])+'</summary><small>'+r.status+'</small><p>'+rich(r.text)+'</p>'+r.examples.map(id=>records.has(id)?example(records.get(id)):familyLinks([id])).join("")+'</details>').join(""));
+}
+function lessons(){
+ heading("Lessons");
+ const n=state.lesson,l=DATA.lessons[n];
+ const score=()=>Object.values(state.scores).filter(Boolean).length;
+ view.innerHTML='<div class="grid" style="margin-top:22px"><div class="list">'+DATA.lessons.map((item,i)=>'<button data-lesson="'+i+'" class="'+(n===i?"selected":"")+'">'+(i+1)+'. '+safe(item.title)+'</button>').join("")+'</div><article class="panel"><small id="score"></small><h2>'+safe(l.title)+'</h2><p>'+rich(l.goal)+'</p>'+
+ l.exercises.map(([q,a],i)=>'<hr><label>'+rich(q)+'<textarea placeholder="Your translation"></textarea></label><details><summary>Compare answer</summary><p>'+rich(a)+'</p><button data-rate="1" data-i="'+i+'">Got it</button> <button data-rate="0" data-i="'+i+'">Try again</button></details><p class="muted" id="result'+i+'"></p>').join("")+
+ '<hr><small>Speak</small><p>'+safe(l.speak)+'</p><button id="next" class="primary">'+(n===7?"Return to lesson 1":"Next lesson")+'</button></article></div>';
+ function update(){
+   $("#score").textContent=score()+" / 16 mastered · Self assessment";
+   for(let i=0;i<2;i++)$("#result"+i).textContent=["Keep practicing","Mastered"][state.scores[2*n+i]]||"";
+ }
+ update();
+ const go=i=>{state.lesson=i;save();lessons();window.scrollTo(0,0)};
+ document.querySelectorAll("[data-lesson]").forEach(b=>b.onclick=()=>go(+b.dataset.lesson));
+ document.querySelectorAll("[data-rate]").forEach(b=>b.onclick=()=>{state.scores[2*n+Number(b.dataset.i)]=Number(b.dataset.rate);save();update()});
+ $("#next").onclick=()=>{go((n+1)%8);window.scrollTo(0,0)};
+}
+function review(){
+ heading("Review");
+ const ids=Object.keys(state.cards).filter(id=>words.has(id)).sort((a,b)=>state.cards[a].due-state.cards[b].due);
+ const due=ids.filter(id=>state.cards[id].due<=Date.now());
+ const id=due[0],w=words.get(id);
+ view.innerHTML=wrap('<small>'+due.length+' due · '+ids.length+' saved</small>'+
+ (w?'<h2>'+safe(w.form)+'</h2><p>What does this word mean?</p><button id="reveal">Show answer</button><div hidden id="answer"><h3>'+rich(w.senses.join(" · "))+'</h3><p>'+w.ipa+'</p>'+listen(id)+'<button id="again">Again in 1 min</button> <button class="primary" id="know">I knew it</button></div>':
+ '<h2>'+(ids.length?"Caught up":"Start a review deck")+'</h2><p>'+(ids.length?'Next card due '+new Date(state.cards[ids[0]].due).toLocaleString():'Add a word from the dictionary or try a short starter set.')+'</p><a href="#dictionary">Browse dictionary</a> <button id="refresh">Check now</button>')+
+ '<hr><p class="muted">Successful recalls return after 1, 3, 7, 14 and 30 days.</p><button id="starter">Add five starter words</button>'+familyLinks(ids));
+ $("#starter").onclick=()=>{for(const x of ["L001","L002","L005","L023","L025"])state.cards[x]??={level:0,due:0};save();review()};
+ if(!w){$("#refresh").onclick=review;return}
+ $("#reveal").onclick=()=>{$("#answer").hidden=false;$("#reveal").hidden=true};
+ function schedule(pass){
+   const card=state.cards[id];
+   card.due=Date.now()+(pass?[1,3,7,14,30][card.level]*86400000:60000);
+   card.level=pass?Math.min(card.level+1,4):0;save();review();
+ }
+ $("#again").onclick=()=>schedule(false);$("#know").onclick=()=>schedule(true);
+}
+function scriptPage(){
+ heading("Orbit script");
+ view.innerHTML=wrap('<p>Type in Latin or paste Orbit text to convert back. Use Shift once per capital.</p><div class="keyboard"></div><hr><a href="../script/practice.pdf">Practice sheets</a> · <a href="../script/fonts/ElarinOrbit.ttf" download>Get the font</a>');
+ keyboard($(".keyboard"));
+}
+function render(){
+ const name=location.hash.slice(1)||"dictionary";
+ const pages={dictionary,grammar,lessons,quiz,review,script:scriptPage};
+ const route=Object.hasOwn(pages,name)?name:"dictionary";
+ document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+route?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+ pages[route](words.has(name)?name:null);
+}
+view.addEventListener("click",e=>{const link=e.target.closest("[data-entry]");if(link){if(location.hash==="#"+link.dataset.entry)render();else location.hash=link.dataset.entry}});
+window.onhashchange=render;
+render();
+
+function quiz(){
+ heading("Word quiz");
+ const pool=sorted.filter(w=>w.family!=="unresolved");
+ const random=()=>pool[Math.floor(Math.random()*pool.length)];
+ const seen=new Set();
+ let correct=0;
+ function step(){
+   let w=random();
+   while(seen.has(w.id))w=random();
+   seen.add(w.id);
+   const options=[w];
+   while(options.length<4){
+     const x=random();
+     if(!options.some(y=>y.senses.some(s=>x.senses.includes(s))))options.push(x);
+   }
+   for(let i=3;i>0;i--){
+     const j=Math.floor(Math.random()*(i+1));
+     [options[j],options[i]]=[options[i],options[j]];
+   }
+   view.innerHTML=wrap('<small>Word '+seen.size+' / 5</small><h2>'+safe(w.form)+'</h2>'+listen(w.id)+
+     '<p>Choose the closest meaning.</p><div class="links">'+options.map(x=>'<button data-guess="'+x.id+'">'+rich(x.senses[0])+'</button>').join("")+'</div><p id="feedback" role="status"></p><button id="advance" hidden class="primary">Continue</button>');
+   const buttons=view.querySelectorAll("[data-guess]");
+   for(const btn of buttons)btn.onclick=()=>{
+     for(const b of buttons)b.disabled=true;
+     const right=btn.dataset.guess===w.id;
+     if(right)correct++;
+     else state.cards[w.id]={level:0,due:0};
+     save();
+     $("#feedback").textContent=(right?"Correct. ":"Added to review. ")+w.form+" — "+w.senses.join(", ");
+     $("#advance").hidden=false;
+   };
+   $("#advance").onclick=()=>{
+     if(seen.size<5)return step();
+     state.best=Math.max(state.best||0,correct);save();
+     view.innerHTML=wrap('<h2>'+correct+' / 5 correct</h2><p>Best score '+state.best+' / 5</p><button id="againQuiz">Try another set</button> <a href="#review">Review missed words</a>');
+     $("#againQuiz").onclick=quiz;
+   };
+ }
+ step();
+}

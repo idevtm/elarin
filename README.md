@@ -56,3 +56,5 @@ The [M9–M20 roadmap](docs/roadmap.md) targets **10,000 core words** and **30,0
 Four fresh AI readers completed the [translation trials and blind readings](docs/reader-results.md). Try the exercises before opening the results. Human reader feedback and timed handwriting samples remain open.
 
 **M9 · Elarin Orbit.** Download [fonts and tracing sheets](script/README.md#m9--elarin-orbit) or open `script/keyboard.html` locally. The [family audit](docs/trials.md#m9--families-and-writing) distinguishes proposals from accepted vocabulary.
+
+**M10 · Language studio.** Open [web/index.html](web/index.html) from a local checkout. For stable browser storage run `python3 -m http.server 8765 --bind 127.0.0.1` at the repository root and visit [the local studio](http://127.0.0.1:8765/web/). All pages use local assets. Review schedules, quiz best score and self-marked lesson progress stay in browser storage. Clearing site data removes them. No accounts or external services are used.

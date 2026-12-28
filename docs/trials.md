@@ -59,3 +59,9 @@ A third reader, without either earlier response or the key, retried lesson items
 A fresh reader found only three of ten listed compounds had linked usage. D116–D122 now illustrate the remaining seven. The 540 proposed core IDs include 12 roots, two name examples and separately listed words and particles. This is a counting classification. A null parts field still means unknown internal structure. The ten documented compounds include *tavinrelai*. C10 *Soltala* is the single unresolved item. No lexical IDs have been accepted. The full audit runs in the standard check.
 
 A second tester checked all three font maps and bounds, keyboard fitting at 320 pixels and cross-language conversion. The Python encoder now rejects the Kelvin symbol instead of silently turning it into K. On-screen keys respect the native selection and leave malformed pasted text available for repair. Desktop and phone previews passed. Actual handwriting trials remain open.
+
+## M10 · Dictionary and learning site
+
+Two fresh agents checked missing words in practical situations and produced 210 base candidates and 90 contextual formations. A third checked glosses against the examples. D131 now glosses waiting for something, D178 and D193 use knowledge, D195 uses path and D206 uses house. The site links both proposed pharmacy and dentist synonyms. The M10 audit counts 750 proposed core entries, 100 proposed compounds, one unresolved entry and no accepted vocabulary.
+
+An independent browser tester exercised search, word families, progress persistence, review and keyboard conversion at phone and desktop widths. Reopening the same hash after a search failed to navigate. The site now explicitly renders the current destination and uses singular counts for a single result. The regression suite repeats this navigation and tests the five-question quiz.

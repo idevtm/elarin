@@ -3424,5 +3424,2237 @@
       "G01",
       "G08"
     ]
+  },
+  {
+    "id": "D123",
+    "origin": "new",
+    "sources": [],
+    "text": "Ka nokarelai es?",
+    "english": "Where is the bus station?",
+    "status": "proposed",
+    "words": [
+      "L040",
+      "L762",
+      "L030"
+    ],
+    "gloss": [
+      "where",
+      "bus.station",
+      "COP"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D124",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi venael tu nokalirenai ta valin.",
+    "english": "I need two bus tickets to the city.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L493",
+      "L076",
+      "L763",
+      "L058",
+      "L275"
+    ],
+    "gloss": [
+      "1SG",
+      "need",
+      "two",
+      "bus.ticket",
+      "ALL",
+      "city"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D125",
+    "origin": "new",
+    "sources": [],
+    "text": "Sa ra sorael tavinlirenai na sa.",
+    "english": "They lost their train ticket.",
+    "status": "proposed",
+    "words": [
+      "L047",
+      "L079",
+      "L489",
+      "L764",
+      "L044",
+      "L047"
+    ],
+    "gloss": [
+      "3SG",
+      "PST",
+      "lose",
+      "train.ticket",
+      "GEN",
+      "3SG"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D126",
+    "origin": "new",
+    "sources": [],
+    "text": "Navalirenai es melaur?",
+    "english": "How much is a boat ticket?",
+    "status": "proposed",
+    "words": [
+      "L765",
+      "L030",
+      "L541"
+    ],
+    "gloss": [
+      "boat.ticket",
+      "COP",
+      "how.much"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D127",
+    "origin": "new",
+    "sources": [],
+    "text": "Li ti ra vena veriselar na mi?",
+    "english": "Did you see my car key?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L024",
+      "L079",
+      "L087",
+      "L766",
+      "L044",
+      "L023"
+    ],
+    "gloss": [
+      "Q",
+      "2SG",
+      "PST",
+      "see",
+      "car.key",
+      "GEN",
+      "1SG"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D128",
+    "origin": "new",
+    "sources": [],
+    "text": "Lokivia es en selaiar.",
+    "english": "The bike path is in the park.",
+    "status": "proposed",
+    "words": [
+      "L767",
+      "L030",
+      "L057",
+      "L285"
+    ],
+    "gloss": [
+      "bike.path",
+      "COP",
+      "LOC",
+      "park"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D129",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai kiria valintenai ta mi.",
+    "english": "Please show me the city map.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L503",
+      "L768",
+      "L058",
+      "L023"
+    ],
+    "gloss": [
+      "please",
+      "show",
+      "city.map",
+      "ALL",
+      "1SG"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D130",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai suvan sirannara lesu.",
+    "english": "Please repeat the street name slowly.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L547",
+      "L769",
+      "L551"
+    ],
+    "gloss": [
+      "please",
+      "repeat",
+      "street.name",
+      "slowly"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D131",
+    "origin": "new",
+    "sources": [],
+    "text": "Aruna ri mira narae larinnoka.",
+    "english": "In the morning the children wait for the school bus.",
+    "status": "proposed",
+    "words": [
+      "L084",
+      "L133",
+      "L053",
+      "L476",
+      "L770"
+    ],
+    "gloss": [
+      "morning",
+      "plural.marker",
+      "child",
+      "wait.for",
+      "school.bus"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D132",
+    "origin": "new",
+    "sources": [],
+    "text": "Ti vela malumaliun ale lima?",
+    "english": "Do you want apple juice or milk?",
+    "status": "proposed",
+    "words": [
+      "L024",
+      "L031",
+      "L771",
+      "L527",
+      "L244"
+    ],
+    "gloss": [
+      "2SG",
+      "want",
+      "apple.juice",
+      "or",
+      "milk"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D133",
+    "origin": "new",
+    "sources": [],
+    "text": "Vi sava sariamaliun elunai.",
+    "english": "We make carrot juice together.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L092",
+      "L772",
+      "L121"
+    ],
+    "gloss": [
+      "1PL",
+      "make",
+      "carrot.juice",
+      "together"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D134",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi vela limatavi siraen.",
+    "english": "I want cold milk tea.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L031",
+      "L773",
+      "L269"
+    ],
+    "gloss": [
+      "1SG",
+      "want",
+      "milk.tea",
+      "cold"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D135",
+    "origin": "new",
+    "sources": [],
+    "text": "Lora na mi nu kuma tiraisenae.",
+    "english": "My grandmother is cooking bean soup.",
+    "status": "proposed",
+    "words": [
+      "L159",
+      "L044",
+      "L023",
+      "L134",
+      "L272",
+      "L774"
+    ],
+    "gloss": [
+      "grandmother",
+      "GEN",
+      "1SG",
+      "ongoing.action",
+      "cook",
+      "bean.soup"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D136",
+    "origin": "new",
+    "sources": [],
+    "text": "Torisenae es saiul lume.",
+    "english": "The fish soup is very hot.",
+    "status": "proposed",
+    "words": [
+      "L775",
+      "L030",
+      "L531",
+      "L268"
+    ],
+    "gloss": [
+      "fish.soup",
+      "COP",
+      "very",
+      "hot"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D137",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai tina maluliri.",
+    "english": "Please cut the apple cake.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L273",
+      "L776"
+    ],
+    "gloss": [
+      "please",
+      "cut",
+      "apple.cake"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D138",
+    "origin": "new",
+    "sources": [],
+    "text": "Li ti mai mela moruran?",
+    "english": "Can you eat nut bread?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L024",
+      "L136",
+      "L070",
+      "L777"
+    ],
+    "gloss": [
+      "Q",
+      "2SG",
+      "can",
+      "eat",
+      "nut.bread"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D139",
+    "origin": "new",
+    "sources": [],
+    "text": "Vi ra kira siluliri en mar.",
+    "english": "We bought cheesecake at the market.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L079",
+      "L073",
+      "L778",
+      "L057",
+      "L064"
+    ],
+    "gloss": [
+      "1PL",
+      "PST",
+      "buy",
+      "cheesecake",
+      "LOC",
+      "market"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D140",
+    "origin": "new",
+    "sources": [],
+    "text": "Mira kesu mielliri.",
+    "english": "The child chooses the honey cake.",
+    "status": "proposed",
+    "words": [
+      "L053",
+      "L494",
+      "L779"
+    ],
+    "gloss": [
+      "child",
+      "choose",
+      "honey.cake"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D141",
+    "origin": "new",
+    "sources": [],
+    "text": "Tavilomi na ti es nilun.",
+    "english": "Your teacup is empty.",
+    "status": "proposed",
+    "words": [
+      "L780",
+      "L044",
+      "L024",
+      "L030",
+      "L442"
+    ],
+    "gloss": [
+      "teacup",
+      "GEN",
+      "2SG",
+      "COP",
+      "empty"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D142",
+    "origin": "new",
+    "sources": [],
+    "text": "Sa ra karia kavilomi na mi.",
+    "english": "They broke my coffee cup.",
+    "status": "proposed",
+    "words": [
+      "L047",
+      "L079",
+      "L521",
+      "L781",
+      "L044",
+      "L023"
+    ],
+    "gloss": [
+      "3SG",
+      "PST",
+      "break",
+      "coffee.cup",
+      "GEN",
+      "1SG"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D143",
+    "origin": "new",
+    "sources": [],
+    "text": "Ne tava rankiri ta mira.",
+    "english": "Don't give the bread knife to the child.",
+    "status": "proposed",
+    "words": [
+      "L027",
+      "L072",
+      "L782",
+      "L058",
+      "L053"
+    ],
+    "gloss": [
+      "NEG",
+      "give",
+      "bread.knife",
+      "ALL",
+      "child"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D144",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai shira tu senaesenaer.",
+    "english": "Please wash two soup bowls.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L208",
+      "L076",
+      "L783"
+    ],
+    "gloss": [
+      "please",
+      "wash",
+      "two",
+      "soup.bowl"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D145",
+    "origin": "new",
+    "sources": [],
+    "text": "Li menisorna es senaun?",
+    "english": "Is the food box full?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L784",
+      "L030",
+      "L441"
+    ],
+    "gloss": [
+      "Q",
+      "food.box",
+      "COP",
+      "full"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D146",
+    "origin": "new",
+    "sources": [],
+    "text": "Lirunturi na tari na mi es rila.",
+    "english": "My son's lunch bag is red.",
+    "status": "proposed",
+    "words": [
+      "L785",
+      "L044",
+      "L163",
+      "L044",
+      "L023",
+      "L030",
+      "L455"
+    ],
+    "gloss": [
+      "lunch.bag",
+      "GEN",
+      "son",
+      "GEN",
+      "1SG",
+      "COP",
+      "red"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D147",
+    "origin": "new",
+    "sources": [],
+    "text": "Vi venael marenaitelar varaen.",
+    "english": "We need a large kitchen table.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L493",
+      "L786",
+      "L096"
+    ],
+    "gloss": [
+      "1PL",
+      "need",
+      "kitchen.table",
+      "large"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D148",
+    "origin": "new",
+    "sources": [],
+    "text": "Matimeri es nalia.",
+    "english": "The hand towel is wet.",
+    "status": "proposed",
+    "words": [
+      "L787",
+      "L030",
+      "L347"
+    ],
+    "gloss": [
+      "hand.towel",
+      "COP",
+      "wet"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D149",
+    "origin": "new",
+    "sources": [],
+    "text": "Ka matiralin es?",
+    "english": "Where is the hand soap?",
+    "status": "proposed",
+    "words": [
+      "L040",
+      "L788",
+      "L030"
+    ],
+    "gloss": [
+      "where",
+      "hand.soap",
+      "COP"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D150",
+    "origin": "new",
+    "sources": [],
+    "text": "Nimatorin na mi es sirael.",
+    "english": "My bedroom is quiet.",
+    "status": "proposed",
+    "words": [
+      "L789",
+      "L044",
+      "L023",
+      "L030",
+      "L461"
+    ],
+    "gloss": [
+      "bedroom",
+      "GEN",
+      "1SG",
+      "COP",
+      "quiet"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D151",
+    "origin": "new",
+    "sources": [],
+    "text": "Li vaniartorin es turel?",
+    "english": "Is the guest room ready?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L790",
+      "L030",
+      "L449"
+    ],
+    "gloss": [
+      "Q",
+      "guest.room",
+      "COP",
+      "ready"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D152",
+    "origin": "new",
+    "sources": [],
+    "text": "Vi lu reni en tinaltorin.",
+    "english": "We'll meet in the meeting room.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L080",
+      "L477",
+      "L057",
+      "L791"
+    ],
+    "gloss": [
+      "1PL",
+      "FUT",
+      "meet",
+      "LOC",
+      "meeting.room"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D153",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi ra renaer larselar en turi.",
+    "english": "I found the house key in the bag.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L079",
+      "L488",
+      "L792",
+      "L057",
+      "L224"
+    ],
+    "gloss": [
+      "1SG",
+      "PST",
+      "find",
+      "house.key",
+      "LOC",
+      "bag"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D154",
+    "origin": "new",
+    "sources": [],
+    "text": "Torinliriel na ti es mae?",
+    "english": "What is your room number?",
+    "status": "proposed",
+    "words": [
+      "L793",
+      "L044",
+      "L024",
+      "L030",
+      "L045"
+    ],
+    "gloss": [
+      "room.number",
+      "GEN",
+      "2SG",
+      "COP",
+      "what"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D155",
+    "origin": "new",
+    "sources": [],
+    "text": "Nora mi tavael simanorai.",
+    "english": "At night I use a bedside lamp.",
+    "status": "proposed",
+    "words": [
+      "L085",
+      "L023",
+      "L519",
+      "L794"
+    ],
+    "gloss": [
+      "night",
+      "1SG",
+      "use",
+      "bedside.lamp"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D156",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai toma tiraenteliar na ti.",
+    "english": "Please take your raincoat.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L106",
+      "L795",
+      "L044",
+      "L024"
+    ],
+    "gloss": [
+      "please",
+      "take",
+      "raincoat",
+      "GEN",
+      "2SG"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D157",
+    "origin": "new",
+    "sources": [],
+    "text": "Sunalnisa na mi es varel.",
+    "english": "My snow boots are heavy.",
+    "status": "proposed",
+    "words": [
+      "L796",
+      "L044",
+      "L023",
+      "L030",
+      "L439"
+    ],
+    "gloss": [
+      "snow.boot",
+      "GEN",
+      "1SG",
+      "COP",
+      "heavy"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D158",
+    "origin": "new",
+    "sources": [],
+    "text": "Linisima es en torin na vi.",
+    "english": "The crib is in our room.",
+    "status": "proposed",
+    "words": [
+      "L797",
+      "L030",
+      "L057",
+      "L209",
+      "L044",
+      "L026"
+    ],
+    "gloss": [
+      "crib",
+      "COP",
+      "LOC",
+      "room",
+      "GEN",
+      "1PL"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D159",
+    "origin": "new",
+    "sources": [],
+    "text": "Talaensuren na mi ra teliun en tavin.",
+    "english": "My headache started on the train.",
+    "status": "proposed",
+    "words": [
+      "L798",
+      "L044",
+      "L023",
+      "L079",
+      "L517",
+      "L057",
+      "L287"
+    ],
+    "gloss": [
+      "headache",
+      "GEN",
+      "1SG",
+      "PST",
+      "start",
+      "LOC",
+      "train"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D160",
+    "origin": "new",
+    "sources": [],
+    "text": "Tanisuren es saiul keliar.",
+    "english": "The toothache is very intense.",
+    "status": "proposed",
+    "words": [
+      "L799",
+      "L030",
+      "L531",
+      "L437"
+    ],
+    "gloss": [
+      "toothache",
+      "COP",
+      "very",
+      "strong"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D161",
+    "origin": "new",
+    "sources": [],
+    "text": "Nora korasuren teliun.",
+    "english": "The earache starts at night.",
+    "status": "proposed",
+    "words": [
+      "L085",
+      "L800",
+      "L517"
+    ],
+    "gloss": [
+      "night",
+      "earache",
+      "start"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D162",
+    "origin": "new",
+    "sources": [],
+    "text": "Aruna morisuren ra teliun.",
+    "english": "The stomachache started in the morning.",
+    "status": "proposed",
+    "words": [
+      "L084",
+      "L801",
+      "L079",
+      "L517"
+    ],
+    "gloss": [
+      "morning",
+      "stomachache",
+      "PST",
+      "start"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D163",
+    "origin": "new",
+    "sources": [],
+    "text": "Nimaensuren ra thira.",
+    "english": "The back pain went away.",
+    "status": "proposed",
+    "words": [
+      "L802",
+      "L079",
+      "L125"
+    ],
+    "gloss": [
+      "back.pain",
+      "PST",
+      "disappear"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D164",
+    "origin": "new",
+    "sources": [],
+    "text": "Meka ti lu reni tanikiran?",
+    "english": "When will you meet the dentist?",
+    "status": "proposed",
+    "words": [
+      "L140",
+      "L024",
+      "L080",
+      "L477",
+      "L803"
+    ],
+    "gloss": [
+      "when",
+      "2SG",
+      "FUT",
+      "meet",
+      "dentist"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D165",
+    "origin": "new",
+    "sources": [],
+    "text": "Mirakiran nu lunaer miri na mi.",
+    "english": "The pediatrician is helping my daughter.",
+    "status": "proposed",
+    "words": [
+      "L804",
+      "L134",
+      "L491",
+      "L162",
+      "L044",
+      "L023"
+    ],
+    "gloss": [
+      "pediatrician",
+      "ongoing.action",
+      "help",
+      "daughter",
+      "GEN",
+      "1SG"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D166",
+    "origin": "new",
+    "sources": [],
+    "text": "Vi tala ta kaliakiran mali naku.",
+    "english": "We're going to the veterinarian with the dog.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L028",
+      "L058",
+      "L805",
+      "L102",
+      "L334"
+    ],
+    "gloss": [
+      "1PL",
+      "go",
+      "ALL",
+      "veterinarian",
+      "with",
+      "dog"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D167",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai navael lemasorna.",
+    "english": "Please close the medicine box.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L485",
+      "L806"
+    ],
+    "gloss": [
+      "please",
+      "close.(shut)",
+      "medicine.box"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D168",
+    "origin": "new",
+    "sources": [],
+    "text": "Li lemaserai es kavel?",
+    "english": "Is the pharmacy open?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L807",
+      "L030",
+      "L447"
+    ],
+    "gloss": [
+      "Q",
+      "pharmacy",
+      "COP",
+      "open.(state)"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D169",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi ra kira tenai en teliserai.",
+    "english": "I bought a map at the bookshop.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L079",
+      "L073",
+      "L298",
+      "L057",
+      "L808"
+    ],
+    "gloss": [
+      "1SG",
+      "PST",
+      "buy",
+      "map",
+      "LOC",
+      "bookshop"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D170",
+    "origin": "new",
+    "sources": [],
+    "text": "Aruna ranserai es kavel.",
+    "english": "The bakery is open in the morning.",
+    "status": "proposed",
+    "words": [
+      "L084",
+      "L809",
+      "L030",
+      "L447"
+    ],
+    "gloss": [
+      "morning",
+      "bakery",
+      "COP",
+      "open.(state)"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D171",
+    "origin": "new",
+    "sources": [],
+    "text": "Karoserai maria ri teliar.",
+    "english": "The clothing store sells coats.",
+    "status": "proposed",
+    "words": [
+      "L810",
+      "L496",
+      "L133",
+      "L235"
+    ],
+    "gloss": [
+      "clothing.store",
+      "sell",
+      "plural.marker",
+      "coat"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D172",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi vena nisaserai en toi siran.",
+    "english": "I see a shoe store on that street.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L087",
+      "L811",
+      "L057",
+      "L099",
+      "L278"
+    ],
+    "gloss": [
+      "1SG",
+      "see",
+      "shoe.store",
+      "LOC",
+      "that",
+      "street"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D173",
+    "origin": "new",
+    "sources": [],
+    "text": "Ama na mi kela en lonaeserai.",
+    "english": "My mother works in a flower shop.",
+    "status": "proposed",
+    "words": [
+      "L050",
+      "L044",
+      "L023",
+      "L090",
+      "L057",
+      "L812"
+    ],
+    "gloss": [
+      "mother",
+      "GEN",
+      "1SG",
+      "work",
+      "LOC",
+      "flower.shop"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D174",
+    "origin": "new",
+    "sources": [],
+    "text": "Eran vi ra lari ta torimar.",
+    "english": "Yesterday we walked to the fish market.",
+    "status": "proposed",
+    "words": [
+      "L082",
+      "L026",
+      "L079",
+      "L465",
+      "L058",
+      "L813"
+    ],
+    "gloss": [
+      "yesterday",
+      "1PL",
+      "PST",
+      "walk",
+      "ALL",
+      "fish.market"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D175",
+    "origin": "new",
+    "sources": [],
+    "text": "Malu es minalai en maraimar.",
+    "english": "Apples are cheap at the fruit market.",
+    "status": "proposed",
+    "words": [
+      "L068",
+      "L030",
+      "L464",
+      "L057",
+      "L814"
+    ],
+    "gloss": [
+      "apple",
+      "COP",
+      "cheap",
+      "LOC",
+      "fruit.market"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D176",
+    "origin": "new",
+    "sources": [],
+    "text": "Lunae vi lu reni en kaviserai.",
+    "english": "Tomorrow we'll meet at the coffee shop.",
+    "status": "proposed",
+    "words": [
+      "L083",
+      "L026",
+      "L080",
+      "L477",
+      "L057",
+      "L815"
+    ],
+    "gloss": [
+      "tomorrow",
+      "1PL",
+      "FUT",
+      "meet",
+      "LOC",
+      "coffee.shop"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D177",
+    "origin": "new",
+    "sources": [],
+    "text": "Mira talae larinturi luvi.",
+    "english": "The child carries a new schoolbag.",
+    "status": "proposed",
+    "words": [
+      "L053",
+      "L115",
+      "L816",
+      "L426"
+    ],
+    "gloss": [
+      "child",
+      "carry",
+      "schoolbag",
+      "new"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D178",
+    "origin": "new",
+    "sources": [],
+    "text": "Larinmaren sena nara na nalir selin.",
+    "english": "The schoolteacher knows each student's name.",
+    "status": "proposed",
+    "words": [
+      "L817",
+      "L038",
+      "L043",
+      "L044",
+      "L533",
+      "L171"
+    ],
+    "gloss": [
+      "schoolteacher",
+      "know",
+      "name",
+      "GEN",
+      "each",
+      "student"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D179",
+    "origin": "new",
+    "sources": [],
+    "text": "Kava lanelteli na ti.",
+    "english": "Open your textbook.",
+    "status": "proposed",
+    "words": [
+      "L484",
+      "L818",
+      "L044",
+      "L024"
+    ],
+    "gloss": [
+      "open",
+      "textbook",
+      "GEN",
+      "2SG"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D180",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi lena niraelteli mali mira.",
+    "english": "I read a picture book with the child.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L088",
+      "L819",
+      "L102",
+      "L053"
+    ],
+    "gloss": [
+      "1SG",
+      "read",
+      "picture.book",
+      "with",
+      "child"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D181",
+    "origin": "new",
+    "sources": [],
+    "text": "Mira vela lena sai liraelteli.",
+    "english": "The child wants to read this storybook.",
+    "status": "proposed",
+    "words": [
+      "L053",
+      "L031",
+      "L088",
+      "L098",
+      "L820"
+    ],
+    "gloss": [
+      "child",
+      "want",
+      "read",
+      "this",
+      "storybook"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D182",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai lena rinailerai lesu.",
+    "english": "Please read the word list slowly.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L088",
+      "L821",
+      "L551"
+    ],
+    "gloss": [
+      "please",
+      "read",
+      "word.list",
+      "slowly"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D183",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi savia rinai en rinaiteli.",
+    "english": "I look for a word in the dictionary.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L490",
+      "L382",
+      "L057",
+      "L822"
+    ],
+    "gloss": [
+      "1SG",
+      "search.for",
+      "word",
+      "LOC",
+      "dictionary"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D184",
+    "origin": "new",
+    "sources": [],
+    "text": "Murelmaren na vi ralia seni.",
+    "english": "Our music teacher sings gently.",
+    "status": "proposed",
+    "words": [
+      "L823",
+      "L044",
+      "L026",
+      "L514",
+      "L127"
+    ],
+    "gloss": [
+      "music.teacher",
+      "GEN",
+      "1PL",
+      "sing",
+      "gently"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D185",
+    "origin": "new",
+    "sources": [],
+    "text": "Meka murellanel teliun?",
+    "english": "When does the music lesson start?",
+    "status": "proposed",
+    "words": [
+      "L140",
+      "L824",
+      "L517"
+    ],
+    "gloss": [
+      "when",
+      "music.lesson",
+      "start"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D186",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai silia tinelliriel na ti.",
+    "english": "Please write down your phone number.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L526",
+      "L825",
+      "L044",
+      "L024"
+    ],
+    "gloss": [
+      "please",
+      "write.down",
+      "phone.number",
+      "GEN",
+      "2SG"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D187",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi ne mesir siramlivar na ti.",
+    "english": "I don't remember your email address.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L027",
+      "L507",
+      "L826",
+      "L044",
+      "L024"
+    ],
+    "gloss": [
+      "1SG",
+      "NEG",
+      "remember",
+      "email.address",
+      "GEN",
+      "2SG"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D188",
+    "origin": "new",
+    "sources": [],
+    "text": "Tinelniraun na mi ne es lumi.",
+    "english": "My phone screen isn't bright.",
+    "status": "proposed",
+    "words": [
+      "L827",
+      "L044",
+      "L023",
+      "L027",
+      "L030",
+      "L097"
+    ],
+    "gloss": [
+      "phone.screen",
+      "GEN",
+      "1SG",
+      "NEG",
+      "COP",
+      "bright"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D189",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai liraer renainiraun.",
+    "english": "Please clean the computer screen.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L523",
+      "L828"
+    ],
+    "gloss": [
+      "please",
+      "clean.(verb)",
+      "computer.screen"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D190",
+    "origin": "new",
+    "sources": [],
+    "text": "Li renaituri na ti es varel?",
+    "english": "Is your computer bag heavy?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L829",
+      "L044",
+      "L024",
+      "L030",
+      "L439"
+    ],
+    "gloss": [
+      "Q",
+      "computer.bag",
+      "GEN",
+      "2SG",
+      "COP",
+      "heavy"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D191",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi ra liria siravalen su rena.",
+    "english": "I received a written message from a friend.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L079",
+      "L482",
+      "L830",
+      "L059",
+      "L054"
+    ],
+    "gloss": [
+      "1SG",
+      "PST",
+      "receive",
+      "written.message",
+      "from",
+      "friend"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D192",
+    "origin": "new",
+    "sources": [],
+    "text": "Miri na mi ra suriar niraelvalen ta mi.",
+    "english": "My daughter sent me a picture message.",
+    "status": "proposed",
+    "words": [
+      "L162",
+      "L044",
+      "L023",
+      "L079",
+      "L481",
+      "L831",
+      "L058",
+      "L023"
+    ],
+    "gloss": [
+      "daughter",
+      "GEN",
+      "1SG",
+      "PST",
+      "send",
+      "picture.message",
+      "ALL",
+      "1SG"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D193",
+    "origin": "new",
+    "sources": [],
+    "text": "Li ti sena surenalliriel?",
+    "english": "Do you know the emergency number?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L024",
+      "L038",
+      "L832"
+    ],
+    "gloss": [
+      "Q",
+      "2SG",
+      "know",
+      "emergency.number"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D194",
+    "origin": "new",
+    "sources": [],
+    "text": "Li mi mai tavael minalkarel nai?",
+    "english": "Can I use a payment card here?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L023",
+      "L136",
+      "L519",
+      "L833",
+      "L307"
+    ],
+    "gloss": [
+      "Q",
+      "1SG",
+      "can",
+      "use",
+      "payment.card",
+      "here"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D195",
+    "origin": "new",
+    "sources": [],
+    "text": "Lunmir miran via.",
+    "english": "Moonlight lights the path.",
+    "status": "proposed",
+    "words": [
+      "L834",
+      "L113",
+      "L060"
+    ],
+    "gloss": [
+      "moonlight",
+      "illuminate",
+      "path"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D196",
+    "origin": "new",
+    "sources": [],
+    "text": "Miraiarmir miran torin.",
+    "english": "Sunlight brightens the room.",
+    "status": "proposed",
+    "words": [
+      "L835",
+      "L113",
+      "L209"
+    ],
+    "gloss": [
+      "sunlight",
+      "illuminate",
+      "room"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D197",
+    "origin": "new",
+    "sources": [],
+    "text": "Vi vena mina na sa en sairmir.",
+    "english": "We see their face in the firelight.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L087",
+      "L181",
+      "L044",
+      "L047",
+      "L057",
+      "L836"
+    ],
+    "gloss": [
+      "1PL",
+      "see",
+      "face",
+      "GEN",
+      "3SG",
+      "LOC",
+      "firelight"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D198",
+    "origin": "new",
+    "sources": [],
+    "text": "Tiraentira es en lomi.",
+    "english": "There is rainwater in the cup.",
+    "status": "proposed",
+    "words": [
+      "L837",
+      "L030",
+      "L057",
+      "L226"
+    ],
+    "gloss": [
+      "rainwater",
+      "COP",
+      "LOC",
+      "cup"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D199",
+    "origin": "new",
+    "sources": [],
+    "text": "Ne sula navetira.",
+    "english": "Don't drink seawater.",
+    "status": "proposed",
+    "words": [
+      "L027",
+      "L071",
+      "L838"
+    ],
+    "gloss": [
+      "NEG",
+      "drink",
+      "seawater"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D200",
+    "origin": "new",
+    "sources": [],
+    "text": "Liraentira es sairun.",
+    "english": "The river water is dirty.",
+    "status": "proposed",
+    "words": [
+      "L839",
+      "L030",
+      "L444"
+    ],
+    "gloss": [
+      "river.water",
+      "COP",
+      "dirty"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D201",
+    "origin": "new",
+    "sources": [],
+    "text": "Nora sunalmiraun ra teliun.",
+    "english": "The snowstorm began at night.",
+    "status": "proposed",
+    "words": [
+      "L085",
+      "L840",
+      "L079",
+      "L517"
+    ],
+    "gloss": [
+      "night",
+      "snowstorm",
+      "PST",
+      "start"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D202",
+    "origin": "new",
+    "sources": [],
+    "text": "Vi vena san maraimilu en lona.",
+    "english": "We see three fruit trees in the village.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L087",
+      "L077",
+      "L841",
+      "L057",
+      "L276"
+    ],
+    "gloss": [
+      "1PL",
+      "see",
+      "three",
+      "fruit.tree",
+      "LOC",
+      "village"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D203",
+    "origin": "new",
+    "sources": [],
+    "text": "Malumilu na lavi es kalar.",
+    "english": "The neighbor's apple tree is tall.",
+    "status": "proposed",
+    "words": [
+      "L842",
+      "L044",
+      "L167",
+      "L030",
+      "L431"
+    ],
+    "gloss": [
+      "apple.tree",
+      "GEN",
+      "neighbor",
+      "COP",
+      "tall"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D204",
+    "origin": "new",
+    "sources": [],
+    "text": "Amaama na mi es en lar.",
+    "english": "My maternal grandmother is at home.",
+    "status": "proposed",
+    "words": [
+      "L843",
+      "L044",
+      "L023",
+      "L030",
+      "L057",
+      "L056"
+    ],
+    "gloss": [
+      "maternal.grandmother",
+      "GEN",
+      "1SG",
+      "COP",
+      "LOC",
+      "home"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D205",
+    "origin": "new",
+    "sources": [],
+    "text": "Ataama na mi lira murel.",
+    "english": "My paternal grandmother loves music.",
+    "status": "proposed",
+    "words": [
+      "L844",
+      "L044",
+      "L023",
+      "L025",
+      "L392"
+    ],
+    "gloss": [
+      "paternal.grandmother",
+      "GEN",
+      "1SG",
+      "love",
+      "music"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D206",
+    "origin": "new",
+    "sources": [],
+    "text": "Amaata na mi ra savael sai lar.",
+    "english": "My maternal grandfather built this house.",
+    "status": "proposed",
+    "words": [
+      "L845",
+      "L044",
+      "L023",
+      "L079",
+      "L520",
+      "L098",
+      "L056"
+    ],
+    "gloss": [
+      "maternal.grandfather",
+      "GEN",
+      "1SG",
+      "PST",
+      "build",
+      "this",
+      "house"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D207",
+    "origin": "new",
+    "sources": [],
+    "text": "Ataata na mi ra toria lirael ta vi.",
+    "english": "My paternal grandfather told us a story.",
+    "status": "proposed",
+    "words": [
+      "L846",
+      "L044",
+      "L023",
+      "L079",
+      "L501",
+      "L389",
+      "L058",
+      "L026"
+    ],
+    "gloss": [
+      "paternal.grandfather",
+      "GEN",
+      "1SG",
+      "PST",
+      "tell",
+      "story",
+      "ALL",
+      "1PL"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D208",
+    "origin": "new",
+    "sources": [],
+    "text": "Amakeli na mi es lemi.",
+    "english": "My mother's sister is a nurse.",
+    "status": "proposed",
+    "words": [
+      "L847",
+      "L044",
+      "L023",
+      "L030",
+      "L173"
+    ],
+    "gloss": [
+      "maternal.aunt",
+      "GEN",
+      "1SG",
+      "COP",
+      "nurse"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D209",
+    "origin": "new",
+    "sources": [],
+    "text": "Vi ra reni atakeli na mi en varin.",
+    "english": "We met my father's sister at the airport.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L079",
+      "L477",
+      "L848",
+      "L044",
+      "L023",
+      "L057",
+      "L286"
+    ],
+    "gloss": [
+      "1PL",
+      "PST",
+      "meet",
+      "paternal.aunt",
+      "GEN",
+      "1SG",
+      "LOC",
+      "airport"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D210",
+    "origin": "new",
+    "sources": [],
+    "text": "Amanaro na mi telia noka.",
+    "english": "My mother's brother drives a bus.",
+    "status": "proposed",
+    "words": [
+      "L849",
+      "L044",
+      "L023",
+      "L469",
+      "L288"
+    ],
+    "gloss": [
+      "maternal.uncle",
+      "GEN",
+      "1SG",
+      "drive",
+      "bus"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D211",
+    "origin": "new",
+    "sources": [],
+    "text": "Atanaro na mi es en nava.",
+    "english": "My father's brother is on the boat.",
+    "status": "proposed",
+    "words": [
+      "L850",
+      "L044",
+      "L023",
+      "L030",
+      "L057",
+      "L065"
+    ],
+    "gloss": [
+      "paternal.uncle",
+      "GEN",
+      "1SG",
+      "COP",
+      "LOC",
+      "boat"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D212",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai sira soranara na ti.",
+    "english": "Please write your family name.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L089",
+      "L851",
+      "L044",
+      "L024"
+    ],
+    "gloss": [
+      "please",
+      "write",
+      "family.name",
+      "GEN",
+      "2SG"
+    ],
+    "rules": [
+      "G08"
+    ]
   }
 ]
