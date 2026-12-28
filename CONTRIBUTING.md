@@ -21,3 +21,5 @@ Public-life passages use original corpus IDs. Keep the four topics and three for
 Run `node tests/public.cjs` to verify question keys and the model audio references. Public-life examples after M16 belong to the development edition. The release tag stays unchanged.
 
 Workshop prompts reference original analyzed corpus lines. Keep blind passages free of the question options and the answer rationale. Regenerate the indexes, script, site and audio after changes. Run `node tests/workshop.cjs` to check lookup, review filtering and exercise audio. Run the browser test only with the outside-sandbox permission described above.
+
+For development checkpoints use `python3 tests/editorial.py`, `python3 tests/audio.py`, `node tests/keyboard.cjs`, `node tests/tutor.cjs`, `node tests/public.cjs` and `node tests/workshop.cjs`. The stage-specific audit `python3 tests/checkpoint.py 18` takes the checkpoint number and requires the private v1.0.0 tag in the checkout. It compares all accepted records against the release. Change that baseline only after an owner decision.

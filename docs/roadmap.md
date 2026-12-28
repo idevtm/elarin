@@ -6,7 +6,7 @@ At M8 the [working lexicon](../data/lexicon.json) contained 551 entries, includi
 
 ## Current position
 
-The [private v1.0 learner edition](https://github.com/idevtm/elarin/releases/tag/v1.0.0) is frozen at M16. M17 is available on main for review. The [coverage report](../generated/coverage.md) separates accepted, proposed and unresolved counts. Human completion of both extended M15 tasks remains open. See [the trial log](trials.md).
+The [private v1.0 learner edition](https://github.com/idevtm/elarin/releases/tag/v1.0.0) is frozen at M16. M17 and M18 are available on main for review. The [coverage report](../generated/coverage.md) separates accepted, proposed and unresolved counts. Human completion of both extended M15 tasks remains open. See [the trial log](trials.md).
 
 ## M9–M16 · First release
 

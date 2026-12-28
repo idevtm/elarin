@@ -92,3 +92,5 @@ header{margin-bottom:15px}.hero small{position:relative;z-index:1}
 
 @media(max-width:980px){.tools input{flex-basis:100%}.tools select{flex:1;min-width:0;padding:10px 6px}}
 @media(max-width:480px){.tools{gap:7px}.tools #topic{flex-basis:100%}}
+
+.line button.speaking{color:#753116;background:#fae3b7;border-radius:4px}

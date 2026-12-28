@@ -7,7 +7,7 @@ Its proposed name joins *ela* (thought) and *rin* (language).
 
 [Download Elarin 1.0](https://github.com/idevtm/elarin/releases/tag/v1.0.0) · Private learner edition
 
-The owner-approved edition includes **5,000 core words and 10,000 compounds**, 10,249 analyzed corpus records and 36 grammar rules. The development checkout adds 1,500 proposed core words and 5,000 proposed compounds. It also preserves one unresolved word and three unresolved archival records.
+The owner-approved edition includes **5,000 core words and 10,000 compounds**, 10,249 analyzed corpus records and 36 grammar rules. The development checkout adds 3,000 proposed core words and 12,000 proposed compounds. It also preserves one unresolved word and three unresolved archival records.
 
 [Open the local studio](web/index.html) · [Public life](web/index.html#public) · [Practice conversation](web/index.html#tutor) · [Read Three cups](web/index.html#reader)
 
@@ -75,6 +75,6 @@ The [M9–M20 roadmap](docs/roadmap.md) targets **10,000 core words** and **30,0
 
 **M17 · Public life.** Practice [twelve situations](web/index.html#public) in education, public services, work and travel. Listen at either speed, answer by choosing a meaning and try a short reply. No microphone or typing is required. See the [printable packet](generated/public-life.md), [key](generated/public-key.md) and [facilitator notes](docs/public-life.md).
 
-The working dictionary has **21,501 entries** including the unresolved item. The 15,305 corpus records include both teaching and archival material. The [review log](docs/trials.md) records remaining gaps. The private 1.0 download stays fixed at the M16 checkpoint.
+The working dictionary has **30,001 entries** including the unresolved item. The 22,345 corpus records include both teaching and archival material. The [review log](docs/trials.md) records remaining gaps. The private 1.0 download stays fixed at the M16 checkpoint.
 
 **M18 · Abstract and technical language.** Open [Workshop](web/index.html#workshop) to explain a concept in ordinary language. Tap unfamiliar words and compare interpretations. For a blind reading, use the [prompt packet](generated/explain.md) before the [models](generated/explain-key.md).

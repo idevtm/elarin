@@ -15,7 +15,8 @@ try{Object.assign(state,JSON.parse(localStorage.getItem("elarin.v1")||"{}"))}cat
 function save(){try{localStorage.setItem("elarin.v1",JSON.stringify(state))}catch{warn()}}
 let player;
 function stop(){
- if(player){player.pause();player=null}
+ if(player){player.pause();player.onended=null;player=null}
+ view.querySelectorAll(".speaking").forEach(el=>el.classList.remove("speaking"));
 }
 function listen(id){
  return '<div class="links"><button data-audio="'+id+'">▶ Listen</button><button data-audio="'+id+'" data-slow>▶ Slow</button><button data-stop>Stop</button></div>';

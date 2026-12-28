@@ -115,3 +115,9 @@ For alignment, split on whitespace and strip surrounding ASCII punctuation. Coun
 ## Proposed extensions
 
 <a id="G37"></a>**G37** After *toval* (believe), *masinen* (claim) and *miturem* (prove), put *ke* before a full clause as with *sena* in G18. The first verb indicates the speaker’s stance. *Mi ne toval ke sa tala* withholds belief, while *Mi toval ke sa ne tala* expresses belief in a negative claim. Use *selair* in place of a quantity before a noun to include every member. A contrary instance is sufficient to challenge a universal statement.
+
+<a id="G38"></a>**G38** After verbs of prediction such as *lenema*, use *ke* before the predicted event. To state the content of a premise or conclusion use *omulur es ke …* or *ututhan es ke …*. A sentence in this frame reports an idea without asserting that it is true. Compare *Kimoku lenema ke retami lu tiria* and *Retami tiria*.
+
+<a id="G39"></a>**G39** Put *nalir* (each) in the quantity slot before one noun. *Tairen* (another) introduces a different member of the same kind. Compare *nalir notuthu* with *tairen notuthu*. With tables or lists, *tena* describes what they contain. Use *tirael* followed by a numeral for a clock hour, and a numeral before *saren* for a duration in minutes.
+
+<a id="G40"></a>**G40** In listed technical compounds the last element can name a process rather than an action. Thus *lesivukevashi* names a probability calculation and *tevimthateko* a sensor test. In *viraiavore*, *ukisoavore* and *liriunavore*, the first element specifies air, thermal or wind resistance. Standalone *avore* retains its electrical sense. These extensions apply to the listed entries only.

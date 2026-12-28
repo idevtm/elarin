@@ -18,6 +18,8 @@ for(const [group,items] of Object.entries(data.workshop)){
   for(const item of items){
     assert.ok(!seen.has(item.id));
     seen.add(item.id);
+    if(group==="explain")assert.ok(item.terms?.length>=2);
+    for(const id of item.terms||[])assert.ok(audio[id]);
     assert.ok(item.model&&item.prompt&&item.clue);
     assert.equal(new Set(item.options).size,3);
     assert.ok(item.options[item.correct]);

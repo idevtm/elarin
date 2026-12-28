@@ -159,6 +159,11 @@ with sync_playwright() as pw:
                 find(f'[data-group="{group}"]').click()
                 for n,pick in enumerate(answers):
                     find(f'[data-open="{n}"]').click()
+                    if n==0:
+                        find("[data-words]").first.click()
+                        p.wait_for_function('document.querySelectorAll("[data-term]")[1].classList.contains("speaking")')
+                        find("#exercise [data-stop]").first.click()
+                        assert p.evaluate("player===null") and not find(".speaking").count()
                     find('[data-term]').first.click()
                     assert find("#definition").inner_text()
                     find(f'[data-response="{(pick+1)%3}"]').click()

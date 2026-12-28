@@ -13,7 +13,7 @@ def readings():
             yield from task["lines"]
 
 
-def workshop_pages(records):
+def workshop_pages(records,lex):
     files={}
     seen=set()
     for name,tasks in collections().items():
@@ -33,6 +33,9 @@ def workshop_pages(records):
                     raise ValueError(f"{sid} missing annotations {rid}")
                 prompts.append(f'> {r["text"]}<br>')
                 answers.append(f'- [{rid}](examples.md#{rid.lower()}--new) {r["english"]}')
+            if task.get("terms"):
+                answers.append("")
+                answers.append("Related words · "+" · ".join(f'[{lex[wid]["form"]}](elarin.md#{wid})' for wid in task["terms"]))
             prompts.append("")
             answers.append("")
         files[f"generated/{name}.md"]="\n".join(prompts)

@@ -1,5 +1,28 @@
 "use strict";
 
+function readWords(button){
+ stop();
+ const row=records.get(button.dataset.words);
+ const labels=button.closest("section").querySelectorAll("[data-term]");
+ const clip=player=new Audio();
+ let at=0;
+ function next(){
+   if(player!==clip)return;
+   if(at===row.words.length){stop();return}
+   labels[at].classList.add("speaking");
+   clip.src="audio/"+row.words[at]+".mp3";
+   clip.playbackRate=.85;
+   clip.play().catch(()=>{
+     if(player===clip){stop();$("#notice").textContent="Unable to play the next word. Try the individual word controls."}
+   });
+ }
+ clip.onended=()=>{
+   labels[at++].classList.remove("speaking");
+   setTimeout(next,180);
+ };
+ next();
+}
+
 function workshop(){
  heading("Workshop");
  const groups=DATA.workshop;
@@ -28,10 +51,11 @@ function workshop(){
        '<p>Listen or tap a word for help. Explain the passage aloud before you choose.</p>'+
        task.lines.map(id=>{
          const r=records.get(id);
-         return '<div class="line">'+r.text.split(/\s+/).map((token,j)=>'<button data-term="'+r.words[j]+'">'+safe(token)+'</button>').join(" ")+'</div>'+listen(id);
+         return '<section><div class="line">'+r.text.split(/\s+/).map((token,j)=>'<button data-term="'+r.words[j]+'">'+safe(token)+'</button>').join(" ")+'</div>'+listen(id).replace('</div>','<button data-words="'+id+'">Word by word</button></div>')+'</section>';
        }).join("")+'<div id="definition" class="muted" role="status"></div><hr><h3>'+safe(task.prompt)+'</h3>'+
        '<div class="choices">'+task.options.map((x,i)=>'<button data-response="'+i+'">'+safe(x)+'</button>').join("")+'</div>'+
        '<div role="status" id="reason"></div><button hidden id="move" class="primary">Continue</button>';
+     for(const b of card.querySelectorAll("[data-words]"))b.onclick=()=>readWords(b);
      for(const button of card.querySelectorAll("[data-term]"))button.onclick=()=>{
        const w=words.get(button.dataset.term), box=$("#definition");
        box.innerHTML='<b>'+safe(w.form)+'</b> '+safe(w.ipa)+' · '+safe(w.senses.join(" / "))+' · '+safe(w.status)+listen(w.id);
@@ -47,6 +71,7 @@ function workshop(){
        for(const b of choices)b.disabled=true;
        button.classList.add("selected");
        $("#reason").innerHTML='<h3>'+safe(task.title)+'</h3><p>'+safe(task.model)+'</p><details><summary>Compare each line</summary>'+task.lines.map(id=>example(records.get(id))).join("")+'</details>';
+       if(task.terms?.length)$("#reason").insertAdjacentHTML("beforeend",'<p>Related words</p>'+familyLinks(task.terms));
        $("#move").hidden=false;
        $("#move").textContent=tasks.every(t=>state.workshop[t.id])?"Review another passage":"Next passage";
      };

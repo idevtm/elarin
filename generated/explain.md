@@ -49,3 +49,28 @@ Use the [Elarin index](elarin.md) and [grammar](../docs/grammar.md). Explain wha
 > Ise tiraen revako, via es nalia.<br>
 > Ise vi shira via, via es nalia.<br>
 > Via es nalia. Li tiraen ra revako?<br>
+
+## X09 · Science
+
+> Kimoku lenema ke retami lu tiria.<br>
+> Vi ovitun retami.<br>
+> Vi emeshi marite e kikise.<br>
+
+## X10 · Technology
+
+> Retuna tena tu sarali.<br>
+> Ena sarali kiria ri velir. Tairen sarali kiria ri retami.<br>
+> Nalir notuthu kiria ena velir e ena retami.<br>
+
+## X11 · Philosophy
+
+> Mi toval ke rena na mi lu renael.<br>
+> Meka sa lu renael?<br>
+> Mi ne sena. Umukal sera.<br>
+
+## X12 · Argument
+
+> Omulur es ke selair thalirem tena teli.<br>
+> Rina es thalirem.<br>
+> Ututhan es ke Rina tena teli.<br>
+> Lai rilokan omulur.<br>

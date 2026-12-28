@@ -4,8 +4,8 @@ Each active ID counts once. Context means a linked, analyzed corpus example. A s
 
 |Family|Accepted|Proposed|Unresolved|With context|
 |---|---:|---:|---:|---:|
-|core|5000|1500|0|806|
-|compound|10000|5000|0|15000|
+|core|5000|3000|0|839|
+|compound|10000|12000|0|22000|
 |unresolved|0|0|1|0|
 
 ## Competing boundaries
@@ -17,6 +17,8 @@ The analysis in the dictionary controls the reading. Other possible splits are l
 |[elarin](elarin.md#L019)|Ela + Rin|e + larin|
 |[serimelosa](elarin.md#L11393)|seri + melosa|serime + losa|
 |[sorarena](elarin.md#L1172)|sora + rena|sorar + ena|
+|[mirateli](elarin.md#L1176)|mira + teli|mirate + Li|
+|[lukiniliva](elarin.md#L12199)|lukini + liva|luki + niliva|
 |[torikitala](elarin.md#L12293)|tori + kitala|toriki + tala|
 |[netimmaren](elarin.md#L12999)|netim + maren|netimmar + en|
 |[rinaitelishenar](elarin.md#L13427)|rinaiteli + shenar|rinai + telishenar|
@@ -33,10 +35,20 @@ The analysis in the dictionary controls the reading. Other possible splits are l
 |[lokilelanturi](elarin.md#L20692)|loki + lelanturi|lokilelan + turi|
 |[lonavulethunorem](elarin.md#L20940)|lona + vulethunorem|lonavule + thunorem|
 |[linimeri](elarin.md#L2675)|lini + meri|linime + ri|
+|[verishenoru](elarin.md#L2795)|veri + shenoru|verishen + oru|
+|[shusavovelsen](elarin.md#L28289)|shusavo + Velsen|shusavovel + Sen|
+|[tivolelelatal](elarin.md#L28374)|tivolel + Elatal|tivolelela + Tal|
+|[ushanalelatal](elarin.md#L28381)|ushanal + Elatal|ushanalela + Tal|
+|[tosarorinai](elarin.md#L29525)|tosaro + rinai|tosarorin + Ai|
+|[torovirinai](elarin.md#L29526)|torovi + rinai|torovirin + Ai|
+|[varimorinai](elarin.md#L29527)|varimo + rinai|varimorin + Ai|
 |[menithukaro](elarin.md#L4318)|meni + thukaro|menithu + karo|
 |[limuran](elarin.md#L4611)|limu + ran|Li + muran|
+|[litenuselel](elarin.md#L5330)|litenu + selel|liten + uselel|
+|[viavule](elarin.md#L5506)|via + vule|Vi + avule|
 |[torikiri](elarin.md#L7471)|tori + kiri|toriki + ri|
 |[tirakurala](elarin.md#L7567)|tira + kurala|tiraku + rala|
+|[nokarelai](elarin.md#L762)|noka + relai|nokare + lai|
 
 ## Shared English senses
 

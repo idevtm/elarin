@@ -375,5 +375,37 @@
       "D15302",
       "D15307"
     ]
+  },
+  {
+    "id": "G38",
+    "status": "proposed",
+    "description": "docs/grammar.md#G38",
+    "examples": [
+      "D22313",
+      "D22322",
+      "D22324"
+    ]
+  },
+  {
+    "id": "G39",
+    "status": "proposed",
+    "description": "docs/grammar.md#G39",
+    "examples": [
+      "D22316",
+      "D22317",
+      "D22318"
+    ]
+  },
+  {
+    "id": "G40",
+    "status": "proposed",
+    "description": "docs/grammar.md#G40",
+    "examples": [
+      "D17245",
+      "D17604",
+      "D16007",
+      "D16008",
+      "D17705"
+    ]
   }
 ]

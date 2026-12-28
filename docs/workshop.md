@@ -1,6 +1,6 @@
 # Explain an idea
 
-Open [Workshop](../web/index.html#workshop) in a local copy. Pick a passage and listen to one line at a time. Tap a word to hear it by itself and see its dictionary senses. No typing or microphone is needed.
+Open [Workshop](../web/index.html#workshop) in a local copy. Pick a passage and listen to one line at a time. Tap a word to hear it by itself and see its dictionary senses. Choose **Word by word** to hear the individual forms with a short pause and follow the highlighted text. No typing or microphone is needed.
 
 1. Tell a partner what happened. Use everyday language first. What is observed? What has the speaker only guessed?
 2. Choose a reading. A hint appears after a missed answer. Once you get it, compare the model and look at the individual lines.

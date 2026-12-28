@@ -16,6 +16,10 @@
       "D15289",
       "D15290",
       "D15291"
+    ],
+    "terms": [
+      "L861",
+      "L384"
     ]
   },
   {
@@ -35,6 +39,10 @@
       "D15292",
       "D15293",
       "D15294"
+    ],
+    "terms": [
+      "L3898",
+      "L915"
     ]
   },
   {
@@ -54,13 +62,17 @@
       "D15295",
       "D15296",
       "D15297"
+    ],
+    "terms": [
+      "L11001",
+      "L22116"
     ]
   },
   {
     "id": "X04",
     "field": "Technology",
     "title": "A delayed message",
-    "prompt": "Explain why sending and receiving can have different times.",
+    "prompt": "Compare the times of sending and receiving. What remains unknown?",
     "model": "The sender acts in the morning. The recipient gets the same message in the evening. No cause for the delay is given.",
     "options": [
       "The message was never sent.",
@@ -73,6 +85,10 @@
       "D15298",
       "D15299",
       "D15300"
+    ],
+    "terms": [
+      "L22383",
+      "L22382"
     ]
   },
   {
@@ -92,6 +108,10 @@
       "D15301",
       "D15302",
       "D15303"
+    ],
+    "terms": [
+      "L22578",
+      "L15087"
     ]
   },
   {
@@ -111,6 +131,10 @@
       "D15304",
       "D15305",
       "D15306"
+    ],
+    "terms": [
+      "L2033",
+      "L3860"
     ]
   },
   {
@@ -130,6 +154,10 @@
       "D15307",
       "D15308",
       "D15309"
+    ],
+    "terms": [
+      "L22655",
+      "L534"
     ]
   },
   {
@@ -149,6 +177,105 @@
       "D15310",
       "D15311",
       "D15312"
+    ],
+    "terms": [
+      "L2014",
+      "L2007"
+    ]
+  },
+  {
+    "id": "X09",
+    "field": "Science",
+    "title": "Prediction and observation",
+    "prompt": "How can the observer check a model?",
+    "model": "A prediction says what the model expects. The observer compares it with a later measurement and can then look for disagreement.",
+    "options": [
+      "Change the measurement to fit the model.",
+      "Compare a prediction with the observation.",
+      "Count the observers."
+    ],
+    "correct": 1,
+    "clue": "Follow the two objects after emeshi.",
+    "lines": [
+      "D22313",
+      "D22314",
+      "D22315"
+    ],
+    "terms": [
+      "L22003",
+      "L21625",
+      "L22008"
+    ]
+  },
+  {
+    "id": "X10",
+    "field": "Technology",
+    "title": "A table of data",
+    "prompt": "How do you read the table described here?",
+    "model": "The two columns contain different kinds of information. Read across a row to connect a date with its temperature.",
+    "options": [
+      "Match each date with a temperature.",
+      "Count how many tables there are.",
+      "Look for the name of the observer."
+    ],
+    "correct": 0,
+    "clue": "Look up both sarali and notuthu.",
+    "lines": [
+      "D22316",
+      "D22317",
+      "D22318"
+    ],
+    "terms": [
+      "L22062",
+      "L22058",
+      "L22059"
+    ]
+  },
+  {
+    "id": "X11",
+    "field": "Philosophy",
+    "title": "Uncertainty",
+    "prompt": "What can the speaker doubt while keeping a belief?",
+    "model": "The speaker expects a return but cannot say when it will happen. The uncertainty concerns the time.",
+    "options": [
+      "Whether a name is correct",
+      "Whether a book exists",
+      "When a friend will return"
+    ],
+    "correct": 2,
+    "clue": "Distinguish the claim after ke from the question about time.",
+    "lines": [
+      "D22319",
+      "D22320",
+      "D22321"
+    ],
+    "terms": [
+      "L22580",
+      "L22578"
+    ]
+  },
+  {
+    "id": "X12",
+    "field": "Argument",
+    "title": "Premise and conclusion",
+    "prompt": "Which part of this argument needs checking?",
+    "model": "The argument uses a rule about readers and an observation about Rina. Checking the general rule is still necessary before relying on the conclusion.",
+    "options": [
+      "The number of doors in town",
+      "The general premise about readers",
+      "The color of a book"
+    ],
+    "correct": 1,
+    "clue": "A premise supplies a starting point. The conclusion depends on it.",
+    "lines": [
+      "D22322",
+      "D22323",
+      "D22324",
+      "D22325"
+    ],
+    "terms": [
+      "L22644",
+      "L22645"
     ]
   }
 ]
