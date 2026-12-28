@@ -5,9 +5,18 @@
     "sources": [
       "E01"
     ],
-    "status": "unresolved",
+    "status": "proposed",
     "text": "Selai",
-    "english": "Hello"
+    "english": "Hello",
+    "words": [
+      "L034"
+    ],
+    "gloss": [
+      "hello"
+    ],
+    "rules": [
+      "G09"
+    ]
   },
   {
     "id": "U02",
@@ -15,9 +24,18 @@
     "sources": [
       "E02"
     ],
-    "status": "unresolved",
+    "status": "proposed",
     "text": "Vaelen",
-    "english": "Goodbye"
+    "english": "Goodbye",
+    "words": [
+      "L035"
+    ],
+    "gloss": [
+      "goodbye"
+    ],
+    "rules": [
+      "G09"
+    ]
   },
   {
     "id": "U03",
@@ -25,9 +43,18 @@
     "sources": [
       "E03"
     ],
-    "status": "unresolved",
+    "status": "proposed",
     "text": "Merai",
-    "english": "Thank you"
+    "english": "Thank you",
+    "words": [
+      "L036"
+    ],
+    "gloss": [
+      "thank.you"
+    ],
+    "rules": [
+      "G09"
+    ]
   },
   {
     "id": "U04",
@@ -35,9 +62,18 @@
     "sources": [
       "E04"
     ],
-    "status": "unresolved",
+    "status": "proposed",
     "text": "Ai",
-    "english": "Yes"
+    "english": "Yes",
+    "words": [
+      "L037"
+    ],
+    "gloss": [
+      "yes"
+    ],
+    "rules": [
+      "G09"
+    ]
   },
   {
     "id": "U05",
@@ -45,9 +81,18 @@
     "sources": [
       "E05"
     ],
-    "status": "unresolved",
+    "status": "proposed",
     "text": "Ne",
-    "english": "No"
+    "english": "No",
+    "words": [
+      "L027"
+    ],
+    "gloss": [
+      "NEG"
+    ],
+    "rules": [
+      "G09"
+    ]
   },
   {
     "id": "U06",
@@ -55,9 +100,18 @@
     "sources": [
       "E06"
     ],
-    "status": "unresolved",
+    "status": "proposed",
     "text": "Mi",
-    "english": "I"
+    "english": "I",
+    "words": [
+      "L023"
+    ],
+    "gloss": [
+      "i"
+    ],
+    "rules": [
+      "G09"
+    ]
   },
   {
     "id": "U07",
@@ -65,9 +119,18 @@
     "sources": [
       "E07"
     ],
-    "status": "unresolved",
+    "status": "proposed",
     "text": "Ti",
-    "english": "You"
+    "english": "You",
+    "words": [
+      "L024"
+    ],
+    "gloss": [
+      "you"
+    ],
+    "rules": [
+      "G09"
+    ]
   },
   {
     "id": "U08",
@@ -75,9 +138,18 @@
     "sources": [
       "E08"
     ],
-    "status": "unresolved",
+    "status": "proposed",
     "text": "Vi",
-    "english": "We"
+    "english": "We",
+    "words": [
+      "L026"
+    ],
+    "gloss": [
+      "we"
+    ],
+    "rules": [
+      "G09"
+    ]
   },
   {
     "id": "U09",
@@ -109,9 +181,22 @@
     "sources": [
       "E10"
     ],
-    "status": "unresolved",
+    "status": "proposed",
     "text": "Ke ti vara?",
-    "english": "How are you?"
+    "english": "How are you?",
+    "words": [
+      "L041",
+      "L024",
+      "L042"
+    ],
+    "gloss": [
+      "how",
+      "you",
+      "fare"
+    ],
+    "rules": [
+      "G10"
+    ]
   },
   {
     "id": "U11",
@@ -129,9 +214,22 @@
     "sources": [
       "E12"
     ],
-    "status": "unresolved",
+    "status": "proposed",
     "text": "Mi ne sena",
-    "english": "I don't understand"
+    "english": "I don't understand",
+    "words": [
+      "L023",
+      "L027",
+      "L038"
+    ],
+    "gloss": [
+      "i",
+      "NEG",
+      "understand"
+    ],
+    "rules": [
+      "G03"
+    ]
   },
   {
     "id": "U13",
@@ -139,9 +237,22 @@
     "sources": [
       "E13"
     ],
-    "status": "unresolved",
+    "status": "proposed",
     "text": "Ka vi tala?",
-    "english": "Where are we going?"
+    "english": "Where are we going?",
+    "words": [
+      "L040",
+      "L026",
+      "L028"
+    ],
+    "gloss": [
+      "where",
+      "we",
+      "go"
+    ],
+    "rules": [
+      "G05"
+    ]
   },
   {
     "id": "U14",
@@ -149,9 +260,22 @@
     "sources": [
       "E14"
     ],
-    "status": "unresolved",
+    "status": "proposed",
     "text": "Aera es venai",
-    "english": "The sky is beautiful"
+    "english": "The sky is beautiful",
+    "words": [
+      "L029",
+      "L030",
+      "L032"
+    ],
+    "gloss": [
+      "sky",
+      "COP",
+      "beautiful"
+    ],
+    "rules": [
+      "G04"
+    ]
   },
   {
     "id": "U15",
@@ -159,9 +283,24 @@
     "sources": [
       "E15"
     ],
-    "status": "unresolved",
+    "status": "proposed",
     "text": "Mi vela sena mora",
-    "english": "I want to know more"
+    "english": "I want to know more",
+    "words": [
+      "L023",
+      "L031",
+      "L038",
+      "L039"
+    ],
+    "gloss": [
+      "i",
+      "want",
+      "understand",
+      "more"
+    ],
+    "rules": [
+      "G07"
+    ]
   },
   {
     "id": "U16",
@@ -326,6 +465,151 @@
     "rules": [
       "G02",
       "G07"
+    ]
+  },
+  {
+    "id": "D06",
+    "origin": "new",
+    "sources": [
+      "E11"
+    ],
+    "text": "Nara na ti es mae?",
+    "english": "What is your name?",
+    "status": "proposed",
+    "words": [
+      "L043",
+      "L044",
+      "L024",
+      "L030",
+      "L045"
+    ],
+    "gloss": [
+      "name",
+      "GEN",
+      "you",
+      "COP",
+      "what"
+    ],
+    "rules": [
+      "G04",
+      "G10"
+    ]
+  },
+  {
+    "id": "D07",
+    "origin": "new",
+    "sources": [],
+    "text": "Li ti sena?",
+    "english": "Do you understand?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L024",
+      "L038"
+    ],
+    "gloss": [
+      "Q",
+      "you",
+      "understand"
+    ],
+    "rules": [
+      "G06",
+      "G02"
+    ]
+  },
+  {
+    "id": "D08",
+    "origin": "new",
+    "sources": [],
+    "text": "Ai, mi sena.",
+    "english": "Yes, I understand.",
+    "status": "proposed",
+    "words": [
+      "L037",
+      "L023",
+      "L038"
+    ],
+    "gloss": [
+      "yes",
+      "i",
+      "understand"
+    ],
+    "rules": [
+      "G09",
+      "G02"
+    ]
+  },
+  {
+    "id": "D09",
+    "origin": "new",
+    "sources": [],
+    "text": "Li ti vela tala?",
+    "english": "Do you want to go?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L024",
+      "L031",
+      "L028"
+    ],
+    "gloss": [
+      "Q",
+      "you",
+      "want",
+      "go"
+    ],
+    "rules": [
+      "G06",
+      "G07"
+    ]
+  },
+  {
+    "id": "D10",
+    "origin": "new",
+    "sources": [],
+    "text": "Ne, mi ne vela tala.",
+    "english": "No, I don't want to go.",
+    "status": "proposed",
+    "words": [
+      "L027",
+      "L023",
+      "L027",
+      "L031",
+      "L028"
+    ],
+    "gloss": [
+      "NEG",
+      "i",
+      "NEG",
+      "want",
+      "go"
+    ],
+    "rules": [
+      "G09",
+      "G03",
+      "G07"
+    ]
+  },
+  {
+    "id": "D11",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi vara sila.",
+    "english": "I am doing well.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L042",
+      "L046"
+    ],
+    "gloss": [
+      "i",
+      "fare",
+      "well"
+    ],
+    "rules": [
+      "G02",
+      "G10"
     ]
   }
 ]

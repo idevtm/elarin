@@ -1,12 +1,9 @@
-# Decisions
+# Owner decisions · 2026-12-28
 
-No owner decisions recorded. These trials remain open.
-
-## 9. First three owner decisions
-
-| Decision | Recommended starting point | Consequence |
+| Choice | Reason and alternative | Effect |
 |---|---|---|
-| How should *ae* sound? | Try reading A first, then B aloud. Keep *ai* as one syllable in both. | Changes the rhythm of *Aera* and *Vaelen* and determines stress tests. |
-| How much of the original prose should constrain the grammar? | Preserve every source form. Let the everyday phrases guide ordinary grammar and edit the literary teaching edition separately. | Allows regular negation without losing the original poem or prose. |
-| How productive should endings be? | Start with invariant verbs and explicit vocabulary entries. Test *-a* on a small set before making it productive. | Avoids accidentally deriving “want” from “time” and keeps C10 open. |
+| Split *ae*, keep *ai* together | Preserve a separate beat for each vowel of *Vaelen* instead of reading /ae̯/. | E01, E02, E04, E14 follow reading A. Retain B for comparison. |
+| Everyday speech guides grammar | The prose has competing placements of *ne*. Preserve its cadence in the archive and teach a separate adaptation. | E12 guides G03. Review T01.3 separately. |
+| Invariant verbs with individually listed forms | A universal *-a* would associate time with wanting. | G02, E15, R09 and C10. List *vela* separately and leave *Soltala* intact. |
 
+These choices govern the edition. Specific translations, other sound values and the full wording of G02 (including tense) remain proposals.

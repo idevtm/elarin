@@ -3,7 +3,7 @@
 Elarin is a constructed language built around reusable roots and predictable speech.
 Its proposed name joins *ela* (thought) and *rin* (language).
 
-**M0 · Founding sketch preserved.** All analyses are provisional. No rules or dictionary entries have been accepted.
+**M1 · Speakable core.** Start with [the pronunciation guide and dialogue](docs/start.md). See the [three owner decisions](docs/decisions.md). Individual entries and rule texts remain proposals.
 
 | Evidence | Elarin | English |
 |---|---|---|
@@ -25,6 +25,4 @@ Run `python3 tools/check.py` from this directory. Only the Python 3 standard lib
 The checks compare the archive with the handoff, validate links and glosses, inspect compounds and run positive and negative fixtures. Human review determines meaning and naturalness.
 See [contributing](CONTRIBUTING.md) for editing conventions.
 
-## Next task · M1
-
-Read *Vaelen* and *Aera* aloud using [both readings](docs/phonology.md), then ask another reader to reproduce them. Record the owner's [three decisions](docs/decisions.md) before drafting the pronunciation guide and dialogue.
+Next up is independent use with a larger vocabulary and reader tests.

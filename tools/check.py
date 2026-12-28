@@ -1,4 +1,5 @@
 """Run from the repository root with Python 3."""
+from speech import ipa
 import json
 import re
 import string
@@ -144,6 +145,18 @@ def check():
                             where, "unaccepted word or rule")
     require(sorted(covered) == sorted(pairs), "data/", "missing or repeated source items")
     compounds(lex)
+    for entry in lex.values():
+        ipa(entry["form"])
+    for form, expected in {"Elarin": "/e.ˈla.ɾin/", "Vaelen": "/va.ˈe.len/",
+                           "Ai": "/ai̯/", "a-i": "/ˈa.i/", "thira": "/ˈθi.ɾa/",
+                           "eshal": "/ˈe.ʃal/"}.items():
+        require(ipa(form) == expected, form, "reading mismatch")
+    for bad in ("hi", "stran", "ae-", "bai"):
+        try:
+            ipa(bad)
+        except ValueError:
+            continue
+        raise ValueError(f"invalid spelling passed: {bad}")
     grammar = Path("docs/grammar.md").read_text(encoding="utf8")
     for rid, row in rules.items():
         where = f"data/rules.json {rid}"

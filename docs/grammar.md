@@ -55,3 +55,7 @@ Treat *sen → sena* and *tal → tala* as candidate pairs. Test *-a* on several
 
 
 For alignment, split on whitespace and strip surrounding ASCII punctuation. Count one gloss and one lexicon reference per token. See [rule links](../data/rules.json).
+
+<a id="G09"></a>**G09** Use greetings, pronouns and short replies alone. *Ne* alone means no. Before a predicate it negates it. Compare *Ne* and *Mi ne sena*.
+
+<a id="G10"></a>**G10** Ask how with *ke* before the subject. Use *vara* with a following manner word, as in *Mi vara sila*. For identity questions put *mae* in the missing slot. Possession follows the pattern thing + *na* + owner. Compare *nara na ti* and *nara na mi*. Treat E11 as a fixed expression.

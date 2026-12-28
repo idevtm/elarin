@@ -403,7 +403,8 @@
     "form": "ne",
     "kind": "particle",
     "senses": [
-      "NEG"
+      "NEG",
+      "no"
     ],
     "parts": null
   },
@@ -486,6 +487,184 @@
     "kind": "particle",
     "senses": [
       "Q"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L034",
+    "origin": "sketch",
+    "sources": [
+      "E01"
+    ],
+    "status": "proposed",
+    "form": "Selai",
+    "kind": "word",
+    "senses": [
+      "hello"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L035",
+    "origin": "sketch",
+    "sources": [
+      "E02"
+    ],
+    "status": "proposed",
+    "form": "Vaelen",
+    "kind": "word",
+    "senses": [
+      "goodbye"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L036",
+    "origin": "sketch",
+    "sources": [
+      "E03"
+    ],
+    "status": "proposed",
+    "form": "Merai",
+    "kind": "word",
+    "senses": [
+      "thank you"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L037",
+    "origin": "sketch",
+    "sources": [
+      "E04"
+    ],
+    "status": "proposed",
+    "form": "Ai",
+    "kind": "word",
+    "senses": [
+      "yes"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L038",
+    "origin": "sketch",
+    "sources": [
+      "E12",
+      "E15"
+    ],
+    "status": "proposed",
+    "form": "sena",
+    "kind": "word",
+    "senses": [
+      "understand",
+      "know"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L039",
+    "origin": "sketch",
+    "sources": [
+      "E15"
+    ],
+    "status": "proposed",
+    "form": "mora",
+    "kind": "word",
+    "senses": [
+      "more"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L040",
+    "origin": "sketch",
+    "sources": [
+      "E13"
+    ],
+    "status": "proposed",
+    "form": "Ka",
+    "kind": "word",
+    "senses": [
+      "where"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L041",
+    "origin": "sketch",
+    "sources": [
+      "E10"
+    ],
+    "status": "proposed",
+    "form": "Ke",
+    "kind": "word",
+    "senses": [
+      "how"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L042",
+    "origin": "sketch",
+    "sources": [
+      "E10"
+    ],
+    "status": "proposed",
+    "form": "vara",
+    "kind": "word",
+    "senses": [
+      "fare"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L043",
+    "origin": "sketch",
+    "sources": [
+      "E11"
+    ],
+    "status": "proposed",
+    "form": "nara",
+    "kind": "word",
+    "senses": [
+      "name"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L044",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "na",
+    "kind": "word",
+    "senses": [
+      "GEN"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L045",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mae",
+    "kind": "word",
+    "senses": [
+      "what"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L046",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sila",
+    "kind": "word",
+    "senses": [
+      "well"
     ],
     "parts": null
   }

@@ -76,5 +76,26 @@
       "L017",
       "L019"
     ]
+  },
+  {
+    "id": "G09",
+    "status": "proposed",
+    "description": "docs/grammar.md#G09",
+    "examples": [
+      "U01",
+      "U05",
+      "U12",
+      "D10"
+    ]
+  },
+  {
+    "id": "G10",
+    "status": "proposed",
+    "description": "docs/grammar.md#G10",
+    "examples": [
+      "U10",
+      "D06",
+      "D11"
+    ]
   }
 ]
