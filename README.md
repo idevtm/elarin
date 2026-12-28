@@ -47,6 +47,10 @@ See [contributing](CONTRIBUTING.md) for editing conventions.
 
 **M8 · Independent study.** Work through the [eight lessons](docs/course.md), [transfer test](docs/transfer.md) and blind passage before opening the [key](docs/answers.md). The working edition contains 551 entries, 132 corpus records and 28 rules.
 
+## Roadmap
+
+The [M9–M20 roadmap](docs/roadmap.md) targets **10,000 core words** and **30,000–50,000 additional derived words and compounds**. M12 is the first major vocabulary checkpoint, with 1,500 core words and 500 documented formations.
+
 ## Next review
 
 Four fresh AI readers completed the [translation trials and blind readings](docs/reader-results.md). Try the exercises before opening the results. Human reader feedback and timed handwriting samples remain open.
