@@ -94,3 +94,6 @@ header{margin-bottom:15px}.hero small{position:relative;z-index:1}
 @media(max-width:480px){.tools{gap:7px}.tools #topic{flex-basis:100%}}
 
 .line button.speaking{color:#753116;background:#fae3b7;border-radius:4px}
+
+.tools select{min-width:0;max-width:230px}
+@media(max-width:980px){.tools select,.tools #topic{flex:1 1 43%;max-width:none}}

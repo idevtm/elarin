@@ -1,0 +1,223 @@
+[
+  {
+    "id": "Y01",
+    "field": "Conversation",
+    "title": "Two kinds of key",
+    "prompt": "What needs repairing?",
+    "model": "The door key is accounted for. The damaged key belongs to a piano. The musicians are not discussing tonality.",
+    "options": [
+      "The piano mechanism",
+      "A door lock",
+      "The tune"
+    ],
+    "correct": 0,
+    "clue": "Look for the noun that narrows selar.",
+    "terms": [
+      "L223",
+      "L4698",
+      "L3369"
+    ],
+    "lines": [
+      "D22329",
+      "D22330",
+      "D22331",
+      "D22332"
+    ]
+  },
+  {
+    "id": "Y02",
+    "field": "Conversation",
+    "title": "Going to the pharmacy",
+    "prompt": "Which place does the second speaker mean?",
+    "model": "Two names refer to a pharmacy. The location beside the market identifies the one to visit.",
+    "options": [
+      "The library",
+      "The market itself",
+      "The pharmacy beside the market"
+    ],
+    "correct": 2,
+    "clue": "Use the shared sense, then listen for kaviun.",
+    "terms": [
+      "L579",
+      "L807",
+      "L064"
+    ],
+    "lines": [
+      "D22333",
+      "D22334",
+      "D22335",
+      "D22336"
+    ]
+  },
+  {
+    "id": "Y03",
+    "field": "Conversation",
+    "title": "The two files",
+    "prompt": "Which item will the speaker bring?",
+    "model": "The digital file was sent in the morning. The missing hand tool will be brought to the workshop in the evening.",
+    "options": [
+      "A computer",
+      "A hand tool",
+      "A second digital copy"
+    ],
+    "correct": 1,
+    "clue": "A file that fits a toolbox has a different headword.",
+    "terms": [
+      "L674",
+      "L3766",
+      "L2526"
+    ],
+    "lines": [
+      "D22337",
+      "D22338",
+      "D22339",
+      "D22340"
+    ]
+  },
+  {
+    "id": "Y04",
+    "field": "Essay",
+    "title": "The story behind a name",
+    "prompt": "What can a new map leave out?",
+    "model": "A new map can give a current name while leaving out the story of the old one. The writer wants the children to have the story.",
+    "options": [
+      "The town’s weather",
+      "The memory attached to a street",
+      "The price of the map"
+    ],
+    "correct": 1,
+    "clue": "Follow the change from reading to remembering.",
+    "terms": [
+      "L769",
+      "L22793",
+      "L29224"
+    ],
+    "lines": [
+      "D22341",
+      "D22342",
+      "D22343",
+      "D22344"
+    ]
+  },
+  {
+    "id": "Y05",
+    "field": "Essay",
+    "title": "A promise in the rain",
+    "prompt": "Did the speaker keep the promise?",
+    "model": "The speaker returned. The text does not say why the friend was absent. It distinguishes making a promise from fulfilling it.",
+    "options": [
+      "Yes, the speaker returned.",
+      "No, the speaker stayed away.",
+      "The speaker made no promise."
+    ],
+    "correct": 0,
+    "clue": "Track the subject of renael in both clauses.",
+    "terms": [
+      "L2027",
+      "L901",
+      "L105"
+    ],
+    "lines": [
+      "D22345",
+      "D22346",
+      "D22347",
+      "D22348"
+    ]
+  },
+  {
+    "id": "Y06",
+    "field": "Essay",
+    "title": "The same window",
+    "prompt": "What changes between the two descriptions?",
+    "model": "The room stays the same. The light changes what each reader sees. The two observers write separate stories.",
+    "options": [
+      "The number of windows",
+      "The room itself",
+      "The light and the observer"
+    ],
+    "correct": 2,
+    "clue": "Compare the time words and possessors.",
+    "terms": [
+      "L005",
+      "L440",
+      "L10632"
+    ],
+    "lines": [
+      "D22349",
+      "D22350",
+      "D22351",
+      "D22352"
+    ]
+  },
+  {
+    "id": "Y07",
+    "field": "Technical note",
+    "title": "Where the numbers belong",
+    "prompt": "How should an assistant correct the record?",
+    "model": "The date is right. The temperature belongs to another day. Check the original before changing the temperature field.",
+    "options": [
+      "Replace the date",
+      "Delete the table",
+      "Check the source and correct the temperature"
+    ],
+    "correct": 2,
+    "clue": "The word for a data field differs from a field of crops.",
+    "terms": [
+      "L22057",
+      "L2445",
+      "L21686"
+    ],
+    "lines": [
+      "D22353",
+      "D22354",
+      "D22355"
+    ]
+  },
+  {
+    "id": "Y08",
+    "field": "Technical note",
+    "title": "Two clocks",
+    "prompt": "Which clock should be checked?",
+    "model": "The wall clock and the electronic clock disagree. The note asks for a check of both. It does not choose which one is right.",
+    "options": [
+      "Only the wall clock",
+      "Both clocks",
+      "Only the electronic clock"
+    ],
+    "correct": 1,
+    "clue": "Look for one instrument on the wall and one in the computer.",
+    "terms": [
+      "L360",
+      "L22468"
+    ],
+    "lines": [
+      "D22356",
+      "D22357",
+      "D22358"
+    ]
+  },
+  {
+    "id": "Y09",
+    "field": "Technical note",
+    "title": "A count after a storm",
+    "prompt": "What did the volunteers actually measure?",
+    "model": "They counted the trees before and after the storm. The count changed by two. They did not determine the reason.",
+    "options": [
+      "A change in tree count",
+      "The wind speed",
+      "The height of a bridge"
+    ],
+    "correct": 0,
+    "clue": "Keep the two counts separate from the unknown cause.",
+    "terms": [
+      "L913",
+      "L915",
+      "L2014"
+    ],
+    "lines": [
+      "D22359",
+      "D22360",
+      "D22361"
+    ]
+  }
+]

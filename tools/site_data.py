@@ -61,7 +61,7 @@ def bundle(tables=None):
     for card in first:
         if card["id"] not in playable or card["correct"] not in range(len(card["options"])):
             raise ValueError(f'Invalid beginner card {card["id"]}')
-    content = dict(workshop=collections(),publicLife=rows("public-life"),first=first,trials=trials,anthology=rows("anthology"),slots=slots,practice=practice,tutor=tutor,words=words,corpus=corpus,rules=rules,lessons=lessons,dialogues=rows("dialogues"),listening=rows("listening"))
+    content = dict(notes=rows("sense-notes"),workshop=collections(),publicLife=rows("public-life"),first=first,trials=trials,anthology=rows("anthology"),slots=slots,practice=practice,tutor=tutor,words=words,corpus=corpus,rules=rules,lessons=lessons,dialogues=rows("dialogues"),listening=rows("listening"))
     return "const DATA="+json.dumps(content,ensure_ascii=False,separators=(",",":"))+";\n"
 
 

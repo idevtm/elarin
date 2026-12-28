@@ -4,7 +4,7 @@ Each active ID counts once. Context means a linked, analyzed corpus example. A s
 
 |Family|Accepted|Proposed|Unresolved|With context|
 |---|---:|---:|---:|---:|
-|core|5000|3000|0|839|
+|core|5000|3000|0|915|
 |compound|10000|12000|0|22000|
 |unresolved|0|0|1|0|
 

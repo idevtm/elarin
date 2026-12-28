@@ -78,3 +78,5 @@ The [M9–M20 roadmap](docs/roadmap.md) targets **10,000 core words** and **30,0
 The working dictionary has **30,001 entries** including the unresolved item. The 22,345 corpus records include both teaching and archival material. The [review log](docs/trials.md) records remaining gaps. The private 1.0 download stays fixed at the M16 checkpoint.
 
 **M18 · Abstract and technical language.** Open [Workshop](web/index.html#workshop) to explain a concept in ordinary language. Tap unfamiliar words and compare interpretations. For a blind reading, use the [prompt packet](generated/explain.md) before the [models](generated/explain-key.md).
+
+**M19 · Words in context.** Try the [conversation, essay and technical readings](generated/transfer.md). Compare [English senses](generated/meanings.md) and see [entries awaiting context](generated/gaps.md). The dictionary can filter by approval, shared senses, example use and family membership.

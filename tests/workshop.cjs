@@ -27,3 +27,15 @@ for(const [group,items] of Object.entries(data.workshop)){
   }
   console.log(group,seen.size);
 }
+const gaps=index.search("","","","","gap");
+assert.ok(gaps.length>0);
+const gapTable=contents("generated/gaps.md");
+const written=new Set([...gapTable.matchAll(/^\|\[(L\d+)\]/gm)].map(m=>m[1]));
+assert.equal(gaps.length,written.size);
+assert.ok(gaps.every(w=>written.has(w.id)));
+const shared=index.search("","","","","shared");
+assert.ok(shared.some(w=>w.id==="L579"));
+assert.ok(shared.every(w=>index.synonyms(w).every(k=>k!==w.id)));
+for(const group of data.notes){
+  for(const id of group.ids)assert.ok(index.search(id)[0].id===id);
+}

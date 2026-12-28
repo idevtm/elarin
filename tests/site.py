@@ -150,6 +150,13 @@ with sync_playwright() as pw:
             p.wait_for_function("player && player.currentTime>0 && player.playbackRate===0.75")
         if find('nav a[href="#workshop"]').count():
             find('nav a[href="#dictionary"]').click()
+            find("#evidence").select_option("gap")
+            assert "needs an example" in find("article").inner_text()
+            find("#evidence").select_option("shared")
+            find("input").fill("pharmacy")
+            assert "compare meanings" in find("article").inner_text().lower()
+            find("input").fill("")
+            find("#evidence").select_option("")
             find("#approval").select_option("accepted")
             assert find("#count").inner_text()=="15000 entries"
             find("#approval").select_option("unresolved")

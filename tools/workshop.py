@@ -3,8 +3,14 @@ from pathlib import Path
 import json
 
 
+GROUPS = {
+    "explain": ("Explain it in your own words", "Explain what you inferred from each passage and what remains uncertain."),
+    "transfer": ("Words in context", "Retell each exchange, summarize the argument or act on the note. Explain which sense of each ambiguous word fits."),
+}
+
+
 def collections():
-    return {"explain": json.loads(Path("data/explain.json").read_text(encoding="utf-8"))}
+    return {key: json.loads(Path("data",key+".json").read_text(encoding="utf-8")) for key in GROUPS}
 
 
 def readings():
@@ -17,8 +23,9 @@ def workshop_pages(records,lex):
     files={}
     seen=set()
     for name,tasks in collections().items():
-        prompts=["# Explain it in your own words", "",
-                 "Use the [Elarin index](elarin.md) and [grammar](../docs/grammar.md). Explain what you inferred from each passage and what remains uncertain. Compare your reading with the [models](explain-key.md) afterward.", ""]
+        title,task_note=GROUPS[name]
+        prompts=["# "+title, "", "Use the [Elarin index](elarin.md) and [grammar](../docs/grammar.md). "+
+                 task_note+f" Compare with the [models]({name}-key.md) afterward.", ""]
         answers=["# One reading of each passage", "", "Check the explanation against the words and grammar. Other formulations can work.", ""]
         for task in tasks:
             sid=task["id"]
@@ -31,7 +38,8 @@ def workshop_pages(records,lex):
                 r=records[rid]
                 if not r.get("words") or not r.get("rules"):
                     raise ValueError(f"{sid} missing annotations {rid}")
-                prompts.append(f'> {r["text"]}<br>')
+                speaker="AB"[task["lines"].index(rid)%2]+" · " if task["field"]=="Conversation" else ""
+                prompts.append(f'> {speaker}{r["text"]}<br>')
                 answers.append(f'- [{rid}](examples.md#{rid.lower()}--new) {r["english"]}')
             if task.get("terms"):
                 answers.append("")

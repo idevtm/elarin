@@ -1,0 +1,22 @@
+[
+  {"head":"key","ids":["L223","L3369","L22056","L4698"],"note":"Use selar for a physical key and silus for a musical key. A piano key is a mechanism, so it ends in selar. A database key is nereti."},
+  {"head":"pharmacy","ids":["L579","L807"],"note":"Voshil and lemaserai can name the same shop. Lema and serai make the second form transparent. Neither word by itself identifies a branch."},
+  {"head":"file","ids":["L674","L3766"],"note":"Send vikusto by computer. Use vishes to shape a surface. An English request for a file needs context."},
+  {"head":"memory","ids":["L020","L22793","L22093"],"note":"Velmir evokes a particular memory. Esison also names the faculty of remembering. Sulisho is computer memory."},
+  {"head":"letter","ids":["L094","L870"],"note":"Send rima to a friend. Use umivan for one character of an alphabet."},
+  {"head":"field","ids":["L2445","L21686","L22057"],"note":"Sivalu describes land, momaro occurs in physics, and rosote identifies a place for a value in a record."},
+  {"head":"clock","ids":["L360","L22468"],"note":"Tenar tells time. Nushoto names an electronic clock in a device. Give the setting if it matters which clock was read."},
+  {"head":"data","ids":["L3914","L22008"],"note":"Vomar foregrounds digital storage or transfer. Kikise foregrounds observations. A measurement saved in a file can be described either way."},
+  {"head":"table","ids":["L215","L22062"],"note":"Use telar for furniture, retuna for rows and columns."},
+  {"head":"bridge","ids":["L279","L6540","L22344"],"note":"Use nurin for a crossing, sulitu for the card game and nathosho for a network device."},
+  {"head":"library","ids":["L581","L22142"],"note":"Borrow a book from muneko. Use sorovi when discussing a collection of reusable software."},
+  {"head":"light","ids":["L005","L440","L10632"],"note":"Mir is illumination. Mirul describes weight. Sevumi names a light fixture."},
+  {"head":"model","ids":["L6659","L22003"],"note":"Nuvina is a physical replica. Kimoku is a model used to explain observations or make predictions."},
+  {"head":"copy","ids":["L919","L1469"],"note":"Sotaku names the action of copying. Themason names the resulting copy."},
+  {"head":"allowance","ids":["L15012","L15793","L16386"],"note":"Keroma is a monetary allowance. Rusonu highlights a recurring payment. In travel compounds veture describes a permitted quantity, such as a baggage limit."},
+  {"head":"memorial","ids":["L3609","L3754"],"note":"Rirum explicitly refers to a monument. Thovok is more general. Both can occur when describing a physical memorial."},
+  {"head":"choir","ids":["L2386","L2700"],"note":"Kashuvim and raliasorin overlap. The second combines singing and group. Keep the listed spelling in a longer compound."},
+  {"head":"code","ids":["L16390","L22451"],"note":"A locker code uses tesule. A program is written in roketha. Do not infer the digital sense from the word code alone."},
+  {"head":"share","ids":["L1700","L15702"],"note":"Luniko means to share something. Rolesa is the portion or proportion itself."},
+  {"head":"shift","ids":["L15390","L21679"],"note":"For a work schedule use lasevo. A shift in phase or frequency uses litotu."}
+]

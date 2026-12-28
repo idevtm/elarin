@@ -178739,3 +178739,619 @@ this · penguin · COP · counterexample<br>
 This penguin is a counterexample.
 
 [G04](../docs/grammar.md#G04) [G14](../docs/grammar.md#G14)
+
+### D22329 · new
+
+[Ka](elarin.md#L040) [selar](elarin.md#L223) [es?](elarin.md#L030)<br>
+where · key · COP<br>
+Where is the key?
+
+[G05](../docs/grammar.md#G05) [G12](../docs/grammar.md#G12)
+
+### D22330 · new
+
+[Selar](elarin.md#L223) [na](elarin.md#L044) [lenaer](elarin.md#L210) [es](elarin.md#L030) [en](elarin.md#L057) [turi.](elarin.md#L224)<br>
+key · GEN · door · COP · LOC · bag<br>
+The door key is in the bag.
+
+[G10](../docs/grammar.md#G10) [G12](../docs/grammar.md#G12)
+
+### D22331 · new
+
+[Ne,](elarin.md#L027) [mi](elarin.md#L023) [savia](elarin.md#L490) [kishatenselar](elarin.md#L4698) [rei](elarin.md#L1256) [ti](elarin.md#L024) [ra](elarin.md#L079) [karia](elarin.md#L521) [ori](elarin.md#L1257) [tau.](elarin.md#L1258)<br>
+no · 1SG · search.for · piano.key · relative.clause.opener · 2SG · PST · break · relative.reference · relative.clause.end<br>
+No, I am looking for the piano key you broke.
+
+[G08](../docs/grammar.md#G08) [G30](../docs/grammar.md#G30)
+
+### D22332 · new
+
+[Mi](elarin.md#L023) [lu](elarin.md#L080) [savirun](elarin.md#L522) [kishatenselar.](elarin.md#L4698)<br>
+1SG · FUT · repair · piano.key<br>
+I’ll repair the piano key.
+
+[G08](../docs/grammar.md#G08) [G15](../docs/grammar.md#G15)
+
+### D22333 · new
+
+[Ka](elarin.md#L040) [voshil](elarin.md#L579) [es?](elarin.md#L030)<br>
+where · pharmacy · COP<br>
+Where is the pharmacy?
+
+[G05](../docs/grammar.md#G05) [G12](../docs/grammar.md#G12)
+
+### D22334 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [savia](elarin.md#L490) [lemaserai](elarin.md#L807) [kaviun](elarin.md#L316) [mar?](elarin.md#L064)<br>
+Q · 2SG · search.for · pharmacy · beside · market<br>
+Are you looking for the pharmacy beside the market?
+
+[G06](../docs/grammar.md#G06) [G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D22335 · new
+
+[Ai.](elarin.md#L037) [Li](elarin.md#L033) [lemaserai](elarin.md#L807) [es](elarin.md#L030) [kavel?](elarin.md#L447)<br>
+yes · Q · pharmacy · COP · open<br>
+Yes. Is the pharmacy open?
+
+[G06](../docs/grammar.md#G06) [G08](../docs/grammar.md#G08)
+
+### D22336 · new
+
+[Ne.](elarin.md#L027) [Lunae](elarin.md#L083) [vi](elarin.md#L026) [mai](elarin.md#L136) [tala](elarin.md#L028) [elunai.](elarin.md#L121)<br>
+no · tomorrow · 1PL · can · go · together<br>
+No. We can go together tomorrow.
+
+[G15](../docs/grammar.md#G15) [G20](../docs/grammar.md#G20)
+
+### D22337 · new
+
+[Aruna](elarin.md#L084) [mi](elarin.md#L023) [ra](elarin.md#L079) [suriar](elarin.md#L481) [vikusto](elarin.md#L674) [ta](elarin.md#L058) [ti.](elarin.md#L024)<br>
+morning · 1SG · PST · send · file · ALL · 2SG<br>
+In the morning I sent you the file.
+
+[G15](../docs/grammar.md#G15) [G28](../docs/grammar.md#G28)
+
+### D22338 · new
+
+[Mi](elarin.md#L023) [venael](elarin.md#L493) [vishes.](elarin.md#L3766) [Sonutamsorna](elarin.md#L2526) [es](elarin.md#L030) [nilun.](elarin.md#L442)<br>
+1SG · need · hand.file · toolbox · COP · empty<br>
+I need a hand file. The toolbox is empty.
+
+[G01](../docs/grammar.md#G01) [G08](../docs/grammar.md#G08) [G04](../docs/grammar.md#G04)
+
+### D22339 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [turave](elarin.md#L2102) [ti.](elarin.md#L024)<br>
+1SG · PST · misunderstand · 2SG<br>
+I misunderstood you.
+
+[G01](../docs/grammar.md#G01) [G15](../docs/grammar.md#G15)
+
+### D22340 · new
+
+[Luran](elarin.md#L356) [mi](elarin.md#L023) [lu](elarin.md#L080) [tavai](elarin.md#L480) [vishes](elarin.md#L3766) [ta](elarin.md#L058) [thetira.](elarin.md#L1517)<br>
+evening · 1SG · FUT · bring · hand.file · ALL · workshop<br>
+In the evening I’ll bring a hand file to the workshop.
+
+[G12](../docs/grammar.md#G12) [G15](../docs/grammar.md#G15)
+
+### D22341 · new
+
+[Vi](elarin.md#L026) [lena](elarin.md#L088) [sirannara](elarin.md#L769) [luvi](elarin.md#L426) [en](elarin.md#L057) [tenai.](elarin.md#L298)<br>
+1PL · read · street.name · new · LOC · map<br>
+We read the new street name on the map.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12) [G14](../docs/grammar.md#G14)
+
+### D22342 · new
+
+[Ri](elarin.md#L133) [lavi](elarin.md#L167) [tanei](elarin.md#L427) [mesir](elarin.md#L507) [sirannara](elarin.md#L769) [tanei.](elarin.md#L427)<br>
+PL · neighbor · old · remember · street.name · old<br>
+The older neighbors remember the old name.
+
+[G08](../docs/grammar.md#G08) [G19](../docs/grammar.md#G19) [G14](../docs/grammar.md#G14)
+
+### D22343 · new
+
+[Li](elarin.md#L033) [ri](elarin.md#L133) [mira](elarin.md#L053) [sena](elarin.md#L038) [lirael](elarin.md#L389) [na](elarin.md#L044) [siran?](elarin.md#L278)<br>
+Q · PL · child · know · story · GEN · street<br>
+Do the children know the street’s story?
+
+[G06](../docs/grammar.md#G06) [G10](../docs/grammar.md#G10) [G19](../docs/grammar.md#G19)
+
+### D22344 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [sira](elarin.md#L089) [lirael](elarin.md#L389) [ta](elarin.md#L058) [ri](elarin.md#L133) [mira.](elarin.md#L053)<br>
+1SG · want · write · story · ALL · PL · child<br>
+I want to write the story for the children.
+
+[G07](../docs/grammar.md#G07) [G28](../docs/grammar.md#G28) [G19](../docs/grammar.md#G19)
+
+### D22345 · new
+
+[Eran](elarin.md#L082) [mi](elarin.md#L023) [ra](elarin.md#L079) [nushalim](elarin.md#L901) [ke](elarin.md#L041) [mi](elarin.md#L023) [lu](elarin.md#L080) [renael.](elarin.md#L105)<br>
+yesterday · 1SG · PST · promise · that · 1SG · FUT · return<br>
+Yesterday I promised I would return.
+
+[G15](../docs/grammar.md#G15) [G41](../docs/grammar.md#G41)
+
+### D22346 · new
+
+[Ira](elarin.md#L081) [tiraen](elarin.md#L319) [revako](elarin.md#L729) [ma](elarin.md#L101) [mi](elarin.md#L023) [ra](elarin.md#L079) [renael.](elarin.md#L105)<br>
+today · rain · fall · but · 1SG · PST · return<br>
+Today rain falls, but I came back.
+
+[G15](../docs/grammar.md#G15) [G16](../docs/grammar.md#G16)
+
+### D22347 · new
+
+[Rena](elarin.md#L054) [na](elarin.md#L044) [mi](elarin.md#L023) [ne](elarin.md#L027) [es](elarin.md#L030) [nai.](elarin.md#L307)<br>
+friend · GEN · 1SG · NEG · COP · here<br>
+My friend is not here.
+
+[G10](../docs/grammar.md#G10) [G03](../docs/grammar.md#G03)
+
+### D22348 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [sena](elarin.md#L038) [kai](elarin.md#L128) [sa](elarin.md#L047) [ne](elarin.md#L027) [es](elarin.md#L030) [nai.](elarin.md#L307)<br>
+1SG · NEG · know · why · 3SG · NEG · COP · here<br>
+I do not know why they are absent.
+
+[G18](../docs/grammar.md#G18) [G03](../docs/grammar.md#G03)
+
+### D22349 · new
+
+[Aruna](elarin.md#L084) [mi](elarin.md#L023) [vena](elarin.md#L087) [milu](elarin.md#L327) [su](elarin.md#L059) [liren.](elarin.md#L211)<br>
+morning · 1SG · see · tree · from · window<br>
+In the morning I see a tree from the window.
+
+[G12](../docs/grammar.md#G12) [G15](../docs/grammar.md#G15)
+
+### D22350 · new
+
+[Nora](elarin.md#L085) [ti](elarin.md#L024) [vena](elarin.md#L087) [mina](elarin.md#L181) [na](elarin.md#L044) [ti](elarin.md#L024) [en](elarin.md#L057) [liren.](elarin.md#L211)<br>
+night · 2SG · see · face · GEN · 2SG · LOC · window<br>
+At night you see your face in the window.
+
+[G10](../docs/grammar.md#G10) [G12](../docs/grammar.md#G12) [G15](../docs/grammar.md#G15)
+
+### D22351 · new
+
+[Torin](elarin.md#L209) [ne](elarin.md#L027) [vaira.](elarin.md#L119) [Mir](elarin.md#L005) [vaira.](elarin.md#L119)<br>
+room · NEG · change · light · change<br>
+The room does not change. The light changes.
+
+[G03](../docs/grammar.md#G03) [G02](../docs/grammar.md#G02)
+
+### D22352 · new
+
+[Vi](elarin.md#L026) [sira](elarin.md#L089) [tu](elarin.md#L076) [lirael.](elarin.md#L389)<br>
+1PL · write · two · story<br>
+We write two stories.
+
+[G01](../docs/grammar.md#G01) [G14](../docs/grammar.md#G14)
+
+### D22353 · new
+
+[Velir](elarin.md#L359) [en](elarin.md#L057) [retuna](elarin.md#L22062) [es](elarin.md#L030) [terin.](elarin.md#L453)<br>
+date · LOC · data.table · COP · correct<br>
+The date in the data table is correct.
+
+[G12](../docs/grammar.md#G12) [G04](../docs/grammar.md#G04)
+
+### D22354 · new
+
+[Retami](elarin.md#L1595) [es](elarin.md#L030) [su](elarin.md#L059) [tairen](elarin.md#L537) [sul.](elarin.md#L348)<br>
+temperature · COP · from · another · day<br>
+The temperature is from another day.
+
+[G12](../docs/grammar.md#G12) [G04](../docs/grammar.md#G04)
+
+### D22355 · new
+
+[Tela](elarin.md#L372) [ti](elarin.md#L024) [meshatin](elarin.md#L2082) [rosote,](elarin.md#L22057) [rilokan](elarin.md#L912) [thuvota.](elarin.md#L1470)<br>
+before · 2SG · correct · data.field · check · original.document<br>
+Before correcting the field, check the original document.
+
+[G32](../docs/grammar.md#G32) [G13](../docs/grammar.md#G13)
+
+### D22356 · new
+
+[Tenar](elarin.md#L360) [en](elarin.md#L057) [taren](elarin.md#L212) [kiria](elarin.md#L503) [tirael](elarin.md#L352) [nav](elarin.md#L146) [saren](elarin.md#L353) [nel.](elarin.md#L148)<br>
+clock · LOC · wall · show · hour · seven · minute · nine<br>
+The clock on the wall shows 07:09.
+
+[G25](../docs/grammar.md#G25) [G12](../docs/grammar.md#G12)
+
+### D22357 · new
+
+[Nushoto](elarin.md#L22468) [en](elarin.md#L057) [renai](elarin.md#L401) [kiria](elarin.md#L503) [tirael](elarin.md#L352) [nel](elarin.md#L148) [saren](elarin.md#L353) [nav.](elarin.md#L146)<br>
+electronic.clock · LOC · computer · show · hour · nine · minute · seven<br>
+The clock in the computer shows 09:07.
+
+[G25](../docs/grammar.md#G25) [G12](../docs/grammar.md#G12)
+
+### D22358 · new
+
+[Lai](elarin.md#L074) [rilokan](elarin.md#L912) [tenar](elarin.md#L360) [e](elarin.md#L100) [nushoto.](elarin.md#L22468)<br>
+please · check · clock · and · electronic.clock<br>
+Please check the clock and the electronic clock.
+
+[G24](../docs/grammar.md#G24) [G16](../docs/grammar.md#G16)
+
+### D22359 · new
+
+[Tela](elarin.md#L372) [miraun](elarin.md#L322) [teliun,](elarin.md#L517) [ri](elarin.md#L133) [tanithe](elarin.md#L1509) [ra](elarin.md#L079) [tamivo](elarin.md#L913) [ten](elarin.md#L149) [milu.](elarin.md#L327)<br>
+before · storm · start · PL · volunteer · PST · count · ten · tree<br>
+Before the storm began, volunteers counted ten trees.
+
+[G32](../docs/grammar.md#G32) [G19](../docs/grammar.md#G19) [G23](../docs/grammar.md#G23)
+
+### D22360 · new
+
+[Vona](elarin.md#L373) [miraun](elarin.md#L322) [salis,](elarin.md#L518) [si](elarin.md#L048) [ra](elarin.md#L079) [tamivo](elarin.md#L913) [oru](elarin.md#L147) [milu.](elarin.md#L327)<br>
+after · storm · finish · 3PL · PST · count · eight · tree<br>
+After the storm ended, they counted eight trees.
+
+[G32](../docs/grammar.md#G32) [G19](../docs/grammar.md#G19) [G23](../docs/grammar.md#G23)
+
+### D22361 · new
+
+[Si](elarin.md#L048) [ne](elarin.md#L027) [sena](elarin.md#L038) [kai](elarin.md#L128) [liriel](elarin.md#L395) [ra](elarin.md#L079) [vaira.](elarin.md#L119)<br>
+3PL · NEG · know · why · number · PST · change<br>
+They do not know why the number changed.
+
+[G18](../docs/grammar.md#G18) [G03](../docs/grammar.md#G03) [G15](../docs/grammar.md#G15)
+
+### D22362 · new
+
+[Aruna](elarin.md#L084) [mi](elarin.md#L023) [muria](elarin.md#L524) [mikal.](elarin.md#L361)<br>
+morning · 1SG · wake.up · early<br>
+In the morning I wake up early.
+
+[G15](../docs/grammar.md#G15) [G17](../docs/grammar.md#G17)
+
+### D22363 · new
+
+[Mi](elarin.md#L023) [es](elarin.md#L030) [nirae](elarin.md#L204) [e](elarin.md#L100) [mi](elarin.md#L023) [es](elarin.md#L030) [tarai.](elarin.md#L271)<br>
+1SG · COP · tired · and · 1SG · COP · thirsty<br>
+I am tired and I am thirsty.
+
+[G04](../docs/grammar.md#G04) [G16](../docs/grammar.md#G16)
+
+### D22364 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [melai.](elarin.md#L471) [Mi](elarin.md#L023) [lu](elarin.md#L080) [talia.](elarin.md#L525)<br>
+1SG · want · lie.down · 1SG · FUT · sleep.briefly<br>
+I want to lie down. I’ll sleep briefly.
+
+[G07](../docs/grammar.md#G07) [G15](../docs/grammar.md#G15)
+
+### D22365 · new
+
+[Vairaen](elarin.md#L364) [vi](elarin.md#L026) [lu](elarin.md#L080) [tala](elarin.md#L028) [ta](elarin.md#L058) [sirun.](elarin.md#L409)<br>
+later · 1PL · FUT · go · ALL · language.lesson<br>
+Later we will go to the language lesson.
+
+[G15](../docs/grammar.md#G15) [G12](../docs/grammar.md#G12)
+
+### D22366 · new
+
+[Ka](elarin.md#L040) [sirun](elarin.md#L409) [es?](elarin.md#L030)<br>
+where · language.lesson · COP<br>
+Where is the language lesson?
+
+[G05](../docs/grammar.md#G05) [G12](../docs/grammar.md#G12)
+
+### D22367 · new
+
+[Mi](elarin.md#L023) [es](elarin.md#L030) [nekavo.](elarin.md#L736) [Li](elarin.md#L033) [larin](elarin.md#L281) [es](elarin.md#L030) [talu?](elarin.md#L305)<br>
+1SG · COP · lost · Q · school · COP · far<br>
+I’m lost. Is the school far away?
+
+[G04](../docs/grammar.md#G04) [G06](../docs/grammar.md#G06)
+
+### D22368 · new
+
+[Lari](elarin.md#L465) [torael](elarin.md#L306) [en](elarin.md#L057) [ovaresh.](elarin.md#L559)<br>
+walk · straight.ahead · LOC · sidewalk<br>
+Walk straight ahead on the sidewalk.
+
+[G17](../docs/grammar.md#G17) [G13](../docs/grammar.md#G13) [G12](../docs/grammar.md#G12)
+
+### D22369 · new
+
+[Larin](elarin.md#L281) [es](elarin.md#L030) [toiur,](elarin.md#L308) [navel](elarin.md#L313) [muneko](elarin.md#L581) [e](elarin.md#L100) [mar.](elarin.md#L064)<br>
+school · COP · there · between · library · and · market<br>
+The school is there, between the library and the market.
+
+[G43](../docs/grammar.md#G43) [G16](../docs/grammar.md#G16)
+
+### D22370 · new
+
+[Tirenai](elarin.md#L367) [mi](elarin.md#L023) [lari](elarin.md#L465) [ta](elarin.md#L058) [larin.](elarin.md#L281)<br>
+often · 1SG · walk · ALL · school<br>
+I often walk to school.
+
+[G42](../docs/grammar.md#G42) [G12](../docs/grammar.md#G12)
+
+### D22371 · new
+
+[Velaen](elarin.md#L368) [vi](elarin.md#L026) [tala](elarin.md#L028) [ta](elarin.md#L058) [larin](elarin.md#L281) [mali](elarin.md#L102) [rena.](elarin.md#L054)<br>
+sometimes · 1PL · go · ALL · school · with · friend<br>
+Sometimes we go to school with a friend.
+
+[G42](../docs/grammar.md#G42) [G12](../docs/grammar.md#G12)
+
+### D22372 · new
+
+[Sial](elarin.md#L366) [sa](elarin.md#L047) [tavai](elarin.md#L480) [teli.](elarin.md#L093)<br>
+always · 3SG · bring · book<br>
+They always bring a book.
+
+[G42](../docs/grammar.md#G42) [G01](../docs/grammar.md#G01)
+
+### D22373 · new
+
+[Neni](elarin.md#L365) [sa](elarin.md#L047) [tavai](elarin.md#L480) [tinel.](elarin.md#L400)<br>
+never · 3SG · bring · phone<br>
+They never bring a phone.
+
+[G42](../docs/grammar.md#G42) [G01](../docs/grammar.md#G01)
+
+### D22374 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [nalen](elarin.md#L370) [sena](elarin.md#L038) [sai](elarin.md#L098) [rinai?](elarin.md#L382)<br>
+Q · 2SG · already · know · this · word<br>
+Do you already know this word?
+
+[G42](../docs/grammar.md#G42) [G06](../docs/grammar.md#G06)
+
+### D22375 · new
+
+[Mi](elarin.md#L023) [es](elarin.md#L030) [kelumi.](elarin.md#L748) [Lai](elarin.md#L074) [athiru](elarin.md#L884) [sai](elarin.md#L098) [rinai](elarin.md#L382) [lesu.](elarin.md#L551)<br>
+1SG · COP · confused · please · pronounce · this · word · slowly<br>
+I’m confused. Please pronounce this word slowly.
+
+[G04](../docs/grammar.md#G04) [G17](../docs/grammar.md#G17) [G24](../docs/grammar.md#G24)
+
+### D22376 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [mai](elarin.md#L136) [kimula](elarin.md#L885) [nara](elarin.md#L043) [na](elarin.md#L044) [ti?](elarin.md#L024)<br>
+Q · 2SG · can · spell · name · GEN · 2SG<br>
+Can you spell your name?
+
+[G06](../docs/grammar.md#G06) [G20](../docs/grammar.md#G20) [G10](../docs/grammar.md#G10)
+
+### D22377 · new
+
+[Sorinul.](elarin.md#L421) [Mi](elarin.md#L023) [ra](elarin.md#L079) [thesavi](elarin.md#L890) [ti.](elarin.md#L024)<br>
+sorry · 1SG · PST · interrupt · 2SG<br>
+Sorry. I interrupted you.
+
+[G09](../docs/grammar.md#G09) [G15](../docs/grammar.md#G15)
+
+### D22378 · new
+
+[Maliar](elarin.md#L178) [es](elarin.md#L030) [kiren](elarin.md#L422) [e](elarin.md#L100) [sa](elarin.md#L047) [es](elarin.md#L030) [shumor.](elarin.md#L743)<br>
+helper · COP · kind · and · 3SG · COP · patient<br>
+The helper is kind and patient.
+
+[G04](../docs/grammar.md#G04) [G16](../docs/grammar.md#G16)
+
+### D22379 · new
+
+[Maren](elarin.md#L170) [es](elarin.md#L030) [kenavi](elarin.md#L742) [ma](elarin.md#L101) [sa](elarin.md#L047) [ne](elarin.md#L027) [es](elarin.md#L030) [vulani.](elarin.md#L741)<br>
+teacher · COP · honest · but · 3SG · NEG · COP · rude<br>
+The teacher is honest but not rude.
+
+[G04](../docs/grammar.md#G04) [G16](../docs/grammar.md#G16) [G03](../docs/grammar.md#G03)
+
+### D22380 · new
+
+[Mi](elarin.md#L023) [es](elarin.md#L030) [thasul](elarin.md#L747) [ma](elarin.md#L101) [ti](elarin.md#L024) [es](elarin.md#L030) [miraen.](elarin.md#L414)<br>
+1SG · COP · nervous · but · 2SG · COP · calm<br>
+I’m nervous but you are calm.
+
+[G04](../docs/grammar.md#G04) [G16](../docs/grammar.md#G16)
+
+### D22381 · new
+
+[Mi](elarin.md#L023) [noraer](elarin.md#L513) [saiun](elarin.md#L528) [mi](elarin.md#L023) [es](elarin.md#L030) [norel.](elarin.md#L411)<br>
+1SG · cry · because · 1SG · COP · sad<br>
+I cry because I’m sad.
+
+[G27](../docs/grammar.md#G27) [G04](../docs/grammar.md#G04)
+
+### D22382 · new
+
+[Mi](elarin.md#L023) [melaer](elarin.md#L512) [saiun](elarin.md#L528) [mi](elarin.md#L023) [es](elarin.md#L030) [miral.](elarin.md#L410)<br>
+1SG · laugh · because · 1SG · COP · happy<br>
+I laugh because I’m happy.
+
+[G27](../docs/grammar.md#G27) [G04](../docs/grammar.md#G04)
+
+### D22383 · new
+
+[Ti](elarin.md#L024) [es](elarin.md#L030) [koral](elarin.md#L412) [ale](elarin.md#L527) [norel?](elarin.md#L411)<br>
+2SG · COP · angry · or · sad<br>
+Are you angry or sad?
+
+[G27](../docs/grammar.md#G27)
+
+### D22384 · new
+
+[Mi](elarin.md#L023) [es](elarin.md#L030) [luren.](elarin.md#L417) [Li](elarin.md#L033) [ti](elarin.md#L024) [mai](elarin.md#L136) [sera](elarin.md#L118) [mali](elarin.md#L102) [mi?](elarin.md#L023)<br>
+1SG · COP · lonely · Q · 2SG · can · remain · with · 1SG<br>
+I’m lonely. Can you stay with me?
+
+[G04](../docs/grammar.md#G04) [G06](../docs/grammar.md#G06) [G20](../docs/grammar.md#G20)
+
+### D22385 · new
+
+[Mira](elarin.md#L053) [es](elarin.md#L030) [amethi.](elarin.md#L746) [Sa](elarin.md#L047) [senia](elarin.md#L498) [saten](elarin.md#L150) [toral.](elarin.md#L380)<br>
+child · COP · curious · 3SG · ask · hundred · question<br>
+The child is curious. They ask a hundred questions.
+
+[G04](../docs/grammar.md#G04) [G23](../docs/grammar.md#G23)
+
+### D22386 · new
+
+[Mi](elarin.md#L023) [es](elarin.md#L030) [teral.](elarin.md#L418) [Sa](elarin.md#L047) [es](elarin.md#L030) [selaiun.](elarin.md#L415)<br>
+1SG · COP · surprised · 3SG · COP · excited<br>
+I am surprised. They are excited.
+
+[G04](../docs/grammar.md#G04) [G11](../docs/grammar.md#G11)
+
+### D22387 · new
+
+[Lai](elarin.md#L074) [narae](elarin.md#L476) [tu](elarin.md#L076) [tilan.](elarin.md#L354)<br>
+please · wait · two · second<br>
+Please wait two seconds.
+
+[G24](../docs/grammar.md#G24) [G39](../docs/grammar.md#G39)
+
+### D22388 · new
+
+[Sa](elarin.md#L047) [nalen](elarin.md#L370) [ra](elarin.md#L079) [ovashi](elarin.md#L720) [lenaer.](elarin.md#L210)<br>
+3SG · already · PST · unlock · door<br>
+They already unlocked the door.
+
+[G42](../docs/grammar.md#G42) [G15](../docs/grammar.md#G15)
+
+### D22389 · new
+
+[Turi](elarin.md#L224) [es](elarin.md#L030) [mirul.](elarin.md#L440) [Mi](elarin.md#L023) [mai](elarin.md#L136) [laviar](elarin.md#L483) [turi.](elarin.md#L224)<br>
+bag · COP · light.in.weight · 1SG · can · carry.by.hand · bag<br>
+The bag is light. I can carry it by hand.
+
+[G04](../docs/grammar.md#G04) [G20](../docs/grammar.md#G20)
+
+### D22390 · new
+
+[Sai](elarin.md#L098) [toral](elarin.md#L380) [es](elarin.md#L030) [merin.](elarin.md#L450) [Lai](elarin.md#L074) [ne](elarin.md#L027) [thesavi](elarin.md#L890) [mi.](elarin.md#L023)<br>
+this · question · COP · important · please · NEG · interrupt · 1SG<br>
+This question matters. Please don’t interrupt me.
+
+[G04](../docs/grammar.md#G04) [G24](../docs/grammar.md#G24)
+
+### D22391 · new
+
+[Mi](elarin.md#L023) [elaen.](elarin.md#L506) [Ti](elarin.md#L024) [tair](elarin.md#L529) [elaen.](elarin.md#L506)<br>
+1SG · think · 2SG · also · think<br>
+I think. You think too.
+
+[G42](../docs/grammar.md#G42) [G02](../docs/grammar.md#G02)
+
+### D22392 · new
+
+[Mi](elarin.md#L023) [vena](elarin.md#L087) [naiur.](elarin.md#L535) [Sa](elarin.md#L047) [tena](elarin.md#L487) [maliul.](elarin.md#L536)<br>
+1SG · see · someone · 3SG · hold · something<br>
+I see someone. They’re holding something.
+
+[G01](../docs/grammar.md#G01) [G11](../docs/grammar.md#G11)
+
+### D22393 · new
+
+[Vi](elarin.md#L026) [tena](elarin.md#L487) [nui](elarin.md#L530) [tu](elarin.md#L076) [lomi.](elarin.md#L226)<br>
+1PL · hold · only · two · cup<br>
+We have only two cups.
+
+[G42](../docs/grammar.md#G42) [G14](../docs/grammar.md#G14)
+
+### D22394 · new
+
+[Talo,](elarin.md#L104) [lai](elarin.md#L074) [noshavu](elarin.md#L725) [rutosha](elarin.md#L2417) [ta](elarin.md#L058) [mi.](elarin.md#L023)<br>
+Talo · please · throw · ball · ALL · 1SG<br>
+Talo, please throw the ball to me.
+
+[G35](../docs/grammar.md#G35) [G28](../docs/grammar.md#G28)
+
+### D22395 · new
+
+[Rina](elarin.md#L103) [ra](elarin.md#L079) [shetun](elarin.md#L728) [e](elarin.md#L100) [sa](elarin.md#L047) [ra](elarin.md#L079) [ulumai](elarin.md#L726) [rutosha.](elarin.md#L2417)<br>
+Rina · PST · jump · and · 3SG · PST · catch · ball<br>
+Rina jumped and caught the ball.
+
+[G15](../docs/grammar.md#G15) [G16](../docs/grammar.md#G16)
+
+### D22396 · new
+
+[Mi](elarin.md#L023) [nathira](elarin.md#L707) [torin](elarin.md#L209) [en](elarin.md#L057) [valin.](elarin.md#L275)<br>
+1SG · rent · room · LOC · city<br>
+I rent a room in the city.
+
+[G01](../docs/grammar.md#G01) [G12](../docs/grammar.md#G12)
+
+### D22397 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [mai](elarin.md#L136) [ashivo](elarin.md#L716) [malu?](elarin.md#L068)<br>
+Q · 2SG · can · peel · apple<br>
+Can you peel an apple?
+
+[G06](../docs/grammar.md#G06) [G20](../docs/grammar.md#G20)
+
+### D22398 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [erikal](elarin.md#L22780) [toral](elarin.md#L380) [ma](elarin.md#L101) [mi](elarin.md#L023) [ra](elarin.md#L079) [ne](elarin.md#L027) [sena](elarin.md#L038) [sivan.](elarin.md#L381)<br>
+1SG · PST · formulate · question · but · 1SG · PST · NEG · understand · answer<br>
+I formulated a question but didn’t understand the answer.
+
+[G15](../docs/grammar.md#G15) [G16](../docs/grammar.md#G16) [G03](../docs/grammar.md#G03)
+
+### D22399 · new
+
+[Lai](elarin.md#L074) [vavaren](elarin.md#L22778) [mokaru](elarin.md#L881) [na](elarin.md#L044) [sai](elarin.md#L098) [rinai.](elarin.md#L382)<br>
+please · specify · meaning · GEN · this · word<br>
+Please specify the meaning of this word.
+
+[G24](../docs/grammar.md#G24) [G10](../docs/grammar.md#G10)
+
+### D22400 · new
+
+[Talo](elarin.md#L104) [ra](elarin.md#L079) [venevul](elarin.md#L22775) [ututhan](elarin.md#L22645) [na](elarin.md#L044) [mi.](elarin.md#L023)<br>
+Talo · PST · challenge · conclusion · GEN · 1SG<br>
+Talo challenged my conclusion.
+
+[G15](../docs/grammar.md#G15) [G10](../docs/grammar.md#G10)
+
+### D22401 · new
+
+[Sai](elarin.md#L098) [onetar](elarin.md#L22655) [vashashon](elarin.md#L22770) [ututhan.](elarin.md#L22645)<br>
+this · counterexample · refute · conclusion<br>
+This counterexample refutes the conclusion.
+
+[G01](../docs/grammar.md#G01) [G02](../docs/grammar.md#G02)
+
+### D22402 · new
+
+[Maren](elarin.md#L170) [ra](elarin.md#L079) [silaen](elarin.md#L502) [okume](elarin.md#L22882) [mali](elarin.md#L102) [tu](elarin.md#L076) [rivatun.](elarin.md#L2005)<br>
+teacher · PST · explain · polysemy · with · two · example<br>
+The teacher explained polysemy with two examples.
+
+[G33](../docs/grammar.md#G33) [G23](../docs/grammar.md#G23)
+
+### D22403 · new
+
+[Mi](elarin.md#L023) [venael](elarin.md#L493) [thateshi](elarin.md#L2007) [na](elarin.md#L044) [etulun.](elarin.md#L22881)<br>
+1SG · need · explanation · GEN · connotation<br>
+I need an explanation of the connotation.
+
+[G01](../docs/grammar.md#G01) [G10](../docs/grammar.md#G10)
+
+### D22404 · new
+
+[Ri](elarin.md#L133) [selin](elarin.md#L171) [kemisha](elarin.md#L1732) [avesor](elarin.md#L22886) [e](elarin.md#L100) [tamovun.](elarin.md#L22887)<br>
+PL · student · discuss · orthography · and · script<br>
+The students discuss spelling and writing systems.
+
+[G19](../docs/grammar.md#G19) [G16](../docs/grammar.md#G16)
+
+### D22405 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [mai](elarin.md#L136) [vimeter](elarin.md#L22767) [umathor](elarin.md#L22880) [e](elarin.md#L100) [etulun?](elarin.md#L22881)<br>
+Q · 2SG · can · distinguish · denotation · and · connotation<br>
+Can you distinguish denotation and connotation?
+
+[G06](../docs/grammar.md#G06) [G20](../docs/grammar.md#G20) [G16](../docs/grammar.md#G16)

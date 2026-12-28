@@ -407,5 +407,39 @@
       "D16008",
       "D17705"
     ]
+  },
+  {
+    "id": "G41",
+    "status": "proposed",
+    "description": "docs/grammar.md#G41",
+    "examples": [
+      "D22345",
+      "D22346"
+    ]
+  },
+  {
+    "id": "G42",
+    "status": "proposed",
+    "description": "docs/grammar.md#G42",
+    "examples": [
+      "D22370",
+      "D22371",
+      "D22372",
+      "D22373",
+      "D22374",
+      "D22388",
+      "D22391",
+      "D22393"
+    ]
+  },
+  {
+    "id": "G43",
+    "status": "proposed",
+    "description": "docs/grammar.md#G43",
+    "examples": [
+      "D22367",
+      "D22368",
+      "D22369"
+    ]
   }
 ]

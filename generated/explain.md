@@ -1,6 +1,6 @@
 # Explain it in your own words
 
-Use the [Elarin index](elarin.md) and [grammar](../docs/grammar.md). Explain what you inferred from each passage and what remains uncertain. Compare your reading with the [models](explain-key.md) afterward.
+Use the [Elarin index](elarin.md) and [grammar](../docs/grammar.md). Explain what you inferred from each passage and what remains uncertain. Compare with the [models](explain-key.md) afterward.
 
 ## X01 · Science
 

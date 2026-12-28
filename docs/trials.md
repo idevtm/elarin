@@ -145,3 +145,9 @@ A listening pilot recovered the meanings of four lines using the glossary, but n
 Domain reviews caught a binary sequence using the astronomical sense of binary, a recurring versus geometric reading of regular, a weight adjective used for rainfall and several terms with an ambiguous field. We corrected the components and documented technical extensions under G40. The final review also removed 45 unnecessary desire verbs, fixed the prompts about the star system, triangle inequality and laptop touchscreen, and clarified the question about a delayed message. Many entries share sentence frames. They document teaching usage, not observed frequency.
 
 M18 totals are 8,000 core words and 22,000 documented formations. Of those, 5,000 core and 10,000 formations are accepted in v1.0. All extensions are proposals. One further word is unresolved.
+
+## M19 · Coverage and transfer
+
+Three fresh agents tried original writing using the M18 dictionary. A conversation about sharing a bill could not specify an equal split. The essay used an older street name to describe collective memory but needed a term for renaming. A field note about a culvert lacked separate readings for an outlet, upstream and downstream. The next exercises revisit these gaps. The original probes were written by AI readers and are independent of human trial results.
+
+The first core audit found 1,923 words with neither a linked example nor a documented use as a component. New sentences addressed 63 of those gaps before the expansion. G42 and G43 cover frequency and location. The [live gap list](../generated/gaps.md) is recalculated from active records at each build. The [sense notes](../generated/meanings.md) distinguish synonyms from shared spellings in English.
