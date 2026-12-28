@@ -120,7 +120,7 @@ function tutor(){
  const coach=makeTutor(DATA);
  const choices=DATA.dialogues.map((s,i)=>'<option value="'+i+'">'+safe(s.title)+'</option>').join("");
  view.innerHTML=wrap('<div class="row"><label>Practice <select id="scene"><option value="">Free conversation</option>'+choices+'</select></label><button id="restartTutor">Start over</button></div>'+
- '<p class="muted">Local tutor · Working grammar. Try Selai! or type your own sentence. Uncertain readings stay open.</p>'+
+ '<p class="muted">Local tutor · Elarin grammar. Try Selai! or type your own sentence. Uncertain readings stay open.</p>'+
  '<div id="chat" role="log" aria-label="Conversation"></div><div id="task"></div>'+
  '<form id="say"><label>Your reply<input id="reply" autocomplete="off" maxlength="400" placeholder="Type in Elarin…" required></label><button class="primary">Send</button></form><p class="muted">Leaving this page clears the exchange.</p>');
  const chat=$("#chat"),prompt=$("#task"),box=$("#reply"),scene=$("#scene");

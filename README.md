@@ -5,11 +5,13 @@ Its proposed name joins *ela* (thought) and *rin* (language).
 
 [First words · no typing](web/index.html#start) · [Eight lessons](docs/course.md) · [Conversation practice](generated/dialogue.md) · [Dictionary](generated/elarin.md)
 
-The current edition has **4,000 proposed core words, 6,000 proposed compounds and one unresolved entry**, with 6,252 corpus records and 36 grammar rules. No lexical entries have owner approval yet.
+[Download Elarin 1.0](https://github.com/idevtm/elarin/releases/tag/v1.0.0) · Private learner edition
+
+The owner-approved edition includes **5,000 core words and 10,000 compounds**, 10,249 analyzed corpus records and 36 grammar rules. The development checkout preserves one additional unresolved word and three unresolved archival records.
 
 [Open the local studio](web/index.html) · [Practice conversation](web/index.html#tutor) · [Read Three cups](web/index.html#reader)
 
-**M1 · Speakable core.** Start with [the pronunciation guide and dialogue](docs/start.md). See the [three owner decisions](docs/decisions.md). Verb invariance is approved. Other grammatical extensions and individual entries remain under review.
+**M1 · Speakable core.** Start with [the pronunciation guide and dialogue](docs/start.md). See the [three owner decisions](docs/decisions.md). The owner approved the reviewed M16 edition. Later additions require a separate decision.
 
 | Evidence | Elarin | English |
 |---|---|---|
@@ -17,12 +19,12 @@ The current edition has **4,000 proposed core words, 6,000 proposed compounds an
 | D01 · draft | Ti lira mi. | You love me. |
 | D02 · draft | Li ti lira mi? | Do you love me? |
 
-Try swapping the pronouns while keeping *lira* unchanged. Then add *li* to ask a yes/no question. The [grammar experiment](docs/grammar.md) explains the proposed rules and glosses.
+Try swapping the pronouns while keeping *lira* unchanged. Then add *li* to ask a yes/no question. The [grammar](docs/grammar.md) explains these rules and glosses.
 
 ## Explore the sketch
 
 - The [archive](archive/sketch.md) preserves the 15 everyday expressions, 12 roots, 10 constructed words, poem and prose from the [handoff](Elarin-Codex-Handoff.md).
-- The [lexicon](data/lexicon.json), [corpus](data/corpus.json) and [rule index](data/rules.json) link proposed analyses to that evidence.
+- The [lexicon](data/lexicon.json), [corpus](data/corpus.json) and [rule index](data/rules.json) link analyses to that evidence.
 - The [open questions](docs/open-questions.md) explain why *Soltala* remains unanalyzed and why the literary translations apply to whole passages.
 
 ## Explore the working edition
@@ -68,3 +70,5 @@ The [M9–M20 roadmap](docs/roadmap.md) targets **10,000 core words** and **30,0
 **M14 · Literature and culture.** Open [the reading room](web/index.html#reader) locally to explore two stories, two poems, two songs with instrumental tracks and three idioms. Switch on English or Orbit and select a word for pronunciation. For a text-only challenge start with [the blind reader](generated/reader.md) before consulting [the parallel edition](generated/anthology.md).
 
 **M15 · Learning trials.** Start with [six short choices](web/index.html#start). After the course try [the two-round trial](web/index.html#trial). See the [protocol](docs/human-trials.md), [results](docs/trials.md) and [coverage report](generated/coverage.md).
+
+**M16 · Private v1.0.** Unpack the [learner ZIP](https://github.com/idevtm/elarin/releases/download/v1.0.0/Elarin-1.0.0.zip) and open **Open Elarin.html**. See [migration and coverage gaps](docs/migration.md), [owner decisions](docs/decisions.md) and [build notes](docs/releasing.md).

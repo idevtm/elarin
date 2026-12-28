@@ -1,7 +1,7 @@
 [
   {
     "id": "G01",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G01",
     "examples": [
       "U09",
@@ -23,7 +23,7 @@
   },
   {
     "id": "G03",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G03",
     "examples": [
       "D03",
@@ -33,7 +33,7 @@
   },
   {
     "id": "G04",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G04",
     "examples": [
       "D04",
@@ -42,7 +42,7 @@
   },
   {
     "id": "G05",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G05",
     "examples": [
       "U13"
@@ -50,7 +50,7 @@
   },
   {
     "id": "G06",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G06",
     "examples": [
       "D02"
@@ -58,7 +58,7 @@
   },
   {
     "id": "G07",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G07",
     "examples": [
       "D05",
@@ -67,7 +67,7 @@
   },
   {
     "id": "G08",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G08",
     "examples": [
       "L013",
@@ -79,7 +79,7 @@
   },
   {
     "id": "G09",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G09",
     "examples": [
       "U01",
@@ -90,7 +90,7 @@
   },
   {
     "id": "G10",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G10",
     "examples": [
       "U10",
@@ -100,7 +100,7 @@
   },
   {
     "id": "G11",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G11",
     "examples": [
       "D12",
@@ -111,7 +111,7 @@
   },
   {
     "id": "G12",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G12",
     "examples": [
       "D18",
@@ -123,7 +123,7 @@
   },
   {
     "id": "G13",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G13",
     "examples": [
       "D27",
@@ -132,7 +132,7 @@
   },
   {
     "id": "G14",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G14",
     "examples": [
       "D22",
@@ -143,7 +143,7 @@
   },
   {
     "id": "G15",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G15",
     "examples": [
       "D31",
@@ -155,7 +155,7 @@
   },
   {
     "id": "G16",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G16",
     "examples": [
       "D45",
@@ -164,7 +164,7 @@
   },
   {
     "id": "G17",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G17",
     "examples": [
       "D52",
@@ -177,7 +177,7 @@
   },
   {
     "id": "G18",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G18",
     "examples": [
       "D62"
@@ -185,7 +185,7 @@
   },
   {
     "id": "G19",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G19",
     "examples": [
       "D64",
@@ -194,7 +194,7 @@
   },
   {
     "id": "G20",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G20",
     "examples": [
       "D66",
@@ -207,7 +207,7 @@
   },
   {
     "id": "G21",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G21",
     "examples": [
       "D70",
@@ -216,7 +216,7 @@
   },
   {
     "id": "G22",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G22",
     "examples": [
       "D72",
@@ -227,7 +227,7 @@
   },
   {
     "id": "G23",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G23",
     "examples": [
       "D75",
@@ -236,7 +236,7 @@
   },
   {
     "id": "G24",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G24",
     "examples": [
       "D78",
@@ -245,7 +245,7 @@
   },
   {
     "id": "G25",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G25",
     "examples": [
       "D87",
@@ -255,7 +255,7 @@
   },
   {
     "id": "G26",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G26",
     "examples": [
       "D90",
@@ -265,7 +265,7 @@
   },
   {
     "id": "G27",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G27",
     "examples": [
       "D93",
@@ -276,7 +276,7 @@
   },
   {
     "id": "G28",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G28",
     "examples": [
       "D97",
@@ -287,7 +287,7 @@
   },
   {
     "id": "G29",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G29",
     "examples": [
       "D363",
@@ -298,7 +298,7 @@
   },
   {
     "id": "G30",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G30",
     "examples": [
       "D367",
@@ -308,7 +308,7 @@
   },
   {
     "id": "G31",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G31",
     "examples": [
       "D370",
@@ -318,7 +318,7 @@
   },
   {
     "id": "G32",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G32",
     "examples": [
       "D373",
@@ -328,7 +328,7 @@
   },
   {
     "id": "G33",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G33",
     "examples": [
       "D387",
@@ -337,7 +337,7 @@
   },
   {
     "id": "G34",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G34",
     "examples": [
       "D390",
@@ -348,7 +348,7 @@
   },
   {
     "id": "G35",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G35",
     "examples": [
       "D1181",
@@ -358,7 +358,7 @@
   },
   {
     "id": "G36",
-    "status": "proposed",
+    "status": "accepted",
     "description": "docs/grammar.md#G36",
     "examples": [
       "D1221",

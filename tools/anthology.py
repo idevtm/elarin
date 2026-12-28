@@ -22,7 +22,7 @@ def collection(corpus):
 def editions(corpus):
     blind = ["# Elarin · Reader", "", "Write a literal reading first. Then try a second version for a listening audience. Mark any guessed expressions.", ""]
     edition = ["# Three cups · Elarin anthology", "",
-               "Original writing for the working edition. Try [the reader](reader.md) first. The three idioms and customs are new proposals. Each ID links to the glossed line.", ""]
+               "Original writing for Elarin. Try [the reader](reader.md) first. These are invented expressions and customs. Each ID links to the glossed line.", ""]
     for item in collection(corpus):
         head = f'## {item["id"]} · {item["title"]}'
         blind.extend([head,""])

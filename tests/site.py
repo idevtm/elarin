@@ -100,7 +100,10 @@ with sync_playwright() as pw:
         send("Mi ra ra tala")
         assert "G20" in find("#chat").inner_text()
         send("Soltala")
-        assert "unresolved" in find("#chat").inner_text()
+        # The authoring checkout retains L022, the learner release excludes it.
+        has_archive=p.evaluate('DATA.words.some(w=>w.id==="L022")')
+        expected="unresolved" if has_archive else "I can’t identify"
+        assert expected in find("#chat").inner_text()
         send("<img onerror=alert()>")
         assert find("#chat img").count()==0
         find("#scene").select_option("0")

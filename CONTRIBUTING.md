@@ -13,3 +13,5 @@ For the listening library use Python 3.12 with `espeakng-loader==0.2.4`, the LAM
 Edit `data/tutor.json` for direct exchanges, `data/practice.json` for question patterns and `data/slots.json` for their permitted substitutions. Run `node tests/tutor.cjs` after rebuilding the studio. For a vocabulary-only change, `python3 tools/record.py --incremental` reuses intact audio when the spelling is unchanged. Use a full rebuild for pronunciation changes.
 
 For the anthology, place new lines and their analyses in `data/corpus.json`. Reference their IDs from `data/anthology.json`, with optional speaker labels and an instrumental stem name in `web/music`. Regenerate the reader, annotated edition and offline bundle. Keep the blind edition free of English interpretations. Document any alternate compound splits in G34.
+
+Run `python3 tests/editorial.py` to check dictionary spellings, sound boundaries, synonym links, clause order and compound usage before a checkpoint. Publication instructions are in [the release guide](docs/releasing.md). A private release includes reviewed and accepted records only. Leave later additions proposed until separately approved.

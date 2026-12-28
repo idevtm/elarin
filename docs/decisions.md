@@ -11,3 +11,7 @@ G02 records only the approved invariant verb choice. Its former present-time con
 ## 2026-12-28 · Visual direction
 
 The owner selected a hybrid alphabet with subtle celestial influences. Orbit rounds the geometric stroke paths and gives the initial point a small four-point star. Keep A01–A35 stable. The owner selected the direction only. Individual outlines remain prototypes.
+
+## 2026-12-28 · Private 1.0 approval
+
+The owner approved the reviewed M16 working edition for a private v1.0 release, excluding unresolved material. This supersedes the earlier provisional status of the reviewed rules. Accept the reviewed 5,000 core IDs, 10,000 compound IDs, G01–G36 and their analyzed examples through M16. Preserve the founding text and unresolved records in the source repository. The learner distribution omits L022, U11, U16 and U17, including the unresolved input in tutor practice. Reviewed adaptations remain separate from the historical texts. Approval does not extend to later additions. See the [migration guide](migration.md).

@@ -43,6 +43,7 @@ function dictionary(id){
  view.innerHTML='<p><a href="#start">New to Elarin? Start with one word →</a></p><div class="tools"><input type="search" aria-label="Search" placeholder="Search Elarin or English…"><select aria-label="Topic" id="topic"><option value="">All topics</option>'+
  [...new Set(sorted.map(topic))].sort().map(t=>'<option>'+safe(t)+'</option>').join("")+
  '</select><select id="group" aria-label="Family"><option value="">All entries</option><option value="compound">Compounds</option><option value="core">Core</option><option value="unresolved">Unresolved</option></select></div><p id="count" class="muted" aria-live="polite"></p><div class="grid"><div class="list"></div><article class="panel"></article></div>';
+ if(!sorted.some(w=>w.family==="unresolved"))$("#group option[value=unresolved]").remove();
  const search=$("input"), list=$(".list"), detail=$("article");
  function show(w){
    stop();
@@ -54,7 +55,7 @@ function dictionary(id){
    detail.innerHTML='<div class="row"><small>'+w.id+' · '+w.status+'</small><button id="deck"></button></div><h2>'+safe(w.form)+'</h2><div class="pron">'+w.ipa+'</div>'+listen(w.id)+
    '<div class="art" aria-label="Orbit writing">'+toNative(w.form)+'</div><h3>'+rich(w.senses.join(" · "))+'</h3><p class="muted">'+safe(topic(w))+' · '+w.family+'</p>'+
    (w.parts?.length?'<small>Built from</small>'+familyLinks(w.parts):"")+
-   (w.synonym?'<small>Proposed synonym</small>'+familyLinks([w.synonym]):"")+
+   (w.synonym?'<small>Synonym</small>'+familyLinks([w.synonym]):"")+
    (related.length?'<small>Word family</small>'+familyLinks(related.map(x=>x.id)):"")+
    (examples.length?'<hr><small>In use</small>'+examples.slice(0,4).map(example).join(""):"");
    const deck=$("#deck");

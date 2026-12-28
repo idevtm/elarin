@@ -1,6 +1,6 @@
 # Three cups · Elarin anthology
 
-Original writing for the working edition. Try [the reader](reader.md) first. The three idioms and customs are new proposals. Each ID links to the glossed line.
+Original writing for Elarin. Try [the reader](reader.md) first. These are invented expressions and customs. Each ID links to the glossed line.
 
 ## B03 · San lomi
 

@@ -15,7 +15,7 @@ The tutor runs locally. It recognizes greetings and common exchanges, fills ques
 |*Mi tor mai tala.*|G20 on competing modal markers|
 |*Mi sena li ti tala.*|G31 on embedded questions|
 |*Mi ra kira teli.*|A follow-up asking where you bought the book|
-|*Soltala*|The unresolved analysis of L022|
+|*Mi vela xyz*|A word outside the dictionary|
 |*Mi lira? Ti*|A request to separate sentences|
 
-The tutor is a limited rule-based coach. It cannot infer arbitrary intentions, validate every paraphrase, check speech or guarantee that a grammatical sentence makes sense. Unknown words and unverified readings are marked. The dictionary and examples remain working proposals.
+The tutor is a limited rule-based coach. It cannot infer arbitrary intentions, validate every paraphrase, check speech or guarantee that a grammatical sentence makes sense. Unknown words and unverified readings are marked. Check the review status of any new entry.

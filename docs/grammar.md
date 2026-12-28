@@ -2,7 +2,7 @@
 
 ## Basic clauses
 
-G02 records the [owner’s invariant verb decision](decisions.md). All other numbered rules remain proposals. D marks new examples.
+G01–G36 describe the private edition. A D prefix identifies a teaching example.
 
 | ID | Rule | Evidence or motivation |
 |---|---|---|
@@ -11,13 +11,13 @@ G02 records the [owner’s invariant verb decision](decisions.md). All other num
 | <a id="G03"></a>G03 | Place *ne* immediately before the predicate it negates. | E12 supports this. The teaching edition of T01.3 regularizes it. |
 | <a id="G04"></a>G04 | Use *es* between subject and descriptive predicate. | E14 |
 | <a id="G05"></a>G05 | Put *ka* first for a location or destination question. | E13 directly supports destination only. |
-| <a id="G06"></a>G06 | Use *li* at the start of yes/no questions. | New particle to keep yes/no questions distinct from E10–E11. |
+| <a id="G06"></a>G06 | Use *li* at the start of yes/no questions. | Separate yes/no questions from requests for information. |
 | <a id="G07"></a>G07 | Let *vela* take a noun or a following verb with the same understood subject. Compare D24 and D05. | A possible analysis of E15. |
 | <a id="G08"></a>G08 | In compounds the final root names the category. Earlier roots narrow it. | C01, C03–C05 and C07. The semantic relationship varies. |
 
 ### Worked teaching examples
 
-E09 is archival with a proposed gloss. D01–D05 are new. The gloss line gives the role or sense of each word. It stays separate from idiomatic English. 1SG, 2SG and 1PL mean first person singular, second person singular and first person plural. NEG marks negation, Q a yes/no question and COP the linking verb. Singular *ti* is a working assumption.
+E09 is archival with a teaching gloss. D01–D05 are new. The gloss line gives the role or sense of each word. It stays separate from idiomatic English. 1SG, 2SG and 1PL mean first person singular, second person singular and first person plural. NEG marks negation, Q a yes/no question and COP the linking verb. Singular *ti* is a working assumption.
 
 ```text
 E09    Mi    lira   ti
@@ -49,7 +49,7 @@ Test the scope of *ne* with *Mi ne vela tala* (“I don't want to go”) and *Mi
 
 ### Word formation
 
-Start with *sol + mir → solmir* and *vir + sen → virsen*. Contrast the general component gloss “life + knowledge” with the conventional sense “biology”. Draft *lunsen* could refer to the study of the Moon. Ask whether a reader can infer that without a dictionary. Record multiple plausible interpretations.
+Start with *sol + mir → solmir* and *vir + sen → virsen*. Contrast the general component gloss “life + knowledge” with the conventional sense “biology”. Consult the dictionary for the documented sense of each formation.
 
 List *sen*, *sena*, *tal* and *tala* separately. No automatic *-a* rule applies. A vowel-final root keeps its vowel in compounds such as *ela + tal → elatal*. Use a hyphen to block a new digraph or diphthong at a boundary. A compound’s conventional meaning must be listed. Keep word class, morphological analysis and English sense separate.
 
@@ -58,7 +58,7 @@ For alignment, split on whitespace and strip surrounding ASCII punctuation. Coun
 
 <a id="G09"></a>**G09** Use greetings, pronouns and short replies alone. *Ne* alone means no. Before a predicate it negates it. Compare *Ne* and *Mi ne sena*.
 
-<a id="G10"></a>**G10** Ask how with *ke* before the subject. In a statement use *vara* with a following manner word, as in *Mi vara sila*. In *Ke ti vara?* the fronted *ke* replaces that manner word. For identity questions put *mae* in the missing slot. Possession follows the pattern thing + *na* + owner. Compare *nara na ti* and *nara na mi*. Treat E11 as a fixed expression.
+<a id="G10"></a>**G10** Ask how with *ke* before the subject. In a statement use *vara* with a following manner word, as in *Mi vara sila*. In *Ke ti vara?* the fronted *ke* replaces that manner word. For identity questions put *mae* in the missing slot. Possession follows the pattern thing + *na* + owner. Compare *nara na ti* and *nara na mi*. For a name use the regular teaching model D06.
 
 <a id="G11"></a>**G11** Use *sa* for one other person and *si* for several. *Ti* addresses one listener and *tin* several. *Vi* means the speaker and at least one other person. Context decides whether the listener belongs. A name can stand alone after *es*.
 
@@ -106,7 +106,7 @@ For alignment, split on whitespace and strip surrounding ASCII punctuation. Coun
 
 <a id="G33"></a>**G33** Put *mali* before a tool or means of payment as well as a companion. *Mi kirael mali karel* uses a card. *Mi tala mali rena* has a companion. With *rethasi* (fill), *mali* names the contents, as in *rethasi lomi mali tira*. If two people could be mistaken for joint payers, name both as subjects.
 
-<a id="G34"></a>**G34** Build a proposed compound from two listed bases and record the precise sense with its parts and an example. The last base usually supplies the category. *Tavi + lomi* gives a teacup. A separate measure before a substance gives *ena lomi tavi*, a cupful of tea. Similar endings never license a new verb automatically. Check the pronunciation and any competing splits before extending a family. For the listed words read *ela + rin*, *sora + rena*, *sakuro + ran* and *limu + ran*. Read *menithukaro* as *meni + thukaro* (feed pail). The split *menithu + karo* would give gingerbread and clothing. The accidental splits *e + larin*, *sorar + ena*, *sa + kuroran* and *li + muran* do not supply their dictionary meanings.
+<a id="G34"></a>**G34** Build a proposed compound from two listed bases and record the precise sense with its parts and an example. The last base usually supplies the category. *Tavi + lomi* gives a teacup. A separate measure before a substance gives *ena lomi tavi*, a cupful of tea. Similar endings never license a new verb automatically. Check the pronunciation and any competing splits before extending a family. For the listed words read *ela + rin*, *sora + rena*, *sakuro + ran* and *limu + ran*. Read *menithukaro* as *meni + thukaro* (feed pail). The split *menithu + karo* would give gingerbread and clothing. See [the boundary audit](../generated/coverage.md) for all competing splits. The accidental splits *e + larin*, *sorar + ena*, *sa + kuroran* and *li + muran* do not supply their dictionary meanings.
 
 <a id="G35"></a>**G35** Set off a name or term of address with a comma. In *Nima, mira* the child is addressed. *Mira nima* describes the child sleeping. *Sera* can take a property directly for a continuing state. A speaker may omit an understood object (*Vaniar mai kesu*). In literary readings personification permits wind and boats to sleep or a river to answer *vai* (who).
 

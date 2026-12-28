@@ -5,11 +5,13 @@ from pathlib import Path
 from speech import ipa
 
 
-def bundle():
+def bundle(tables=None):
     def read(name):
         return Path(name).read_text(encoding="utf8")
 
     def rows(name):
+        if tables and name in tables:
+            return tables[name]
         return json.loads(read(f"data/{name}.json"))
 
     words = [dict(x, ipa=ipa(x["form"])) for x in rows("lexicon") if x["status"]!="retired"]
