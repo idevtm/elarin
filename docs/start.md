@@ -23,3 +23,9 @@ Try *k l m n s t v* as /k l m n s t v/, *r* as a tap /ɾ/, *sh* as /ʃ/ and *th*
 Build a statement with subject, unchanged verb and optional object. Swap *mi* (I, me) and *ti* (you) in *Mi lira ti*. Put *li* first for a yes/no question. Use *ka* for where. Link descriptions with *es*. Place *ne* just before the predicate. After *vela* (want), the same person performs the next verb.
 
 [Everyday readings](readings.md) · [Grammar](grammar.md) · [Owner decisions](decisions.md)
+
+## Build a new sentence
+
+Use *nara na mi* for “my name” (name of me). Place *tu* before a noun to count two. Mark a destination with *ta* and a location with *en*. In a where-question omit the whole place phrase and put *ka* first. Use *eran* at the start for yesterday and *ra* before the verb for past time. Look up unchanged base forms such as “see” for “saw”.
+
+[Elarin → English](../generated/elarin.md) · [English → Elarin](../generated/english.md) · [Try the reader trial](test.md)

@@ -12,7 +12,7 @@ Prefer the smallest set of rules that produces useful new utterances. Each rule 
 | <a id="G04"></a>G04 | Use *es* between subject and descriptive predicate. | E14 |
 | <a id="G05"></a>G05 | Put *ka* first for a location or destination question. | E13 directly supports destination only. |
 | <a id="G06"></a>G06 | Trial *li* at the start of yes/no questions. | New particle to keep yes/no questions distinct from E10–E11. |
-| <a id="G07"></a>G07 | Let *vela* take a following verb with the same understood subject. | A possible analysis of E15. |
+| <a id="G07"></a>G07 | Let *vela* take a noun or a following verb with the same understood subject. Compare D24 and D05. | A possible analysis of E15. |
 | <a id="G08"></a>G08 | In compounds the final root names the category. Earlier roots narrow it. | C01, C03–C05 and C07. The semantic relationship varies. |
 
 ### Worked teaching examples
@@ -59,3 +59,15 @@ For alignment, split on whitespace and strip surrounding ASCII punctuation. Coun
 <a id="G09"></a>**G09** Use greetings, pronouns and short replies alone. *Ne* alone means no. Before a predicate it negates it. Compare *Ne* and *Mi ne sena*.
 
 <a id="G10"></a>**G10** Ask how with *ke* before the subject. Use *vara* with a following manner word, as in *Mi vara sila*. For identity questions put *mae* in the missing slot. Possession follows the pattern thing + *na* + owner. Compare *nara na ti* and *nara na mi*. Treat E11 as a fixed expression.
+
+<a id="G11"></a>**G11** Use *sa* for one other person and *si* for several. *Ti* addresses one listener and *tin* several. *Vi* means the speaker and at least one other person. Context decides whether the listener belongs. A name can stand alone after *es*.
+
+<a id="G12"></a>**G12** Put *en* before a place, *ta* before a goal or recipient, *su* before a source and *mali* before a companion. Compare *en lar* at home with *ta lar* homeward. With *ka*, the verb distinguishes destination (*tala*) from position (*es*). Omit the missing location and its preposition.
+
+<a id="G13"></a>**G13** Begin a command with the bare verb, optionally preceded by *lai*. *Sela* and *tora* follow *kala* directly. Compare *Kala sela* with *Ti kala sela*.
+
+<a id="G14"></a>**G14** Before a noun put a pointer (*sai* near, *toi* far), then a quantity. Put a property after the noun. *Tu sol* means two stars and *tu sol sali* two small stars. Bare nouns leave number open. Use *ena* to insist on one.
+
+<a id="G15"></a>**G15** Place a time expression first, then subject, tense (*ra* past or *lu* future), negation and verb. *Pa* and *lu* are optional when time is clear. *Eran mi ra tala* contrasts with *Lunae mi lu tala*. In questions put *li* or *ka* before the time expression.
+
+<a id="G16"></a>**G16** Use *e* for addition and *ma* for contrast. Join nouns directly. Repeat the subject for separate clauses. Compare *lun e sol* with *Lun es lumi ma sol es sali*.

@@ -1,5 +1,6 @@
 """Run from the repository root with Python 3."""
 from speech import ipa
+from reference import pages
 import json
 import re
 import string
@@ -171,6 +172,10 @@ def check():
             require(f"D{i:02}" in corpus, "data/corpus.json", f"missing D{i:02}")
     require("althéa" in json.loads(json.dumps(corpus, ensure_ascii=False))["U16"]["text"],
             "data/corpus.json U16", "accent lost")
+    output = pages(lex.values(), corpus.values())
+    require(output == pages(reversed(list(lex.values())), corpus.values()), "generated/", "unstable order")
+    for path, text in output.items():
+        require(Path(path).read_bytes() == text.encode(), path, "run python3 tools/reference.py")
     unresolved = sum(r["origin"] == "sketch" and r["status"] == "unresolved" for r in corpus.values())
     print("15 expressions, 12 roots, 10 constructed words, 8 poem lines, 4 prose sentences")
     print(f"{len(lex)} entries, {len(corpus)} corpus records ({unresolved} unresolved archival), {len(rules)} rules")

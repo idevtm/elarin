@@ -97,5 +97,69 @@
       "D06",
       "D11"
     ]
+  },
+  {
+    "id": "G11",
+    "status": "proposed",
+    "description": "docs/grammar.md#G11",
+    "examples": [
+      "D12",
+      "D14",
+      "D16",
+      "D17"
+    ]
+  },
+  {
+    "id": "G12",
+    "status": "proposed",
+    "description": "docs/grammar.md#G12",
+    "examples": [
+      "D18",
+      "D21",
+      "D26",
+      "D29",
+      "D37"
+    ]
+  },
+  {
+    "id": "G13",
+    "status": "proposed",
+    "description": "docs/grammar.md#G13",
+    "examples": [
+      "D27",
+      "D28"
+    ]
+  },
+  {
+    "id": "G14",
+    "status": "proposed",
+    "description": "docs/grammar.md#G14",
+    "examples": [
+      "D22",
+      "D40",
+      "D43",
+      "D44"
+    ]
+  },
+  {
+    "id": "G15",
+    "status": "proposed",
+    "description": "docs/grammar.md#G15",
+    "examples": [
+      "D31",
+      "D32",
+      "D33",
+      "D34",
+      "D47"
+    ]
+  },
+  {
+    "id": "G16",
+    "status": "proposed",
+    "description": "docs/grammar.md#G16",
+    "examples": [
+      "D45",
+      "D46"
+    ]
   }
 ]

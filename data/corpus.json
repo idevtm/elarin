@@ -88,7 +88,7 @@
       "L027"
     ],
     "gloss": [
-      "NEG"
+      "no"
     ],
     "rules": [
       "G09"
@@ -107,7 +107,7 @@
       "L023"
     ],
     "gloss": [
-      "i"
+      "1SG"
     ],
     "rules": [
       "G09"
@@ -126,7 +126,7 @@
       "L024"
     ],
     "gloss": [
-      "you"
+      "2SG"
     ],
     "rules": [
       "G09"
@@ -145,7 +145,7 @@
       "L026"
     ],
     "gloss": [
-      "we"
+      "1PL"
     ],
     "rules": [
       "G09"
@@ -191,7 +191,7 @@
     ],
     "gloss": [
       "how",
-      "you",
+      "2SG",
       "fare"
     ],
     "rules": [
@@ -223,7 +223,7 @@
       "L038"
     ],
     "gloss": [
-      "i",
+      "1SG",
       "NEG",
       "understand"
     ],
@@ -247,7 +247,7 @@
     ],
     "gloss": [
       "where",
-      "we",
+      "1PL",
       "go"
     ],
     "rules": [
@@ -293,9 +293,9 @@
       "L039"
     ],
     "gloss": [
-      "i",
+      "1SG",
       "want",
-      "understand",
+      "know",
       "more"
     ],
     "rules": [
@@ -486,7 +486,7 @@
     "gloss": [
       "name",
       "GEN",
-      "you",
+      "2SG",
       "COP",
       "what"
     ],
@@ -509,7 +509,7 @@
     ],
     "gloss": [
       "Q",
-      "you",
+      "2SG",
       "understand"
     ],
     "rules": [
@@ -531,7 +531,7 @@
     ],
     "gloss": [
       "yes",
-      "i",
+      "1SG",
       "understand"
     ],
     "rules": [
@@ -554,7 +554,7 @@
     ],
     "gloss": [
       "Q",
-      "you",
+      "2SG",
       "want",
       "go"
     ],
@@ -578,8 +578,8 @@
       "L028"
     ],
     "gloss": [
-      "NEG",
-      "i",
+      "no",
+      "1SG",
       "NEG",
       "want",
       "go"
@@ -603,12 +603,964 @@
       "L046"
     ],
     "gloss": [
-      "i",
+      "1SG",
       "fare",
       "well"
     ],
     "rules": [
       "G02",
+      "G10"
+    ]
+  },
+  {
+    "id": "D12",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi es Rina.",
+    "english": "I am Rina.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L030",
+      "L103"
+    ],
+    "gloss": [
+      "1SG",
+      "COP",
+      "rina"
+    ],
+    "rules": [
+      "G04",
+      "G11"
+    ]
+  },
+  {
+    "id": "D13",
+    "origin": "new",
+    "sources": [],
+    "text": "Ti es Talo.",
+    "english": "You are Talo.",
+    "status": "proposed",
+    "words": [
+      "L024",
+      "L030",
+      "L104"
+    ],
+    "gloss": [
+      "2SG",
+      "COP",
+      "talo"
+    ],
+    "rules": [
+      "G04",
+      "G11"
+    ]
+  },
+  {
+    "id": "D14",
+    "origin": "new",
+    "sources": [],
+    "text": "Sa es ama na mi.",
+    "english": "She is my mother.",
+    "status": "proposed",
+    "words": [
+      "L047",
+      "L030",
+      "L050",
+      "L044",
+      "L023"
+    ],
+    "gloss": [
+      "3SG",
+      "COP",
+      "mother",
+      "GEN",
+      "1SG"
+    ],
+    "rules": [
+      "G04",
+      "G10",
+      "G11"
+    ]
+  },
+  {
+    "id": "D15",
+    "origin": "new",
+    "sources": [],
+    "text": "Neli na mi es Talo.",
+    "english": "My sibling is Talo.",
+    "status": "proposed",
+    "words": [
+      "L052",
+      "L044",
+      "L023",
+      "L030",
+      "L104"
+    ],
+    "gloss": [
+      "sibling",
+      "GEN",
+      "1SG",
+      "COP",
+      "talo"
+    ],
+    "rules": [
+      "G04",
+      "G10"
+    ]
+  },
+  {
+    "id": "D16",
+    "origin": "new",
+    "sources": [],
+    "text": "Si es rena na vi.",
+    "english": "They are our friends.",
+    "status": "proposed",
+    "words": [
+      "L048",
+      "L030",
+      "L054",
+      "L044",
+      "L026"
+    ],
+    "gloss": [
+      "3PL",
+      "COP",
+      "friend",
+      "GEN",
+      "1PL"
+    ],
+    "rules": [
+      "G04",
+      "G10",
+      "G11"
+    ]
+  },
+  {
+    "id": "D17",
+    "origin": "new",
+    "sources": [],
+    "text": "Tin lira mira.",
+    "english": "You all love the child.",
+    "status": "proposed",
+    "words": [
+      "L049",
+      "L025",
+      "L053"
+    ],
+    "gloss": [
+      "2PL",
+      "love",
+      "child"
+    ],
+    "rules": [
+      "G01",
+      "G11"
+    ]
+  },
+  {
+    "id": "D18",
+    "origin": "new",
+    "sources": [],
+    "text": "Ata na ti kela en mar.",
+    "english": "Your father works at the market.",
+    "status": "proposed",
+    "words": [
+      "L051",
+      "L044",
+      "L024",
+      "L090",
+      "L057",
+      "L064"
+    ],
+    "gloss": [
+      "father",
+      "GEN",
+      "2SG",
+      "work",
+      "LOC",
+      "market"
+    ],
+    "rules": [
+      "G10",
+      "G12"
+    ]
+  },
+  {
+    "id": "D19",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi mela ran.",
+    "english": "I eat bread.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L070",
+      "L067"
+    ],
+    "gloss": [
+      "1SG",
+      "eat",
+      "bread"
+    ],
+    "rules": [
+      "G01"
+    ]
+  },
+  {
+    "id": "D20",
+    "origin": "new",
+    "sources": [],
+    "text": "Ti sula tira.",
+    "english": "You drink water.",
+    "status": "proposed",
+    "words": [
+      "L024",
+      "L071",
+      "L066"
+    ],
+    "gloss": [
+      "2SG",
+      "drink",
+      "water"
+    ],
+    "rules": [
+      "G01"
+    ]
+  },
+  {
+    "id": "D21",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai tava tira ta mi.",
+    "english": "Please give me water.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L072",
+      "L066",
+      "L058",
+      "L023"
+    ],
+    "gloss": [
+      "please",
+      "give",
+      "water",
+      "ALL",
+      "1SG"
+    ],
+    "rules": [
+      "G12",
+      "G13"
+    ]
+  },
+  {
+    "id": "D22",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi vela kira tu malu.",
+    "english": "I want to buy two apples.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L031",
+      "L073",
+      "L076",
+      "L068"
+    ],
+    "gloss": [
+      "1SG",
+      "want",
+      "buy",
+      "two",
+      "apple"
+    ],
+    "rules": [
+      "G07",
+      "G14"
+    ]
+  },
+  {
+    "id": "D23",
+    "origin": "new",
+    "sources": [],
+    "text": "Vi sava senae.",
+    "english": "We make soup.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L092",
+      "L069"
+    ],
+    "gloss": [
+      "1PL",
+      "make",
+      "soup"
+    ],
+    "rules": [
+      "G01"
+    ]
+  },
+  {
+    "id": "D24",
+    "origin": "new",
+    "sources": [],
+    "text": "Li ti vela ran?",
+    "english": "Do you want bread?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L024",
+      "L031",
+      "L067"
+    ],
+    "gloss": [
+      "Q",
+      "2SG",
+      "want",
+      "bread"
+    ],
+    "rules": [
+      "G06",
+      "G07"
+    ]
+  },
+  {
+    "id": "D25",
+    "origin": "new",
+    "sources": [],
+    "text": "Sa tala ta mar.",
+    "english": "They go to the market.",
+    "status": "proposed",
+    "words": [
+      "L047",
+      "L028",
+      "L058",
+      "L064"
+    ],
+    "gloss": [
+      "3SG",
+      "go",
+      "ALL",
+      "market"
+    ],
+    "rules": [
+      "G12",
+      "G11"
+    ]
+  },
+  {
+    "id": "D26",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi tala su mar ta lar.",
+    "english": "I go from the market to the house.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L028",
+      "L059",
+      "L064",
+      "L058",
+      "L056"
+    ],
+    "gloss": [
+      "1SG",
+      "go",
+      "from",
+      "market",
+      "ALL",
+      "home"
+    ],
+    "rules": [
+      "G12"
+    ]
+  },
+  {
+    "id": "D27",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai kala sela.",
+    "english": "Please turn left.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L063",
+      "L061"
+    ],
+    "gloss": [
+      "please",
+      "turn",
+      "left"
+    ],
+    "rules": [
+      "G13"
+    ]
+  },
+  {
+    "id": "D28",
+    "origin": "new",
+    "sources": [],
+    "text": "Kala tora.",
+    "english": "Turn right.",
+    "status": "proposed",
+    "words": [
+      "L063",
+      "L062"
+    ],
+    "gloss": [
+      "turn",
+      "right"
+    ],
+    "rules": [
+      "G13"
+    ]
+  },
+  {
+    "id": "D29",
+    "origin": "new",
+    "sources": [],
+    "text": "Ka nava es?",
+    "english": "Where is the boat?",
+    "status": "proposed",
+    "words": [
+      "L040",
+      "L065",
+      "L030"
+    ],
+    "gloss": [
+      "where",
+      "boat",
+      "COP"
+    ],
+    "rules": [
+      "G05",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30",
+    "origin": "new",
+    "sources": [],
+    "text": "Nava es en tira.",
+    "english": "The boat is in the water.",
+    "status": "proposed",
+    "words": [
+      "L065",
+      "L030",
+      "L057",
+      "L066"
+    ],
+    "gloss": [
+      "boat",
+      "COP",
+      "LOC",
+      "water"
+    ],
+    "rules": [
+      "G04",
+      "G12"
+    ]
+  },
+  {
+    "id": "D31",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi ra lena teli.",
+    "english": "I read a book in the past.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L079",
+      "L088",
+      "L093"
+    ],
+    "gloss": [
+      "1SG",
+      "PST",
+      "read",
+      "book"
+    ],
+    "rules": [
+      "G15"
+    ]
+  },
+  {
+    "id": "D32",
+    "origin": "new",
+    "sources": [],
+    "text": "Vi lu sira rima.",
+    "english": "We will write a letter.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L080",
+      "L089",
+      "L094"
+    ],
+    "gloss": [
+      "1PL",
+      "FUT",
+      "write",
+      "letter"
+    ],
+    "rules": [
+      "G15"
+    ]
+  },
+  {
+    "id": "D33",
+    "origin": "new",
+    "sources": [],
+    "text": "Eran sa ra kela.",
+    "english": "Yesterday they worked.",
+    "status": "proposed",
+    "words": [
+      "L082",
+      "L047",
+      "L079",
+      "L090"
+    ],
+    "gloss": [
+      "yesterday",
+      "3SG",
+      "PST",
+      "work"
+    ],
+    "rules": [
+      "G11",
+      "G15"
+    ]
+  },
+  {
+    "id": "D34",
+    "origin": "new",
+    "sources": [],
+    "text": "Lunae mi lu renael.",
+    "english": "Tomorrow I will return.",
+    "status": "proposed",
+    "words": [
+      "L083",
+      "L023",
+      "L080",
+      "L105"
+    ],
+    "gloss": [
+      "tomorrow",
+      "1SG",
+      "FUT",
+      "return"
+    ],
+    "rules": [
+      "G15"
+    ]
+  },
+  {
+    "id": "D35",
+    "origin": "new",
+    "sources": [],
+    "text": "Ira vi ne kela.",
+    "english": "We do not work today.",
+    "status": "proposed",
+    "words": [
+      "L081",
+      "L026",
+      "L027",
+      "L090"
+    ],
+    "gloss": [
+      "today",
+      "1PL",
+      "NEG",
+      "work"
+    ],
+    "rules": [
+      "G03",
+      "G15"
+    ]
+  },
+  {
+    "id": "D36",
+    "origin": "new",
+    "sources": [],
+    "text": "Mira nima en lar.",
+    "english": "The child sleeps at home.",
+    "status": "proposed",
+    "words": [
+      "L053",
+      "L091",
+      "L057",
+      "L056"
+    ],
+    "gloss": [
+      "child",
+      "sleep",
+      "LOC",
+      "home"
+    ],
+    "rules": [
+      "G12"
+    ]
+  },
+  {
+    "id": "D37",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi lena mali rena.",
+    "english": "I read with a friend.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L088",
+      "L102",
+      "L054"
+    ],
+    "gloss": [
+      "1SG",
+      "read",
+      "with",
+      "friend"
+    ],
+    "rules": [
+      "G12"
+    ]
+  },
+  {
+    "id": "D38",
+    "origin": "new",
+    "sources": [],
+    "text": "Ti senael Elarin.",
+    "english": "You learn Elarin.",
+    "status": "proposed",
+    "words": [
+      "L024",
+      "L108",
+      "L019"
+    ],
+    "gloss": [
+      "2SG",
+      "learn",
+      "language.of.thought"
+    ],
+    "rules": [
+      "G01"
+    ]
+  },
+  {
+    "id": "D39",
+    "origin": "new",
+    "sources": [],
+    "text": "Li tin vani Elarin?",
+    "english": "Do you all speak Elarin?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L049",
+      "L109",
+      "L019"
+    ],
+    "gloss": [
+      "Q",
+      "2PL",
+      "speak",
+      "language.of.thought"
+    ],
+    "rules": [
+      "G06",
+      "G11"
+    ]
+  },
+  {
+    "id": "D40",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi vena min sol.",
+    "english": "I see many stars.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L087",
+      "L078",
+      "L001"
+    ],
+    "gloss": [
+      "1SG",
+      "see",
+      "many",
+      "star"
+    ],
+    "rules": [
+      "G01",
+      "G14"
+    ]
+  },
+  {
+    "id": "D41",
+    "origin": "new",
+    "sources": [],
+    "text": "Lun es lumi.",
+    "english": "The moon is bright.",
+    "status": "proposed",
+    "words": [
+      "L002",
+      "L030",
+      "L097"
+    ],
+    "gloss": [
+      "moon",
+      "COP",
+      "bright"
+    ],
+    "rules": [
+      "G04"
+    ]
+  },
+  {
+    "id": "D42",
+    "origin": "new",
+    "sources": [],
+    "text": "Nora es venai.",
+    "english": "The night is beautiful.",
+    "status": "proposed",
+    "words": [
+      "L085",
+      "L030",
+      "L032"
+    ],
+    "gloss": [
+      "night",
+      "COP",
+      "beautiful"
+    ],
+    "rules": [
+      "G04"
+    ]
+  },
+  {
+    "id": "D43",
+    "origin": "new",
+    "sources": [],
+    "text": "Sai sol es sali.",
+    "english": "This star is small.",
+    "status": "proposed",
+    "words": [
+      "L098",
+      "L001",
+      "L030",
+      "L095"
+    ],
+    "gloss": [
+      "this",
+      "star",
+      "COP",
+      "small"
+    ],
+    "rules": [
+      "G04",
+      "G14"
+    ]
+  },
+  {
+    "id": "D44",
+    "origin": "new",
+    "sources": [],
+    "text": "Toi sol es varaen.",
+    "english": "That star is large.",
+    "status": "proposed",
+    "words": [
+      "L099",
+      "L001",
+      "L030",
+      "L096"
+    ],
+    "gloss": [
+      "that",
+      "star",
+      "COP",
+      "large"
+    ],
+    "rules": [
+      "G04",
+      "G14"
+    ]
+  },
+  {
+    "id": "D45",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi vena lun e sol.",
+    "english": "I see the moon and a star.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L087",
+      "L002",
+      "L100",
+      "L001"
+    ],
+    "gloss": [
+      "1SG",
+      "see",
+      "moon",
+      "and",
+      "star"
+    ],
+    "rules": [
+      "G01",
+      "G16"
+    ]
+  },
+  {
+    "id": "D46",
+    "origin": "new",
+    "sources": [],
+    "text": "Vi vela tala ma si vela nima.",
+    "english": "We want to go but they want to sleep.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L031",
+      "L028",
+      "L101",
+      "L048",
+      "L031",
+      "L091"
+    ],
+    "gloss": [
+      "1PL",
+      "want",
+      "go",
+      "but",
+      "3PL",
+      "want",
+      "sleep"
+    ],
+    "rules": [
+      "G07",
+      "G16"
+    ]
+  },
+  {
+    "id": "D47",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi ra ne vena nava.",
+    "english": "I did not see the boat.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L079",
+      "L027",
+      "L087",
+      "L065"
+    ],
+    "gloss": [
+      "1SG",
+      "PST",
+      "NEG",
+      "see",
+      "boat"
+    ],
+    "rules": [
+      "G03",
+      "G15"
+    ]
+  },
+  {
+    "id": "D48",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi ne vela tala.",
+    "english": "I don't want to go.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L027",
+      "L031",
+      "L028"
+    ],
+    "gloss": [
+      "1SG",
+      "NEG",
+      "want",
+      "go"
+    ],
+    "rules": [
+      "G03",
+      "G07"
+    ]
+  },
+  {
+    "id": "D49",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi vela ne tala.",
+    "english": "I want to stay put.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L031",
+      "L027",
+      "L028"
+    ],
+    "gloss": [
+      "1SG",
+      "want",
+      "NEG",
+      "go"
+    ],
+    "rules": [
+      "G03",
+      "G07"
+    ]
+  },
+  {
+    "id": "D50",
+    "origin": "new",
+    "sources": [],
+    "text": "Li sa sena ti?",
+    "english": "Do they understand you?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L047",
+      "L038",
+      "L024"
+    ],
+    "gloss": [
+      "Q",
+      "3SG",
+      "understand",
+      "2SG"
+    ],
+    "rules": [
+      "G06",
+      "G11"
+    ]
+  },
+  {
+    "id": "D51",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi lira sora na mi.",
+    "english": "I love my family.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L025",
+      "L055",
+      "L044",
+      "L023"
+    ],
+    "gloss": [
+      "1SG",
+      "love",
+      "family",
+      "GEN",
+      "1SG"
+    ],
+    "rules": [
+      "G01",
       "G10"
     ]
   }

@@ -25,4 +25,4 @@ Run `python3 tools/check.py` from this directory. Only the Python 3 standard lib
 The checks compare the archive with the handoff, validate links and glosses, inspect compounds and run positive and negative fixtures. Human review determines meaning and naturalness.
 See [contributing](CONTRIBUTING.md) for editing conventions.
 
-Next up is independent use with a larger vocabulary and reader tests.
+**M2 · Independent use.** Browse [Elarin → English](generated/elarin.md), [English → Elarin](generated/english.md) and [analyzed examples](generated/examples.md). Try the [reader trial](docs/test.md). Regenerate review pages with `python3 tools/reference.py`.

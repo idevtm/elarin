@@ -345,7 +345,8 @@
     "form": "Mi",
     "kind": "word",
     "senses": [
-      "I"
+      "I",
+      "me"
     ],
     "parts": null
   },
@@ -389,7 +390,8 @@
     "form": "Vi",
     "kind": "word",
     "senses": [
-      "we"
+      "we",
+      "us"
     ],
     "parts": null
   },
@@ -446,7 +448,11 @@
     "form": "es",
     "kind": "word",
     "senses": [
-      "COP"
+      "COP",
+      "be",
+      "is",
+      "am",
+      "are"
     ],
     "parts": null
   },
@@ -486,7 +492,8 @@
     "form": "Li",
     "kind": "particle",
     "senses": [
-      "Q"
+      "Q",
+      "yes/no marker"
     ],
     "parts": null
   },
@@ -640,7 +647,8 @@
     "form": "na",
     "kind": "word",
     "senses": [
-      "GEN"
+      "GEN",
+      "of"
     ],
     "parts": null
   },
@@ -665,6 +673,769 @@
     "kind": "word",
     "senses": [
       "well"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L047",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sa",
+    "kind": "word",
+    "senses": [
+      "they (one person)"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L048",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "si",
+    "kind": "word",
+    "senses": [
+      "they (group)"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L049",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tin",
+    "kind": "word",
+    "senses": [
+      "you (plural)"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L050",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ama",
+    "kind": "word",
+    "senses": [
+      "mother"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L051",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ata",
+    "kind": "word",
+    "senses": [
+      "father"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L052",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "neli",
+    "kind": "word",
+    "senses": [
+      "sibling"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L053",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mira",
+    "kind": "word",
+    "senses": [
+      "child"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L054",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rena",
+    "kind": "word",
+    "senses": [
+      "friend"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L055",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sora",
+    "kind": "word",
+    "senses": [
+      "family"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L056",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lar",
+    "kind": "word",
+    "senses": [
+      "home",
+      "house"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L057",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "en",
+    "kind": "word",
+    "senses": [
+      "LOC",
+      "in",
+      "at"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L058",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ta",
+    "kind": "word",
+    "senses": [
+      "ALL",
+      "to"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L059",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "su",
+    "kind": "word",
+    "senses": [
+      "from"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L060",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "via",
+    "kind": "word",
+    "senses": [
+      "road",
+      "path"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L061",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sela",
+    "kind": "word",
+    "senses": [
+      "left"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L062",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tora",
+    "kind": "word",
+    "senses": [
+      "right"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L063",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kala",
+    "kind": "word",
+    "senses": [
+      "turn"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L064",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mar",
+    "kind": "word",
+    "senses": [
+      "market"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L065",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nava",
+    "kind": "word",
+    "senses": [
+      "boat"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L066",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tira",
+    "kind": "word",
+    "senses": [
+      "water"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L067",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ran",
+    "kind": "word",
+    "senses": [
+      "bread"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L068",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "malu",
+    "kind": "word",
+    "senses": [
+      "apple"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L069",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "senae",
+    "kind": "word",
+    "senses": [
+      "soup"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L070",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mela",
+    "kind": "word",
+    "senses": [
+      "eat"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L071",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sula",
+    "kind": "word",
+    "senses": [
+      "drink"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L072",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tava",
+    "kind": "word",
+    "senses": [
+      "give"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L073",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kira",
+    "kind": "word",
+    "senses": [
+      "buy"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L074",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lai",
+    "kind": "word",
+    "senses": [
+      "please"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L075",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ena",
+    "kind": "word",
+    "senses": [
+      "one"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L076",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tu",
+    "kind": "word",
+    "senses": [
+      "two"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L077",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "san",
+    "kind": "word",
+    "senses": [
+      "three"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L078",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "min",
+    "kind": "word",
+    "senses": [
+      "many"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L079",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ra",
+    "kind": "word",
+    "senses": [
+      "PST",
+      "past"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L080",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lu",
+    "kind": "word",
+    "senses": [
+      "FUT",
+      "future"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L081",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ira",
+    "kind": "word",
+    "senses": [
+      "today"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L082",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "eran",
+    "kind": "word",
+    "senses": [
+      "yesterday"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L083",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lunae",
+    "kind": "word",
+    "senses": [
+      "tomorrow"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L084",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "aruna",
+    "kind": "word",
+    "senses": [
+      "morning"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L085",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nora",
+    "kind": "word",
+    "senses": [
+      "night"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L086",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "velan",
+    "kind": "word",
+    "senses": [
+      "now"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L087",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vena",
+    "kind": "word",
+    "senses": [
+      "see"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L088",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lena",
+    "kind": "word",
+    "senses": [
+      "read"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L089",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sira",
+    "kind": "word",
+    "senses": [
+      "write"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L090",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kela",
+    "kind": "word",
+    "senses": [
+      "work"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L091",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nima",
+    "kind": "word",
+    "senses": [
+      "sleep"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L092",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sava",
+    "kind": "word",
+    "senses": [
+      "make"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L093",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "teli",
+    "kind": "word",
+    "senses": [
+      "book"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L094",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rima",
+    "kind": "word",
+    "senses": [
+      "letter"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L095",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sali",
+    "kind": "word",
+    "senses": [
+      "small"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L096",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "varaen",
+    "kind": "word",
+    "senses": [
+      "large"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L097",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lumi",
+    "kind": "word",
+    "senses": [
+      "bright"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L098",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sai",
+    "kind": "word",
+    "senses": [
+      "this"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L099",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "toi",
+    "kind": "word",
+    "senses": [
+      "that"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L100",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "e",
+    "kind": "word",
+    "senses": [
+      "and"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L101",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ma",
+    "kind": "word",
+    "senses": [
+      "but"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L102",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mali",
+    "kind": "word",
+    "senses": [
+      "with"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L103",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "Rina",
+    "kind": "word",
+    "senses": [
+      "Rina"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L104",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "Talo",
+    "kind": "word",
+    "senses": [
+      "Talo"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L105",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "renael",
+    "kind": "word",
+    "senses": [
+      "return"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L106",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "toma",
+    "kind": "word",
+    "senses": [
+      "take"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L107",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sorae",
+    "kind": "word",
+    "senses": [
+      "listen"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L108",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "senael",
+    "kind": "word",
+    "senses": [
+      "learn"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L109",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vani",
+    "kind": "word",
+    "senses": [
+      "speak"
     ],
     "parts": null
   }

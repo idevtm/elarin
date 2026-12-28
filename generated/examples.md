@@ -1,0 +1,524 @@
+# Analyzed examples · review edition
+
+GEN marks the owner, LOC a location and ALL a goal. PST and FUT mark tense.
+SG and PL distinguish singular and plural. Numbers indicate person.
+
+### U01 · sketch
+
+[Selai](elarin.md#L034)  
+hello  
+Hello
+
+[G09](../docs/grammar.md#G09)
+
+### U02 · sketch
+
+[Vaelen](elarin.md#L035)  
+goodbye  
+Goodbye
+
+[G09](../docs/grammar.md#G09)
+
+### U03 · sketch
+
+[Merai](elarin.md#L036)  
+thank.you  
+Thank you
+
+[G09](../docs/grammar.md#G09)
+
+### U04 · sketch
+
+[Ai](elarin.md#L037)  
+yes  
+Yes
+
+[G09](../docs/grammar.md#G09)
+
+### U05 · sketch
+
+[Ne](elarin.md#L027)  
+no  
+No
+
+[G09](../docs/grammar.md#G09)
+
+### U06 · sketch
+
+[Mi](elarin.md#L023)  
+1SG  
+I
+
+[G09](../docs/grammar.md#G09)
+
+### U07 · sketch
+
+[Ti](elarin.md#L024)  
+2SG  
+You
+
+[G09](../docs/grammar.md#G09)
+
+### U08 · sketch
+
+[Vi](elarin.md#L026)  
+1PL  
+We
+
+[G09](../docs/grammar.md#G09)
+
+### U09 · sketch
+
+[Mi](elarin.md#L023) [lira](elarin.md#L025) [ti](elarin.md#L024)  
+1SG · love · 2SG  
+I love you
+
+[G01](../docs/grammar.md#G01) [G02](../docs/grammar.md#G02)
+
+### U10 · sketch
+
+[Ke](elarin.md#L041) [ti](elarin.md#L024) [vara?](elarin.md#L042)  
+how · 2SG · fare  
+How are you?
+
+[G10](../docs/grammar.md#G10)
+
+### U12 · sketch
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [sena](elarin.md#L038)  
+1SG · NEG · understand  
+I don't understand
+
+[G03](../docs/grammar.md#G03)
+
+### U13 · sketch
+
+[Ka](elarin.md#L040) [vi](elarin.md#L026) [tala?](elarin.md#L028)  
+where · 1PL · go  
+Where are we going?
+
+[G05](../docs/grammar.md#G05)
+
+### U14 · sketch
+
+[Aera](elarin.md#L029) [es](elarin.md#L030) [venai](elarin.md#L032)  
+sky · COP · beautiful  
+The sky is beautiful
+
+[G04](../docs/grammar.md#G04)
+
+### U15 · sketch
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [sena](elarin.md#L038) [mora](elarin.md#L039)  
+1SG · want · know · more  
+I want to know more
+
+[G07](../docs/grammar.md#G07)
+
+### D01 · new
+
+[Ti](elarin.md#L024) [lira](elarin.md#L025) [mi.](elarin.md#L023)  
+2SG · love · 1SG  
+You love me.
+
+[G01](../docs/grammar.md#G01) [G02](../docs/grammar.md#G02)
+
+### D02 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [lira](elarin.md#L025) [mi?](elarin.md#L023)  
+Q · 2SG · love · 1SG  
+Do you love me?
+
+[G01](../docs/grammar.md#G01) [G02](../docs/grammar.md#G02) [G06](../docs/grammar.md#G06)
+
+### D03 · new
+
+[Vi](elarin.md#L026) [ne](elarin.md#L027) [tala.](elarin.md#L028)  
+1PL · NEG · go  
+We are not going.
+
+[G02](../docs/grammar.md#G02) [G03](../docs/grammar.md#G03)
+
+### D04 · new
+
+[Aera](elarin.md#L029) [ne](elarin.md#L027) [es](elarin.md#L030) [venai.](elarin.md#L032)  
+sky · NEG · COP · beautiful  
+The sky is not beautiful.
+
+[G03](../docs/grammar.md#G03) [G04](../docs/grammar.md#G04)
+
+### D05 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [tala.](elarin.md#L028)  
+1SG · want · go  
+I want to go.
+
+[G02](../docs/grammar.md#G02) [G07](../docs/grammar.md#G07)
+
+### D06 · new
+
+[Nara](elarin.md#L043) [na](elarin.md#L044) [ti](elarin.md#L024) [es](elarin.md#L030) [mae?](elarin.md#L045)  
+name · GEN · 2SG · COP · what  
+What is your name?
+
+[G04](../docs/grammar.md#G04) [G10](../docs/grammar.md#G10)
+
+### D07 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [sena?](elarin.md#L038)  
+Q · 2SG · understand  
+Do you understand?
+
+[G06](../docs/grammar.md#G06) [G02](../docs/grammar.md#G02)
+
+### D08 · new
+
+[Ai,](elarin.md#L037) [mi](elarin.md#L023) [sena.](elarin.md#L038)  
+yes · 1SG · understand  
+Yes, I understand.
+
+[G09](../docs/grammar.md#G09) [G02](../docs/grammar.md#G02)
+
+### D09 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [vela](elarin.md#L031) [tala?](elarin.md#L028)  
+Q · 2SG · want · go  
+Do you want to go?
+
+[G06](../docs/grammar.md#G06) [G07](../docs/grammar.md#G07)
+
+### D10 · new
+
+[Ne,](elarin.md#L027) [mi](elarin.md#L023) [ne](elarin.md#L027) [vela](elarin.md#L031) [tala.](elarin.md#L028)  
+no · 1SG · NEG · want · go  
+No, I don't want to go.
+
+[G09](../docs/grammar.md#G09) [G03](../docs/grammar.md#G03) [G07](../docs/grammar.md#G07)
+
+### D11 · new
+
+[Mi](elarin.md#L023) [vara](elarin.md#L042) [sila.](elarin.md#L046)  
+1SG · fare · well  
+I am doing well.
+
+[G02](../docs/grammar.md#G02) [G10](../docs/grammar.md#G10)
+
+### D12 · new
+
+[Mi](elarin.md#L023) [es](elarin.md#L030) [Rina.](elarin.md#L103)  
+1SG · COP · rina  
+I am Rina.
+
+[G04](../docs/grammar.md#G04) [G11](../docs/grammar.md#G11)
+
+### D13 · new
+
+[Ti](elarin.md#L024) [es](elarin.md#L030) [Talo.](elarin.md#L104)  
+2SG · COP · talo  
+You are Talo.
+
+[G04](../docs/grammar.md#G04) [G11](../docs/grammar.md#G11)
+
+### D14 · new
+
+[Sa](elarin.md#L047) [es](elarin.md#L030) [ama](elarin.md#L050) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+3SG · COP · mother · GEN · 1SG  
+She is my mother.
+
+[G04](../docs/grammar.md#G04) [G10](../docs/grammar.md#G10) [G11](../docs/grammar.md#G11)
+
+### D15 · new
+
+[Neli](elarin.md#L052) [na](elarin.md#L044) [mi](elarin.md#L023) [es](elarin.md#L030) [Talo.](elarin.md#L104)  
+sibling · GEN · 1SG · COP · talo  
+My sibling is Talo.
+
+[G04](../docs/grammar.md#G04) [G10](../docs/grammar.md#G10)
+
+### D16 · new
+
+[Si](elarin.md#L048) [es](elarin.md#L030) [rena](elarin.md#L054) [na](elarin.md#L044) [vi.](elarin.md#L026)  
+3PL · COP · friend · GEN · 1PL  
+They are our friends.
+
+[G04](../docs/grammar.md#G04) [G10](../docs/grammar.md#G10) [G11](../docs/grammar.md#G11)
+
+### D17 · new
+
+[Tin](elarin.md#L049) [lira](elarin.md#L025) [mira.](elarin.md#L053)  
+2PL · love · child  
+You all love the child.
+
+[G01](../docs/grammar.md#G01) [G11](../docs/grammar.md#G11)
+
+### D18 · new
+
+[Ata](elarin.md#L051) [na](elarin.md#L044) [ti](elarin.md#L024) [kela](elarin.md#L090) [en](elarin.md#L057) [mar.](elarin.md#L064)  
+father · GEN · 2SG · work · LOC · market  
+Your father works at the market.
+
+[G10](../docs/grammar.md#G10) [G12](../docs/grammar.md#G12)
+
+### D19 · new
+
+[Mi](elarin.md#L023) [mela](elarin.md#L070) [ran.](elarin.md#L067)  
+1SG · eat · bread  
+I eat bread.
+
+[G01](../docs/grammar.md#G01)
+
+### D20 · new
+
+[Ti](elarin.md#L024) [sula](elarin.md#L071) [tira.](elarin.md#L066)  
+2SG · drink · water  
+You drink water.
+
+[G01](../docs/grammar.md#G01)
+
+### D21 · new
+
+[Lai](elarin.md#L074) [tava](elarin.md#L072) [tira](elarin.md#L066) [ta](elarin.md#L058) [mi.](elarin.md#L023)  
+please · give · water · ALL · 1SG  
+Please give me water.
+
+[G12](../docs/grammar.md#G12) [G13](../docs/grammar.md#G13)
+
+### D22 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [kira](elarin.md#L073) [tu](elarin.md#L076) [malu.](elarin.md#L068)  
+1SG · want · buy · two · apple  
+I want to buy two apples.
+
+[G07](../docs/grammar.md#G07) [G14](../docs/grammar.md#G14)
+
+### D23 · new
+
+[Vi](elarin.md#L026) [sava](elarin.md#L092) [senae.](elarin.md#L069)  
+1PL · make · soup  
+We make soup.
+
+[G01](../docs/grammar.md#G01)
+
+### D24 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [vela](elarin.md#L031) [ran?](elarin.md#L067)  
+Q · 2SG · want · bread  
+Do you want bread?
+
+[G06](../docs/grammar.md#G06) [G07](../docs/grammar.md#G07)
+
+### D25 · new
+
+[Sa](elarin.md#L047) [tala](elarin.md#L028) [ta](elarin.md#L058) [mar.](elarin.md#L064)  
+3SG · go · ALL · market  
+They go to the market.
+
+[G12](../docs/grammar.md#G12) [G11](../docs/grammar.md#G11)
+
+### D26 · new
+
+[Mi](elarin.md#L023) [tala](elarin.md#L028) [su](elarin.md#L059) [mar](elarin.md#L064) [ta](elarin.md#L058) [lar.](elarin.md#L056)  
+1SG · go · from · market · ALL · home  
+I go from the market to the house.
+
+[G12](../docs/grammar.md#G12)
+
+### D27 · new
+
+[Lai](elarin.md#L074) [kala](elarin.md#L063) [sela.](elarin.md#L061)  
+please · turn · left  
+Please turn left.
+
+[G13](../docs/grammar.md#G13)
+
+### D28 · new
+
+[Kala](elarin.md#L063) [tora.](elarin.md#L062)  
+turn · right  
+Turn right.
+
+[G13](../docs/grammar.md#G13)
+
+### D29 · new
+
+[Ka](elarin.md#L040) [nava](elarin.md#L065) [es?](elarin.md#L030)  
+where · boat · COP  
+Where is the boat?
+
+[G05](../docs/grammar.md#G05) [G12](../docs/grammar.md#G12)
+
+### D30 · new
+
+[Nava](elarin.md#L065) [es](elarin.md#L030) [en](elarin.md#L057) [tira.](elarin.md#L066)  
+boat · COP · LOC · water  
+The boat is in the water.
+
+[G04](../docs/grammar.md#G04) [G12](../docs/grammar.md#G12)
+
+### D31 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [lena](elarin.md#L088) [teli.](elarin.md#L093)  
+1SG · PST · read · book  
+I read a book in the past.
+
+[G15](../docs/grammar.md#G15)
+
+### D32 · new
+
+[Vi](elarin.md#L026) [lu](elarin.md#L080) [sira](elarin.md#L089) [rima.](elarin.md#L094)  
+1PL · FUT · write · letter  
+We will write a letter.
+
+[G15](../docs/grammar.md#G15)
+
+### D33 · new
+
+[Eran](elarin.md#L082) [sa](elarin.md#L047) [ra](elarin.md#L079) [kela.](elarin.md#L090)  
+yesterday · 3SG · PST · work  
+Yesterday they worked.
+
+[G11](../docs/grammar.md#G11) [G15](../docs/grammar.md#G15)
+
+### D34 · new
+
+[Lunae](elarin.md#L083) [mi](elarin.md#L023) [lu](elarin.md#L080) [renael.](elarin.md#L105)  
+tomorrow · 1SG · FUT · return  
+Tomorrow I will return.
+
+[G15](../docs/grammar.md#G15)
+
+### D35 · new
+
+[Ira](elarin.md#L081) [vi](elarin.md#L026) [ne](elarin.md#L027) [kela.](elarin.md#L090)  
+today · 1PL · NEG · work  
+We do not work today.
+
+[G03](../docs/grammar.md#G03) [G15](../docs/grammar.md#G15)
+
+### D36 · new
+
+[Mira](elarin.md#L053) [nima](elarin.md#L091) [en](elarin.md#L057) [lar.](elarin.md#L056)  
+child · sleep · LOC · home  
+The child sleeps at home.
+
+[G12](../docs/grammar.md#G12)
+
+### D37 · new
+
+[Mi](elarin.md#L023) [lena](elarin.md#L088) [mali](elarin.md#L102) [rena.](elarin.md#L054)  
+1SG · read · with · friend  
+I read with a friend.
+
+[G12](../docs/grammar.md#G12)
+
+### D38 · new
+
+[Ti](elarin.md#L024) [senael](elarin.md#L108) [Elarin.](elarin.md#L019)  
+2SG · learn · language.of.thought  
+You learn Elarin.
+
+[G01](../docs/grammar.md#G01)
+
+### D39 · new
+
+[Li](elarin.md#L033) [tin](elarin.md#L049) [vani](elarin.md#L109) [Elarin?](elarin.md#L019)  
+Q · 2PL · speak · language.of.thought  
+Do you all speak Elarin?
+
+[G06](../docs/grammar.md#G06) [G11](../docs/grammar.md#G11)
+
+### D40 · new
+
+[Mi](elarin.md#L023) [vena](elarin.md#L087) [min](elarin.md#L078) [sol.](elarin.md#L001)  
+1SG · see · many · star  
+I see many stars.
+
+[G01](../docs/grammar.md#G01) [G14](../docs/grammar.md#G14)
+
+### D41 · new
+
+[Lun](elarin.md#L002) [es](elarin.md#L030) [lumi.](elarin.md#L097)  
+moon · COP · bright  
+The moon is bright.
+
+[G04](../docs/grammar.md#G04)
+
+### D42 · new
+
+[Nora](elarin.md#L085) [es](elarin.md#L030) [venai.](elarin.md#L032)  
+night · COP · beautiful  
+The night is beautiful.
+
+[G04](../docs/grammar.md#G04)
+
+### D43 · new
+
+[Sai](elarin.md#L098) [sol](elarin.md#L001) [es](elarin.md#L030) [sali.](elarin.md#L095)  
+this · star · COP · small  
+This star is small.
+
+[G04](../docs/grammar.md#G04) [G14](../docs/grammar.md#G14)
+
+### D44 · new
+
+[Toi](elarin.md#L099) [sol](elarin.md#L001) [es](elarin.md#L030) [varaen.](elarin.md#L096)  
+that · star · COP · large  
+That star is large.
+
+[G04](../docs/grammar.md#G04) [G14](../docs/grammar.md#G14)
+
+### D45 · new
+
+[Mi](elarin.md#L023) [vena](elarin.md#L087) [lun](elarin.md#L002) [e](elarin.md#L100) [sol.](elarin.md#L001)  
+1SG · see · moon · and · star  
+I see the moon and a star.
+
+[G01](../docs/grammar.md#G01) [G16](../docs/grammar.md#G16)
+
+### D46 · new
+
+[Vi](elarin.md#L026) [vela](elarin.md#L031) [tala](elarin.md#L028) [ma](elarin.md#L101) [si](elarin.md#L048) [vela](elarin.md#L031) [nima.](elarin.md#L091)  
+1PL · want · go · but · 3PL · want · sleep  
+We want to go but they want to sleep.
+
+[G07](../docs/grammar.md#G07) [G16](../docs/grammar.md#G16)
+
+### D47 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [ne](elarin.md#L027) [vena](elarin.md#L087) [nava.](elarin.md#L065)  
+1SG · PST · NEG · see · boat  
+I did not see the boat.
+
+[G03](../docs/grammar.md#G03) [G15](../docs/grammar.md#G15)
+
+### D48 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [vela](elarin.md#L031) [tala.](elarin.md#L028)  
+1SG · NEG · want · go  
+I don't want to go.
+
+[G03](../docs/grammar.md#G03) [G07](../docs/grammar.md#G07)
+
+### D49 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [ne](elarin.md#L027) [tala.](elarin.md#L028)  
+1SG · want · NEG · go  
+I want to stay put.
+
+[G03](../docs/grammar.md#G03) [G07](../docs/grammar.md#G07)
+
+### D50 · new
+
+[Li](elarin.md#L033) [sa](elarin.md#L047) [sena](elarin.md#L038) [ti?](elarin.md#L024)  
+Q · 3SG · understand · 2SG  
+Do they understand you?
+
+[G06](../docs/grammar.md#G06) [G11](../docs/grammar.md#G11)
+
+### D51 · new
+
+[Mi](elarin.md#L023) [lira](elarin.md#L025) [sora](elarin.md#L055) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+1SG · love · family · GEN · 1SG  
+I love my family.
+
+[G01](../docs/grammar.md#G01) [G10](../docs/grammar.md#G10)
