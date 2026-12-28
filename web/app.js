@@ -21,6 +21,7 @@ function listen(id){
  return '<div class="links"><button data-audio="'+id+'">▶ Listen</button><button data-audio="'+id+'" data-slow>▶ Slow</button><button data-stop>Stop</button></div>';
 }
 async function play(id,slow,button){
+ view.querySelector("audio")?.pause();
  stop();
  const current=player=new Audio("audio/"+id+".mp3");
  current.playbackRate=slow?0.75:1;
@@ -73,10 +74,18 @@ function dictionary(id){
    const matches=sorted.filter(w=>(!cat||topic(w)===cat)&&(!group||group===w.family))
      .map(w=>[w,rank(w)]).filter(x=>x[1]<3).sort((a,b)=>a[1]-b[1]).map(x=>x[0]);
    $("#count").textContent=matches.length+(matches.length===1?" entry":" entries");
-   list.innerHTML=matches.map(w=>'<button data-id="'+w.id+'"><b class="word">'+safe(w.form)+'</b><span>'+rich(w.senses[0])+'</span></button>').join("");
-   list.scrollTop=0;
-   show(matches.find(w=>w.id===preferred)||matches[0]);
-   if(preferred&&$(".selected"))list.scrollTop=$(".selected").offsetTop-list.offsetTop;
+   const size=60;
+   let page=Math.max(0,Math.floor(matches.findIndex(w=>w.id===preferred)/size));
+   function display(id){
+     const rows=matches.slice(page*size,(page+1)*size);
+     const paging=matches.length>size?'<div class="pager"><button data-page="-1" '+(page?"":"disabled")+'>Back</button><span>'+(page+1)+' / '+Math.ceil(matches.length/size)+'</span><button data-page="1" '+((page+1)*size<matches.length?"":"disabled")+'>Next</button></div>':"";
+     list.innerHTML=paging+rows.map(w=>'<button data-id="'+w.id+'"><b class="word">'+safe(w.form)+'</b><span>'+rich(w.senses[0])+'</span></button>').join("");
+     list.scrollTop=0;
+     show(rows.find(w=>w.id===id)||rows[0]);
+     if(id&&$(".selected"))list.scrollTop=$(".selected").offsetTop-list.offsetTop-56;
+     list.querySelectorAll("[data-page]").forEach(b=>b.onclick=()=>{page+=Number(b.dataset.page);display()});
+   }
+   display(preferred);
  }
  list.onclick=e=>{const btn=e.target.closest("[data-id]");if(btn)show(words.get(btn.dataset.id))};
  search.oninput=$("#topic").onchange=$("#group").onchange=()=>filter();
@@ -128,9 +137,10 @@ function scriptPage(){
  keyboard($(".keyboard"));
 }
 function render(){
+ view.querySelector("audio")?.pause();
  stop();
  const name=location.hash.slice(1)||"dictionary";
- const pages={dictionary,grammar,lessons,quiz,review,listening,tutor,script:scriptPage};
+ const pages={dictionary,grammar,lessons,quiz,review,listening,tutor,reader,script:scriptPage};
  const route=Object.hasOwn(pages,name)?name:"dictionary";
  document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+route?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
  pages[route](words.has(name)?name:null);
@@ -224,4 +234,47 @@ function listening(){
    $("#another").onclick=()=>{index++;trial()};
  }
  trial();
+}
+
+function reader(){
+ heading("The reading room");
+ view.innerHTML='<div class="grid library"><div class="list">'+DATA.anthology.map((piece,i)=>
+   '<button data-piece="'+i+'"><b class="word">'+safe(piece.title)+'</b><span>'+piece.genre+'</span></button>').join("")+
+   '</div><article class="panel"></article></div>';
+ const article=view.querySelector("article");
+ function openPiece(i){
+   article.querySelector("audio")?.pause();
+   stop();
+   const piece=DATA.anthology[i];
+   view.querySelectorAll("[data-piece]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.piece===String(i)));
+   article.innerHTML='<small>'+piece.genre+' · '+piece.id+'</small><h2>'+safe(piece.title)+'</h2>'+
+     (piece.music?'<p class="muted">Instrumental accompaniment</p><audio controls preload="none" src="music/'+piece.music+'.mp3"></audio>':"")+
+     '<div class="links"><button id="meaning" aria-pressed="false">English</button><button id="native" aria-pressed="false">Orbit</button></div>'+
+     '<p class="muted">Select a word for its reading and meaning.</p><div id="lookup"></div>'+
+     piece.lines.map(id=>{
+       const r=records.get(id);
+       const label=piece.speakers?.[id];
+       return '<div class="line">'+(label?'<small>'+label+' · </small>':'')+r.text.split(/\s+/).map((token,j)=>
+         '<button data-word="'+r.words[j]+'">'+safe(token)+'</button>').join(" ")+
+         '<div class="orbit" hidden>'+toNative(r.text)+'</div><div class="translation" hidden>'+safe(r.english)+'</div></div>';
+     }).join("")+'<div class="translation" hidden><hr><h3>'+safe(piece.english)+'</h3>'+safe(piece.note)+'</div>';
+   for(const [button,selector] of [["#meaning",".translation"],["#native",".orbit"]]){
+     const toggle=article.querySelector(button);
+     toggle.onclick=()=>{
+       const active=toggle.getAttribute("aria-pressed")==="true";
+       toggle.setAttribute("aria-pressed",!active);
+       article.querySelectorAll(selector).forEach(n=>n.hidden=active);
+     };
+   }
+   article.querySelectorAll("[data-word]").forEach(b=>b.onclick=()=>{
+     const w=words.get(b.dataset.word);
+     article.querySelector("audio")?.pause();
+     const box=$("#lookup");
+     box.innerHTML='<b>'+safe(w.form)+'</b> '+w.ipa+' · '+safe(w.senses.join(", "))+' · '+w.status+listen(w.id);
+     b.closest(".line").after(box);
+   });
+   article.querySelector("audio")?.addEventListener("play",stop);
+ }
+ view.querySelectorAll("[data-piece]").forEach(b=>b.onclick=()=>openPiece(+b.dataset.piece));
+ openPiece(0);
 }

@@ -78,8 +78,11 @@ if __name__ == "__main__":
         render(rid, corpus[rid])
     story = json.loads(Path("data/listening.json").read_text())["story"]
     pause = bytes(int(rate*.16)*2)
-    export("separated",bytes(rate).join(
-        pause.join(synth(word) for word in re.findall("[a-zA-Z-]+", line["text"]))
-        for line in story))
+    text = " ".join(line["text"] for line in story)
+    separated = Path("web/audio/separated.mp3")
+    if not separated.exists() or previous.get("separated") != [text,sha256(separated.read_bytes()).hexdigest()]:
+        export("separated",bytes(rate).join(
+            pause.join(synth(word) for word in re.findall("[a-zA-Z-]+", line["text"]))
+            for line in story))
     from listening import manifest
     Path("web/audio.json").write_text(manifest(),encoding="utf8")

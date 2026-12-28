@@ -60,6 +60,10 @@ function makeTutor(data){
    if(unknown)return {kind:"unknown",note:"I can’t identify “"+unknown+"”. Check the spelling or name. Nearby entries are possibilities only.",refs:suggestions(unknown)};
    if(uncertain)return {kind:"uncertain",note:"The analysis of “"+uncertain+"” is unresolved. I can’t grade it.",refs:[forms.get(uncertain).id]};
    const match=exact.get(key);
+   if(match?.rules.includes("G36")){
+     const item=data.anthology.find(p=>p.lines.includes(match.id));
+     return {kind:"uncertain",note:"Possible idiom. "+match.english+" "+(item?.note||"Check the context."),refs:["G36"]};
+   }
    if(match)return {kind:"match",match,note:match.english,refs:match.rules};
    const issue=(note,...refs)=>({kind:"repair",note,refs});
    if(/[.?!;]/.test(key))return {kind:"uncertain",note:"Try one sentence at a time. I can’t verify the combined reading.",refs:[]};

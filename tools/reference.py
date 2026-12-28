@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 from speech import ipa
+from anthology import editions
 
 
 def pages(entries, corpus):
@@ -38,18 +39,18 @@ def pages(entries, corpus):
     examples = ["# Analyzed examples · review edition", "",
                 "GEN marks possession, LOC a location and ALL a destination or recipient. PST marks past and FUT future.",
                 "COP links a subject to a description or identity. NEG negates a predicate. Q marks a yes/no question.",
-                "SG and PL distinguish singular and plural. Numbers indicate person.", ""]
+                "SG and PL distinguish singular and plural. Numbers indicate person. PL marks plural, PROG ongoing action and COMP completion.", ""]
     for row in corpus:
         if "words" not in row:
             continue
         links = [f"[{t}](elarin.md#{w})" for t, w in zip(row["text"].split(), row["words"])]
         rules = [f"[{g}](../docs/grammar.md#{g})" for g in row["rules"]]
-        examples.extend([f'### {row["id"]} · {row["origin"]}', "", " ".join(links)+"  ",
-                         " · ".join(row["gloss"])+"  ", row["english"], "", " ".join(rules), ""])
+        examples.extend([f'### {row["id"]} · {row["origin"]}', "", " ".join(links)+"<br>",
+                         " · ".join(row["gloss"])+"<br>", row["english"], "", " ".join(rules), ""])
     topics = ["# Vocabulary by topic", "", "Follow any form to its status and stable ID. Core words are grouped separately.", ""]
     for topic, rows in sorted(groups.items()):
         topics.extend([f"## {topic}", "", "|Word|Pronunciation|English|", "|---|---|---|", *rows, ""])
-    return {f"generated/{name}.md": "\n".join(lines).rstrip()+"\n"
+    return editions(records) | {f"generated/{name}.md": "\n".join(lines).rstrip()+"\n"
             for name, lines in zip(("elarin", "english", "examples", "topics", "dialogue"), (forward, reverse, examples, topics, dialogue))}
 
 

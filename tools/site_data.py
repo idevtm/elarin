@@ -41,7 +41,7 @@ def bundle():
             raise ValueError(f"Unknown tutor word {item}")
         if not set(item["rules"]) <= {r["id"] for r in rules}:
             raise ValueError("Unknown tutor rule")
-    content = dict(slots=slots,practice=practice,tutor=tutor,words=words,corpus=corpus,rules=rules,lessons=lessons,dialogues=rows("dialogues"),listening=rows("listening"))
+    content = dict(anthology=rows("anthology"),slots=slots,practice=practice,tutor=tutor,words=words,corpus=corpus,rules=rules,lessons=lessons,dialogues=rows("dialogues"),listening=rows("listening"))
     return "const DATA="+json.dumps(content,ensure_ascii=False,separators=(",",":"))+";\n"
 
 

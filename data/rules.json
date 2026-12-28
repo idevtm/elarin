@@ -345,5 +345,25 @@
       "D392",
       "D393"
     ]
+  },
+  {
+    "id": "G35",
+    "status": "proposed",
+    "description": "docs/grammar.md#G35",
+    "examples": [
+      "D1181",
+      "D1184",
+      "D1213"
+    ]
+  },
+  {
+    "id": "G36",
+    "status": "proposed",
+    "description": "docs/grammar.md#G36",
+    "examples": [
+      "D1221",
+      "D1222",
+      "D1225"
+    ]
   }
 ]

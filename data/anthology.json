@@ -1,0 +1,148 @@
+[
+  {
+    "id": "B03",
+    "genre": "Story",
+    "title": "San lomi",
+    "english": "Three cups",
+    "note": "In this proposed custom, an extra cup by an open door offers a choice. Come inside and sit down, or pass by without having to refuse. The grandmother leaves both options unspoken.",
+    "lines": [
+      "D1178",
+      "D1179",
+      "D1180",
+      "D1181",
+      "D1182",
+      "D1183",
+      "D1184",
+      "D1185",
+      "D1186"
+    ]
+  },
+  {
+    "id": "B04",
+    "genre": "Story",
+    "title": "Sisheko en rumekan",
+    "english": "The bell in the fog",
+    "note": "Two people use a sound as a landmark. In the last line the listener takes over the work.",
+    "lines": [
+      "D1187",
+      "D1188",
+      "D1189",
+      "D1190",
+      "D1191",
+      "D1192",
+      "D1193",
+      "D1194"
+    ]
+  },
+  {
+    "id": "P02",
+    "genre": "Poem",
+    "title": "Lun en lomi",
+    "english": "Moon in a cup",
+    "note": "Read the four lines in two breaths. The moon vanishes from the cup, but stays above it.",
+    "lines": [
+      "D1195",
+      "D1196",
+      "D1197",
+      "D1198"
+    ]
+  },
+  {
+    "id": "P03",
+    "genre": "Poem",
+    "title": "Mukoten",
+    "english": "Thread",
+    "note": "The sewing needle sets the rhythm. The silence of the last line belongs to the two speakers.",
+    "lines": [
+      "D1199",
+      "D1200",
+      "D1201",
+      "D1202",
+      "D1203",
+      "D1204"
+    ]
+  },
+  {
+    "id": "S01",
+    "genre": "Song",
+    "title": "Rothale elunai",
+    "english": "Row together",
+    "note": "A call and response. Let one voice call each odd line and the crew answer on the even lines. Repeat the last pair if the boat is still moving.",
+    "lines": [
+      "D1205",
+      "D1206",
+      "D1207",
+      "D1208",
+      "D1209",
+      "D1210",
+      "D1211",
+      "D1212"
+    ],
+    "music": "tide"
+  },
+  {
+    "id": "S02",
+    "genre": "Song",
+    "title": "Nima, mira",
+    "english": "Sleep, little one",
+    "note": "A cradle song. Sing each paired line more softly than the last. Hold the final vowel of nai without adding another syllable.",
+    "lines": [
+      "D1213",
+      "D1214",
+      "D1215",
+      "D1216",
+      "D1217",
+      "D1218"
+    ],
+    "music": "lamp"
+  },
+  {
+    "id": "I01",
+    "genre": "Idiom",
+    "title": "Lomi sera nilun",
+    "english": "There is room for you",
+    "note": "At the doorway, A offers the spare place from Three cups. Literally “the cup stays empty.” An invitation that leaves the choice open. In a kitchen this can still describe a cup.",
+    "lines": [
+      "D1219",
+      "D1220",
+      "D1221"
+    ],
+    "speakers": {
+      "D1219": "A",
+      "D1220": "B",
+      "D1221": "A"
+    }
+  },
+  {
+    "id": "I02",
+    "genre": "Idiom",
+    "title": "Kenoshi sisheko",
+    "english": "Give me a sign",
+    "note": "Two people lose sight of one another in the fog. Literally “ring the bell.” A request for a sign that someone is listening. Use the literal reading at a door.",
+    "lines": [
+      "D1222",
+      "D1223"
+    ],
+    "speakers": {
+      "D1222": "A",
+      "D1223": "B"
+    }
+  },
+  {
+    "id": "I03",
+    "genre": "Idiom",
+    "title": "Tena mukoten",
+    "english": "Stay with me",
+    "note": "One friend waits for news. The other sits nearby. Literally “hold the thread.” Ask someone to keep you company through a difficult moment. It does not imply they should solve the problem.",
+    "lines": [
+      "D1224",
+      "D1225",
+      "D1226"
+    ],
+    "speakers": {
+      "D1224": "A",
+      "D1225": "A",
+      "D1226": "B"
+    }
+  }
+]

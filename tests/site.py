@@ -11,6 +11,8 @@ with sync_playwright() as pw:
         p.set_default_timeout(4000)
         p.goto(Path("web/index.html").resolve().as_uri())
         find=p.locator
+        find('[data-page="1"]').click()
+        find('[data-page="-1"]').click()
         find("input").fill("bus station")
         assert "nokarelai" in find("article").inner_text().lower()
         find("[data-entry]").first.click()
@@ -62,6 +64,21 @@ with sync_playwright() as pw:
         send("Kala sela.")
         send("Nema!")
         assert "Scene complete" in find("#task").inner_text()
+        find('a[href="#reader"]').first.click()
+        for i in range(9):
+            find(f'[data-piece="{i}"]').click()
+            assert not find("article .translation").first.is_visible()
+            find("#meaning").click()
+            assert find("article .translation").first.is_visible()
+            find("#native").click()
+            assert find("article .orbit").first.is_visible()
+            find("article [data-word]").first.click()
+            assert find("#lookup").inner_text()
+            if i in (4,5):
+                find("article audio").evaluate("a=>a.play()")
+                p.wait_for_function('document.querySelector("article audio").currentTime>0')
+                find("#lookup [data-slow]").click()
+                assert find("article audio").evaluate("a=>a.paused")
         find('a[href="#script"]').first.click()
         find(".keyboard").wait_for()
         a,b=find("textarea").all()
@@ -73,7 +90,7 @@ with sync_playwright() as pw:
         b.fill("broken")
         p.get_by_role("button",name="a",exact=True).click()
         assert b.input_value()=="broken"
-        for anchor in ["dictionary","grammar","lessons","quiz","review","listening","tutor","script"]:
+        for anchor in ["dictionary","grammar","lessons","quiz","review","listening","tutor","reader","script"]:
             find(f'nav a[href="#{anchor}"]').click()
             p.wait_for_url("**#"+anchor)
             find(f'nav a[href="#{anchor}"][aria-current]').wait_for()

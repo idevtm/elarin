@@ -26,3 +26,6 @@ assert.equal(coach.respond("Mi es Rina","D1174").reply.id,"D1175");
 assert.equal(coach.respond("Mi ra kira teli").reply.text,"Ka ti ra kira teli?");
 assert.equal(coach.respond("Mi es norel").reply.text,"Kai ti es norel?");
 assert.equal(coach.respond("Mi es en muneko").reply.text,"Li ti es en muneko mali rena?");
+
+assert.equal(coach.analyze("Lai tena mukoten.").kind,"uncertain");
+assert.ok(coach.analyze("Lomi sera nilun.").refs.includes("G36"));

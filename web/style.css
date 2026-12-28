@@ -54,3 +54,16 @@ header{margin-bottom:15px}.hero small{position:relative;z-index:1}
 #reply{display:block;width:100%;margin-top:5px}
 #scene{width:min(230px,100%)}
 @media(min-width:761px) and (max-width:970px){nav{gap:12px}}
+.library{margin-top:24px}
+.library .line{font:22px/1.5 Georgia,serif;margin:12px 0}
+.line button{background:none;border:0;border-bottom:1px dotted #9fb3ac;padding:0;border-radius:0}
+.line button:is(:hover,:focus){color:var(--rust)}
+.line .translation{font:16px/1.6 system-ui;color:#586567}
+.library [aria-pressed="true"],#lookup:not(:empty){background:var(--mint)}
+#lookup:not(:empty){padding:15px;border-radius:10px}
+.library audio{width:100%}
+.library .orbit{font-size:19px;line-height:1.75;color:#276360}
+@media(min-width:761px) and (max-width:1040px){nav{gap:12px;font-size:13px}nav a{font-size:13px}}
+.pager{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:#f2f0e9;border-bottom:1px solid var(--line);font-size:14px}
+.list .pager button{width:auto;border:0;background:transparent;padding:12px}
+.pager button:hover{text-decoration:underline}

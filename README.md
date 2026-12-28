@@ -5,7 +5,9 @@ Its proposed name joins *ela* (thought) and *rin* (language).
 
 [Start the eight-lesson course](docs/course.md) · [Conversation practice](generated/dialogue.md) · [Dictionary](generated/elarin.md)
 
-The current edition has **2,000 proposed core words, 1,000 proposed compounds and one unresolved entry**, with 1,194 corpus records and 34 grammar rules. No lexical entries have owner approval yet.
+The current edition has **3,000 proposed core words, 3,000 proposed compounds and one unresolved entry**, with 3,243 corpus records and 36 grammar rules. No lexical entries have owner approval yet.
+
+[Open the local studio](web/index.html) · [Practice conversation](web/index.html#tutor) · [Read Three cups](web/index.html#reader)
 
 **M1 · Speakable core.** Start with [the pronunciation guide and dialogue](docs/start.md). See the [three owner decisions](docs/decisions.md). Verb invariance is approved. Other grammatical extensions and individual entries remain under review.
 
@@ -53,10 +55,6 @@ See [contributing](CONTRIBUTING.md) for editing conventions.
 
 The [M9–M20 roadmap](docs/roadmap.md) targets **10,000 core words** and **30,000–50,000 additional derived words and compounds**. M12 is the first major vocabulary checkpoint, with 1,500 core words and 500 documented formations.
 
-## Next review
-
-Four fresh AI readers completed the [translation trials and blind readings](docs/reader-results.md). Try the exercises before opening the results. Human reader feedback and timed handwriting samples remain open.
-
 **M9 · Elarin Orbit.** Download [fonts and tracing sheets](script/README.md#m9--elarin-orbit) or open `script/keyboard.html` locally. The [family audit](docs/trials.md#m9--families-and-writing) distinguishes proposals from accepted vocabulary.
 
 **M10 · Language studio.** Open [web/index.html](web/index.html) from a local checkout. For stable browser storage run `python3 -m http.server 8765 --bind 127.0.0.1` at the repository root and visit [the local studio](http://127.0.0.1:8765/web/). All pages use local assets. Review schedules, quiz best score and self-marked lesson progress stay in browser storage. Clearing site data removes them. No accounts or external services are used.
@@ -66,3 +64,9 @@ Four fresh AI readers completed the [translation trials and blind readings](docs
 **M12 · Everyday fluency.** Practice [repairs, bookings and refunds](generated/dialogue.md) and try [comparison, relative clauses and time clauses](docs/grammar.md#G29). See the [blind trials](docs/trials.md#m12--everyday-fluency).
 
 **M13 · Conversation tutor.** Open [Tutor](web/index.html#tutor) for eleven role-play scenes and free text with local, rule-based feedback. Read the [guide and limits](docs/tutor.md).
+
+**M14 · Literature and culture.** Open [the reading room](web/index.html#reader) locally to explore two stories, two poems, two songs with instrumental tracks and three idioms. Switch on English or Orbit and select a word for pronunciation. For a text-only challenge start with [the blind reader](generated/reader.md) before consulting [the parallel edition](generated/anthology.md).
+
+## Next review
+
+M15 calls for human learning trials. See the [early translation checks](docs/reader-results.md) and [later independent AI trials](docs/trials.md). Human comprehension and handwriting remain untested. All 6,001 dictionary entries have modeled audio and IPA.
