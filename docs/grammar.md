@@ -95,3 +95,15 @@ For alignment, split on whitespace and strip surrounding ASCII punctuation. Coun
 <a id="G27"></a>**G27** Use *es* for a state or feeling. Join a reason with *saiun* plus a clause. For choices use *ale* between alternatives and a response naming the choice. In speech raise pitch on the first choice and lower it on the last. For a clearer prompt ask *Ti vela mae? Tavi ale kavi?* *Li* asks whether a proposition is true. Use *senai* before a noun to ask which one. Put *saiul* directly before a property for emphasis.
 
 <a id="G28"></a>**G28** Gain attention with *minael*. For a repair request use *lai suvan* and optionally a manner word. Offer an alternative with *ma* or give a corrected statement. Put the object before a recipient phrase with *ta*.
+
+<a id="G29"></a>**G29** Compare properties with subject + *es* + degree + property + *kei* + reference noun phrase. *Mei* raises the degree, *nio* lowers it and *sui* marks equality. *Mora* still means more in quantity. *Ne es mei* denies a greater degree and leaves equality possible. Use *li* for questions.
+
+<a id="G30"></a>**G30** After a complete noun phrase, introduce a description with *rei* and close it with *tau*. Inside, put exactly one *ori* in the subject or direct object position occupied by the described referent. Resume the main clause after *tau*. No nesting. For an ambiguous owner, name the referent in a separate sentence instead.
+
+<a id="G31"></a>**G31** After *sena*, use *vae* followed by a full statement to express whether. Reserve *li* for a direct yes/no question. Compare *Mi ne sena vae sa tala* (I do not know whether they go) and *Mi sena ke sa ne tala* (I know they do not go).
+
+<a id="G32"></a>**G32** Begin a time clause with *lien* (while), *tela* (before) or *vona* (after), then give a full clause, comma and main clause. *Vona ti tala, mi lu lena* places my reading after your departure. Use *tei* to emphasize completion. A main command may omit its subject.
+
+<a id="G33"></a>**G33** Put *mali* before a tool or means of payment as well as a companion. *Mi kirael mali karel* uses a card. *Mi tala mali rena* has a companion. If two people could be mistaken for joint payers, name both as subjects.
+
+<a id="G34"></a>**G34** Build a proposed compound from two listed bases and record the precise sense with its parts and an example. The last base usually supplies the category. *Tavi + lomi* gives a teacup. A separate measure before a substance gives *ena lomi tavi*, a cupful of tea. Similar endings never license a new verb automatically. Check the pronunciation and any competing splits before extending a family.

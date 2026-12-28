@@ -1,4 +1,5 @@
 """Generate offline word and sentence models using the eSpeak NG phoneme input."""
+from hashlib import sha256
 import ctypes as c
 import json
 import re
@@ -57,14 +58,24 @@ def export(name, data):
 
 if __name__ == "__main__":
     Path("web/audio").mkdir(exist_ok=True)
+    previous = {}
+    if "--incremental" in sys.argv:
+        previous = json.loads(Path("web/audio.json").read_text(encoding="utf8"))
+
+    def render(rid, text):
+        path = Path("web/audio") / (rid+".mp3")
+        if rid in previous and path.exists() and previous[rid] == [text,sha256(path.read_bytes()).hexdigest()]:
+            return
+        export(rid, synth(text))
+
     if "--dialogues-only" not in sys.argv:
         for row in json.loads(Path("data/lexicon.json").read_text(encoding="utf8")):
             if row["status"] != "retired":
-                export(row["id"], synth(row["form"]))
+                render(row["id"], row["form"])
     corpus = {r["id"]:r["text"] for r in json.loads(Path("data/corpus.json").read_text())}
     scenes = json.loads(Path("data/dialogues.json").read_text())
     for rid in sorted({turn.split()[1] for scene in scenes for turn in scene["turns"]}):
-        export(rid,synth(corpus[rid]))
+        render(rid, corpus[rid])
     story = json.loads(Path("data/listening.json").read_text())["story"]
     pause = bytes(int(rate*.16)*2)
     export("separated",bytes(rate).join(

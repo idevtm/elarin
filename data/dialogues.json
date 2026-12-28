@@ -1,7 +1,118 @@
 [
-  {"title":"Finding the station","turns":["A D97","B D98","A D99","B D98","A D110","B D111"],"try":"Give the opposite direction. Then politely tell the visitor not to turn left."},
-  {"title":"Setting a time","turns":["A D87","B D88","A D101","B D102"],"try":"Move the meeting to 13:24. Make the date explicit."},
-  {"title":"At the market","turns":["A D95","B D96","B D90","A D91","A D92"],"try":"Quote separate prices for one shirt and two. Is the pair cheaper per shirt?"},
-  {"title":"Checking in","turns":["A D93","B D94","A D107","B D108","A D109","B D110"],"try":"Replace mother with sibling, then explain that you can go."},
-  {"title":"At home","turns":["A D104","B D105","A D112","B D110","A D111"],"try":"Offer coffee and water instead. Answer with a choice."}
+  {
+    "title": "Finding the station",
+    "turns": [
+      "A D97",
+      "B D98",
+      "A D99",
+      "B D98",
+      "A D110",
+      "B D111"
+    ],
+    "try": "Give the opposite direction. Then politely tell the visitor not to turn left."
+  },
+  {
+    "title": "Setting a time",
+    "turns": [
+      "A D87",
+      "B D88",
+      "A D101",
+      "B D102"
+    ],
+    "try": "Move the meeting to 13:24. Make the date explicit."
+  },
+  {
+    "title": "At the market",
+    "turns": [
+      "A D95",
+      "B D96",
+      "B D90",
+      "A D91",
+      "A D92"
+    ],
+    "try": "Quote separate prices for one shirt and two. Is the pair cheaper per shirt?"
+  },
+  {
+    "title": "Checking in",
+    "turns": [
+      "A D93",
+      "B D94",
+      "A D107",
+      "B D108",
+      "A D109",
+      "B D110"
+    ],
+    "try": "Replace mother with sibling, then explain that you can go."
+  },
+  {
+    "title": "At home",
+    "turns": [
+      "A D104",
+      "B D105",
+      "A D112",
+      "B D110",
+      "A D111"
+    ],
+    "try": "Offer coffee and water instead. Answer with a choice."
+  },
+  {
+    "title": "Booking a room",
+    "turns": [
+      "A D376",
+      "B D377",
+      "A D378",
+      "B D379",
+      "A D380",
+      "B D381",
+      "A D382"
+    ],
+    "try": "Compare this room to a quieter room. Ask for the price again."
+  },
+  {
+    "title": "Making an appointment",
+    "turns": [
+      "A D383",
+      "B D384",
+      "A D385",
+      "B D386"
+    ],
+    "try": "Offer another time and ask whether the doctor is available."
+  },
+  {
+    "title": "Paying at the counter",
+    "turns": [
+      "A D387",
+      "B D388",
+      "A D389"
+    ],
+    "try": "Replace the receipt with a train ticket and give the recipient explicitly."
+  },
+  {
+    "title": "A leaking pipe",
+    "turns": [
+      "A D644",
+      "A D645",
+      "B D646"
+    ],
+    "try": "Ask for the repair after the kitchen is clean."
+  },
+  {
+    "title": "Returning a purchase",
+    "turns": [
+      "A D647",
+      "B D648",
+      "A D649",
+      "B D650"
+    ],
+    "try": "Ask to exchange the screen instead of requesting a refund."
+  },
+  {
+    "title": "Rescheduling",
+    "turns": [
+      "A D651",
+      "B D652",
+      "A D653"
+    ],
+    "try": "Propose a different day and agree on a time."
+  }
 ]

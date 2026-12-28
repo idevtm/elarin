@@ -284,5 +284,66 @@
       "D99",
       "D100"
     ]
+  },
+  {
+    "id": "G29",
+    "status": "proposed",
+    "description": "docs/grammar.md#G29",
+    "examples": [
+      "D363",
+      "D364",
+      "D365",
+      "D366"
+    ]
+  },
+  {
+    "id": "G30",
+    "status": "proposed",
+    "description": "docs/grammar.md#G30",
+    "examples": [
+      "D367",
+      "D368",
+      "D369"
+    ]
+  },
+  {
+    "id": "G31",
+    "status": "proposed",
+    "description": "docs/grammar.md#G31",
+    "examples": [
+      "D370",
+      "D371",
+      "D372"
+    ]
+  },
+  {
+    "id": "G32",
+    "status": "proposed",
+    "description": "docs/grammar.md#G32",
+    "examples": [
+      "D373",
+      "D374",
+      "D375"
+    ]
+  },
+  {
+    "id": "G33",
+    "status": "proposed",
+    "description": "docs/grammar.md#G33",
+    "examples": [
+      "D387",
+      "D388"
+    ]
+  },
+  {
+    "id": "G34",
+    "status": "proposed",
+    "description": "docs/grammar.md#G34",
+    "examples": [
+      "D390",
+      "D391",
+      "D392",
+      "D393"
+    ]
   }
 ]
