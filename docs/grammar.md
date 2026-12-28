@@ -68,7 +68,7 @@ For alignment, split on whitespace and strip surrounding ASCII punctuation. Coun
 
 <a id="G14"></a>**G14** Before a noun put a pointer (*sai* near, *toi* far), then a quantity. Put a property after the noun. *Tu sol* means two stars and *tu sol sali* two small stars. Bare nouns leave number open. Use *ena* to insist on one.
 
-<a id="G15"></a>**G15** Place a time expression first, then subject, tense (*ra* past or *lu* future), negation and verb. *Pa* and *lu* are optional when time is clear. *Eran mi ra tala* contrasts with *Lunae mi lu tala*. In questions put *li* or *ka* before the time expression.
+<a id="G15"></a>**G15** Place a time expression first, then subject, tense (*ra* past or *lu* future), negation and verb. *Ra* and *lu* are optional when time is clear. *Eran mi ra tala* contrasts with *Lunae mi lu tala*. In questions put *li* or *ka* before the time expression.
 
 <a id="G16"></a>**G16** Use *e* for addition and *ma* for contrast. Join nouns directly. Repeat the subject for separate clauses. Compare *lun e sol* with *Lun es lumi ma sol es sali*.
 

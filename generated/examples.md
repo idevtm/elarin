@@ -606,7 +606,7 @@ The sky breathes quietly, the moon shines gently, and stars disappear in the dar
 ### D62 · new
 
 [Mi](elarin.md#L023) [ne](elarin.md#L027) [sena](elarin.md#L038) [kai](elarin.md#L128) [vir](elarin.md#L008) [asa,](elarin.md#L129) [ma](elarin.md#L101) [mi](elarin.md#L023) [sena](elarin.md#L038) [ke](elarin.md#L041) [vi](elarin.md#L026) [tala](elarin.md#L028) [soraen.](elarin.md#L130)  
-1SG · NEG · know · why · life · exist · but · 1SG · know · how · 1PL · go · forward  
+1SG · NEG · know · why · life · exist · but · 1SG · know · that · 1PL · go · forward  
 I do not know why life exists, but I know that we move forward.
 
 [G03](../docs/grammar.md#G03) [G16](../docs/grammar.md#G16) [G18](../docs/grammar.md#G18)

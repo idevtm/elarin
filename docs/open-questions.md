@@ -1,4 +1,6 @@
-# What needs resolving
+# Source questions
+
+The table records the founding problems. For the current treatment see [owner decisions](decisions.md), [everyday readings](readings.md) and [literary notes](parallel.md). Q01 now uses reading A. Q06 follows everyday speech. Q04 uses individually listed verbs.
 
 The sketch was written for sound and appearance. It has no single demonstrated grammar. Preserve the original creative material even if a future teaching edition changes substantially.
 

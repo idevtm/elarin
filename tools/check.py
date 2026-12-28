@@ -1,5 +1,6 @@
 """Run from the repository root with Python 3."""
 from speech import ipa
+from script import verify
 from reference import pages
 import json
 import re
@@ -186,6 +187,7 @@ def check():
             row = versions[0]
             cells = [sid, source_text, english, row["text"], " · ".join(row["gloss"]), row["english"]]
             require("|" + "|".join(cells) + "|" in edition, sid, "parallel edition differs")
+    verify(list(corpus.values()), list(lex.values()))
     output = pages(lex.values(), corpus.values())
     require(output == pages(reversed(list(lex.values())), corpus.values()), "generated/", "unstable order")
     for path, text in output.items():

@@ -119,6 +119,7 @@
 |Talo|Talo|[L104](elarin.md#L104)|
 |thank you|Merai|[L036](elarin.md#L036)|
 |that|toi|[L099](elarin.md#L099)|
+|that (clause)|Ke|[L041](elarin.md#L041)|
 |they (group)|si|[L048](elarin.md#L048)|
 |they (one person)|sa|[L047](elarin.md#L047)|
 |thinker|elari|[L131](elarin.md#L131)|

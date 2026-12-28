@@ -30,7 +30,7 @@ Status applies to the analysis. Only the owner can approve entries.
 |<a id="L040"></a>Ka|/ka/|where|L040|proposed|
 |<a id="L128"></a>kai|/kai̯/|why|L128|proposed|
 |<a id="L063"></a>kala|/ˈka.la/|turn|L063|proposed|
-|<a id="L041"></a>Ke|/ke/|how|L041|proposed|
+|<a id="L041"></a>Ke|/ke/|how · that (clause)|L041|proposed|
 |<a id="L090"></a>kela|/ˈke.la/|work|L090|proposed|
 |<a id="L073"></a>kira|/ˈki.ɾa/|buy|L073|proposed|
 |<a id="L074"></a>lai|/lai̯/|please|L074|proposed|

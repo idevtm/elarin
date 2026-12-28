@@ -19,12 +19,22 @@ Try swapping the pronouns while keeping *lira* unchanged. Then add *li* to ask a
 - The [lexicon](data/lexicon.json), [corpus](data/corpus.json) and [rule index](data/rules.json) link proposed analyses to that evidence.
 - The [open questions](docs/open-questions.md) explain why *Soltala* remains unanalyzed and why the literary translations apply to whole passages.
 
+## Explore the working edition
+
+**M2 · Independent use.** Browse [Elarin → English](generated/elarin.md), [English → Elarin](generated/english.md) and [analyzed examples](generated/examples.md). Try the [reader trial](docs/test.md). Regenerate review pages with `python3 tools/reference.py`.
+
+**M3 · Literature.** Read the [parallel edition and line notes](docs/parallel.md) or translate the [new passage](docs/blind.md) without a supplied English text.
+
+**M4 · Writing.** Compare the [alphabet and syllable trial](script/README.md). Rebuild samples with `python3 tools/script.py`.
+
+![Elarin writing samples](script/plate.svg)
+
 ## Check the data
 
 Run `python3 tools/check.py` from this directory. Only the Python 3 standard library is needed.
 The checks compare the archive with the handoff, validate links and glosses, inspect compounds and run positive and negative fixtures. Human review determines meaning and naturalness.
 See [contributing](CONTRIBUTING.md) for editing conventions.
 
-**M2 · Independent use.** Browse [Elarin → English](generated/elarin.md), [English → Elarin](generated/english.md) and [analyzed examples](generated/examples.md). Try the [reader trial](docs/test.md). Regenerate review pages with `python3 tools/reference.py`.
+## Next review
 
-**M3 · Literature.** Read the [parallel edition and line notes](docs/parallel.md) or translate the [new passage](docs/blind.md) without a supplied English text.
+Capture the independent translations, blind reading of B01 and timed handwriting samples. Review ambiguous cases before accepting new entries or committing to a script.

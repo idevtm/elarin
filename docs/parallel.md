@@ -27,7 +27,7 @@ The left columns reproduce the paired source texts. Read the English column as t
 |---|---|---|---|---|---|
 |T01.1|En aruna, mi sera alen tera.|In the morning, I stand upon the earth.|Aruna mi alen en ter.|morning · 1SG · stand · LOC · earth|In the morning I stand on the earth.|
 |T01.2|Aera vira silen, lunara miran elen, e solai thira ven noran.|The sky breathes quietly, the moon shines gently, and stars disappear into darkness.|Aera vira silen, lun luma seni, e min sol thira en nor.|sky · breathe · quietly · moon · shine · gently · and · many · star · disappear · LOC · darkness|The sky breathes quietly, the moon shines gently, and stars disappear in the dark.|
-|T01.3|Mi sena ne ke vira asa, ma mi sena ke vi tala.|I do not know why life exists, but I know that we move forward.|Mi ne sena kai vir asa, ma mi sena ke vi tala soraen.|1SG · NEG · know · why · life · exist · but · 1SG · know · how · 1PL · go · forward|I do not know why life exists, but I know that we move forward.|
+|T01.3|Mi sena ne ke vira asa, ma mi sena ke vi tala.|I do not know why life exists, but I know that we move forward.|Mi ne sena kai vir asa, ma mi sena ke vi tala soraen.|1SG · NEG · know · why · life · exist · but · 1SG · know · that · 1PL · go · forward|I do not know why life exists, but I know that we move forward.|
 |T01.4|Vi es elari, vi es mirai, vi es sauren en vaelora.|We are thinkers, we are lights, we are sparks in the universe.|Vi es elari, vi es mir, vi es sauren en vaelora.|1PL · COP · thinker · 1PL · COP · light · 1PL · COP · spark · LOC · universe|We are thinkers, we are lights, we are sparks in the universe.|
 
 ## Translator’s notes
