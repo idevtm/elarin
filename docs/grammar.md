@@ -1,13 +1,13 @@
-# Draft grammar · no accepted rules
+# Elarin working grammar
 
 ## Basic clauses
 
-Prefer the smallest set of rules that produces useful new utterances. Each rule below is a proposal. Examples with a D prefix are new test material.
+G02 records the [owner’s invariant verb decision](decisions.md). All other numbered rules remain proposals. D marks new examples.
 
-| ID | Draft rule | Evidence or motivation |
+| ID | Rule | Evidence or motivation |
 |---|---|---|
 | <a id="G01"></a>G01 | Use subject–verb–object order. Use the same pronoun form in either role. | E09 gives one direction. D01 tests the reverse. |
-| <a id="G02"></a>G02 | Keep the verb unchanged across persons. Leave present time unmarked. | Fits the design goal of regular verbs. |
+| <a id="G02"></a>G02 | Keep the verb unchanged across persons. | Accepted by the owner. See G15 for tense. |
 | <a id="G03"></a>G03 | Place *ne* immediately before the predicate it negates. | E12 supports this. The teaching edition of T01.3 regularizes it. |
 | <a id="G04"></a>G04 | Use *es* between subject and descriptive predicate. | E14 |
 | <a id="G05"></a>G05 | Put *ka* first for a location or destination question. | E13 directly supports destination only. |
@@ -66,9 +66,9 @@ For alignment, split on whitespace and strip surrounding ASCII punctuation. Coun
 
 <a id="G13"></a>**G13** Begin an affirmative command with the bare verb, optionally preceded by *lai*. For a negative command put *ne* immediately before the verb. Compare *Ne kala sela* (don’t turn left) and *Ne, kala sela* (no, turn left). *Sela* and *tora* follow *kala* directly. Compare *Kala sela* with *Ti kala sela*.
 
-<a id="G14"></a>**G14** Before a noun put a pointer (*sai* near, *toi* far), then a quantity. Put a property immediately after its noun and before *na* and the owner. *Neli sali na mi* means my small sibling. In *teli na mira sali* the child is small. *Tu sol* means two stars and *tu sol sali* two small stars. Omit English articles. A bare noun leaves number and definiteness open. *Mi vena nava* can mean “I see a boat,” “I see the boat” or “I see boats.” Use *ena* to insist on one. Use *sai* or *toi* to point out a particular referent when distance is relevant.
+<a id="G14"></a>**G14** Before a noun put a pointer (*sai* near, *toi* far), then a quantity. Put properties immediately after the noun and before *na* and the owner. For size and color put size first, as in *teli sali rila* (small red book). For additional properties use a separate descriptive clause. *Neli sali na mi* means my small sibling. In *teli na mira sali* the child is small. *Tu sol* means two stars and *tu sol sali* two small stars. Omit English articles. A bare noun leaves number and definiteness open. *Mi vena nava* can mean “I see a boat,” “I see the boat” or “I see boats.” Use *ena* to insist on one. Use *sai* or *toi* to point out a particular referent when distance is relevant.
 
-<a id="G15"></a>**G15** Place a time expression first, then subject, tense (*ra* past or *lu* future), negation and verb. *Ra* and *lu* are optional when time is clear. *Eran mi ra tala* contrasts with *Lunae mi lu tala*. A day can precede a part of that day. Compare *aruna* (in the morning) with *lunae aruna* (tomorrow morning). Tense alone does not identify a particular morning. Put a fronted question word or *li* before the time expression. Compare *Ke eran ti ra vara?* with *Eran mi ra vara sila*. A negative question carries no fixed expectation. Answer it with a full clause when a short reply might mislead.
+<a id="G15"></a>**G15** Leave present time unmarked. Place a time expression first, then subject, tense (*ra* past or *lu* future), negation and verb. *Ra* and *lu* are optional when time is clear. *Eran mi ra tala* contrasts with *Lunae mi lu tala*. A day can precede a part of that day. Compare *aruna* (in the morning) with *lunae aruna* (tomorrow morning). Tense alone does not identify a particular morning. Put a fronted question word or *li* before the time expression. Compare *Ke eran ti ra vara?* with *Eran mi ra vara sila*. A negative question carries no fixed expectation. Answer it with a full clause when a short reply might mislead.
 
 <a id="G16"></a>**G16** Use *e* for addition and *ma* for contrast. Join nouns or pronouns directly. Finish each possessive phrase before joining it with *e*. Read *neli na mi e ti* as “my sibling and you.” For a shared owner use a group pronoun (*neli na vi*, our sibling). *Mi e ti* explicitly includes the listener where *vi* can leave that open. Repeat the subject for separate clauses. Compare *lun e sol* with *Lun es lumi ma sol es sali*.
 

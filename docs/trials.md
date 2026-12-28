@@ -45,3 +45,11 @@ The production reader used the grammar and both indexes. The first attempt for 2
 The reader’s *Lai suvan toral lenai* could describe a slow question. Use *lesu* for slowly and *lenai* for slow. G25 now covers reciprocal *reni*. Another reader correctly read the meeting on 28 February 2027 at 00:05, departure at 23:57, two shirts for 34 units, worry about a person unable to sleep, the drink choice and the affirmative correction *Ne, lai kala tora*. G27 now explains the spoken choice contour.
 
 Review found *nav* (7) paired with 09:05 in D102. The corrected example uses *nel* (9). Automated checks compare the numeric teaching examples against independent values. A fresh reader then recovered 09:05, 28 February 2029 at 00:05, the slow train and the request to repeat slowly. They misread 23:57 as 13:57. G25 now contrasts the two hours and explicitly permits relative days before times.
+
+## M8 · Independent study
+
+A fresh reader attempted all 16 numbered items without the key. All intended meanings came through. The reader used *ti e mi* in item 16, an equally valid order. Lesson 3 now introduces *ri* before the first plural task. The index includes both “sick” and “ill.” Lesson 8 asks learners to compare object counts rather than event frequency.
+
+A separate reader recovered the six transfer meanings. Their first English reading of the final message was “Yesterday I bought two cups. Today I’m making tea. Tomorrow you and I will drink tea together.” They inferred size before color in *teli sali rila*. G14 now states that order. The reader also questioned why someone unable to arrive should repeat a date. The revised condition and request concern a learner seeking help. Lesson 7 now pairs misunderstanding with repetition.
+
+A third reader, without either earlier response or the key, retried lesson items 5, 11, 13 and 14 and transfer items 1, 5 and 6. All seven matched. They correctly recovered the 23:57 arrival and produced *tirael tu ten san saren nav* for 23:07.

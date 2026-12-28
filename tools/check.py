@@ -1,4 +1,5 @@
 """Run from the repository root with Python 3."""
+from course import check_course
 from quantities import check_quantities
 from speech import ipa
 from script import verify
@@ -149,6 +150,7 @@ def check():
                             and all(rules[g]["status"] == "accepted" for g in links),
                             where, "unaccepted word or rule")
     require(sorted(covered) == sorted(pairs), "data/", "missing or repeated source items")
+    check_course(lex)
     check_quantities(corpus)
     compounds(lex)
     for entry in lex.values():

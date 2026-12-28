@@ -240,6 +240,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |I|Mi|[L023](elarin.md#L023)|
 |ice|saraen|[L323](elarin.md#L323)|
 |if|ise|[L138](elarin.md#L138)|
+|ill|sama|[L202](elarin.md#L202)|
 |illuminate|miran|[L113](elarin.md#L113)|
 |important|merin|[L450](elarin.md#L450)|
 |in|en|[L057](elarin.md#L057)|

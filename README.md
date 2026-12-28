@@ -3,7 +3,9 @@
 Elarin is a constructed language built around reusable roots and predictable speech.
 Its proposed name joins *ela* (thought) and *rin* (language).
 
-**M1 · Speakable core.** Start with [the pronunciation guide and dialogue](docs/start.md). See the [three owner decisions](docs/decisions.md). Individual entries and rule texts remain proposals.
+[Start the eight-lesson course](docs/course.md) · [Conversation practice](generated/dialogue.md) · [Dictionary](generated/elarin.md)
+
+**M1 · Speakable core.** Start with [the pronunciation guide and dialogue](docs/start.md). See the [three owner decisions](docs/decisions.md). Verb invariance is approved. Other grammatical extensions and individual entries remain under review.
 
 | Evidence | Elarin | English |
 |---|---|---|
@@ -35,10 +37,6 @@ Run `python3 tools/check.py` from this directory. Only the Python 3 standard lib
 The checks compare the archive with the handoff, validate links and glosses, inspect compounds and run positive and negative fixtures. Human review determines meaning and naturalness.
 See [contributing](CONTRIBUTING.md) for editing conventions.
 
-## Next review
-
-Four fresh AI readers completed the [translation trials and blind readings](docs/reader-results.md). Try the exercises before opening the results. Human reader feedback and timed handwriting samples remain open.
-
 ## Building the working language
 
 **M5 · Grammar.** See [rules G01–G24](docs/grammar.md), the [source review](docs/open-questions.md) and [independent stress tests](docs/trials.md).
@@ -46,3 +44,9 @@ Four fresh AI readers completed the [translation trials and blind readings](docs
 **M6 · Vocabulary.** Browse [working entries by topic](generated/topics.md). The working set includes roots and particles. See each entry for its review status.
 
 **M7 · Everyday conversation.** Rehearse [five short dialogues](generated/dialogue.md), change a detail, and check the linked analyses. G25–G28 cover calendar dates, 24-hour times, prices, feelings, choices and requests.
+
+**M8 · Independent study.** Work through the [eight lessons](docs/course.md), [transfer test](docs/transfer.md) and blind passage before opening the [key](docs/answers.md). The working edition contains 551 entries, 132 corpus records and 28 rules.
+
+## Next review
+
+Four fresh AI readers completed the [translation trials and blind readings](docs/reader-results.md). Try the exercises before opening the results. Human reader feedback and timed handwriting samples remain open.

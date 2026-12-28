@@ -321,7 +321,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L259"></a>saliar|/sa.ˈli.aɾ/|potato|L259|proposed|
 |<a id="L518"></a>salis|/ˈsa.lis/|finish|L518|proposed|
 |<a id="L438"></a>saliun|/sa.ˈli.un/|weak|L438|proposed|
-|<a id="L202"></a>sama|/ˈsa.ma/|sick|L202|proposed|
+|<a id="L202"></a>sama|/ˈsa.ma/|sick · ill|L202|proposed|
 |<a id="L077"></a>san|/san/|three|L077|proposed|
 |<a id="L293"></a>sanai|/ˈsa.nai̯/|lake|L293|proposed|
 |<a id="L323"></a>saraen|/sa.ˈɾa.en/|ice|L323|proposed|

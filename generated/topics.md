@@ -89,7 +89,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[nira](elarin.md#L187)|/ˈni.ɾa/|tongue|
 |[nirae](elarin.md#L204)|/ni.ˈɾa.e/|tired|
 |[sairaen](elarin.md#L207)|/sai̯.ˈɾa.en/|fever|
-|[sama](elarin.md#L202)|/ˈsa.ma/|sick|
+|[sama](elarin.md#L202)|/ˈsa.ma/|sick · ill|
 |[sari](elarin.md#L188)|/ˈsa.ɾi/|hair|
 |[shira](elarin.md#L208)|/ˈʃi.ɾa/|wash|
 |[sili](elarin.md#L182)|/ˈsi.li/|eye|
