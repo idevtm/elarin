@@ -32,7 +32,7 @@ The syllable trial saves 13 cells but only four pen lifts across the words. Keep
 
 The rust samples use deterministic slant and endpoint displacement up to 0.45 units. At 12 and 16 pixels per cell the checks sample each segment, round to the nearest pixel and compare the resulting centerlines. No two inked signs within either inventory had identical masks in either style. This does not measure recognition.
 
-For the human trial, copy each row twice onto paper, first carefully and then in one quick pass. Cover the originals and transcribe the copies in shuffled order. Record elapsed time, dropped marks and mistaken pairs for each style. Pay particular attention to *e* versus *é* and the corner of *l* versus *i*. Handwritten samples and reader timings are pending. Keep fonts and keyboards deferred.
+For the human trial, copy each row twice onto paper, first carefully and then in one quick pass. Cover the originals and transcribe the copies in shuffled order. Record elapsed time, dropped marks and mistaken pairs for each style. Pay particular attention to *e* versus *é* and the corner of *l* versus *i*. Handwritten samples and reader timings are pending.
 
 ## M9 · Elarin Orbit
 
