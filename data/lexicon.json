@@ -6196,7 +6196,8 @@
     "form": "reni",
     "kind": "word",
     "senses": [
-      "meet"
+      "meet",
+      "meet each other"
     ],
     "parts": null,
     "topic": "Actions"
@@ -7087,5 +7088,77 @@
       "L280"
     ],
     "topic": "Travel and places"
+  },
+  {
+    "id": "L546",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "liraun",
+    "kind": "word",
+    "senses": [
+      "unit of money"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L547",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "suvan",
+    "kind": "word",
+    "senses": [
+      "repeat"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L548",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nema",
+    "kind": "word",
+    "senses": [
+      "you’re welcome"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L549",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "minael",
+    "kind": "word",
+    "senses": [
+      "excuse me"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L550",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "surenal",
+    "kind": "word",
+    "senses": [
+      "emergency"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L551",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lesu",
+    "kind": "word",
+    "senses": [
+      "slowly"
+    ],
+    "parts": null
   }
 ]

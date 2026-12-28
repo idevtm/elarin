@@ -37,3 +37,11 @@ A separate reader used the Elarin index and grammar alone.
 |Neli na mi es norel ma mi es miral.|My sibling is sad, but I’m happy.|
 
 All six matched. The reader flagged similar spellings. Before first publication, choose, island and try became *kesu*, *isla* and *mevu* to separate them from door and calm. Use *navael* for shut, *salen* for near, *talen* for outer space and *vaelora* for universe. Use *aer* in compounds and *aera* independently.
+
+## M7 · Conversation
+
+The production reader used the grammar and both indexes. The first attempt for 29 February 2028 at 08:04 was *Soran tu milen tu ten oru larun tu sul tu ten nel tirael oru saren kar vi lu reni en miren.* The reader also produced *Meka tavin salia?*, *Ti vela senai teli?*, *Mi es norel saiun rena na mi es sama* and *Lai ne kala tora*. All conveyed the intended meanings.
+
+The reader’s *Lai suvan toral lenai* could describe a slow question. Use *lesu* for slowly and *lenai* for slow. G25 now covers reciprocal *reni*. Another reader correctly read the meeting on 28 February 2027 at 00:05, departure at 23:57, two shirts for 34 units, worry about a person unable to sleep, the drink choice and the affirmative correction *Ne, lai kala tora*. G27 now explains the spoken choice contour.
+
+Review found *nav* (7) paired with 09:05 in D102. The corrected example uses *nel* (9). Automated checks compare the numeric teaching examples against independent values. A fresh reader then recovered 09:05, 28 February 2029 at 00:05, the slow train and the request to repeat slowly. They misread 23:57 as 13:57. G25 now contrasts the two hours and explicitly permits relative days before times.

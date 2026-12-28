@@ -803,3 +803,235 @@ How much is the blue shirt?
 I am hungry but the kitchen is closed.
 
 [G04](../docs/grammar.md#G04) [G16](../docs/grammar.md#G16)
+
+### D87 · new
+
+[Velir](elarin.md#L359) [es](elarin.md#L030) [mae?](elarin.md#L045)  
+date.(calendar) · COP · what  
+What is the date?
+
+[G25](../docs/grammar.md#G25) [G10](../docs/grammar.md#G10)
+
+### D88 · new
+
+[Soran](elarin.md#L351) [tu](elarin.md#L076) [milen](elarin.md#L151) [tu](elarin.md#L076) [ten](elarin.md#L149) [sil](elarin.md#L145) [larun](elarin.md#L350) [ten](elarin.md#L149) [tu](elarin.md#L076) [sul](elarin.md#L348) [tu](elarin.md#L076) [ten](elarin.md#L149) [oru.](elarin.md#L147)  
+year · two · thousand · two · ten · six · month · ten · two · day · two · ten · eight  
+December 28, 2026.
+
+[G25](../docs/grammar.md#G25) [G23](../docs/grammar.md#G23)
+
+### D89 · new
+
+[Tirael](elarin.md#L352) [ten](elarin.md#L149) [san](elarin.md#L077) [saren](elarin.md#L353) [tu](elarin.md#L076) [ten](elarin.md#L149) [kar](elarin.md#L143) [mi](elarin.md#L023) [lu](elarin.md#L080) [tala.](elarin.md#L028)  
+hour · ten · three · minute · two · ten · four · 1SG · FUT · go  
+I will go at 13:24.
+
+[G25](../docs/grammar.md#G25) [G23](../docs/grammar.md#G23) [G15](../docs/grammar.md#G15)
+
+### D90 · new
+
+[Mila](elarin.md#L234) [navia](elarin.md#L456) [es](elarin.md#L030) [melaur?](elarin.md#L541)  
+shirt · blue · COP · how.much  
+How much is the blue shirt?
+
+[G26](../docs/grammar.md#G26) [G22](../docs/grammar.md#G22)
+
+### D91 · new
+
+[Mila](elarin.md#L234) [es](elarin.md#L030) [ten](elarin.md#L149) [lem](elarin.md#L144) [liraun.](elarin.md#L546)  
+shirt · COP · ten · five · unit.of.money  
+The shirt costs fifteen units.
+
+[G26](../docs/grammar.md#G26) [G23](../docs/grammar.md#G23)
+
+### D92 · new
+
+[Tu](elarin.md#L076) [mila](elarin.md#L234) [es](elarin.md#L030) [tu](elarin.md#L076) [ten](elarin.md#L149) [oru](elarin.md#L147) [liraun.](elarin.md#L546)  
+two · shirt · COP · two · ten · eight · unit.of.money  
+Two shirts cost twenty-eight units together.
+
+[G26](../docs/grammar.md#G26) [G23](../docs/grammar.md#G23)
+
+### D93 · new
+
+[Kai](elarin.md#L128) [ti](elarin.md#L024) [es](elarin.md#L030) [nelai?](elarin.md#L416)  
+why · 2SG · COP · worried  
+Why are you worried?
+
+[G22](../docs/grammar.md#G22) [G27](../docs/grammar.md#G27)
+
+### D94 · new
+
+[Mi](elarin.md#L023) [es](elarin.md#L030) [nelai](elarin.md#L416) [saiun](elarin.md#L528) [ama](elarin.md#L050) [na](elarin.md#L044) [mi](elarin.md#L023) [es](elarin.md#L030) [sama.](elarin.md#L202)  
+1SG · COP · worried · because · mother · GEN · 1SG · COP · sick  
+I am worried because my mother is ill.
+
+[G27](../docs/grammar.md#G27) [G10](../docs/grammar.md#G10)
+
+### D95 · new
+
+[Ti](elarin.md#L024) [vela](elarin.md#L031) [senai](elarin.md#L540) [mila?](elarin.md#L234)  
+2SG · want · which · shirt  
+Which shirt do you want?
+
+[G27](../docs/grammar.md#G27)
+
+### D96 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [mila](elarin.md#L234) [navia.](elarin.md#L456)  
+1SG · want · shirt · blue  
+I want the blue shirt.
+
+[G07](../docs/grammar.md#G07) [G14](../docs/grammar.md#G14)
+
+### D97 · new
+
+[Minael,](elarin.md#L549) [ka](elarin.md#L040) [relai](elarin.md#L280) [es?](elarin.md#L030)  
+excuse.me · where · station · COP  
+Excuse me, where is the station?
+
+[G28](../docs/grammar.md#G28) [G05](../docs/grammar.md#G05) [G12](../docs/grammar.md#G12)
+
+### D98 · new
+
+[Kala](elarin.md#L063) [sela.](elarin.md#L061)  
+turn · left  
+Turn left.
+
+[G13](../docs/grammar.md#G13)
+
+### D99 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [sena.](elarin.md#L038) [Lai](elarin.md#L074) [suvan](elarin.md#L547) [lesu.](elarin.md#L551)  
+1SG · NEG · understand · please · repeat · slowly  
+I don't understand. Please repeat slowly.
+
+[G28](../docs/grammar.md#G28) [G03](../docs/grammar.md#G03) [G24](../docs/grammar.md#G24)
+
+### D100 · new
+
+[Lai](elarin.md#L074) [tava](elarin.md#L072) [teli](elarin.md#L093) [ta](elarin.md#L058) [mi.](elarin.md#L023)  
+please · give · book · ALL · 1SG  
+Please give me the book.
+
+[G28](../docs/grammar.md#G28) [G24](../docs/grammar.md#G24)
+
+### D101 · new
+
+[Meka](elarin.md#L140) [vi](elarin.md#L026) [lu](elarin.md#L080) [reni?](elarin.md#L477)  
+when · 1PL · FUT · meet  
+When will we meet?
+
+[G25](../docs/grammar.md#G25) [G22](../docs/grammar.md#G22)
+
+### D102 · new
+
+[Lunae](elarin.md#L083) [tirael](elarin.md#L352) [nel](elarin.md#L148) [saren](elarin.md#L353) [lem](elarin.md#L144) [vi](elarin.md#L026) [lu](elarin.md#L080) [reni](elarin.md#L477) [en](elarin.md#L057) [relai.](elarin.md#L280)  
+tomorrow · hour · nine · minute · five · 1PL · FUT · meet · LOC · station  
+Tomorrow at 09:05 we will meet at the station.
+
+[G25](../docs/grammar.md#G25) [G12](../docs/grammar.md#G12) [G15](../docs/grammar.md#G15)
+
+### D103 · new
+
+[Mi](elarin.md#L023) [es](elarin.md#L030) [saiul](elarin.md#L531) [miral.](elarin.md#L410)  
+1SG · COP · very · happy  
+I am very happy.
+
+[G27](../docs/grammar.md#G27)
+
+### D104 · new
+
+[Ti](elarin.md#L024) [vela](elarin.md#L031) [tavi](elarin.md#L245) [ale](elarin.md#L527) [kavi?](elarin.md#L246)  
+2SG · want · tea · or · coffee  
+Do you want tea or coffee?
+
+[G27](../docs/grammar.md#G27)
+
+### D105 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [tavi.](elarin.md#L245)  
+1SG · want · tea  
+I want tea.
+
+[G07](../docs/grammar.md#G07)
+
+### D106 · new
+
+[Mi](elarin.md#L023) [es](elarin.md#L030) [saliun.](elarin.md#L438) [Lai](elarin.md#L074) [lunaer](elarin.md#L491) [mi.](elarin.md#L023)  
+1SG · COP · weak · please · help · 1SG  
+I feel weak. Please help me.
+
+[G04](../docs/grammar.md#G04) [G24](../docs/grammar.md#G24)
+
+### D107 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [mai](elarin.md#L136) [tala](elarin.md#L028) [ta](elarin.md#L058) [miren?](elarin.md#L282)  
+Q · 2SG · can · go · ALL · hospital  
+Can you go to the hospital?
+
+[G06](../docs/grammar.md#G06) [G20](../docs/grammar.md#G20) [G12](../docs/grammar.md#G12)
+
+### D108 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [mai](elarin.md#L136) [tala.](elarin.md#L028)  
+1SG · NEG · can · go  
+I cannot go.
+
+[G20](../docs/grammar.md#G20) [G03](../docs/grammar.md#G03)
+
+### D109 · new
+
+[Lai](elarin.md#L074) [vani](elarin.md#L109) [mali](elarin.md#L102) [kiran.](elarin.md#L172)  
+please · speak · with · doctor  
+Please speak with a doctor.
+
+[G24](../docs/grammar.md#G24) [G12](../docs/grammar.md#G12)
+
+### D110 · new
+
+[Merai!](elarin.md#L036)  
+thank.you  
+Thank you!
+
+[G09](../docs/grammar.md#G09)
+
+### D111 · new
+
+[Nema!](elarin.md#L548)  
+you’re.welcome  
+You're welcome!
+
+[G09](../docs/grammar.md#G09)
+
+### D112 · new
+
+[Mi](elarin.md#L023) [lu](elarin.md#L080) [tava](elarin.md#L072) [tavi](elarin.md#L245) [ta](elarin.md#L058) [ti.](elarin.md#L024)  
+1SG · FUT · give · tea · ALL · 2SG  
+I’ll give you tea.
+
+[G28](../docs/grammar.md#G28) [G15](../docs/grammar.md#G15)
+
+### D113 · new
+
+[Lai](elarin.md#L074) [suvan](elarin.md#L547) [toral](elarin.md#L380) [lesu.](elarin.md#L551)  
+please · repeat · question · slowly  
+Please repeat the question slowly.
+
+[G28](../docs/grammar.md#G28) [G17](../docs/grammar.md#G17)
+
+### D114 · new
+
+[Tavin](elarin.md#L287) [lenai](elarin.md#L434) [salia.](elarin.md#L475)  
+train · slow · arrive  
+The slow train arrives.
+
+[G14](../docs/grammar.md#G14)
+
+### D115 · new
+
+[Tavin](elarin.md#L287) [salia](elarin.md#L475) [lesu.](elarin.md#L551)  
+train · arrive · slowly  
+The train arrives slowly.
+
+[G17](../docs/grammar.md#G17)

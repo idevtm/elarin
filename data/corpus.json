@@ -2500,5 +2500,753 @@
       "G04",
       "G16"
     ]
+  },
+  {
+    "id": "D87",
+    "origin": "new",
+    "sources": [],
+    "text": "Velir es mae?",
+    "english": "What is the date?",
+    "status": "proposed",
+    "words": [
+      "L359",
+      "L030",
+      "L045"
+    ],
+    "gloss": [
+      "date.(calendar)",
+      "COP",
+      "what"
+    ],
+    "rules": [
+      "G25",
+      "G10"
+    ]
+  },
+  {
+    "id": "D88",
+    "origin": "new",
+    "sources": [],
+    "text": "Soran tu milen tu ten sil larun ten tu sul tu ten oru.",
+    "english": "December 28, 2026.",
+    "status": "proposed",
+    "words": [
+      "L351",
+      "L076",
+      "L151",
+      "L076",
+      "L149",
+      "L145",
+      "L350",
+      "L149",
+      "L076",
+      "L348",
+      "L076",
+      "L149",
+      "L147"
+    ],
+    "gloss": [
+      "year",
+      "two",
+      "thousand",
+      "two",
+      "ten",
+      "six",
+      "month",
+      "ten",
+      "two",
+      "day",
+      "two",
+      "ten",
+      "eight"
+    ],
+    "rules": [
+      "G25",
+      "G23"
+    ]
+  },
+  {
+    "id": "D89",
+    "origin": "new",
+    "sources": [],
+    "text": "Tirael ten san saren tu ten kar mi lu tala.",
+    "english": "I will go at 13:24.",
+    "status": "proposed",
+    "words": [
+      "L352",
+      "L149",
+      "L077",
+      "L353",
+      "L076",
+      "L149",
+      "L143",
+      "L023",
+      "L080",
+      "L028"
+    ],
+    "gloss": [
+      "hour",
+      "ten",
+      "three",
+      "minute",
+      "two",
+      "ten",
+      "four",
+      "1SG",
+      "FUT",
+      "go"
+    ],
+    "rules": [
+      "G25",
+      "G23",
+      "G15"
+    ]
+  },
+  {
+    "id": "D90",
+    "origin": "new",
+    "sources": [],
+    "text": "Mila navia es melaur?",
+    "english": "How much is the blue shirt?",
+    "status": "proposed",
+    "words": [
+      "L234",
+      "L456",
+      "L030",
+      "L541"
+    ],
+    "gloss": [
+      "shirt",
+      "blue",
+      "COP",
+      "how.much"
+    ],
+    "rules": [
+      "G26",
+      "G22"
+    ]
+  },
+  {
+    "id": "D91",
+    "origin": "new",
+    "sources": [],
+    "text": "Mila es ten lem liraun.",
+    "english": "The shirt costs fifteen units.",
+    "status": "proposed",
+    "words": [
+      "L234",
+      "L030",
+      "L149",
+      "L144",
+      "L546"
+    ],
+    "gloss": [
+      "shirt",
+      "COP",
+      "ten",
+      "five",
+      "unit.of.money"
+    ],
+    "rules": [
+      "G26",
+      "G23"
+    ]
+  },
+  {
+    "id": "D92",
+    "origin": "new",
+    "sources": [],
+    "text": "Tu mila es tu ten oru liraun.",
+    "english": "Two shirts cost twenty-eight units together.",
+    "status": "proposed",
+    "words": [
+      "L076",
+      "L234",
+      "L030",
+      "L076",
+      "L149",
+      "L147",
+      "L546"
+    ],
+    "gloss": [
+      "two",
+      "shirt",
+      "COP",
+      "two",
+      "ten",
+      "eight",
+      "unit.of.money"
+    ],
+    "rules": [
+      "G26",
+      "G23"
+    ]
+  },
+  {
+    "id": "D93",
+    "origin": "new",
+    "sources": [],
+    "text": "Kai ti es nelai?",
+    "english": "Why are you worried?",
+    "status": "proposed",
+    "words": [
+      "L128",
+      "L024",
+      "L030",
+      "L416"
+    ],
+    "gloss": [
+      "why",
+      "2SG",
+      "COP",
+      "worried"
+    ],
+    "rules": [
+      "G22",
+      "G27"
+    ]
+  },
+  {
+    "id": "D94",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi es nelai saiun ama na mi es sama.",
+    "english": "I am worried because my mother is ill.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L030",
+      "L416",
+      "L528",
+      "L050",
+      "L044",
+      "L023",
+      "L030",
+      "L202"
+    ],
+    "gloss": [
+      "1SG",
+      "COP",
+      "worried",
+      "because",
+      "mother",
+      "GEN",
+      "1SG",
+      "COP",
+      "sick"
+    ],
+    "rules": [
+      "G27",
+      "G10"
+    ]
+  },
+  {
+    "id": "D95",
+    "origin": "new",
+    "sources": [],
+    "text": "Ti vela senai mila?",
+    "english": "Which shirt do you want?",
+    "status": "proposed",
+    "words": [
+      "L024",
+      "L031",
+      "L540",
+      "L234"
+    ],
+    "gloss": [
+      "2SG",
+      "want",
+      "which",
+      "shirt"
+    ],
+    "rules": [
+      "G27"
+    ]
+  },
+  {
+    "id": "D96",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi vela mila navia.",
+    "english": "I want the blue shirt.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L031",
+      "L234",
+      "L456"
+    ],
+    "gloss": [
+      "1SG",
+      "want",
+      "shirt",
+      "blue"
+    ],
+    "rules": [
+      "G07",
+      "G14"
+    ]
+  },
+  {
+    "id": "D97",
+    "origin": "new",
+    "sources": [],
+    "text": "Minael, ka relai es?",
+    "english": "Excuse me, where is the station?",
+    "status": "proposed",
+    "words": [
+      "L549",
+      "L040",
+      "L280",
+      "L030"
+    ],
+    "gloss": [
+      "excuse.me",
+      "where",
+      "station",
+      "COP"
+    ],
+    "rules": [
+      "G28",
+      "G05",
+      "G12"
+    ]
+  },
+  {
+    "id": "D98",
+    "origin": "new",
+    "sources": [],
+    "text": "Kala sela.",
+    "english": "Turn left.",
+    "status": "proposed",
+    "words": [
+      "L063",
+      "L061"
+    ],
+    "gloss": [
+      "turn",
+      "left"
+    ],
+    "rules": [
+      "G13"
+    ]
+  },
+  {
+    "id": "D99",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi ne sena. Lai suvan lesu.",
+    "english": "I don't understand. Please repeat slowly.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L027",
+      "L038",
+      "L074",
+      "L547",
+      "L551"
+    ],
+    "gloss": [
+      "1SG",
+      "NEG",
+      "understand",
+      "please",
+      "repeat",
+      "slowly"
+    ],
+    "rules": [
+      "G28",
+      "G03",
+      "G24"
+    ]
+  },
+  {
+    "id": "D100",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai tava teli ta mi.",
+    "english": "Please give me the book.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L072",
+      "L093",
+      "L058",
+      "L023"
+    ],
+    "gloss": [
+      "please",
+      "give",
+      "book",
+      "ALL",
+      "1SG"
+    ],
+    "rules": [
+      "G28",
+      "G24"
+    ]
+  },
+  {
+    "id": "D101",
+    "origin": "new",
+    "sources": [],
+    "text": "Meka vi lu reni?",
+    "english": "When will we meet?",
+    "status": "proposed",
+    "words": [
+      "L140",
+      "L026",
+      "L080",
+      "L477"
+    ],
+    "gloss": [
+      "when",
+      "1PL",
+      "FUT",
+      "meet"
+    ],
+    "rules": [
+      "G25",
+      "G22"
+    ]
+  },
+  {
+    "id": "D102",
+    "origin": "new",
+    "sources": [],
+    "text": "Lunae tirael nel saren lem vi lu reni en relai.",
+    "english": "Tomorrow at 09:05 we will meet at the station.",
+    "status": "proposed",
+    "words": [
+      "L083",
+      "L352",
+      "L148",
+      "L353",
+      "L144",
+      "L026",
+      "L080",
+      "L477",
+      "L057",
+      "L280"
+    ],
+    "gloss": [
+      "tomorrow",
+      "hour",
+      "nine",
+      "minute",
+      "five",
+      "1PL",
+      "FUT",
+      "meet",
+      "LOC",
+      "station"
+    ],
+    "rules": [
+      "G25",
+      "G12",
+      "G15"
+    ]
+  },
+  {
+    "id": "D103",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi es saiul miral.",
+    "english": "I am very happy.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L030",
+      "L531",
+      "L410"
+    ],
+    "gloss": [
+      "1SG",
+      "COP",
+      "very",
+      "happy"
+    ],
+    "rules": [
+      "G27"
+    ]
+  },
+  {
+    "id": "D104",
+    "origin": "new",
+    "sources": [],
+    "text": "Ti vela tavi ale kavi?",
+    "english": "Do you want tea or coffee?",
+    "status": "proposed",
+    "words": [
+      "L024",
+      "L031",
+      "L245",
+      "L527",
+      "L246"
+    ],
+    "gloss": [
+      "2SG",
+      "want",
+      "tea",
+      "or",
+      "coffee"
+    ],
+    "rules": [
+      "G27"
+    ]
+  },
+  {
+    "id": "D105",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi vela tavi.",
+    "english": "I want tea.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L031",
+      "L245"
+    ],
+    "gloss": [
+      "1SG",
+      "want",
+      "tea"
+    ],
+    "rules": [
+      "G07"
+    ]
+  },
+  {
+    "id": "D106",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi es saliun. Lai lunaer mi.",
+    "english": "I feel weak. Please help me.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L030",
+      "L438",
+      "L074",
+      "L491",
+      "L023"
+    ],
+    "gloss": [
+      "1SG",
+      "COP",
+      "weak",
+      "please",
+      "help",
+      "1SG"
+    ],
+    "rules": [
+      "G04",
+      "G24"
+    ]
+  },
+  {
+    "id": "D107",
+    "origin": "new",
+    "sources": [],
+    "text": "Li ti mai tala ta miren?",
+    "english": "Can you go to the hospital?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L024",
+      "L136",
+      "L028",
+      "L058",
+      "L282"
+    ],
+    "gloss": [
+      "Q",
+      "2SG",
+      "can",
+      "go",
+      "ALL",
+      "hospital"
+    ],
+    "rules": [
+      "G06",
+      "G20",
+      "G12"
+    ]
+  },
+  {
+    "id": "D108",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi ne mai tala.",
+    "english": "I cannot go.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L027",
+      "L136",
+      "L028"
+    ],
+    "gloss": [
+      "1SG",
+      "NEG",
+      "can",
+      "go"
+    ],
+    "rules": [
+      "G20",
+      "G03"
+    ]
+  },
+  {
+    "id": "D109",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai vani mali kiran.",
+    "english": "Please speak with a doctor.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L109",
+      "L102",
+      "L172"
+    ],
+    "gloss": [
+      "please",
+      "speak",
+      "with",
+      "doctor"
+    ],
+    "rules": [
+      "G24",
+      "G12"
+    ]
+  },
+  {
+    "id": "D110",
+    "origin": "new",
+    "sources": [],
+    "text": "Merai!",
+    "english": "Thank you!",
+    "status": "proposed",
+    "words": [
+      "L036"
+    ],
+    "gloss": [
+      "thank.you"
+    ],
+    "rules": [
+      "G09"
+    ]
+  },
+  {
+    "id": "D111",
+    "origin": "new",
+    "sources": [],
+    "text": "Nema!",
+    "english": "You're welcome!",
+    "status": "proposed",
+    "words": [
+      "L548"
+    ],
+    "gloss": [
+      "you’re.welcome"
+    ],
+    "rules": [
+      "G09"
+    ]
+  },
+  {
+    "id": "D112",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi lu tava tavi ta ti.",
+    "english": "I’ll give you tea.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L080",
+      "L072",
+      "L245",
+      "L058",
+      "L024"
+    ],
+    "gloss": [
+      "1SG",
+      "FUT",
+      "give",
+      "tea",
+      "ALL",
+      "2SG"
+    ],
+    "rules": [
+      "G28",
+      "G15"
+    ]
+  },
+  {
+    "id": "D113",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai suvan toral lesu.",
+    "english": "Please repeat the question slowly.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L547",
+      "L380",
+      "L551"
+    ],
+    "gloss": [
+      "please",
+      "repeat",
+      "question",
+      "slowly"
+    ],
+    "rules": [
+      "G28",
+      "G17"
+    ]
+  },
+  {
+    "id": "D114",
+    "origin": "new",
+    "sources": [],
+    "text": "Tavin lenai salia.",
+    "english": "The slow train arrives.",
+    "status": "proposed",
+    "words": [
+      "L287",
+      "L434",
+      "L475"
+    ],
+    "gloss": [
+      "train",
+      "slow",
+      "arrive"
+    ],
+    "rules": [
+      "G14"
+    ]
+  },
+  {
+    "id": "D115",
+    "origin": "new",
+    "sources": [],
+    "text": "Tavin salia lesu.",
+    "english": "The train arrives slowly.",
+    "status": "proposed",
+    "words": [
+      "L287",
+      "L475",
+      "L551"
+    ],
+    "gloss": [
+      "train",
+      "arrive",
+      "slowly"
+    ],
+    "rules": [
+      "G17"
+    ]
   }
 ]

@@ -37,7 +37,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[noraiar](elarin.md#L508)|/no.ˈɾai̯.aɾ/|forget|
 |[ralia](elarin.md#L514)|/ɾa.ˈli.a/|sing|
 |[renaer](elarin.md#L488)|/ɾe.ˈna.eɾ/|find|
-|[reni](elarin.md#L477)|/ˈɾe.ni/|meet|
+|[reni](elarin.md#L477)|/ˈɾe.ni/|meet · meet each other|
 |[rinia](elarin.md#L500)|/ɾi.ˈni.a/|say|
 |[salia](elarin.md#L475)|/sa.ˈli.a/|arrive|
 |[salis](elarin.md#L518)|/ˈsa.lis/|finish|
@@ -268,8 +268,10 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[lar](elarin.md#L056)|/laɾ/|home · house|
 |[lem](elarin.md#L144)|/lem/|five|
 |[lena](elarin.md#L088)|/ˈle.na/|read|
+|[lesu](elarin.md#L551)|/ˈle.su/|slowly|
 |[Li](elarin.md#L033)|/li/|yes/no marker|
 |[lira](elarin.md#L025)|/ˈli.ɾa/|love|
+|[liraun](elarin.md#L546)|/li.ˈɾa.un/|unit of money|
 |[litar](elarin.md#L152)|/ˈli.taɾ/|liter|
 |[lu](elarin.md#L080)|/lu/|future · will (future)|
 |[luma](elarin.md#L126)|/ˈlu.ma/|shine|
@@ -289,6 +291,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[Mi](elarin.md#L023)|/mi/|I · me|
 |[milen](elarin.md#L151)|/ˈmi.len/|thousand|
 |[min](elarin.md#L078)|/min/|many|
+|[minael](elarin.md#L549)|/mi.ˈna.el/|excuse me|
 |[Mir](elarin.md#L005)|/miɾ/|Light|
 |[mira](elarin.md#L053)|/ˈmi.ɾa/|child|
 |[miran](elarin.md#L113)|/ˈmi.ɾan/|illuminate|
@@ -301,6 +304,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[ne](elarin.md#L027)|/ne/|not · no|
 |[nel](elarin.md#L148)|/nel/|nine|
 |[neli](elarin.md#L052)|/ˈne.li/|sibling|
+|[nema](elarin.md#L548)|/ˈne.ma/|you’re welcome|
 |[nil](elarin.md#L142)|/nil/|zero|
 |[nima](elarin.md#L091)|/ˈni.ma/|sleep|
 |[Nor](elarin.md#L006)|/noɾ/|Darkness|
@@ -348,6 +352,8 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[soraen](elarin.md#L130)|/so.ˈɾa.en/|forward|
 |[su](elarin.md#L059)|/su/|from|
 |[sula](elarin.md#L071)|/ˈsu.la/|drink|
+|[surenal](elarin.md#L550)|/su.ˈɾe.nal/|emergency|
+|[suvan](elarin.md#L547)|/ˈsu.van/|repeat|
 |[ta](elarin.md#L058)|/ta/|to · destination marker · recipient marker|
 |[Tal](elarin.md#L010)|/tal/|Movement|
 |[tala](elarin.md#L028)|/ˈta.la/|go|

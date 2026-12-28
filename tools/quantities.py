@@ -1,0 +1,43 @@
+"""Cross-check G23–26 against independently specified teaching values."""
+from datetime import date, time
+
+
+def number(value):
+    if not 0 <= value <= 9999:
+        raise ValueError(value)
+    digits = "nil ena tu san kar lem sil nav oru nel".split()
+    parts = []
+    for scale, label in ((1000, "milen"), (100, "saten"), (10, "ten")):
+        multiple, value = divmod(value, scale)
+        if multiple > 1:
+            parts.append(digits[multiple])
+        if multiple:
+            parts.append(label)
+    if value or not parts:
+        parts.append(digits[value])
+    return " ".join(parts)
+
+
+def clock(t):
+    return f"tirael {number(t.hour)} saren {number(t.minute)}"
+
+
+def calendar(d):
+    return f"soran {number(d.year)} larun {number(d.month)} sul {number(d.day)}"
+
+
+def check_quantities(corpus):
+    expected = {
+        "D75": (number(23), "twenty-three"),
+        "D88": (calendar(date(2026, 12, 28)), "December 28, 2026"),
+        "D89": (clock(time(13, 24)), "13:24"),
+        "D91": (number(15) + " liraun", "fifteen"),
+        "D92": (number(28) + " liraun", "twenty-eight"),
+        "D102": (clock(time(9, 5)), "09:05"),
+    }
+    for rid, (text, english) in expected.items():
+        row = corpus[rid]
+        if text not in row["text"].lower() or english not in row["english"]:
+            raise ValueError(f"data/corpus.json {rid}: expected {text} and {english}")
+    if len({number(i) for i in range(10000)}) != 10000:
+        raise ValueError("G23 number spellings collide")

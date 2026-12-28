@@ -242,5 +242,47 @@
       "D78",
       "D79"
     ]
+  },
+  {
+    "id": "G25",
+    "status": "proposed",
+    "description": "docs/grammar.md#G25",
+    "examples": [
+      "D87",
+      "D88",
+      "D89"
+    ]
+  },
+  {
+    "id": "G26",
+    "status": "proposed",
+    "description": "docs/grammar.md#G26",
+    "examples": [
+      "D90",
+      "D91",
+      "D92"
+    ]
+  },
+  {
+    "id": "G27",
+    "status": "proposed",
+    "description": "docs/grammar.md#G27",
+    "examples": [
+      "D93",
+      "D94",
+      "D95",
+      "D96"
+    ]
+  },
+  {
+    "id": "G28",
+    "status": "proposed",
+    "description": "docs/grammar.md#G28",
+    "examples": [
+      "D97",
+      "D98",
+      "D99",
+      "D100"
+    ]
   }
 ]

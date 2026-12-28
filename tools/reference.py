@@ -5,6 +5,16 @@ from speech import ipa
 
 
 def pages(entries, corpus):
+    corpus = list(corpus)
+    records = {row["id"]: row for row in corpus}
+    dialogue = ["# Everyday conversations", "", "Read both roles, then cover the English and change one detail.", ""]
+    for scene in json.loads(Path("data/dialogues.json").read_text(encoding="utf8")):
+        dialogue.extend(["## " + scene["title"], "", "|Speaker|Elarin|English|Analysis|", "|---|---|---|---|"])
+        for turn in scene["turns"]:
+            speaker, rid = turn.split()
+            row = records[rid]
+            dialogue.append(f'|{speaker}|{row["text"]}|{row["english"]}|[{rid}](examples.md#{rid.lower()}--new)|')
+        dialogue.extend(["", scene["try"], ""])
     ordered = sorted(entries, key=lambda x: (x["form"].casefold(), x["id"]))
     spelling = "Look up words regardless of case. Source capitals are preserved. In sentences, capitalize the first word and names."
     forward = ["# Elarin → English · review edition", "",
@@ -40,7 +50,7 @@ def pages(entries, corpus):
     for topic, rows in sorted(groups.items()):
         topics.extend([f"## {topic}", "", "|Word|Pronunciation|English|", "|---|---|---|", *rows, ""])
     return {f"generated/{name}.md": "\n".join(lines).rstrip()+"\n"
-            for name, lines in zip(("elarin", "english", "examples", "topics"), (forward, reverse, examples, topics))}
+            for name, lines in zip(("elarin", "english", "examples", "topics", "dialogue"), (forward, reverse, examples, topics, dialogue))}
 
 
 if __name__ == "__main__":

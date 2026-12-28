@@ -98,6 +98,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L190"></a>lera|/ˈle.ɾa/|arm|L190|proposed|
 |<a id="L408"></a>lerai|/ˈle.ɾai̯/|list|L408|proposed|
 |<a id="L497"></a>leria|/le.ˈɾi.a/|teach|L497|proposed|
+|<a id="L551"></a>lesu|/ˈle.su/|slowly|L551|proposed|
 |<a id="L033"></a>Li|/li/|yes/no marker|L033|proposed|
 |<a id="L244"></a>lima|/ˈli.ma/|milk|L244|proposed|
 |<a id="L463"></a>linal|/ˈli.nal/|expensive|L463|proposed|
@@ -106,6 +107,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L389"></a>lirael|/li.ˈɾa.el/|story|L389|proposed|
 |<a id="L292"></a>liraen|/li.ˈɾa.en/|river|L292|proposed|
 |<a id="L523"></a>liraer|/li.ˈɾa.eɾ/|clean (verb)|L523|proposed|
+|<a id="L546"></a>liraun|/li.ˈɾa.un/|unit of money|L546|proposed|
 |<a id="L211"></a>liren|/ˈli.ɾen/|window|L211|proposed|
 |<a id="L299"></a>lirenai|/li.ˈɾe.nai̯/|ticket|L299|proposed|
 |<a id="L345"></a>lirenal|/li.ˈɾe.nal/|cool|L345|proposed|
@@ -190,6 +192,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L327"></a>milu|/ˈmi.lu/|tree|L327|proposed|
 |<a id="L078"></a>min|/min/|many|L078|proposed|
 |<a id="L181"></a>mina|/ˈmi.na/|face|L181|proposed|
+|<a id="L549"></a>minael|/mi.ˈna.el/|excuse me|L549|proposed|
 |<a id="L396"></a>minal|/ˈmi.nal/|money|L396|proposed|
 |<a id="L464"></a>minalai|/mi.ˈna.lai̯/|cheap|L464|proposed|
 |<a id="L424"></a>minalur|/mi.ˈna.luɾ/|good|L424|proposed|
@@ -244,6 +247,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L148"></a>nel|/nel/|nine|L148|proposed|
 |<a id="L416"></a>nelai|/ˈne.lai̯/|worried|L416|proposed|
 |<a id="L052"></a>neli|/ˈne.li/|sibling|L052|proposed|
+|<a id="L548"></a>nema|/ˈne.ma/|you’re welcome|L548|proposed|
 |<a id="L158"></a>nemi|/ˈne.mi/|parent|L158|proposed|
 |<a id="L365"></a>neni|/ˈne.ni/|never|L365|proposed|
 |<a id="L301"></a>nesi|/ˈne.si/|south|L301|proposed|
@@ -288,7 +292,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L105"></a>renael|/ɾe.ˈna.el/|return|L105|proposed|
 |<a id="L488"></a>renaer|/ɾe.ˈna.eɾ/|find|L488|proposed|
 |<a id="L401"></a>renai|/ˈɾe.nai̯/|computer|L401|proposed|
-|<a id="L477"></a>reni|/ˈɾe.ni/|meet|L477|proposed|
+|<a id="L477"></a>reni|/ˈɾe.ni/|meet · meet each other|L477|proposed|
 |<a id="L133"></a>ri|/ɾi/|plural marker|L133|proposed|
 |<a id="L455"></a>rila|/ˈɾi.la/|red|L455|proposed|
 |<a id="L094"></a>rima|/ˈɾi.ma/|letter|L094|proposed|
@@ -415,8 +419,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L378"></a>sunar|/ˈsu.naɾ/|project|L378|proposed|
 |<a id="L200"></a>suren|/ˈsu.ɾen/|pain|L200|proposed|
 |<a id="L339"></a>surenai|/su.ˈɾe.nai̯/|weather|L339|proposed|
+|<a id="L550"></a>surenal|/su.ˈɾe.nal/|emergency|L550|proposed|
 |<a id="L466"></a>suri|/ˈsu.ɾi/|run|L466|proposed|
 |<a id="L481"></a>suriar|/su.ˈɾi.aɾ/|send|L481|proposed|
+|<a id="L547"></a>suvan|/ˈsu.van/|repeat|L547|proposed|
 |<a id="L058"></a>ta|/ta/|to · destination marker · recipient marker|L058|proposed|
 |<a id="L529"></a>tair|/tai̯ɾ/|also|L529|proposed|
 |<a id="L537"></a>tairen|/ˈtai̯.ɾen/|another|L537|proposed|

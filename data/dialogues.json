@@ -1,0 +1,7 @@
+[
+  {"title":"Finding the station","turns":["A D97","B D98","A D99","B D98","A D110","B D111"],"try":"Give the opposite direction. Then politely tell the visitor not to turn left."},
+  {"title":"Setting a time","turns":["A D87","B D88","A D101","B D102"],"try":"Move the meeting to 13:24. Make the date explicit."},
+  {"title":"At the market","turns":["A D95","B D96","B D90","A D91","A D92"],"try":"Quote separate prices for one shirt and two. Is the pair cheaper per shirt?"},
+  {"title":"Checking in","turns":["A D93","B D94","A D107","B D108","A D109","B D110"],"try":"Replace mother with sibling, then explain that you can go."},
+  {"title":"At home","turns":["A D104","B D105","A D112","B D110","A D111"],"try":"Offer coffee and water instead. Answer with a choice."}
+]

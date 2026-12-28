@@ -148,6 +148,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |egg|lenaun|[L253](elarin.md#L253)|
 |eight|oru|[L147](elarin.md#L147)|
 |email|siram|[L406](elarin.md#L406)|
+|emergency|surenal|[L550](elarin.md#L550)|
 |empty|nilun|[L442](elarin.md#L442)|
 |enough|teliur|[L532](elarin.md#L532)|
 |enter|kelia|[L473](elarin.md#L473)|
@@ -155,6 +156,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |evening|luran|[L356](elarin.md#L356)|
 |everything|ala|[L117](elarin.md#L117)|
 |excited|selaiun|[L415](elarin.md#L415)|
+|excuse me|minael|[L549](elarin.md#L549)|
 |exist|asa|[L129](elarin.md#L129)|
 |expensive|linal|[L463](elarin.md#L463)|
 |explain|silaen|[L502](elarin.md#L502)|
@@ -300,6 +302,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |meat|kara|[L252](elarin.md#L252)|
 |medicine|lema|[L201](elarin.md#L201)|
 |meet|reni|[L477](elarin.md#L477)|
+|meet each other|reni|[L477](elarin.md#L477)|
 |meeting|tinal|[L376](elarin.md#L376)|
 |message|valen|[L403](elarin.md#L403)|
 |meter|metar|[L153](elarin.md#L153)|
@@ -388,6 +391,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |remain|sera|[L118](elarin.md#L118)|
 |remember|mesir|[L507](elarin.md#L507)|
 |repair|savirun|[L522](elarin.md#L522)|
+|repeat|suvan|[L547](elarin.md#L547)|
 |rest|sumi|[L206](elarin.md#L206)|
 |return|renael|[L105](elarin.md#L105)|
 |rice|selun|[L250](elarin.md#L250)|
@@ -435,6 +439,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sleep|nima|[L091](elarin.md#L091)|
 |sleep briefly|talia|[L525](elarin.md#L525)|
 |slow|lenai|[L434](elarin.md#L434)|
+|slowly|lesu|[L551](elarin.md#L551)|
 |small|sali|[L095](elarin.md#L095)|
 |snow|sunal|[L320](elarin.md#L320)|
 |soap|ralin|[L233](elarin.md#L233)|
@@ -519,6 +524,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |turn|kala|[L063](elarin.md#L063)|
 |two|tu|[L076](elarin.md#L076)|
 |understand|sena|[L038](elarin.md#L038)|
+|unit of money|liraun|[L546](elarin.md#L546)|
 |universe|vaelora|[L110](elarin.md#L110)|
 |us|Vi|[L026](elarin.md#L026)|
 |use|tavael|[L519](elarin.md#L519)|
@@ -568,4 +574,5 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |you (plural)|tin|[L049](elarin.md#L049)|
 |young|nurai|[L428](elarin.md#L428)|
 |your (one listener, after the noun)|na ti|[L044](elarin.md#L044)|
+|you’re welcome|nema|[L548](elarin.md#L548)|
 |zero|nil|[L142](elarin.md#L142)|

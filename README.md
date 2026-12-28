@@ -44,3 +44,5 @@ Four fresh AI readers completed the [translation trials and blind readings](docs
 **M5 · Grammar.** See [rules G01–G24](docs/grammar.md), the [source review](docs/open-questions.md) and [independent stress tests](docs/trials.md).
 
 **M6 · Vocabulary.** Browse [working entries by topic](generated/topics.md). The working set includes roots and particles. See each entry for its review status.
+
+**M7 · Everyday conversation.** Rehearse [five short dialogues](generated/dialogue.md), change a detail, and check the linked analyses. G25–G28 cover calendar dates, 24-hour times, prices, feelings, choices and requests.
