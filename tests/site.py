@@ -1,5 +1,15 @@
-"""Run from the root with Playwright and local Chrome."""
+"""Only run outside the Codex sandbox with explicit permission."""
 from pathlib import Path
+import argparse
+import os
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--outside-sandbox", action="store_true", help="Acknowledge this is already an authorized outside-sandbox run")
+parser.add_argument("page", nargs="?", type=Path, default=Path("web/index.html"))
+args = parser.parse_args()
+if not args.outside_sandbox or os.environ.get("CODEX_SANDBOX") in {"seatbelt", "landlock", "windows"}:
+    parser.error("Use the built-in browser or request an outside-sandbox run. No browser started.")
+
 from playwright.sync_api import sync_playwright
 
 with sync_playwright() as pw:
@@ -9,7 +19,7 @@ with sync_playwright() as pw:
         errors = []
         p.on("pageerror", lambda e: errors.append(str(e)))
         p.set_default_timeout(4000)
-        p.goto(Path("web/index.html").resolve().as_uri())
+        p.goto(args.page.resolve().as_uri())
         find=p.locator
         find('[data-page="1"]').click()
         find('[data-page="-1"]').click()
