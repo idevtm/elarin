@@ -79,3 +79,16 @@ header{margin-bottom:15px}.hero small{position:relative;z-index:1}
 #fieldFeedback{margin:12px 0}
 #fieldMenu b{font-weight:550}
 @media(min-width:761px) and (max-width:1180px){header .shell{justify-content:center;gap:0}nav{gap:14px;justify-content:center}}
+#series [aria-pressed=true]{background:var(--ink);color:white}
+#exercise .line{margin-bottom:4px}
+#exercise .links{margin:4px 0 12px}
+#exercise .links button{font-size:14px;padding:8px 12px}
+#exercise .choices{display:grid;gap:8px}
+.choices button{text-align:left}
+#definition:not(:empty){border-left:3px solid #b57d49;padding:8px 12px;background:var(--paper)}
+#reason:not(:empty){margin:12px 0}
+#workMenu b{font-weight:550}
+@media(min-width:1041px) and (max-width:1260px){nav{gap:15px}}
+
+@media(max-width:980px){.tools input{flex-basis:100%}.tools select{flex:1;min-width:0;padding:10px 6px}}
+@media(max-width:480px){.tools{gap:7px}.tools #topic{flex-basis:100%}}

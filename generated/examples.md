@@ -122419,3 +122419,195 @@ Please show me your boarding pass.
 I lost my boarding pass.
 
 [G15](../docs/grammar.md#G15) [G10](../docs/grammar.md#G10)
+
+### D15289 · new
+
+[Mi](elarin.md#L023) [vani.](elarin.md#L109)<br>
+1SG · speak<br>
+I speak.
+
+[G01](../docs/grammar.md#G01) [G02](../docs/grammar.md#G02)
+
+### D15290 · new
+
+[Virel](elarin.md#L384) [renael](elarin.md#L105) [su](elarin.md#L059) [taren.](elarin.md#L212)<br>
+sound · return · from · wall<br>
+Sound returns from the wall.
+
+[G12](../docs/grammar.md#G12) [G02](../docs/grammar.md#G02)
+
+### D15291 · new
+
+[Mi](elarin.md#L023) [laviun](elarin.md#L504) [reshiku](elarin.md#L852) [na](elarin.md#L044) [mi](elarin.md#L023) [kalaen.](elarin.md#L369)<br>
+1SG · hear · voice · GEN · 1SG · again<br>
+I hear my voice again.
+
+[G10](../docs/grammar.md#G10) [G17](../docs/grammar.md#G17)
+
+### D15292 · new
+
+[Sai](elarin.md#L098) [tevim](elarin.md#L3898) [kiria](elarin.md#L503) [san.](elarin.md#L077)<br>
+this · sensor · show · three<br>
+This sensor shows three.
+
+[G14](../docs/grammar.md#G14) [G01](../docs/grammar.md#G01)
+
+### D15293 · new
+
+[Toi](elarin.md#L099) [tevim](elarin.md#L3898) [kiria](elarin.md#L503) [kar.](elarin.md#L143)<br>
+that · sensor · show · four<br>
+That sensor shows four.
+
+[G14](../docs/grammar.md#G14) [G01](../docs/grammar.md#G01)
+
+### D15294 · new
+
+[Vi](elarin.md#L026) [ovitun](elarin.md#L915) [retami](elarin.md#L1595) [kalaen.](elarin.md#L369)<br>
+1PL · measure · temperature · again<br>
+We measure the temperature again.
+
+[G01](../docs/grammar.md#G01) [G17](../docs/grammar.md#G17)
+
+### D15295 · new
+
+[Mi](elarin.md#L023) [nisharo](elarin.md#L920) [themason](elarin.md#L1469) [na](elarin.md#L044) [vikusto](elarin.md#L674) [en](elarin.md#L057) [tairen](elarin.md#L537) [renai.](elarin.md#L401)<br>
+1SG · save · copy · GEN · file · LOC · another · computer<br>
+I save a copy of the file on another computer.
+
+[G10](../docs/grammar.md#G10) [G12](../docs/grammar.md#G12)
+
+### D15296 · new
+
+[Mi](elarin.md#L023) [sorael](elarin.md#L489) [vikusto](elarin.md#L674) [en](elarin.md#L057) [renai](elarin.md#L401) [na](elarin.md#L044) [mi.](elarin.md#L023)<br>
+1SG · lose · file · LOC · computer · GEN · 1SG<br>
+I lose the file on my computer.
+
+[G10](../docs/grammar.md#G10) [G12](../docs/grammar.md#G12)
+
+### D15297 · new
+
+[Themason](elarin.md#L1469) [sera](elarin.md#L118) [en](elarin.md#L057) [tairen](elarin.md#L537) [renai.](elarin.md#L401)<br>
+copy · remain · LOC · another · computer<br>
+The copy remains on the other computer.
+
+[G12](../docs/grammar.md#G12) [G35](../docs/grammar.md#G35)
+
+### D15298 · new
+
+[Aruna](elarin.md#L084) [mi](elarin.md#L023) [ra](elarin.md#L079) [suriar](elarin.md#L481) [valen](elarin.md#L403) [ta](elarin.md#L058) [ti.](elarin.md#L024)<br>
+morning · 1SG · PST · send · message · ALL · 2SG<br>
+In the morning I sent you a message.
+
+[G15](../docs/grammar.md#G15) [G28](../docs/grammar.md#G28)
+
+### D15299 · new
+
+[Luran](elarin.md#L356) [ti](elarin.md#L024) [ra](elarin.md#L079) [liria](elarin.md#L482) [valen.](elarin.md#L403)<br>
+evening · 2SG · PST · receive · message<br>
+In the evening you received the message.
+
+[G15](../docs/grammar.md#G15) [G01](../docs/grammar.md#G01)
+
+### D15300 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [sena](elarin.md#L038) [kai](elarin.md#L128) [oshan](elarin.md#L568) [ra](elarin.md#L079) [asa.](elarin.md#L129)<br>
+1SG · NEG · know · why · delay · PST · exist<br>
+I do not know why there was a delay.
+
+[G03](../docs/grammar.md#G03) [G18](../docs/grammar.md#G18)
+
+### D15301 · new
+
+[Mi](elarin.md#L023) [toval](elarin.md#L509) [ke](elarin.md#L041) [sa](elarin.md#L047) [ra](elarin.md#L079) [vena](elarin.md#L087) [nava.](elarin.md#L065)<br>
+1SG · believe · that · 3SG · PST · see · boat<br>
+I believe they saw a boat.
+
+[G37](../docs/grammar.md#G37)
+
+### D15302 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [mai](elarin.md#L136) [miturem](elarin.md#L2107) [ke](elarin.md#L041) [sa](elarin.md#L047) [ra](elarin.md#L079) [vena](elarin.md#L087) [nava.](elarin.md#L065)<br>
+1SG · NEG · can · prove · that · 3SG · PST · see · boat<br>
+I cannot prove they saw a boat.
+
+[G20](../docs/grammar.md#G20) [G37](../docs/grammar.md#G37)
+
+### D15303 · new
+
+[Lai](elarin.md#L074) [kiria](elarin.md#L503) [murilu](elarin.md#L15087) [ta](elarin.md#L058) [mi.](elarin.md#L023)<br>
+please · show · evidence · ALL · 1SG<br>
+Please show me the evidence.
+
+[G24](../docs/grammar.md#G24) [G28](../docs/grammar.md#G28)
+
+### D15304 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [sera](elarin.md#L118) [en](elarin.md#L057) [lar.](elarin.md#L056)<br>
+1SG · want · remain · LOC · home<br>
+I want to stay at home.
+
+[G07](../docs/grammar.md#G07) [G12](../docs/grammar.md#G12)
+
+### D15305 · new
+
+[Ma](elarin.md#L101) [mi](elarin.md#L023) [tor](elarin.md#L137) [tala](elarin.md#L028) [ta](elarin.md#L058) [soral.](elarin.md#L375)<br>
+but · 1SG · must · go · ALL · office<br>
+But I must go to the office.
+
+[G20](../docs/grammar.md#G20) [G12](../docs/grammar.md#G12)
+
+### D15306 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [vela](elarin.md#L031) [tala.](elarin.md#L028)<br>
+1SG · NEG · want · go<br>
+I do not want to go.
+
+[G03](../docs/grammar.md#G03) [G07](../docs/grammar.md#G07)
+
+### D15307 · new
+
+[Talo](elarin.md#L104) [masinen](elarin.md#L2106) [ke](elarin.md#L041) [selair](elarin.md#L534) [seri](elarin.md#L335) [mai](elarin.md#L136) [vare.](elarin.md#L468)<br>
+Talo · claim · that · all · bird · can · fly<br>
+Talo claims that all birds can fly.
+
+[G37](../docs/grammar.md#G37) [G20](../docs/grammar.md#G20)
+
+### D15308 · new
+
+[Latono](elarin.md#L10155) [es](elarin.md#L030) [seri.](elarin.md#L335)<br>
+penguin · COP · bird<br>
+A penguin is a bird.
+
+[G04](../docs/grammar.md#G04)
+
+### D15309 · new
+
+[Latono](elarin.md#L10155) [ne](elarin.md#L027) [mai](elarin.md#L136) [vare.](elarin.md#L468)<br>
+penguin · NEG · can · fly<br>
+A penguin cannot fly.
+
+[G03](../docs/grammar.md#G03) [G20](../docs/grammar.md#G20)
+
+### D15310 · new
+
+[Ise](elarin.md#L138) [tiraen](elarin.md#L319) [revako,](elarin.md#L729) [via](elarin.md#L060) [es](elarin.md#L030) [nalia.](elarin.md#L347)<br>
+if · rain · fall · road · COP · wet<br>
+If rain falls, the road is wet.
+
+[G21](../docs/grammar.md#G21) [G04](../docs/grammar.md#G04)
+
+### D15311 · new
+
+[Ise](elarin.md#L138) [vi](elarin.md#L026) [shira](elarin.md#L208) [via,](elarin.md#L060) [via](elarin.md#L060) [es](elarin.md#L030) [nalia.](elarin.md#L347)<br>
+if · 1PL · wash · road · road · COP · wet<br>
+If we wash the road, the road is wet.
+
+[G21](../docs/grammar.md#G21) [G04](../docs/grammar.md#G04)
+
+### D15312 · new
+
+[Via](elarin.md#L060) [es](elarin.md#L030) [nalia.](elarin.md#L347) [Li](elarin.md#L033) [tiraen](elarin.md#L319) [ra](elarin.md#L079) [revako?](elarin.md#L729)<br>
+road · COP · wet · Q · rain · PST · fall<br>
+The road is wet. Did rain fall?
+
+[G04](../docs/grammar.md#G04) [G06](../docs/grammar.md#G06) [G15](../docs/grammar.md#G15)

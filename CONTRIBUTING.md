@@ -19,3 +19,5 @@ Run `python3 tests/editorial.py` to check dictionary spellings, sound boundaries
 Public-life passages use original corpus IDs. Keep the four topics and three formats in `data/public-life.json` aligned with [the exercises](docs/public-life.md). When a line changes, rebuild the prompt packet, studio and sentence audio. Ask a reader to answer from the Elarin before showing choices or translations. The v1.0 learner tag is frozen. To reproduce it, check out its [M16 authoring revision](https://github.com/idevtm/elarin/tree/46bf539d36da2f4d2009f3f2a6233ebef2545c2b) in a separate directory.
 
 Run `node tests/public.cjs` to verify question keys and the model audio references. Public-life examples after M16 belong to the development edition. The release tag stays unchanged.
+
+Workshop prompts reference original analyzed corpus lines. Keep blind passages free of the question options and the answer rationale. Regenerate the indexes, script, site and audio after changes. Run `node tests/workshop.cjs` to check lookup, review filtering and exercise audio. Run the browser test only with the outside-sandbox permission described above.

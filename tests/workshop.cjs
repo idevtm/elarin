@@ -1,0 +1,27 @@
+const fs=require("node:fs"),vm=require("node:vm"),assert=require("node:assert/strict");
+const contents=path=>fs.readFileSync(path,"utf8");
+const {data,makeIndex}=vm.runInNewContext(contents("web/data.js")+
+  '\nconst topic=w=>w.topic||"Founding and core vocabulary";\n'+contents("web/search.js")+
+  '\n;({data:DATA,makeIndex})');
+const index=makeIndex(data.words,data.corpus);
+const audio=JSON.parse(contents("web/audio.json"));
+const records=new Map(data.corpus.map(x=>[x.id,x]));
+assert.equal(index.search("","","","accepted").length,15000);
+assert.equal(index.search("","","","unresolved").length,1);
+assert.equal(index.search("   MoON  ")[0].id,"L002");
+assert.equal(index.search("l019")[0].form,"Elarin");
+assert.ok(index.parts.get("L001").includes("L013"));
+assert.ok(index.usage.get("L013").some(r=>r.id==="D116"));
+assert.equal(index.search("solmir","","core").some(w=>w.id==="L013"),false);
+for(const [group,items] of Object.entries(data.workshop)){
+  const seen=new Set();
+  for(const item of items){
+    assert.ok(!seen.has(item.id));
+    seen.add(item.id);
+    assert.ok(item.model&&item.prompt&&item.clue);
+    assert.equal(new Set(item.options).size,3);
+    assert.ok(item.options[item.correct]);
+    for(const id of item.lines)assert.equal(audio[id][0],records.get(id).text,id);
+  }
+  console.log(group,seen.size);
+}

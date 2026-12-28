@@ -1,0 +1,154 @@
+[
+  {
+    "id": "X01",
+    "field": "Science",
+    "title": "An echo",
+    "prompt": "Explain the second sound without adding a second speaker.",
+    "model": "One person speaks. The sound returns from the wall. Hearing it twice does not imply two people spoke.",
+    "options": [
+      "A second speaker answered.",
+      "The sound came back from the wall.",
+      "Someone moved the wall."
+    ],
+    "correct": 1,
+    "clue": "Follow the subject of renael in the second line.",
+    "lines": [
+      "D15289",
+      "D15290",
+      "D15291"
+    ]
+  },
+  {
+    "id": "X02",
+    "field": "Science",
+    "title": "A repeat measurement",
+    "prompt": "Explain how a second reading helps when two tools disagree.",
+    "model": "The tools give different results. A repeat measurement is a check, not a way to declare a particular tool right.",
+    "options": [
+      "The tools agree.",
+      "The first tool must be right.",
+      "The readings disagree, so we check again."
+    ],
+    "correct": 2,
+    "clue": "Compare the two numbers. The final line says what the observer does next.",
+    "lines": [
+      "D15292",
+      "D15293",
+      "D15294"
+    ]
+  },
+  {
+    "id": "X03",
+    "field": "Technology",
+    "title": "A backup",
+    "prompt": "Describe how a second copy protects the work in this example.",
+    "model": "A second copy survives on another computer when the first file is lost. A backup is only useful if it can be recovered.",
+    "options": [
+      "The copy is still available.",
+      "The second computer disappeared.",
+      "There was only one file."
+    ],
+    "correct": 0,
+    "clue": "Look for tairen and sera. They tell you where a copy remains.",
+    "lines": [
+      "D15295",
+      "D15296",
+      "D15297"
+    ]
+  },
+  {
+    "id": "X04",
+    "field": "Technology",
+    "title": "A delayed message",
+    "prompt": "Explain why sending and receiving can have different times.",
+    "model": "The sender acts in the morning. The recipient gets the same message in the evening. No cause for the delay is given.",
+    "options": [
+      "The message was never sent.",
+      "The message was received later.",
+      "The recipient wrote the message."
+    ],
+    "correct": 1,
+    "clue": "Track the two people and the two time expressions.",
+    "lines": [
+      "D15298",
+      "D15299",
+      "D15300"
+    ]
+  },
+  {
+    "id": "X05",
+    "field": "Philosophy",
+    "title": "Belief and evidence",
+    "prompt": "Explain the difference between believing a claim and having a reason to accept it.",
+    "model": "The speaker believes the statement and still asks for evidence. Believing it alone does not demonstrate its truth.",
+    "options": [
+      "The speaker wants a reason to believe the claim.",
+      "The speaker has proved it false.",
+      "The speaker saw the event."
+    ],
+    "correct": 0,
+    "clue": "Compare toval with miturem and the request in the last line.",
+    "lines": [
+      "D15301",
+      "D15302",
+      "D15303"
+    ]
+  },
+  {
+    "id": "X06",
+    "field": "Philosophy",
+    "title": "Choice and obligation",
+    "prompt": "Explain how a person can want one thing and be obliged to do another.",
+    "model": "Wanting to stay does not remove the obligation to leave. The speaker distinguishes a preference from a duty.",
+    "options": [
+      "The speaker must stay.",
+      "The speaker wants to go.",
+      "The speaker wants to stay but has to leave."
+    ],
+    "correct": 2,
+    "clue": "Listen for the difference between vela and tor.",
+    "lines": [
+      "D15304",
+      "D15305",
+      "D15306"
+    ]
+  },
+  {
+    "id": "X07",
+    "field": "Argument",
+    "title": "A counterexample",
+    "prompt": "Explain why one observation challenges a claim about all birds.",
+    "model": "The original claim covers every bird. A single bird that cannot fly is enough to show that the universal claim fails.",
+    "options": [
+      "All birds can fly.",
+      "One bird contradicts the general claim.",
+      "No bird can fly."
+    ],
+    "correct": 1,
+    "clue": "Look at the scope of selair and at the negative ability marker.",
+    "lines": [
+      "D15307",
+      "D15308",
+      "D15309"
+    ]
+  },
+  {
+    "id": "X08",
+    "field": "Argument",
+    "title": "A condition and its converse",
+    "prompt": "Explain why the wet road alone does not identify what made it wet.",
+    "model": "Rain can leave the road wet. Water from someone washing it can do that too. The wet road alone does not prove that it rained.",
+    "options": [
+      "Rain is the only possible explanation.",
+      "A wet road must be dry soon.",
+      "There is another possible cause."
+    ],
+    "correct": 2,
+    "clue": "The second line supplies another condition with the same outcome.",
+    "lines": [
+      "D15310",
+      "D15311",
+      "D15312"
+    ]
+  }
+]

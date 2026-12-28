@@ -148,6 +148,29 @@ with sync_playwright() as pw:
             find(".model summary").click()
             find(".model [data-slow]").click()
             p.wait_for_function("player && player.currentTime>0 && player.playbackRate===0.75")
+        if find('nav a[href="#workshop"]').count():
+            find('nav a[href="#dictionary"]').click()
+            find("#approval").select_option("accepted")
+            assert find("#count").inner_text()=="15000 entries"
+            find("#approval").select_option("unresolved")
+            assert "Soltala" in find("article h2").inner_text()
+            find('nav a[href="#workshop"]').click()
+            for group,answers in p.evaluate("Object.entries(DATA.workshop).map(([k,rows])=>[k,rows.map(r=>r.correct)])"):
+                find(f'[data-group="{group}"]').click()
+                for n,pick in enumerate(answers):
+                    find(f'[data-open="{n}"]').click()
+                    find('[data-term]').first.click()
+                    assert find("#definition").inner_text()
+                    find(f'[data-response="{(pick+1)%3}"]').click()
+                    assert find("#move").is_hidden()
+                    find(f'[data-response="{pick}"]').click()
+                    assert find("#move").is_visible()
+                    assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                assert f"{len(answers)} / {len(answers)}" in find("#done").inner_text()
+                find("#move").click()
+            p.reload()
+            find("#done").wait_for()
+            assert int(find("#done").inner_text().split(" ")[0])>0
         find('a[href="#script"]').first.click()
         find(".keyboard").wait_for()
         a,b=find("textarea").all()

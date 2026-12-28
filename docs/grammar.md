@@ -2,7 +2,7 @@
 
 ## Basic clauses
 
-G01–G36 describe the private edition. A D prefix identifies a teaching example.
+G01–G36 describe the private edition. Rules after G36 are proposals for review. A D prefix identifies a teaching example.
 
 | ID | Rule | Evidence or motivation |
 |---|---|---|
@@ -111,3 +111,7 @@ For alignment, split on whitespace and strip surrounding ASCII punctuation. Coun
 <a id="G35"></a>**G35** Set off a name or term of address with a comma. In *Nima, mira* the child is addressed. *Mira nima* describes the child sleeping. *Sera* can take a property directly for a continuing state. A speaker may omit an understood object (*Vaniar mai kesu*). In literary readings personification permits wind and boats to sleep or a river to answer *vai* (who).
 
 <a id="G36"></a>**G36** For a listed idiom distinguish its literal parts from its conversational use. Shared context selects the reading. *Tena mukoten* asks for help with thread when sewing and companionship when afraid. An ability question can politely request permission in context, as in *Li mi mai sina nai?* The core sense of *mai* remains ability. Do not assign new component senses or extend the idiom to similar expressions by analogy.
+
+## Proposed extensions
+
+<a id="G37"></a>**G37** After *toval* (believe), *masinen* (claim) and *miturem* (prove), put *ke* before a full clause as with *sena* in G18. The first verb indicates the speaker’s stance. *Mi ne toval ke sa tala* withholds belief, while *Mi toval ke sa ne tala* expresses belief in a negative claim. Use *selair* in place of a quantity before a noun to include every member. A contrary instance is sufficient to challenge a universal statement.

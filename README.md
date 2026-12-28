@@ -76,3 +76,5 @@ The [M9–M20 roadmap](docs/roadmap.md) targets **10,000 core words** and **30,0
 **M17 · Public life.** Practice [twelve situations](web/index.html#public) in education, public services, work and travel. Listen at either speed, answer by choosing a meaning and try a short reply. No microphone or typing is required. See the [printable packet](generated/public-life.md), [key](generated/public-key.md) and [facilitator notes](docs/public-life.md).
 
 The working dictionary has **21,501 entries** including the unresolved item. The 15,305 corpus records include both teaching and archival material. The [review log](docs/trials.md) records remaining gaps. The private 1.0 download stays fixed at the M16 checkpoint.
+
+**M18 · Abstract and technical language.** Open [Workshop](web/index.html#workshop) to explain a concept in ordinary language. Tap unfamiliar words and compare interpretations. For a blind reading, use the [prompt packet](generated/explain.md) before the [models](generated/explain-key.md).

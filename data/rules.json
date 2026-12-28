@@ -365,5 +365,15 @@
       "D1222",
       "D1225"
     ]
+  },
+  {
+    "id": "G37",
+    "status": "proposed",
+    "description": "docs/grammar.md#G37",
+    "examples": [
+      "D15301",
+      "D15302",
+      "D15307"
+    ]
   }
 ]

@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 import espeakng_loader
 from speech import ipa
+from workshop import readings
 
 engine = c.CDLL(str(espeakng_loader.get_library_path()))
 rate = engine.espeak_Initialize(2, 0, str(espeakng_loader.get_data_path()).encode(), 0)
@@ -79,6 +80,8 @@ if __name__ == "__main__":
     for scene in json.loads(Path("data/public-life.json").read_text(encoding="utf8")):
         for rid in [*scene["lines"],scene["extend"]]:
             render(rid, corpus[rid])
+    for rid in readings():
+        render(rid, corpus[rid])
     story = json.loads(Path("data/listening.json").read_text())["story"]
     pause = bytes(int(rate*.16)*2)
     text = " ".join(line["text"] for line in story)

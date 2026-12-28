@@ -3,6 +3,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import string
+from workshop import readings
 
 
 def manifest():
@@ -27,6 +28,7 @@ def manifest():
     for scene in read("public-life"):
         for rid in [*scene["lines"],scene["extend"]]:
             lex[rid] = corpus[rid]
+    lex.update({rid:corpus[rid] for rid in readings()})
     lex.update(tea=story,separated=story)
     folder=Path("web/audio")
     if set(lex)!={p.stem for p in folder.glob("*.mp3")}:

@@ -368778,5 +368778,654 @@
       "G15",
       "G10"
     ]
+  },
+  {
+    "id": "D15289",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi vani.",
+    "english": "I speak.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L109"
+    ],
+    "gloss": [
+      "1SG",
+      "speak"
+    ],
+    "rules": [
+      "G01",
+      "G02"
+    ]
+  },
+  {
+    "id": "D15290",
+    "origin": "new",
+    "sources": [],
+    "text": "Virel renael su taren.",
+    "english": "Sound returns from the wall.",
+    "status": "proposed",
+    "words": [
+      "L384",
+      "L105",
+      "L059",
+      "L212"
+    ],
+    "gloss": [
+      "sound",
+      "return",
+      "from",
+      "wall"
+    ],
+    "rules": [
+      "G12",
+      "G02"
+    ]
+  },
+  {
+    "id": "D15291",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi laviun reshiku na mi kalaen.",
+    "english": "I hear my voice again.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L504",
+      "L852",
+      "L044",
+      "L023",
+      "L369"
+    ],
+    "gloss": [
+      "1SG",
+      "hear",
+      "voice",
+      "GEN",
+      "1SG",
+      "again"
+    ],
+    "rules": [
+      "G10",
+      "G17"
+    ]
+  },
+  {
+    "id": "D15292",
+    "origin": "new",
+    "sources": [],
+    "text": "Sai tevim kiria san.",
+    "english": "This sensor shows three.",
+    "status": "proposed",
+    "words": [
+      "L098",
+      "L3898",
+      "L503",
+      "L077"
+    ],
+    "gloss": [
+      "this",
+      "sensor",
+      "show",
+      "three"
+    ],
+    "rules": [
+      "G14",
+      "G01"
+    ]
+  },
+  {
+    "id": "D15293",
+    "origin": "new",
+    "sources": [],
+    "text": "Toi tevim kiria kar.",
+    "english": "That sensor shows four.",
+    "status": "proposed",
+    "words": [
+      "L099",
+      "L3898",
+      "L503",
+      "L143"
+    ],
+    "gloss": [
+      "that",
+      "sensor",
+      "show",
+      "four"
+    ],
+    "rules": [
+      "G14",
+      "G01"
+    ]
+  },
+  {
+    "id": "D15294",
+    "origin": "new",
+    "sources": [],
+    "text": "Vi ovitun retami kalaen.",
+    "english": "We measure the temperature again.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L915",
+      "L1595",
+      "L369"
+    ],
+    "gloss": [
+      "1PL",
+      "measure",
+      "temperature",
+      "again"
+    ],
+    "rules": [
+      "G01",
+      "G17"
+    ]
+  },
+  {
+    "id": "D15295",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi nisharo themason na vikusto en tairen renai.",
+    "english": "I save a copy of the file on another computer.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L920",
+      "L1469",
+      "L044",
+      "L674",
+      "L057",
+      "L537",
+      "L401"
+    ],
+    "gloss": [
+      "1SG",
+      "save",
+      "copy",
+      "GEN",
+      "file",
+      "LOC",
+      "another",
+      "computer"
+    ],
+    "rules": [
+      "G10",
+      "G12"
+    ]
+  },
+  {
+    "id": "D15296",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi sorael vikusto en renai na mi.",
+    "english": "I lose the file on my computer.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L489",
+      "L674",
+      "L057",
+      "L401",
+      "L044",
+      "L023"
+    ],
+    "gloss": [
+      "1SG",
+      "lose",
+      "file",
+      "LOC",
+      "computer",
+      "GEN",
+      "1SG"
+    ],
+    "rules": [
+      "G10",
+      "G12"
+    ]
+  },
+  {
+    "id": "D15297",
+    "origin": "new",
+    "sources": [],
+    "text": "Themason sera en tairen renai.",
+    "english": "The copy remains on the other computer.",
+    "status": "proposed",
+    "words": [
+      "L1469",
+      "L118",
+      "L057",
+      "L537",
+      "L401"
+    ],
+    "gloss": [
+      "copy",
+      "remain",
+      "LOC",
+      "another",
+      "computer"
+    ],
+    "rules": [
+      "G12",
+      "G35"
+    ]
+  },
+  {
+    "id": "D15298",
+    "origin": "new",
+    "sources": [],
+    "text": "Aruna mi ra suriar valen ta ti.",
+    "english": "In the morning I sent you a message.",
+    "status": "proposed",
+    "words": [
+      "L084",
+      "L023",
+      "L079",
+      "L481",
+      "L403",
+      "L058",
+      "L024"
+    ],
+    "gloss": [
+      "morning",
+      "1SG",
+      "PST",
+      "send",
+      "message",
+      "ALL",
+      "2SG"
+    ],
+    "rules": [
+      "G15",
+      "G28"
+    ]
+  },
+  {
+    "id": "D15299",
+    "origin": "new",
+    "sources": [],
+    "text": "Luran ti ra liria valen.",
+    "english": "In the evening you received the message.",
+    "status": "proposed",
+    "words": [
+      "L356",
+      "L024",
+      "L079",
+      "L482",
+      "L403"
+    ],
+    "gloss": [
+      "evening",
+      "2SG",
+      "PST",
+      "receive",
+      "message"
+    ],
+    "rules": [
+      "G15",
+      "G01"
+    ]
+  },
+  {
+    "id": "D15300",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi ne sena kai oshan ra asa.",
+    "english": "I do not know why there was a delay.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L027",
+      "L038",
+      "L128",
+      "L568",
+      "L079",
+      "L129"
+    ],
+    "gloss": [
+      "1SG",
+      "NEG",
+      "know",
+      "why",
+      "delay",
+      "PST",
+      "exist"
+    ],
+    "rules": [
+      "G03",
+      "G18"
+    ]
+  },
+  {
+    "id": "D15301",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi toval ke sa ra vena nava.",
+    "english": "I believe they saw a boat.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L509",
+      "L041",
+      "L047",
+      "L079",
+      "L087",
+      "L065"
+    ],
+    "gloss": [
+      "1SG",
+      "believe",
+      "that",
+      "3SG",
+      "PST",
+      "see",
+      "boat"
+    ],
+    "rules": [
+      "G37"
+    ]
+  },
+  {
+    "id": "D15302",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi ne mai miturem ke sa ra vena nava.",
+    "english": "I cannot prove they saw a boat.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L027",
+      "L136",
+      "L2107",
+      "L041",
+      "L047",
+      "L079",
+      "L087",
+      "L065"
+    ],
+    "gloss": [
+      "1SG",
+      "NEG",
+      "can",
+      "prove",
+      "that",
+      "3SG",
+      "PST",
+      "see",
+      "boat"
+    ],
+    "rules": [
+      "G20",
+      "G37"
+    ]
+  },
+  {
+    "id": "D15303",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai kiria murilu ta mi.",
+    "english": "Please show me the evidence.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L503",
+      "L15087",
+      "L058",
+      "L023"
+    ],
+    "gloss": [
+      "please",
+      "show",
+      "evidence",
+      "ALL",
+      "1SG"
+    ],
+    "rules": [
+      "G24",
+      "G28"
+    ]
+  },
+  {
+    "id": "D15304",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi vela sera en lar.",
+    "english": "I want to stay at home.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L031",
+      "L118",
+      "L057",
+      "L056"
+    ],
+    "gloss": [
+      "1SG",
+      "want",
+      "remain",
+      "LOC",
+      "home"
+    ],
+    "rules": [
+      "G07",
+      "G12"
+    ]
+  },
+  {
+    "id": "D15305",
+    "origin": "new",
+    "sources": [],
+    "text": "Ma mi tor tala ta soral.",
+    "english": "But I must go to the office.",
+    "status": "proposed",
+    "words": [
+      "L101",
+      "L023",
+      "L137",
+      "L028",
+      "L058",
+      "L375"
+    ],
+    "gloss": [
+      "but",
+      "1SG",
+      "must",
+      "go",
+      "ALL",
+      "office"
+    ],
+    "rules": [
+      "G20",
+      "G12"
+    ]
+  },
+  {
+    "id": "D15306",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi ne vela tala.",
+    "english": "I do not want to go.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L027",
+      "L031",
+      "L028"
+    ],
+    "gloss": [
+      "1SG",
+      "NEG",
+      "want",
+      "go"
+    ],
+    "rules": [
+      "G03",
+      "G07"
+    ]
+  },
+  {
+    "id": "D15307",
+    "origin": "new",
+    "sources": [],
+    "text": "Talo masinen ke selair seri mai vare.",
+    "english": "Talo claims that all birds can fly.",
+    "status": "proposed",
+    "words": [
+      "L104",
+      "L2106",
+      "L041",
+      "L534",
+      "L335",
+      "L136",
+      "L468"
+    ],
+    "gloss": [
+      "Talo",
+      "claim",
+      "that",
+      "all",
+      "bird",
+      "can",
+      "fly"
+    ],
+    "rules": [
+      "G37",
+      "G20"
+    ]
+  },
+  {
+    "id": "D15308",
+    "origin": "new",
+    "sources": [],
+    "text": "Latono es seri.",
+    "english": "A penguin is a bird.",
+    "status": "proposed",
+    "words": [
+      "L10155",
+      "L030",
+      "L335"
+    ],
+    "gloss": [
+      "penguin",
+      "COP",
+      "bird"
+    ],
+    "rules": [
+      "G04"
+    ]
+  },
+  {
+    "id": "D15309",
+    "origin": "new",
+    "sources": [],
+    "text": "Latono ne mai vare.",
+    "english": "A penguin cannot fly.",
+    "status": "proposed",
+    "words": [
+      "L10155",
+      "L027",
+      "L136",
+      "L468"
+    ],
+    "gloss": [
+      "penguin",
+      "NEG",
+      "can",
+      "fly"
+    ],
+    "rules": [
+      "G03",
+      "G20"
+    ]
+  },
+  {
+    "id": "D15310",
+    "origin": "new",
+    "sources": [],
+    "text": "Ise tiraen revako, via es nalia.",
+    "english": "If rain falls, the road is wet.",
+    "status": "proposed",
+    "words": [
+      "L138",
+      "L319",
+      "L729",
+      "L060",
+      "L030",
+      "L347"
+    ],
+    "gloss": [
+      "if",
+      "rain",
+      "fall",
+      "road",
+      "COP",
+      "wet"
+    ],
+    "rules": [
+      "G21",
+      "G04"
+    ]
+  },
+  {
+    "id": "D15311",
+    "origin": "new",
+    "sources": [],
+    "text": "Ise vi shira via, via es nalia.",
+    "english": "If we wash the road, the road is wet.",
+    "status": "proposed",
+    "words": [
+      "L138",
+      "L026",
+      "L208",
+      "L060",
+      "L060",
+      "L030",
+      "L347"
+    ],
+    "gloss": [
+      "if",
+      "1PL",
+      "wash",
+      "road",
+      "road",
+      "COP",
+      "wet"
+    ],
+    "rules": [
+      "G21",
+      "G04"
+    ]
+  },
+  {
+    "id": "D15312",
+    "origin": "new",
+    "sources": [],
+    "text": "Via es nalia. Li tiraen ra revako?",
+    "english": "The road is wet. Did rain fall?",
+    "status": "proposed",
+    "words": [
+      "L060",
+      "L030",
+      "L347",
+      "L033",
+      "L319",
+      "L079",
+      "L729"
+    ],
+    "gloss": [
+      "road",
+      "COP",
+      "wet",
+      "Q",
+      "rain",
+      "PST",
+      "fall"
+    ],
+    "rules": [
+      "G04",
+      "G06",
+      "G15"
+    ]
   }
 ]

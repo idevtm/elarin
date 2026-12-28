@@ -38,11 +38,13 @@ view.addEventListener("click",event=>{
  if(event.target.closest("[data-stop]"))stop();
  if(button)play(button.dataset.audio,button.hasAttribute("data-slow"),button);
 });
+let lexIndex;
 function dictionary(id){
+ lexIndex??=makeIndex(sorted,DATA.corpus);
  heading("Dictionary");
  view.innerHTML='<p><a href="#start">New to Elarin? Start with one word →</a></p><div class="tools"><input type="search" aria-label="Search" placeholder="Search Elarin or English…"><select aria-label="Topic" id="topic"><option value="">All topics</option>'+
  [...new Set(sorted.map(topic))].sort().map(t=>'<option>'+safe(t)+'</option>').join("")+
- '</select><select id="group" aria-label="Family"><option value="">All entries</option><option value="compound">Compounds</option><option value="core">Core</option><option value="unresolved">Unresolved</option></select></div><p id="count" class="muted" aria-live="polite"></p><div class="grid"><div class="list"></div><article class="panel"></article></div>';
+ '</select><select id="group" aria-label="Family"><option value="">All entries</option><option value="compound">Compounds</option><option value="core">Core</option><option value="unresolved">Unresolved</option></select><select id="approval" aria-label="Review status"><option value="">All statuses</option><option value="accepted">Approved</option><option value="proposed">Proposed</option><option value="unresolved">Unresolved</option></select></div><p id="count" class="muted" aria-live="polite"></p><div class="grid"><div class="list"></div><article class="panel"></article></div>';
  if(!sorted.some(w=>w.family==="unresolved"))$("#group option[value=unresolved]").remove();
  const search=$("input"), list=$(".list"), detail=$("article");
  function show(w){
@@ -50,13 +52,13 @@ function dictionary(id){
    list.querySelector(".selected")?.classList.remove("selected");
    if(!w){detail.textContent="No match. Try another word or clear your filters.";return}
    list.querySelector('[data-id="'+w.id+'"]')?.classList.add("selected");
-   const related=sorted.filter(x=>x.parts?.includes(w.id));
-   const examples=DATA.corpus.filter(r=>r.words?.includes(w.id));
+   const related=lexIndex.parts.get(w.id)||[];
+   const examples=lexIndex.usage.get(w.id)||[];
    detail.innerHTML='<div class="row"><small>'+w.id+' · '+w.status+'</small><button id="deck"></button></div><h2>'+safe(w.form)+'</h2><div class="pron">'+w.ipa+'</div>'+listen(w.id)+
    '<div class="art" aria-label="Orbit writing">'+toNative(w.form)+'</div><h3>'+rich(w.senses.join(" · "))+'</h3><p class="muted">'+safe(topic(w))+' · '+w.family+'</p>'+
    (w.parts?.length?'<small>Built from</small>'+familyLinks(w.parts):"")+
    (w.synonym?'<small>Synonym</small>'+familyLinks([w.synonym]):"")+
-   (related.length?'<small>Word family</small>'+familyLinks(related.map(x=>x.id)):"")+
+   (related.length?'<small>Word family</small>'+familyLinks(related):"")+
    (examples.length?'<hr><small>In use</small>'+examples.slice(0,4).map(example).join(""):"");
    const deck=$("#deck");
    function refresh(){deck.textContent=state.cards[w.id]?"Remove from review":"+ Add to review"}
@@ -64,16 +66,7 @@ function dictionary(id){
    deck.onclick=()=>{if(state.cards[w.id])delete state.cards[w.id];else state.cards[w.id]={due:0,level:0};save();refresh()};
  }
  function filter(preferred){
-   const q=search.value.toLowerCase().trim().normalize(),cat=$("#topic").value,group=$("#group").value;
-   function rank(w){
-     const fields=[w.form,w.id,...w.senses,...(w.id==="L044"?["my","your"]:[])].map(v=>v.toLowerCase());
-     if(!q)return 0;
-     if(fields.includes(q))return 0;
-     if(fields.some(t=>t.startsWith(q)))return 1;
-     return fields.some(t=>t.includes(q))?2:3;
-   }
-   const matches=sorted.filter(w=>(!cat||topic(w)===cat)&&(!group||group===w.family))
-     .map(w=>[w,rank(w)]).filter(x=>x[1]<3).sort((a,b)=>a[1]-b[1]).map(x=>x[0]);
+   const matches=lexIndex.search(search.value,$("#topic").value,$("#group").value,$("#approval").value);
    $("#count").textContent=matches.length+(matches.length===1?" entry":" entries");
    const size=60;
    let page=Math.max(0,Math.floor(matches.findIndex(w=>w.id===preferred)/size));
@@ -89,7 +82,7 @@ function dictionary(id){
    display(preferred);
  }
  list.onclick=e=>{const btn=e.target.closest("[data-id]");if(btn)show(words.get(btn.dataset.id))};
- search.oninput=$("#topic").onchange=$("#group").onchange=()=>filter();
+ search.oninput=$("#topic").onchange=$("#group").onchange=$("#approval").onchange=()=>filter();
  filter(id||"L019");
 }
 function grammar(){
@@ -141,7 +134,7 @@ function render(){
  view.querySelector("audio")?.pause();
  stop();
  const name=location.hash.slice(1)||"dictionary";
- const pages={dictionary,grammar,lessons,quiz,review,listening,tutor,reader,public:publicLife,start:firstSteps,trial:trialPage,script:scriptPage};
+ const pages={dictionary,grammar,lessons,quiz,review,listening,tutor,reader,public:publicLife,workshop,start:firstSteps,trial:trialPage,script:scriptPage};
  const route=Object.hasOwn(pages,name)?name:"dictionary";
  document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+route?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
  pages[route](words.has(name)?name:null);
