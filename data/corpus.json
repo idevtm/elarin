@@ -743304,5 +743304,5827 @@
       "G07",
       "G01"
     ]
+  },
+  {
+    "id": "D30428",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Letisa sotaku sothetonathisa e sa someva thuvota.",
+    "english": "The librarian copies the catalog record and keeps the original.",
+    "words": [
+      "L15137",
+      "L919",
+      "L40002",
+      "L100",
+      "L047",
+      "L2143",
+      "L1470"
+    ],
+    "gloss": [
+      "librarian",
+      "copy",
+      "catalog.record",
+      "and",
+      "3SG",
+      "keep",
+      "original"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30429",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Surumu renaer sothetokarel en kunemo.",
+    "english": "The archivist finds the catalog card in a drawer.",
+    "words": [
+      "L31225",
+      "L488",
+      "L40003",
+      "L057",
+      "L620"
+    ],
+    "gloss": [
+      "archivist",
+      "find",
+      "catalog.card",
+      "LOC",
+      "drawer"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30430",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Emeshi sothetoliriel e liriel na thosashe.",
+    "english": "Compare the catalog number and the number on the label.",
+    "words": [
+      "L907",
+      "L40004",
+      "L100",
+      "L395",
+      "L044",
+      "L1396"
+    ],
+    "gloss": [
+      "compare",
+      "catalog.number",
+      "and",
+      "number",
+      "GEN",
+      "label"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30431",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Silia sovikaliriel luvi en renetomotiven.",
+    "english": "Write down the new shelf number in the archive record.",
+    "words": [
+      "L526",
+      "L40005",
+      "L426",
+      "L057",
+      "L19829"
+    ],
+    "gloss": [
+      "write.down",
+      "shelf.number",
+      "new",
+      "LOC",
+      "archive.record"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30432",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Sothushi sovikathosashe ma someva thosashe na sorna.",
+    "english": "Replace the shelf label but keep the box label.",
+    "words": [
+      "L1362",
+      "L40006",
+      "L101",
+      "L2143",
+      "L1396",
+      "L044",
+      "L225"
+    ],
+    "gloss": [
+      "replace",
+      "shelf.label",
+      "but",
+      "keep",
+      "label",
+      "GEN",
+      "box"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30433",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Surumu rilokan sornaliriel e nara na masher.",
+    "english": "The archivist checks the box number and folder name.",
+    "words": [
+      "L31225",
+      "L912",
+      "L40007",
+      "L100",
+      "L043",
+      "L044",
+      "L675"
+    ],
+    "gloss": [
+      "archivist",
+      "check",
+      "box.number",
+      "and",
+      "name",
+      "GEN",
+      "folder"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30434",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mi ne mai lena sornathosashe nalia.",
+    "english": "I cannot read the wet box label.",
+    "words": [
+      "L023",
+      "L027",
+      "L136",
+      "L088",
+      "L40008",
+      "L347"
+    ],
+    "gloss": [
+      "1SG",
+      "NEG",
+      "can",
+      "read",
+      "box.label",
+      "wet"
+    ],
+    "rules": [
+      "G08",
+      "G03",
+      "G20"
+    ]
+  },
+  {
+    "id": "D30435",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Sira masherliriel en sevamo.",
+    "english": "Write the folder number on the request.",
+    "words": [
+      "L089",
+      "L40009",
+      "L057",
+      "L1480"
+    ],
+    "gloss": [
+      "write",
+      "folder.number",
+      "LOC",
+      "request"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30436",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Netova shekithul vilemo tanei e vilemo luvi en nivamemotiven.",
+    "english": "The curator includes the old and new locations in the relocation record.",
+    "words": [
+      "L31154",
+      "L2090",
+      "L16450",
+      "L427",
+      "L100",
+      "L16450",
+      "L426",
+      "L057",
+      "L40010"
+    ],
+    "gloss": [
+      "curator",
+      "include",
+      "location",
+      "old",
+      "and",
+      "location",
+      "new",
+      "LOC",
+      "relocation.record"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30437",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Rilokan maruvevilemo na setur tela nivame.",
+    "english": "Check the manuscript’s storage location before the move.",
+    "words": [
+      "L912",
+      "L40011",
+      "L044",
+      "L3536",
+      "L372",
+      "L15762"
+    ],
+    "gloss": [
+      "check",
+      "storage.location",
+      "GEN",
+      "manuscript",
+      "before",
+      "relocation"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30438",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Netova rilokan asoluliriel na seshosu.",
+    "english": "The curator checks the artifact’s inventory number.",
+    "words": [
+      "L31154",
+      "L912",
+      "L40012",
+      "L044",
+      "L10349"
+    ],
+    "gloss": [
+      "curator",
+      "check",
+      "inventory.number",
+      "GEN",
+      "artifact"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30439",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Surumu emeshi sosheralasolu e sotheto.",
+    "english": "The archivist compares the collection inventory and the catalog.",
+    "words": [
+      "L31225",
+      "L907",
+      "L40013",
+      "L100",
+      "L10354"
+    ],
+    "gloss": [
+      "archivist",
+      "compare",
+      "collection.inventory",
+      "and",
+      "catalog"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30440",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Netova remutan sunomivelsen na vemoshan.",
+    "english": "The curator describes the ownership history of the painting.",
+    "words": [
+      "L31154",
+      "L892",
+      "L40014",
+      "L044",
+      "L2352"
+    ],
+    "gloss": [
+      "curator",
+      "describe",
+      "ownership.history",
+      "GEN",
+      "painting"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30441",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Relake e netova lena velisomshosanu.",
+    "english": "The donor and curator read the donation agreement.",
+    "words": [
+      "L15695",
+      "L100",
+      "L31154",
+      "L088",
+      "L40015"
+    ],
+    "gloss": [
+      "donor",
+      "and",
+      "curator",
+      "read",
+      "donation.agreement"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30442",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Shekithul liriel na sorna en renetosevamo.",
+    "english": "Include the box number in the archive request.",
+    "words": [
+      "L2090",
+      "L395",
+      "L044",
+      "L225",
+      "L057",
+      "L40016"
+    ],
+    "gloss": [
+      "include",
+      "number",
+      "GEN",
+      "box",
+      "LOC",
+      "archive.request"
+    ],
+    "rules": [
+      "G08",
+      "G10",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30443",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li surumu ra vetusi lenatorinkoshem na ti?",
+    "english": "Did the archivist confirm your reading room reservation?",
+    "words": [
+      "L033",
+      "L31225",
+      "L079",
+      "L705",
+      "L40017",
+      "L044",
+      "L024"
+    ],
+    "gloss": [
+      "Q",
+      "archivist",
+      "PST",
+      "confirm",
+      "reading.room.reservation",
+      "GEN",
+      "2SG"
+    ],
+    "rules": [
+      "G08",
+      "G06",
+      "G10",
+      "G15"
+    ]
+  },
+  {
+    "id": "D30444",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Thalirem renaer tekani en setursotheto.",
+    "english": "The reader finds the title in the manuscript catalog.",
+    "words": [
+      "L2229",
+      "L488",
+      "L2059",
+      "L057",
+      "L40018"
+    ],
+    "gloss": [
+      "reader",
+      "find",
+      "title",
+      "LOC",
+      "manuscript.catalog"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30445",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Suriar kemoro na seshosu ta sosheralnetova.",
+    "english": "Send the artifact photo to the collection curator.",
+    "words": [
+      "L481",
+      "L684",
+      "L044",
+      "L10349",
+      "L058",
+      "L40019"
+    ],
+    "gloss": [
+      "send",
+      "photo",
+      "GEN",
+      "artifact",
+      "ALL",
+      "collection.curator"
+    ],
+    "rules": [
+      "G08",
+      "G10",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30446",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi venael relan na sosheralronute.",
+    "english": "We need a plan for collection preservation.",
+    "words": [
+      "L026",
+      "L493",
+      "L377",
+      "L044",
+      "L40020"
+    ],
+    "gloss": [
+      "1PL",
+      "need",
+      "plan",
+      "GEN",
+      "collection.preservation"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30447",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Surumu silaen ramuthironute ta letisa.",
+    "english": "The archivist explains digital preservation to the librarian.",
+    "words": [
+      "L31225",
+      "L502",
+      "L40021",
+      "L058",
+      "L15137"
+    ],
+    "gloss": [
+      "archivist",
+      "explain",
+      "digital.preservation",
+      "ALL",
+      "librarian"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30448",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Someva ronutethemason en reneto.",
+    "english": "Keep the preservation copy in the archive.",
+    "words": [
+      "L2143",
+      "L40022",
+      "L057",
+      "L10386"
+    ],
+    "gloss": [
+      "keep",
+      "preservation.copy",
+      "LOC",
+      "archive"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30449",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Remutan olate en vuromokinova.",
+    "english": "Describe the crack in the damage report.",
+    "words": [
+      "L892",
+      "L10986",
+      "L057",
+      "L40023"
+    ],
+    "gloss": [
+      "describe",
+      "crack",
+      "LOC",
+      "damage.report"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30450",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Surumu emeshi vuromokemoro e kemoro tanei.",
+    "english": "The archivist compares the photograph of the damage with an old photo.",
+    "words": [
+      "L31225",
+      "L907",
+      "L40024",
+      "L100",
+      "L684",
+      "L427"
+    ],
+    "gloss": [
+      "archivist",
+      "compare",
+      "photograph.of.damage",
+      "and",
+      "photo",
+      "old"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30451",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Surumu vena tiravuromo en setur.",
+    "english": "The archivist sees water damage on the manuscript.",
+    "words": [
+      "L31225",
+      "L087",
+      "L40025",
+      "L057",
+      "L3536"
+    ],
+    "gloss": [
+      "archivist",
+      "see",
+      "water.damage",
+      "LOC",
+      "manuscript"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30452",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Netova rilokan latholvuromo na vemoshan.",
+    "english": "The curator checks the painting for smoke damage.",
+    "words": [
+      "L31154",
+      "L912",
+      "L40026",
+      "L044",
+      "L2352"
+    ],
+    "gloss": [
+      "curator",
+      "check",
+      "smoke.damage",
+      "GEN",
+      "painting"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30453",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Silia shathuvivuromo en kinova na vi.",
+    "english": "Note the mold damage in our report.",
+    "words": [
+      "L526",
+      "L40027",
+      "L057",
+      "L689",
+      "L044",
+      "L026"
+    ],
+    "gloss": [
+      "write.down",
+      "mold.damage",
+      "LOC",
+      "report",
+      "GEN",
+      "1PL"
+    ],
+    "rules": [
+      "G08",
+      "G10",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30454",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Sathin kiria luminvuromo en senir.",
+    "english": "The bookbinder points out insect damage on the cover.",
+    "words": [
+      "L3973",
+      "L503",
+      "L40028",
+      "L057",
+      "L3547"
+    ],
+    "gloss": [
+      "bookbinder",
+      "show",
+      "insect.damage",
+      "LOC",
+      "cover"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30455",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Netova silaen mirvuromo na siral.",
+    "english": "The curator explains how light damages paper.",
+    "words": [
+      "L31154",
+      "L502",
+      "L40029",
+      "L044",
+      "L385"
+    ],
+    "gloss": [
+      "curator",
+      "explain",
+      "damage.from.light.exposure",
+      "GEN",
+      "paper"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30456",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi ovitun maruveeshithe e maruveretami.",
+    "english": "We measure storage humidity and storage temperature.",
+    "words": [
+      "L026",
+      "L915",
+      "L40030",
+      "L100",
+      "L11162"
+    ],
+    "gloss": [
+      "1PL",
+      "measure",
+      "storage.humidity",
+      "and",
+      "storage.temperature"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30457",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Rilokan eshitheluthivol en renetotorin.",
+    "english": "Check the humidity alarm in the archive room.",
+    "words": [
+      "L912",
+      "L40031",
+      "L057",
+      "L12527"
+    ],
+    "gloss": [
+      "check",
+      "humidity.alarm",
+      "LOC",
+      "archive.room"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30458",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Nutholi rilokan solimasokethu tela kulase.",
+    "english": "The guard checks the display case lock before the exhibition.",
+    "words": [
+      "L1508",
+      "L912",
+      "L40032",
+      "L372",
+      "L2358"
+    ],
+    "gloss": [
+      "guard",
+      "check",
+      "display.case.lock",
+      "before",
+      "exhibition"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30459",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Netova vaira solimavinoti na setur.",
+    "english": "The curator changes the manuscript’s display case lighting.",
+    "words": [
+      "L31154",
+      "L119",
+      "L40033",
+      "L044",
+      "L3536"
+    ],
+    "gloss": [
+      "curator",
+      "change",
+      "display.case.lighting",
+      "GEN",
+      "manuscript"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30460",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi vena olate en solimakeshiro.",
+    "english": "We see a crack in the display case glass.",
+    "words": [
+      "L026",
+      "L087",
+      "L10986",
+      "L057",
+      "L40034"
+    ],
+    "gloss": [
+      "1PL",
+      "see",
+      "crack",
+      "LOC",
+      "display.case.glass"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30461",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Emeshi solimaeshithe e eshithe na torin.",
+    "english": "Compare display case humidity and room humidity.",
+    "words": [
+      "L907",
+      "L40035",
+      "L100",
+      "L6827",
+      "L044",
+      "L209"
+    ],
+    "gloss": [
+      "compare",
+      "display.case.humidity",
+      "and",
+      "humidity",
+      "GEN",
+      "room"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30462",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Sathin silia velir en savirunmotiven.",
+    "english": "The bookbinder notes the date in the repair record.",
+    "words": [
+      "L3973",
+      "L526",
+      "L359",
+      "L057",
+      "L40036"
+    ],
+    "gloss": [
+      "bookbinder",
+      "write.down",
+      "date",
+      "LOC",
+      "repair.record"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30463",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Netova shekithul kemoro tanei en nalosikinova.",
+    "english": "The curator includes an old photograph in the restoration report.",
+    "words": [
+      "L31154",
+      "L2090",
+      "L684",
+      "L427",
+      "L057",
+      "L40037"
+    ],
+    "gloss": [
+      "curator",
+      "include",
+      "photograph",
+      "old",
+      "LOC",
+      "restoration.report"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30464",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Surumu lakosun kemoro tela seturnalosi.",
+    "english": "The archivist requests photographs before manuscript restoration.",
+    "words": [
+      "L31225",
+      "L1713",
+      "L684",
+      "L372",
+      "L40038"
+    ],
+    "gloss": [
+      "archivist",
+      "request",
+      "photo",
+      "before",
+      "manuscript.restoration"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30465",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Sathin shokitam relan na shulersavirun.",
+    "english": "The bookbinder prepares a plan for the binding repair.",
+    "words": [
+      "L3973",
+      "L2126",
+      "L377",
+      "L044",
+      "L40039"
+    ],
+    "gloss": [
+      "bookbinder",
+      "prepare",
+      "plan",
+      "GEN",
+      "binding.repair"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30466",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mi lakosun rilonsavirun.",
+    "english": "I request a spine repair.",
+    "words": [
+      "L023",
+      "L1713",
+      "L40040"
+    ],
+    "gloss": [
+      "1SG",
+      "request",
+      "book.spine.repair"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30467",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Sathin vena tarinlitutha kaviun sonitol.",
+    "english": "The bookbinder sees a page tear beside the gutter.",
+    "words": [
+      "L3973",
+      "L087",
+      "L40041",
+      "L316",
+      "L6510"
+    ],
+    "gloss": [
+      "bookbinder",
+      "see",
+      "page.tear",
+      "beside",
+      "gutter"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30468",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mi vena nanemrivetal en lolas.",
+    "english": "I see an ink stain on the endpaper.",
+    "words": [
+      "L023",
+      "L087",
+      "L40042",
+      "L057",
+      "L3966"
+    ],
+    "gloss": [
+      "1SG",
+      "see",
+      "ink.stain",
+      "LOC",
+      "endpaper"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30469",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Sothushi setursorna nalia.",
+    "english": "Replace the wet manuscript box.",
+    "words": [
+      "L1362",
+      "L40043",
+      "L347"
+    ],
+    "gloss": [
+      "replace",
+      "manuscript.box",
+      "wet"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30470",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Shekiton tavael tukanunuvina na tukovi.",
+    "english": "The visitor uses a tactile scale model of the building.",
+    "words": [
+      "L2203",
+      "L519",
+      "L40044",
+      "L044",
+      "L1531"
+    ],
+    "gloss": [
+      "visitor",
+      "use",
+      "tactile.scale.model",
+      "GEN",
+      "building"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30471",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Kethira kiria tukanuthesimu ta shekiton.",
+    "english": "The guide shows a visitor the tactile diagram.",
+    "words": [
+      "L934",
+      "L503",
+      "L40045",
+      "L058",
+      "L2203"
+    ],
+    "gloss": [
+      "guide",
+      "show",
+      "tactile.diagram",
+      "ALL",
+      "visitor"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30472",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Kethira maletun shekiton ta tukanusitamu.",
+    "english": "The guide leads the visitor to the tactile exhibit.",
+    "words": [
+      "L934",
+      "L1578",
+      "L2203",
+      "L058",
+      "L40046"
+    ],
+    "gloss": [
+      "guide",
+      "guide",
+      "visitor",
+      "ALL",
+      "tactile.exhibit"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30473",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li vi shoven tukanukathetu en kethan?",
+    "english": "Do we book a touch tour at the museum?",
+    "words": [
+      "L033",
+      "L026",
+      "L703",
+      "L40047",
+      "L057",
+      "L580"
+    ],
+    "gloss": [
+      "Q",
+      "1PL",
+      "reserve",
+      "touch.tour",
+      "LOC",
+      "museum"
+    ],
+    "rules": [
+      "G08",
+      "G06",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30474",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Lakosun ratukinukonu en varoku.",
+    "english": "Ask for a braille guide at the entrance.",
+    "words": [
+      "L1713",
+      "L40048",
+      "L057",
+      "L574"
+    ],
+    "gloss": [
+      "request",
+      "braille.guide",
+      "LOC",
+      "entrance"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30475",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Letisa tava ratukisotheto ta thalirem.",
+    "english": "The librarian gives the reader a braille catalog.",
+    "words": [
+      "L15137",
+      "L072",
+      "L40049",
+      "L058",
+      "L2229"
+    ],
+    "gloss": [
+      "librarian",
+      "give",
+      "braille.catalog",
+      "ALL",
+      "reader"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30476",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mi shoven namosakathetu ta tu shekiton.",
+    "english": "I book a sign language tour for two visitors.",
+    "words": [
+      "L023",
+      "L703",
+      "L40050",
+      "L058",
+      "L076",
+      "L2203"
+    ],
+    "gloss": [
+      "1SG",
+      "reserve",
+      "sign.language.tour",
+      "ALL",
+      "two",
+      "visitor"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30477",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Kethira kiria namosaathiko en lenatorin.",
+    "english": "The guide shows a sign language video in the reading room.",
+    "words": [
+      "L934",
+      "L503",
+      "L40051",
+      "L057",
+      "L1917"
+    ],
+    "gloss": [
+      "guide",
+      "show",
+      "sign.language.video",
+      "LOC",
+      "reading.room"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30478",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Shekiton lena taseleethunol kaviun vemoshan.",
+    "english": "The visitor reads the audio guide transcript beside the painting.",
+    "words": [
+      "L2203",
+      "L088",
+      "L40052",
+      "L316",
+      "L2352"
+    ],
+    "gloss": [
+      "visitor",
+      "read",
+      "audio.guide.transcript",
+      "beside",
+      "painting"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30479",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Sira taseleliriel en sitamuthosashe.",
+    "english": "Write the audio guide number on the exhibit label.",
+    "words": [
+      "L089",
+      "L40053",
+      "L057",
+      "L37183"
+    ],
+    "gloss": [
+      "write",
+      "audio.guide.number",
+      "LOC",
+      "exhibit.label"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30480",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Netova sothushi taseleverimu tanei.",
+    "english": "The curator replaces the old audio guide recording.",
+    "words": [
+      "L31154",
+      "L1362",
+      "L40054",
+      "L427"
+    ],
+    "gloss": [
+      "curator",
+      "replace",
+      "audio.guide.recording",
+      "old"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30481",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Letisa meshatin nathisathemason ma sa ne vaira thuvota.",
+    "english": "The librarian corrects the copy of the database record but leaves the original unchanged.",
+    "words": [
+      "L15137",
+      "L2082",
+      "L40055",
+      "L101",
+      "L047",
+      "L027",
+      "L119",
+      "L1470"
+    ],
+    "gloss": [
+      "librarian",
+      "correct",
+      "copy.of.a.database.record",
+      "but",
+      "3SG",
+      "NEG",
+      "change",
+      "original"
+    ],
+    "rules": [
+      "G08",
+      "G03"
+    ]
+  },
+  {
+    "id": "D30482",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Letisa renaer numomevoltek en tekani.",
+    "english": "The librarian finds a cataloging error in the title.",
+    "words": [
+      "L15137",
+      "L488",
+      "L40056",
+      "L057",
+      "L2059"
+    ],
+    "gloss": [
+      "librarian",
+      "find",
+      "cataloging.error",
+      "LOC",
+      "title"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30483",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Suriar sothetosethoril ta letisa.",
+    "english": "Send the catalog correction to the librarian.",
+    "words": [
+      "L481",
+      "L40057",
+      "L058",
+      "L15137"
+    ],
+    "gloss": [
+      "send",
+      "catalog.correction",
+      "ALL",
+      "librarian"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30484",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Surumu rilokan liriel na tarin en sotakusevamo.",
+    "english": "The archivist verifies the page number on the copy request.",
+    "words": [
+      "L31225",
+      "L912",
+      "L395",
+      "L044",
+      "L387",
+      "L057",
+      "L40058"
+    ],
+    "gloss": [
+      "archivist",
+      "check",
+      "number",
+      "GEN",
+      "page",
+      "LOC",
+      "copy.request"
+    ],
+    "rules": [
+      "G08",
+      "G10",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30485",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Kiria saromimsanire ta nutholi.",
+    "english": "Show the photography permit to the guard.",
+    "words": [
+      "L503",
+      "L40059",
+      "L058",
+      "L1508"
+    ],
+    "gloss": [
+      "show",
+      "photography.permit",
+      "ALL",
+      "guard"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30486",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Netova rilokan kulasevelsen na rushakel.",
+    "english": "The curator checks the sculpture’s exhibition history.",
+    "words": [
+      "L31154",
+      "L912",
+      "L40060",
+      "L044",
+      "L2356"
+    ],
+    "gloss": [
+      "curator",
+      "check",
+      "exhibition.history",
+      "GEN",
+      "sculpture"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30487",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Kethan lakosun seshosutekamo su kethan tanei.",
+    "english": "The museum requests an artifact loan from the old museum.",
+    "words": [
+      "L580",
+      "L1713",
+      "L40061",
+      "L059",
+      "L580",
+      "L427"
+    ],
+    "gloss": [
+      "museum",
+      "request",
+      "artifact.loan",
+      "from",
+      "museum",
+      "old"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30488",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Letisa silia nara na lalumo en tekamoramaku.",
+    "english": "The librarian enters the borrower’s name in the loan register.",
+    "words": [
+      "L15137",
+      "L526",
+      "L043",
+      "L044",
+      "L30582",
+      "L057",
+      "L40062"
+    ],
+    "gloss": [
+      "librarian",
+      "write.down",
+      "name",
+      "GEN",
+      "borrower",
+      "LOC",
+      "loan.register"
+    ],
+    "rules": [
+      "G08",
+      "G10",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30489",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Navael tenaikunemo tela nivame.",
+    "english": "Close the map drawer before the move.",
+    "words": [
+      "L485",
+      "L40063",
+      "L372",
+      "L15762"
+    ],
+    "gloss": [
+      "close",
+      "map.drawer",
+      "before",
+      "relocation"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30490",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Surumu kiria tenaisosheral ta munuve.",
+    "english": "The archivist shows the map collection to the researcher.",
+    "words": [
+      "L31225",
+      "L503",
+      "L40064",
+      "L058",
+      "L15134"
+    ],
+    "gloss": [
+      "archivist",
+      "show",
+      "map.collection",
+      "ALL",
+      "researcher"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30491",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi rilokan sirutoumusi tela nokalin.",
+    "english": "We check the artwork crate before delivery.",
+    "words": [
+      "L026",
+      "L912",
+      "L40065",
+      "L372",
+      "L1406"
+    ],
+    "gloss": [
+      "1PL",
+      "check",
+      "artwork.crate",
+      "before",
+      "delivery"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30492",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Netova ovitun rushakelikovo e rushakel.",
+    "english": "The curator measures the sculpture pedestal and the sculpture.",
+    "words": [
+      "L31154",
+      "L915",
+      "L40066",
+      "L100",
+      "L2356"
+    ],
+    "gloss": [
+      "curator",
+      "measure",
+      "sculpture.pedestal",
+      "and",
+      "sculpture"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30493",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Kethira kiria kulasetukano en tenai.",
+    "english": "The guide shows the exhibition route on the map.",
+    "words": [
+      "L934",
+      "L503",
+      "L40067",
+      "L057",
+      "L298"
+    ],
+    "gloss": [
+      "guide",
+      "show",
+      "exhibition.route",
+      "LOC",
+      "map"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30494",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi vaira kulasevinoti tela kulaseriveta.",
+    "english": "We change the exhibition lighting before the opening.",
+    "words": [
+      "L026",
+      "L119",
+      "L40068",
+      "L372",
+      "L19572"
+    ],
+    "gloss": [
+      "1PL",
+      "change",
+      "exhibition.lighting",
+      "before",
+      "exhibition.opening"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30495",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Shekiton venael ashlemisashavi na athiko.",
+    "english": "The visitor needs audio narration for the video.",
+    "words": [
+      "L2203",
+      "L493",
+      "L40069",
+      "L044",
+      "L685"
+    ],
+    "gloss": [
+      "visitor",
+      "need",
+      "audio.narration",
+      "GEN",
+      "video"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30496",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Tenai kiria vumishuvilemo e nurin.",
+    "english": "The map shows the gauge location and the bridge.",
+    "words": [
+      "L298",
+      "L503",
+      "L40070",
+      "L100",
+      "L279"
+    ],
+    "gloss": [
+      "map",
+      "show",
+      "gauge.location",
+      "and",
+      "bridge"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30497",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi rilokan vumishulavolo na liraenvumishu.",
+    "english": "We check the datum of the river gauge.",
+    "words": [
+      "L026",
+      "L912",
+      "L40071",
+      "L044",
+      "L38349"
+    ],
+    "gloss": [
+      "1PL",
+      "check",
+      "gauge.datum",
+      "GEN",
+      "river.gauge"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30498",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Retuna tena lavolotukaso e relaitukaso.",
+    "english": "The table contains the reference elevation and station elevation.",
+    "words": [
+      "L22062",
+      "L487",
+      "L40072",
+      "L100",
+      "L9036"
+    ],
+    "gloss": [
+      "table",
+      "hold",
+      "reference.elevation",
+      "and",
+      "station.elevation"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30499",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Nalir notuthu tena relaitesule e nuselovel.",
+    "english": "Each row contains a station code and an observation time.",
+    "words": [
+      "L533",
+      "L22058",
+      "L487",
+      "L40073",
+      "L100",
+      "L23865"
+    ],
+    "gloss": [
+      "each",
+      "row",
+      "hold",
+      "station.code",
+      "and",
+      "observation.time"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30500",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Umoko mi silia tevimkunolo e tiraretami.",
+    "english": "Upstream I note the sensor depth and water temperature.",
+    "words": [
+      "L31373",
+      "L023",
+      "L526",
+      "L40074",
+      "L100",
+      "L11153"
+    ],
+    "gloss": [
+      "upstream",
+      "1SG",
+      "write.down",
+      "sensor.depth",
+      "and",
+      "water.temperature"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30501",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li kinova shekithul tevimtovata na liriuntevim?",
+    "english": "Does the report include the height of the wind sensor?",
+    "words": [
+      "L033",
+      "L689",
+      "L2090",
+      "L40075",
+      "L044",
+      "L11083"
+    ],
+    "gloss": [
+      "Q",
+      "report",
+      "include",
+      "sensor.height",
+      "GEN",
+      "wind.sensor"
+    ],
+    "rules": [
+      "G08",
+      "G06",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30502",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi rilokan memivuvelir na tikuto.",
+    "english": "We check the calibration date of the meter.",
+    "words": [
+      "L026",
+      "L912",
+      "L40076",
+      "L044",
+      "L10921"
+    ],
+    "gloss": [
+      "1PL",
+      "check",
+      "calibration.date",
+      "GEN",
+      "meter.instrument"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30503",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Sai tenai kiria tu lesokosikoshe.",
+    "english": "This map shows two field survey sites.",
+    "words": [
+      "L098",
+      "L298",
+      "L503",
+      "L076",
+      "L40077"
+    ],
+    "gloss": [
+      "this",
+      "map",
+      "show",
+      "two",
+      "field.survey.site"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30504",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mi renaer relaitukaso en thikenoretuna.",
+    "english": "I find the station elevation in the land survey table.",
+    "words": [
+      "L023",
+      "L488",
+      "L9036",
+      "L057",
+      "L40078"
+    ],
+    "gloss": [
+      "1SG",
+      "find",
+      "station.elevation",
+      "LOC",
+      "land.survey.table"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30505",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Thikenotenai kiria tivika e uvun.",
+    "english": "The land survey map shows the property boundary and the channel.",
+    "words": [
+      "L40079",
+      "L503",
+      "L6695",
+      "L100",
+      "L3698"
+    ],
+    "gloss": [
+      "land.survey.map",
+      "show",
+      "boundary",
+      "and",
+      "channel"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30506",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Unava vi renaer thikenotasamu salen nurin.",
+    "english": "Downstream we find the land survey point near the bridge.",
+    "words": [
+      "L31372",
+      "L026",
+      "L488",
+      "L40080",
+      "L304",
+      "L279"
+    ],
+    "gloss": [
+      "downstream",
+      "1PL",
+      "find",
+      "land.survey.point",
+      "near",
+      "bridge"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30507",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li lesokovelir e velir na kinova es nuiar?",
+    "english": "Are the field survey date and report date the same?",
+    "words": [
+      "L033",
+      "L40081",
+      "L100",
+      "L359",
+      "L044",
+      "L689",
+      "L030",
+      "L538"
+    ],
+    "gloss": [
+      "Q",
+      "field.survey.date",
+      "and",
+      "date",
+      "GEN",
+      "report",
+      "COP",
+      "same"
+    ],
+    "rules": [
+      "G08",
+      "G06",
+      "G10",
+      "G04"
+    ]
+  },
+  {
+    "id": "D30508",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi emeshi tethutusikoshe e nuselolilivo.",
+    "english": "We compare the sampling site and the observation point.",
+    "words": [
+      "L026",
+      "L907",
+      "L40082",
+      "L100",
+      "L25279"
+    ],
+    "gloss": [
+      "1PL",
+      "compare",
+      "sampling.site",
+      "and",
+      "observation.point"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30509",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Silia tethutuvel e nuselovel.",
+    "english": "Write down the sampling time and observation time.",
+    "words": [
+      "L526",
+      "L40083",
+      "L100",
+      "L23865"
+    ],
+    "gloss": [
+      "write.down",
+      "sampling.time",
+      "and",
+      "observation.time"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30510",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li thosashe tena tethutukunolo?",
+    "english": "Does the label include the sampling depth?",
+    "words": [
+      "L033",
+      "L1396",
+      "L487",
+      "L40084"
+    ],
+    "gloss": [
+      "Q",
+      "label",
+      "hold",
+      "sampling.depth"
+    ],
+    "rules": [
+      "G08",
+      "G06"
+    ]
+  },
+  {
+    "id": "D30511",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi rilokan tethutunumoku na tevim.",
+    "english": "We check the sensor’s sampling interval.",
+    "words": [
+      "L026",
+      "L912",
+      "L40085",
+      "L044",
+      "L3898"
+    ],
+    "gloss": [
+      "1PL",
+      "check",
+      "sampling.interval",
+      "GEN",
+      "sensor"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30512",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mi rilokan rimavolliriel na tirarimavol.",
+    "english": "I check the sample number of the water sample.",
+    "words": [
+      "L023",
+      "L912",
+      "L40086",
+      "L044",
+      "L12332"
+    ],
+    "gloss": [
+      "1SG",
+      "check",
+      "sample.number",
+      "GEN",
+      "water.sample"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30513",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Rimavolthosashe tena velir ma nara es tethora.",
+    "english": "The sample label has a date but the name is missing.",
+    "words": [
+      "L40087",
+      "L487",
+      "L359",
+      "L101",
+      "L043",
+      "L030",
+      "L1748"
+    ],
+    "gloss": [
+      "sample.label",
+      "hold",
+      "date",
+      "but",
+      "name",
+      "COP",
+      "missing"
+    ],
+    "rules": [
+      "G08",
+      "G04"
+    ]
+  },
+  {
+    "id": "D30514",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li rimavolnamiku tena natitholtira?",
+    "english": "Does the sample bottle hold stream water?",
+    "words": [
+      "L033",
+      "L40088",
+      "L487",
+      "L4194"
+    ],
+    "gloss": [
+      "Q",
+      "sample.bottle",
+      "hold",
+      "stream.water"
+    ],
+    "rules": [
+      "G08",
+      "G06"
+    ]
+  },
+  {
+    "id": "D30515",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Umoko vi emeshi leshevarimavol e lekisalikasa.",
+    "english": "Upstream we compare a surface sample and a sediment core.",
+    "words": [
+      "L31373",
+      "L026",
+      "L907",
+      "L40089",
+      "L100",
+      "L11209"
+    ],
+    "gloss": [
+      "upstream",
+      "1PL",
+      "compare",
+      "surface.sample",
+      "and",
+      "sediment.core"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30516",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Unava vi ovitun uvunuvasa salen liraenuniku.",
+    "english": "Downstream we measure the channel width near the river weir.",
+    "words": [
+      "L31372",
+      "L026",
+      "L915",
+      "L40090",
+      "L304",
+      "L9935"
+    ],
+    "gloss": [
+      "downstream",
+      "1PL",
+      "measure",
+      "channel.width",
+      "near",
+      "river.weir"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30517",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mutone kiria tirakorinulasusu na sanai.",
+    "english": "The graph shows the change in the lake’s water level.",
+    "words": [
+      "L21994",
+      "L503",
+      "L40091",
+      "L044",
+      "L293"
+    ],
+    "gloss": [
+      "graph",
+      "show",
+      "water.level.change",
+      "GEN",
+      "lake"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30518",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Unava vi suvan mokamomemile.",
+    "english": "Downstream we repeat the discharge measurement.",
+    "words": [
+      "L31372",
+      "L026",
+      "L547",
+      "L40092"
+    ],
+    "gloss": [
+      "downstream",
+      "1PL",
+      "repeat",
+      "discharge.measurement"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30519",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li retuna e mutone tavael mokamomemolu nuiar?",
+    "english": "Do the table and graph use the same discharge unit?",
+    "words": [
+      "L033",
+      "L22062",
+      "L100",
+      "L21994",
+      "L519",
+      "L40093",
+      "L538"
+    ],
+    "gloss": [
+      "Q",
+      "table",
+      "and",
+      "graph",
+      "use",
+      "discharge.unit",
+      "same"
+    ],
+    "rules": [
+      "G08",
+      "G06"
+    ]
+  },
+  {
+    "id": "D30520",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mokamomutone kiria lamurmokamo na liraen.",
+    "english": "The discharge graph shows the river’s peak discharge.",
+    "words": [
+      "L40094",
+      "L503",
+      "L24348",
+      "L044",
+      "L292"
+    ],
+    "gloss": [
+      "discharge.graph",
+      "show",
+      "peak.discharge",
+      "GEN",
+      "river"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30521",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Umoko vi ovitun lekisamovite na tirarimavol.",
+    "english": "Upstream we measure the sediment concentration of the water sample.",
+    "words": [
+      "L31373",
+      "L026",
+      "L915",
+      "L40095",
+      "L044",
+      "L12332"
+    ],
+    "gloss": [
+      "upstream",
+      "1PL",
+      "measure",
+      "sediment.concentration",
+      "GEN",
+      "water.sample"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30522",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mi silia lekisamotole e lekisaatiti.",
+    "english": "I note the sediment mass and volume.",
+    "words": [
+      "L023",
+      "L526",
+      "L40096",
+      "L100",
+      "L38236"
+    ],
+    "gloss": [
+      "1SG",
+      "write.down",
+      "sediment.mass",
+      "and",
+      "sediment.volume"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30523",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi rilokan kolesutevim na unavarelai.",
+    "english": "We check the downstream station’s turbidity sensor.",
+    "words": [
+      "L026",
+      "L912",
+      "L40097",
+      "L044",
+      "L37951"
+    ],
+    "gloss": [
+      "1PL",
+      "check",
+      "turbidity.sensor",
+      "GEN",
+      "downstream.station"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30524",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Tenai kiria oseterlithal e kema.",
+    "english": "The map shows the monitoring well and the spring.",
+    "words": [
+      "L298",
+      "L503",
+      "L40098",
+      "L100",
+      "L3096"
+    ],
+    "gloss": [
+      "map",
+      "show",
+      "monitoring.well",
+      "and",
+      "spring"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30525",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi kevashi mavuretamevo mali mavuretenai.",
+    "english": "We calculate the watershed area using the watershed map.",
+    "words": [
+      "L026",
+      "L914",
+      "L40099",
+      "L102",
+      "L25167"
+    ],
+    "gloss": [
+      "1PL",
+      "calculate",
+      "watershed.area",
+      "with",
+      "watershed.map"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30526",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Tenai kiria mavuretanavi e merumu.",
+    "english": "The map shows the watershed boundary and a tributary.",
+    "words": [
+      "L298",
+      "L503",
+      "L40100",
+      "L100",
+      "L21891"
+    ],
+    "gloss": [
+      "map",
+      "show",
+      "watershed.boundary",
+      "and",
+      "tributary"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30527",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi kevashi kerivakunolo mali kerivaatiti e tamevo na mavure.",
+    "english": "We calculate runoff depth using runoff volume and watershed area.",
+    "words": [
+      "L026",
+      "L914",
+      "L40101",
+      "L102",
+      "L38233",
+      "L100",
+      "L16388",
+      "L044",
+      "L21890"
+    ],
+    "gloss": [
+      "1PL",
+      "calculate",
+      "runoff.depth",
+      "with",
+      "runoff.volume",
+      "and",
+      "area",
+      "GEN",
+      "watershed"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30528",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Retuna tena letunkunolo e letunmosolu.",
+    "english": "The table contains flood depth and flood duration.",
+    "words": [
+      "L22062",
+      "L487",
+      "L38209",
+      "L100",
+      "L40102"
+    ],
+    "gloss": [
+      "table",
+      "hold",
+      "flood.depth",
+      "and",
+      "flood.duration"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30529",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi ovitun letuntamevo mali letuntenai.",
+    "english": "We measure the flooded area using a flood map.",
+    "words": [
+      "L026",
+      "L915",
+      "L40103",
+      "L102",
+      "L11109"
+    ],
+    "gloss": [
+      "1PL",
+      "measure",
+      "flooded.area",
+      "with",
+      "flood.map"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30530",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Unava sa silia vel na letunrakuni.",
+    "english": "Downstream they note the time of flood arrival.",
+    "words": [
+      "L31372",
+      "L047",
+      "L526",
+      "L009",
+      "L044",
+      "L40104"
+    ],
+    "gloss": [
+      "downstream",
+      "3SG",
+      "write.down",
+      "time",
+      "GEN",
+      "flood.arrival"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30531",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi emeshi lamurmokamovel na tu relai.",
+    "english": "We compare peak discharge times at two stations.",
+    "words": [
+      "L026",
+      "L907",
+      "L40105",
+      "L044",
+      "L076",
+      "L280"
+    ],
+    "gloss": [
+      "1PL",
+      "compare",
+      "time.of.peak.discharge",
+      "GEN",
+      "two",
+      "station"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30532",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi emeshi vekuvurunevol e sinalrunevol.",
+    "english": "We compare high tide and low tide.",
+    "words": [
+      "L026",
+      "L907",
+      "L40106",
+      "L100",
+      "L11537"
+    ],
+    "gloss": [
+      "1PL",
+      "compare",
+      "high.tide",
+      "and",
+      "low.tide"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30533",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Runevollerai tena runevolvel e runevoltovata.",
+    "english": "The tide table contains tide times and heights.",
+    "words": [
+      "L5427",
+      "L487",
+      "L40107",
+      "L100",
+      "L25252"
+    ],
+    "gloss": [
+      "tide.table",
+      "hold",
+      "tide.time",
+      "and",
+      "tidal.height"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30534",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi emeshi telivunumoku e nuselonumoku.",
+    "english": "We compare the forecast period and the observation period.",
+    "words": [
+      "L026",
+      "L907",
+      "L40108",
+      "L100",
+      "L24976"
+    ],
+    "gloss": [
+      "1PL",
+      "compare",
+      "forecast.period",
+      "and",
+      "observation.period"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30535",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi kevashi telivuvoltek mali surenaikikise.",
+    "english": "We calculate the forecast error using weather data.",
+    "words": [
+      "L026",
+      "L914",
+      "L40109",
+      "L102",
+      "L24742"
+    ],
+    "gloss": [
+      "1PL",
+      "calculate",
+      "weather.forecast.error",
+      "with",
+      "weather.data"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30536",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi emeshi telivusukivo e surenainuselo.",
+    "english": "We compare the forecast chart with weather observations.",
+    "words": [
+      "L026",
+      "L907",
+      "L40110",
+      "L100",
+      "L24797"
+    ],
+    "gloss": [
+      "1PL",
+      "compare",
+      "weather.forecast.chart",
+      "and",
+      "weather.observation"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30537",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mi silia virairetami en surenaisoses.",
+    "english": "I note the air temperature in the weather diary.",
+    "words": [
+      "L023",
+      "L526",
+      "L11155",
+      "L057",
+      "L40111"
+    ],
+    "gloss": [
+      "1SG",
+      "write.down",
+      "air.temperature",
+      "LOC",
+      "weather.diary"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30538",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Nalir notuthu tena nuselovelir e nuselovel.",
+    "english": "Each row contains the observation date and time.",
+    "words": [
+      "L533",
+      "L22058",
+      "L487",
+      "L40112",
+      "L100",
+      "L23865"
+    ],
+    "gloss": [
+      "each",
+      "row",
+      "hold",
+      "observation.date",
+      "and",
+      "observation.time"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30539",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Nuselokikiseretuna tena tevimtolasi e nuselovel.",
+    "english": "The observation data table contains sensor readings and observation times.",
+    "words": [
+      "L40113",
+      "L487",
+      "L24514",
+      "L100",
+      "L23865"
+    ],
+    "gloss": [
+      "observation.data.table",
+      "hold",
+      "sensor.reading",
+      "and",
+      "observation.time"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30540",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi kevashi miraunterake.",
+    "english": "We calculate the storm rainfall.",
+    "words": [
+      "L026",
+      "L914",
+      "L40114"
+    ],
+    "gloss": [
+      "1PL",
+      "calculate",
+      "storm.rainfall"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30541",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi kevashi lekuniterake mali meseviterake.",
+    "english": "We calculate daily rainfall using hourly rainfall.",
+    "words": [
+      "L026",
+      "L914",
+      "L38151",
+      "L102",
+      "L40115"
+    ],
+    "gloss": [
+      "1PL",
+      "calculate",
+      "daily.rainfall",
+      "with",
+      "hourly.rainfall"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30542",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Kinova na sunallesoko shekithul sunalkunolo e sunalmuthuka.",
+    "english": "The snow survey report includes snow depth and density.",
+    "words": [
+      "L689",
+      "L044",
+      "L40116",
+      "L2090",
+      "L11177",
+      "L100",
+      "L25373"
+    ],
+    "gloss": [
+      "report",
+      "GEN",
+      "snow.survey",
+      "include",
+      "snow.depth",
+      "and",
+      "snow.density"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30543",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi emeshi sunaltirarishovo e liraenmokamo.",
+    "english": "We compare the snowmelt rate and river discharge.",
+    "words": [
+      "L026",
+      "L907",
+      "L40117",
+      "L100",
+      "L24345"
+    ],
+    "gloss": [
+      "1PL",
+      "compare",
+      "snowmelt.rate",
+      "and",
+      "river.discharge"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30544",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi emeshi vuthoshemosolu e tiraenmosolu.",
+    "english": "We compare sunshine duration and rain duration.",
+    "words": [
+      "L026",
+      "L907",
+      "L40118",
+      "L100",
+      "L24979"
+    ],
+    "gloss": [
+      "1PL",
+      "compare",
+      "sunshine.duration",
+      "and",
+      "rain.duration"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30545",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mi silia orovavel e orovakesithu.",
+    "english": "I write down the gust time and gust speed.",
+    "words": [
+      "L023",
+      "L526",
+      "L40119",
+      "L100",
+      "L24426"
+    ],
+    "gloss": [
+      "1SG",
+      "write.down",
+      "gust.time",
+      "and",
+      "gust.speed"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30546",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Retuna tena livoleliriunkesithu e orovakesithu.",
+    "english": "The table contains mean wind speed and gust speed.",
+    "words": [
+      "L22062",
+      "L487",
+      "L40120",
+      "L100",
+      "L24426"
+    ],
+    "gloss": [
+      "table",
+      "hold",
+      "mean.wind.speed",
+      "and",
+      "gust.speed"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30547",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi kevashi mokivolonesu mali mokivolasusu e velmisuro.",
+    "english": "We calculate the rate of pressure change using the pressure change and the time difference.",
+    "words": [
+      "L026",
+      "L914",
+      "L40121",
+      "L102",
+      "L24402",
+      "L100",
+      "L24917"
+    ],
+    "gloss": [
+      "1PL",
+      "calculate",
+      "rate.of.pressure.change",
+      "with",
+      "pressure.change",
+      "and",
+      "time.difference"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30548",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Relairumeto rutori venturovunosu ma kathivovel ne vaira.",
+    "english": "The station announcer reports a platform change, but the departure time stays the same.",
+    "words": [
+      "L36383",
+      "L15978",
+      "L40122",
+      "L101",
+      "L21469",
+      "L027",
+      "L119"
+    ],
+    "gloss": [
+      "station.announcer",
+      "announce",
+      "platform.change",
+      "but",
+      "departure.time",
+      "NEG",
+      "change"
+    ],
+    "rules": [
+      "G08",
+      "G03"
+    ]
+  },
+  {
+    "id": "D30549",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Silesaveloni kiria kathivovelvunosu ma venturo ne vaira.",
+    "english": "The information display shows a departure time change, but the platform stays the same.",
+    "words": [
+      "L25485",
+      "L503",
+      "L40123",
+      "L101",
+      "L554",
+      "L027",
+      "L119"
+    ],
+    "gloss": [
+      "information.display",
+      "show",
+      "departure.time.change",
+      "but",
+      "platform",
+      "NEG",
+      "change"
+    ],
+    "rules": [
+      "G08",
+      "G03"
+    ]
+  },
+  {
+    "id": "D30550",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Sarimenvalen kiria kathivoalkivovunosu.",
+    "english": "The text message shows a departure gate change.",
+    "words": [
+      "L27079",
+      "L503",
+      "L40124"
+    ],
+    "gloss": [
+      "text.message",
+      "show",
+      "departure.gate.change"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30551",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li ti mai suvan venturoliriel?",
+    "english": "Can you repeat the platform number?",
+    "words": [
+      "L033",
+      "L024",
+      "L136",
+      "L547",
+      "L40125"
+    ],
+    "gloss": [
+      "Q",
+      "2SG",
+      "can",
+      "repeat",
+      "platform.number"
+    ],
+    "rules": [
+      "G08",
+      "G06",
+      "G20"
+    ]
+  },
+  {
+    "id": "D30552",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mi ne mai renaer kathivoventuro na sai tavin.",
+    "english": "I cannot find the departure platform for this train.",
+    "words": [
+      "L023",
+      "L027",
+      "L136",
+      "L488",
+      "L40126",
+      "L044",
+      "L098",
+      "L287"
+    ],
+    "gloss": [
+      "1SG",
+      "NEG",
+      "can",
+      "find",
+      "departure.platform",
+      "GEN",
+      "this",
+      "train"
+    ],
+    "rules": [
+      "G08",
+      "G10",
+      "G03",
+      "G20"
+    ]
+  },
+  {
+    "id": "D30553",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi lu narae ti en rakuniventuro.",
+    "english": "We will wait for you on the arrival platform.",
+    "words": [
+      "L026",
+      "L080",
+      "L476",
+      "L024",
+      "L057",
+      "L40127"
+    ],
+    "gloss": [
+      "1PL",
+      "FUT",
+      "wait",
+      "2SG",
+      "LOC",
+      "arrival.platform"
+    ],
+    "rules": [
+      "G08",
+      "G15",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30554",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Kathivoniraun kiria venturo e kathivovel.",
+    "english": "The departure screen shows the platform and departure time.",
+    "words": [
+      "L40128",
+      "L503",
+      "L554",
+      "L100",
+      "L21469"
+    ],
+    "gloss": [
+      "departure.screen",
+      "show",
+      "platform",
+      "and",
+      "departure.time"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30555",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mi ra liria oshanmiseru tela tetoto.",
+    "english": "I received a delay notice before boarding.",
+    "words": [
+      "L023",
+      "L079",
+      "L482",
+      "L40129",
+      "L372",
+      "L6908"
+    ],
+    "gloss": [
+      "1SG",
+      "PST",
+      "receive",
+      "delay.notice",
+      "before",
+      "boarding"
+    ],
+    "rules": [
+      "G08",
+      "G15"
+    ]
+  },
+  {
+    "id": "D30556",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mi ra ne laviun akuronrasusar en noka.",
+    "english": "I did not hear the stop announcement on the bus.",
+    "words": [
+      "L023",
+      "L079",
+      "L027",
+      "L504",
+      "L40130",
+      "L057",
+      "L288"
+    ],
+    "gloss": [
+      "1SG",
+      "PST",
+      "NEG",
+      "hear",
+      "stop.announcement",
+      "LOC",
+      "bus"
+    ],
+    "rules": [
+      "G08",
+      "G03",
+      "G15",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30557",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mi vena valen ma mi ne mai laviun tosarorasusar.",
+    "english": "I see the message but I cannot hear the spoken announcement.",
+    "words": [
+      "L023",
+      "L087",
+      "L403",
+      "L101",
+      "L023",
+      "L027",
+      "L136",
+      "L504",
+      "L40131"
+    ],
+    "gloss": [
+      "1SG",
+      "see",
+      "message",
+      "but",
+      "1SG",
+      "NEG",
+      "can",
+      "hear",
+      "spoken.announcement"
+    ],
+    "rules": [
+      "G08",
+      "G03",
+      "G20"
+    ]
+  },
+  {
+    "id": "D30558",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li umatharasusar es en niraun?",
+    "english": "Is the visual announcement on the screen?",
+    "words": [
+      "L033",
+      "L40132",
+      "L030",
+      "L057",
+      "L402"
+    ],
+    "gloss": [
+      "Q",
+      "visual.announcement",
+      "COP",
+      "LOC",
+      "screen"
+    ],
+    "rules": [
+      "G08",
+      "G06",
+      "G04",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30559",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li mi mai lakosun tetotovenamu en relai?",
+    "english": "Can I request boarding assistance at the station?",
+    "words": [
+      "L033",
+      "L023",
+      "L136",
+      "L1713",
+      "L40133",
+      "L057",
+      "L280"
+    ],
+    "gloss": [
+      "Q",
+      "1SG",
+      "can",
+      "request",
+      "boarding.assistance",
+      "LOC",
+      "station"
+    ],
+    "rules": [
+      "G08",
+      "G06",
+      "G12",
+      "G20"
+    ]
+  },
+  {
+    "id": "D30560",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mi venael semunovenamu en tavinrelai.",
+    "english": "I need help changing trains at the train station.",
+    "words": [
+      "L023",
+      "L493",
+      "L40134",
+      "L057",
+      "L545"
+    ],
+    "gloss": [
+      "1SG",
+      "need",
+      "transfer.assistance",
+      "LOC",
+      "train.station"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30561",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Nisulamishokun ra lakosun tasevovenamu tela rakuni.",
+    "english": "The ferry passenger requested help getting off before arrival.",
+    "words": [
+      "L39491",
+      "L079",
+      "L1713",
+      "L40135",
+      "L372",
+      "L1552"
+    ],
+    "gloss": [
+      "ferry.passenger",
+      "PST",
+      "request",
+      "disembarkation.assistance",
+      "before",
+      "arrival"
+    ],
+    "rules": [
+      "G08",
+      "G15"
+    ]
+  },
+  {
+    "id": "D30562",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Relaitirishe vetusi venamusevamo na mi.",
+    "english": "The station attendant confirms my request for assistance.",
+    "words": [
+      "L9814",
+      "L705",
+      "L40136",
+      "L044",
+      "L023"
+    ],
+    "gloss": [
+      "station.attendant",
+      "confirm",
+      "request.for.assistance",
+      "GEN",
+      "1SG"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30563",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi narae en venamutasamu salen varoku.",
+    "english": "We are waiting at the assistance point near the entrance.",
+    "words": [
+      "L026",
+      "L476",
+      "L057",
+      "L40137",
+      "L304",
+      "L574"
+    ],
+    "gloss": [
+      "1PL",
+      "wait",
+      "LOC",
+      "assistance.point",
+      "near",
+      "entrance"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30564",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Venamuvisomi es kaviun tavushiravuto.",
+    "english": "The assistance call button is beside the wheelchair lift.",
+    "words": [
+      "L40138",
+      "L030",
+      "L316",
+      "L19176"
+    ],
+    "gloss": [
+      "assistance.call.button",
+      "COP",
+      "beside",
+      "wheelchair.lift"
+    ],
+    "rules": [
+      "G08",
+      "G04"
+    ]
+  },
+  {
+    "id": "D30565",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li tavushitamevo es kuniva en sai tavin?",
+    "english": "Is a wheelchair space available on this train?",
+    "words": [
+      "L033",
+      "L40139",
+      "L030",
+      "L733",
+      "L057",
+      "L098",
+      "L287"
+    ],
+    "gloss": [
+      "Q",
+      "wheelchair.space",
+      "COP",
+      "available",
+      "LOC",
+      "this",
+      "train"
+    ],
+    "rules": [
+      "G08",
+      "G06",
+      "G04",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30566",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li tunovisemuno es kuniva en sai relai?",
+    "english": "Is a step-free transfer available at this station?",
+    "words": [
+      "L033",
+      "L40140",
+      "L030",
+      "L733",
+      "L057",
+      "L098",
+      "L280"
+    ],
+    "gloss": [
+      "Q",
+      "step-free.transfer",
+      "COP",
+      "available",
+      "LOC",
+      "this",
+      "station"
+    ],
+    "rules": [
+      "G08",
+      "G06",
+      "G04",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30567",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Tenai kiria tunovioshita salen nokaakuron.",
+    "english": "The map shows a step-free exit near the bus stop.",
+    "words": [
+      "L298",
+      "L503",
+      "L40141",
+      "L304",
+      "L1877"
+    ],
+    "gloss": [
+      "map",
+      "show",
+      "step-free.exit",
+      "near",
+      "bus.stop"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30568",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li sai noka shunosal tunovitetoto?",
+    "english": "Does this bus offer step-free boarding?",
+    "words": [
+      "L033",
+      "L098",
+      "L288",
+      "L1712",
+      "L40142"
+    ],
+    "gloss": [
+      "Q",
+      "this",
+      "bus",
+      "offer",
+      "step-free.boarding"
+    ],
+    "rules": [
+      "G08",
+      "G06"
+    ]
+  },
+  {
+    "id": "D30569",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Relaitirishe silaen venturotamuvu ta mishokun.",
+    "english": "The station attendant explains platform access to the passenger.",
+    "words": [
+      "L9814",
+      "L502",
+      "L40143",
+      "L058",
+      "L958"
+    ],
+    "gloss": [
+      "station.attendant",
+      "explain",
+      "passenger.access.to.the.platform",
+      "ALL",
+      "passenger"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30570",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Relairavuto es lorel lirenaiimoro.",
+    "english": "The station elevator is behind the ticket booth.",
+    "words": [
+      "L40144",
+      "L030",
+      "L314",
+      "L9900"
+    ],
+    "gloss": [
+      "station.elevator",
+      "COP",
+      "behind",
+      "ticket.booth"
+    ],
+    "rules": [
+      "G08",
+      "G04"
+    ]
+  },
+  {
+    "id": "D30571",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Relaitirishe rutori ravutoseleka ma tavintilesha ne vaira.",
+    "english": "The station attendant announces an elevator outage, but train service is unchanged.",
+    "words": [
+      "L9814",
+      "L15978",
+      "L40145",
+      "L101",
+      "L39399",
+      "L027",
+      "L119"
+    ],
+    "gloss": [
+      "station.attendant",
+      "announce",
+      "elevator.outage",
+      "but",
+      "train.service",
+      "NEG",
+      "change"
+    ],
+    "rules": [
+      "G08",
+      "G03"
+    ]
+  },
+  {
+    "id": "D30572",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Natothisuvalu silaen varokutemuto.",
+    "english": "The detour notice explains the entrance closure.",
+    "words": [
+      "L19616",
+      "L502",
+      "L40146"
+    ],
+    "gloss": [
+      "detour.notice",
+      "explain",
+      "entrance.closure"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30573",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Relairumeto rutori venturotemuto tela kathivo.",
+    "english": "The station announcer reports a platform closure before departure.",
+    "words": [
+      "L36383",
+      "L15978",
+      "L40147",
+      "L372",
+      "L959"
+    ],
+    "gloss": [
+      "station.announcer",
+      "announce",
+      "platform.closure",
+      "before",
+      "departure"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30574",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Relaitenai kiria ravuto e vinale.",
+    "english": "The station map shows the elevator and escalator.",
+    "words": [
+      "L40148",
+      "L503",
+      "L572",
+      "L100",
+      "L6896"
+    ],
+    "gloss": [
+      "station.map",
+      "show",
+      "elevator",
+      "and",
+      "escalator"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30575",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mi ne mai lena venturonekoto su ravuto.",
+    "english": "I cannot read the platform sign from the elevator.",
+    "words": [
+      "L023",
+      "L027",
+      "L136",
+      "L088",
+      "L40149",
+      "L059",
+      "L572"
+    ],
+    "gloss": [
+      "1SG",
+      "NEG",
+      "can",
+      "read",
+      "platform.sign",
+      "from",
+      "elevator"
+    ],
+    "rules": [
+      "G08",
+      "G03",
+      "G12",
+      "G20"
+    ]
+  },
+  {
+    "id": "D30576",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Relaitirishe kiria tunovinatothi ta mi.",
+    "english": "The station attendant shows me a step-free detour.",
+    "words": [
+      "L9814",
+      "L503",
+      "L40150",
+      "L058",
+      "L023"
+    ],
+    "gloss": [
+      "station.attendant",
+      "show",
+      "step-free.detour",
+      "ALL",
+      "1SG"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30577",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Ka tavemunokaakuron es?",
+    "english": "Where is the stop for the replacement bus?",
+    "words": [
+      "L040",
+      "L40151",
+      "L030"
+    ],
+    "gloss": [
+      "where",
+      "stop.for.a.replacement.bus",
+      "COP"
+    ],
+    "rules": [
+      "G08",
+      "G05",
+      "G04"
+    ]
+  },
+  {
+    "id": "D30578",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Sikevunakuron es kaviun relaioshita.",
+    "english": "The temporary stop is beside the station exit.",
+    "words": [
+      "L40152",
+      "L030",
+      "L316",
+      "L39908"
+    ],
+    "gloss": [
+      "temporary.transit.stop",
+      "COP",
+      "beside",
+      "station.exit"
+    ],
+    "rules": [
+      "G08",
+      "G04"
+    ]
+  },
+  {
+    "id": "D30579",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li semunovel es savir?",
+    "english": "Is the transfer time long?",
+    "words": [
+      "L033",
+      "L40153",
+      "L030",
+      "L429"
+    ],
+    "gloss": [
+      "Q",
+      "transfer.time.between.services",
+      "COP",
+      "long"
+    ],
+    "rules": [
+      "G08",
+      "G06",
+      "G04"
+    ]
+  },
+  {
+    "id": "D30580",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Tukanotenai kiria semunotasamu na vi.",
+    "english": "The route map shows where we change services.",
+    "words": [
+      "L9095",
+      "L503",
+      "L40154",
+      "L044",
+      "L026"
+    ],
+    "gloss": [
+      "route.map",
+      "show",
+      "transfer.point.between.services",
+      "GEN",
+      "1PL"
+    ],
+    "rules": [
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30581",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Tetototasamu na thokona es salen relai.",
+    "english": "The shuttle boarding point is near the station.",
+    "words": [
+      "L40155",
+      "L044",
+      "L6881",
+      "L030",
+      "L304",
+      "L280"
+    ],
+    "gloss": [
+      "boarding.point",
+      "GEN",
+      "shuttle",
+      "COP",
+      "near",
+      "station"
+    ],
+    "rules": [
+      "G08",
+      "G10",
+      "G04"
+    ]
+  },
+  {
+    "id": "D30582",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li vanekithokona tala ta relai?",
+    "english": "Does an accessible shuttle go to the station?",
+    "words": [
+      "L033",
+      "L40156",
+      "L028",
+      "L058",
+      "L280"
+    ],
+    "gloss": [
+      "Q",
+      "accessible.shuttle",
+      "go",
+      "ALL",
+      "station"
+    ],
+    "rules": [
+      "G08",
+      "G06",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30583",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Ise ti laviun rothuli, rilokan verimukorinu.",
+    "english": "If you hear distortion, check the recording level.",
+    "words": [
+      "L138",
+      "L024",
+      "L504",
+      "L22331",
+      "L912",
+      "L40157"
+    ],
+    "gloss": [
+      "if",
+      "2SG",
+      "hear",
+      "distortion",
+      "check",
+      "recording.level"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30584",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vaira noshothelusavi ma ne vaira nushure.",
+    "english": "Change the playback volume but leave the gain alone.",
+    "words": [
+      "L119",
+      "L40158",
+      "L101",
+      "L027",
+      "L119",
+      "L22328"
+    ],
+    "gloss": [
+      "change",
+      "playback.volume",
+      "but",
+      "NEG",
+      "change",
+      "gain"
+    ],
+    "rules": [
+      "G08",
+      "G03"
+    ]
+  },
+  {
+    "id": "D30585",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Ise ti ne mai laviun lethuna, kesu sikunithukutu.",
+    "english": "If you cannot hear the interpreter, select the interpretation channel.",
+    "words": [
+      "L138",
+      "L024",
+      "L027",
+      "L136",
+      "L504",
+      "L924",
+      "L494",
+      "L40159"
+    ],
+    "gloss": [
+      "if",
+      "2SG",
+      "NEG",
+      "can",
+      "hear",
+      "interpreter",
+      "choose",
+      "interpretation.channel"
+    ],
+    "rules": [
+      "G08",
+      "G03",
+      "G20"
+    ]
+  },
+  {
+    "id": "D30586",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Lien morashan vani, mi venael nulivunakome.",
+    "english": "I need live captions while the speaker talks.",
+    "words": [
+      "L1260",
+      "L922",
+      "L109",
+      "L023",
+      "L493",
+      "L40160"
+    ],
+    "gloss": [
+      "while",
+      "speaker",
+      "speak",
+      "1SG",
+      "need",
+      "live.caption"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30587",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Nakomeoshan es tu tilan.",
+    "english": "The caption delay is two seconds.",
+    "words": [
+      "L40161",
+      "L030",
+      "L076",
+      "L354"
+    ],
+    "gloss": [
+      "caption.delay",
+      "COP",
+      "two",
+      "second"
+    ],
+    "rules": [
+      "G08",
+      "G04"
+    ]
+  },
+  {
+    "id": "D30588",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Lien vaniar vani, oshakun tirenrekita.",
+    "english": "Mute the host track while the guest speaks.",
+    "words": [
+      "L1260",
+      "L168",
+      "L109",
+      "L888",
+      "L40162"
+    ],
+    "gloss": [
+      "while",
+      "guest",
+      "speak",
+      "mute",
+      "host.track"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30589",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mi laviun suthere en vaniarrekita.",
+    "english": "I hear an echo on the guest track.",
+    "words": [
+      "L023",
+      "L504",
+      "L22329",
+      "L057",
+      "L40163"
+    ],
+    "gloss": [
+      "1SG",
+      "hear",
+      "echo",
+      "LOC",
+      "guest.track"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30590",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Kukusirisunon ra katishel tu kukusimateme.",
+    "english": "The stargazing club postponed two stargazing sessions.",
+    "words": [
+      "L33133",
+      "L079",
+      "L2128",
+      "L076",
+      "L40164"
+    ],
+    "gloss": [
+      "stargazing.club",
+      "PST",
+      "postpone",
+      "two",
+      "stargazing.session"
+    ],
+    "rules": [
+      "G08",
+      "G15"
+    ]
+  },
+  {
+    "id": "D30591",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vona mi ra sothushi vosilkumutu, vosilthakeko ra es mei rethain kei lun.",
+    "english": "After I replaced the eyepiece, the telescope’s angular field of view was wider than the Moon.",
+    "words": [
+      "L373",
+      "L023",
+      "L079",
+      "L1362",
+      "L25079",
+      "L40165",
+      "L079",
+      "L030",
+      "L1252",
+      "L757",
+      "L1255",
+      "L002"
+    ],
+    "gloss": [
+      "after",
+      "1SG",
+      "PST",
+      "replace",
+      "telescope.eyepiece",
+      "telescope’s.angular.field.of.view",
+      "PST",
+      "COP",
+      "more",
+      "wide",
+      "than",
+      "moon"
+    ],
+    "rules": [
+      "G08",
+      "G04",
+      "G15"
+    ]
+  },
+  {
+    "id": "D30592",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Mi vena sol en vosilnasati ma mi ne vena sol en vosilkumutu.",
+    "english": "I see the star in the telescope finder but I don’t see it in the telescope eyepiece.",
+    "words": [
+      "L023",
+      "L087",
+      "L001",
+      "L057",
+      "L40166",
+      "L101",
+      "L023",
+      "L027",
+      "L087",
+      "L001",
+      "L057",
+      "L25079"
+    ],
+    "gloss": [
+      "1SG",
+      "see",
+      "star",
+      "LOC",
+      "telescope.finder",
+      "but",
+      "1SG",
+      "NEG",
+      "see",
+      "star",
+      "LOC",
+      "telescope.eyepiece"
+    ],
+    "rules": [
+      "G08",
+      "G03",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30593",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Silia aerkemoke e memonotosimi en nuselososes.",
+    "english": "Write down the sky brightness and limiting magnitude in the observation diary.",
+    "words": [
+      "L526",
+      "L24147",
+      "L100",
+      "L40167",
+      "L057",
+      "L8291"
+    ],
+    "gloss": [
+      "write.down",
+      "sky.brightness",
+      "and",
+      "limiting.magnitude",
+      "LOC",
+      "observation.diary"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30594",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Tin vela ena telarnukito ale tu nukito?",
+    "english": "Would you like one bill for the whole table or two bills?",
+    "words": [
+      "L049",
+      "L031",
+      "L075",
+      "L40168",
+      "L527",
+      "L076",
+      "L698"
+    ],
+    "gloss": [
+      "2PL",
+      "want",
+      "one",
+      "combined.bill.for.a.table",
+      "or",
+      "two",
+      "bill"
+    ],
+    "rules": [
+      "G08",
+      "G07"
+    ]
+  },
+  {
+    "id": "D30595",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Lai tava ilannukito ta nalir vaniar.",
+    "english": "Please give each guest an individual bill.",
+    "words": [
+      "L074",
+      "L072",
+      "L40169",
+      "L058",
+      "L533",
+      "L168"
+    ],
+    "gloss": [
+      "please",
+      "give",
+      "separate.bill.for.one.diner",
+      "ALL",
+      "each",
+      "guest"
+    ],
+    "rules": [
+      "G08",
+      "G24",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30596",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Vi vela ena lunikokovasun e tu varael.",
+    "english": "We’d like one portion to share and two plates.",
+    "words": [
+      "L026",
+      "L031",
+      "L075",
+      "L40170",
+      "L100",
+      "L076",
+      "L227"
+    ],
+    "gloss": [
+      "1PL",
+      "want",
+      "one",
+      "portion.intended.for.sharing",
+      "and",
+      "two",
+      "plate"
+    ],
+    "rules": [
+      "G08",
+      "G07"
+    ]
+  },
+  {
+    "id": "D30597",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li sai ilankovasun es sil liraun?",
+    "english": "Is this single serving six liraun?",
+    "words": [
+      "L033",
+      "L098",
+      "L40171",
+      "L030",
+      "L145",
+      "L546"
+    ],
+    "gloss": [
+      "Q",
+      "this",
+      "single-serving.portion",
+      "COP",
+      "six",
+      "unit.of.money"
+    ],
+    "rules": [
+      "G08",
+      "G06",
+      "G04"
+    ]
+  },
+  {
+    "id": "D30598",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li nukitothukosi shekithul kisatu?",
+    "english": "Does the bill total include the service charge?",
+    "words": [
+      "L033",
+      "L40172",
+      "L2090",
+      "L30556"
+    ],
+    "gloss": [
+      "Q",
+      "bill.total",
+      "include",
+      "service.charge"
+    ],
+    "rules": [
+      "G08",
+      "G06"
+    ]
+  },
+  {
+    "id": "D30599",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Nukito es san ten liraun ma rushelimthukosi es tu ten liraun.",
+    "english": "The bill is thirty liraun, but payments so far total twenty.",
+    "words": [
+      "L698",
+      "L030",
+      "L077",
+      "L149",
+      "L546",
+      "L101",
+      "L40173",
+      "L030",
+      "L076",
+      "L149",
+      "L546"
+    ],
+    "gloss": [
+      "bill",
+      "COP",
+      "three",
+      "ten",
+      "unit.of.money",
+      "but",
+      "sum.of.payments.received",
+      "COP",
+      "two",
+      "ten",
+      "unit.of.money"
+    ],
+    "rules": [
+      "G08",
+      "G04"
+    ]
+  },
+  {
+    "id": "D30600",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Lai silia telarliriel e liriel na koshem.",
+    "english": "Please write down the table number and the reservation number.",
+    "words": [
+      "L074",
+      "L526",
+      "L40174",
+      "L100",
+      "L395",
+      "L044",
+      "L570"
+    ],
+    "gloss": [
+      "please",
+      "write.down",
+      "table.number",
+      "and",
+      "number",
+      "GEN",
+      "reservation"
+    ],
+    "rules": [
+      "G08",
+      "G24",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30601",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li kokamesomenam na mi es turel?",
+    "english": "Is my takeout order ready?",
+    "words": [
+      "L033",
+      "L40175",
+      "L044",
+      "L023",
+      "L030",
+      "L449"
+    ],
+    "gloss": [
+      "Q",
+      "takeout.order",
+      "GEN",
+      "1SG",
+      "COP",
+      "ready"
+    ],
+    "rules": [
+      "G08",
+      "G06",
+      "G10",
+      "G04"
+    ]
+  },
+  {
+    "id": "D30602",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Tela ti motiru senae, lai rilokan kovasunteramu.",
+    "english": "Please check the portion size before you serve the soup.",
+    "words": [
+      "L372",
+      "L024",
+      "L711",
+      "L069",
+      "L074",
+      "L912",
+      "L40176"
+    ],
+    "gloss": [
+      "before",
+      "2SG",
+      "serve",
+      "soup",
+      "please",
+      "check",
+      "portion.size"
+    ],
+    "rules": [
+      "G08"
+    ]
+  },
+  {
+    "id": "D30603",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Meka kumalanel teliun?",
+    "english": "When does the cooking lesson start?",
+    "words": [
+      "L140",
+      "L40177",
+      "L517"
+    ],
+    "gloss": [
+      "when",
+      "cooking.lesson",
+      "start"
+    ],
+    "rules": [
+      "G08",
+      "G22"
+    ]
+  },
+  {
+    "id": "D30604",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Lai lena oshenulemotha e namethinlerai.",
+    "english": "Please read the allergy warning and the ingredient list.",
+    "words": [
+      "L074",
+      "L088",
+      "L40178",
+      "L100",
+      "L34017"
+    ],
+    "gloss": [
+      "please",
+      "read",
+      "allergy.warning",
+      "and",
+      "ingredient.list"
+    ],
+    "rules": [
+      "G08",
+      "G24"
+    ]
+  },
+  {
+    "id": "D30605",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "text": "Li ti vela silia meniselaki na vaniar?",
+    "english": "Would you like to note the guest’s dietary restriction?",
+    "words": [
+      "L033",
+      "L024",
+      "L031",
+      "L526",
+      "L40179",
+      "L044",
+      "L168"
+    ],
+    "gloss": [
+      "Q",
+      "2SG",
+      "want",
+      "write.down",
+      "dietary.restriction",
+      "GEN",
+      "guest"
+    ],
+    "rules": [
+      "G08",
+      "G06",
+      "G10",
+      "G07"
+    ]
+  },
+  {
+    "id": "D30606",
+    "origin": "new",
+    "sources": [],
+    "text": "Sovikaliriel ra vaira.",
+    "english": "The shelf number changed.",
+    "status": "proposed",
+    "words": [
+      "L40005",
+      "L079",
+      "L119"
+    ],
+    "gloss": [
+      "shelf.number",
+      "PST",
+      "change"
+    ],
+    "rules": [
+      "G08",
+      "G15"
+    ]
+  },
+  {
+    "id": "D30607",
+    "origin": "new",
+    "sources": [],
+    "text": "Sornaliriel ra ne vaira.",
+    "english": "The box number did not change.",
+    "status": "proposed",
+    "words": [
+      "L40007",
+      "L079",
+      "L027",
+      "L119"
+    ],
+    "gloss": [
+      "box.number",
+      "PST",
+      "NEG",
+      "change"
+    ],
+    "rules": [
+      "G08",
+      "G15",
+      "G03"
+    ]
+  },
+  {
+    "id": "D30608",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai sothushi sovikathosashe.",
+    "english": "Please replace the shelf label.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L1362",
+      "L40006"
+    ],
+    "gloss": [
+      "please",
+      "replace",
+      "shelf.label"
+    ],
+    "rules": [
+      "G08",
+      "G24"
+    ]
+  },
+  {
+    "id": "D30609",
+    "origin": "new",
+    "sources": [],
+    "text": "Silia vilemo tanei e vilemo luvi en nivamemotiven.",
+    "english": "Enter the old and new locations in the relocation record.",
+    "status": "proposed",
+    "words": [
+      "L526",
+      "L16450",
+      "L427",
+      "L100",
+      "L16450",
+      "L426",
+      "L057",
+      "L40010"
+    ],
+    "gloss": [
+      "write.down",
+      "location",
+      "old",
+      "and",
+      "location",
+      "new",
+      "LOC",
+      "relocation.record"
+    ],
+    "rules": [
+      "G08",
+      "G13",
+      "G16"
+    ]
+  },
+  {
+    "id": "D30610",
+    "origin": "new",
+    "sources": [],
+    "text": "Letisa ra renaer voltek en tekani na sothetonathisa.",
+    "english": "The librarian found an error in the title of the catalog record.",
+    "status": "proposed",
+    "words": [
+      "L15137",
+      "L079",
+      "L488",
+      "L692",
+      "L057",
+      "L2059",
+      "L044",
+      "L40002"
+    ],
+    "gloss": [
+      "librarian",
+      "PST",
+      "find",
+      "mistake",
+      "LOC",
+      "title",
+      "GEN",
+      "catalog.record"
+    ],
+    "rules": [
+      "G08",
+      "G10",
+      "G15"
+    ]
+  },
+  {
+    "id": "D30611",
+    "origin": "new",
+    "sources": [],
+    "text": "Sa ra meshatin nathisathemason.",
+    "english": "They corrected the duplicate record.",
+    "status": "proposed",
+    "words": [
+      "L047",
+      "L079",
+      "L2082",
+      "L40055"
+    ],
+    "gloss": [
+      "3SG",
+      "PST",
+      "correct",
+      "record.copy"
+    ],
+    "rules": [
+      "G08",
+      "G15"
+    ]
+  },
+  {
+    "id": "D30612",
+    "origin": "new",
+    "sources": [],
+    "text": "Sa ra ne vaira thuvota.",
+    "english": "They did not change the original document.",
+    "status": "proposed",
+    "words": [
+      "L047",
+      "L079",
+      "L027",
+      "L119",
+      "L1470"
+    ],
+    "gloss": [
+      "3SG",
+      "PST",
+      "NEG",
+      "change",
+      "original"
+    ],
+    "rules": [
+      "G15",
+      "G03"
+    ]
+  },
+  {
+    "id": "D30613",
+    "origin": "new",
+    "sources": [],
+    "text": "Vi ra lareni tu tethutusikoshe.",
+    "english": "We visited two sampling sites.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L079",
+      "L1573",
+      "L076",
+      "L40082"
+    ],
+    "gloss": [
+      "1PL",
+      "PST",
+      "visit",
+      "two",
+      "sampling.site"
+    ],
+    "rules": [
+      "G08",
+      "G14",
+      "G15"
+    ]
+  },
+  {
+    "id": "D30614",
+    "origin": "new",
+    "sources": [],
+    "text": "Umoko tevimkunolo ra es tu metar.",
+    "english": "Upstream the sensor depth was two meters.",
+    "status": "proposed",
+    "words": [
+      "L31373",
+      "L40074",
+      "L079",
+      "L030",
+      "L076",
+      "L153"
+    ],
+    "gloss": [
+      "upstream",
+      "sensor.depth",
+      "PST",
+      "COP",
+      "two",
+      "meter"
+    ],
+    "rules": [
+      "G44",
+      "G08",
+      "G15",
+      "G04"
+    ]
+  },
+  {
+    "id": "D30615",
+    "origin": "new",
+    "sources": [],
+    "text": "Unava tevimkunolo ra es tu metar.",
+    "english": "Downstream the sensor depth was two meters.",
+    "status": "proposed",
+    "words": [
+      "L31372",
+      "L40074",
+      "L079",
+      "L030",
+      "L076",
+      "L153"
+    ],
+    "gloss": [
+      "downstream",
+      "sensor.depth",
+      "PST",
+      "COP",
+      "two",
+      "meter"
+    ],
+    "rules": [
+      "G44",
+      "G08",
+      "G15",
+      "G04"
+    ]
+  },
+  {
+    "id": "D30616",
+    "origin": "new",
+    "sources": [],
+    "text": "Umoko tiraretami ra es ten. Unava tiraretami ra es oru.",
+    "english": "The water temperature was ten upstream and eight downstream.",
+    "status": "proposed",
+    "words": [
+      "L31373",
+      "L11153",
+      "L079",
+      "L030",
+      "L149",
+      "L31372",
+      "L11153",
+      "L079",
+      "L030",
+      "L147"
+    ],
+    "gloss": [
+      "upstream",
+      "water.temperature",
+      "PST",
+      "COP",
+      "ten",
+      "downstream",
+      "water.temperature",
+      "PST",
+      "COP",
+      "eight"
+    ],
+    "rules": [
+      "G44",
+      "G08",
+      "G15",
+      "G04"
+    ]
+  },
+  {
+    "id": "D30617",
+    "origin": "new",
+    "sources": [],
+    "text": "Eran vi ra ovitun terake.",
+    "english": "Yesterday we measured rainfall.",
+    "status": "proposed",
+    "words": [
+      "L082",
+      "L026",
+      "L079",
+      "L915",
+      "L31460"
+    ],
+    "gloss": [
+      "yesterday",
+      "1PL",
+      "PST",
+      "measure",
+      "rainfall"
+    ],
+    "rules": [
+      "G15",
+      "G01"
+    ]
+  },
+  {
+    "id": "D30618",
+    "origin": "new",
+    "sources": [],
+    "text": "Ira vi ra sira kinova.",
+    "english": "Today we wrote the report.",
+    "status": "proposed",
+    "words": [
+      "L081",
+      "L026",
+      "L079",
+      "L089",
+      "L689"
+    ],
+    "gloss": [
+      "today",
+      "1PL",
+      "PST",
+      "write",
+      "report"
+    ],
+    "rules": [
+      "G15",
+      "G01"
+    ]
+  },
+  {
+    "id": "D30619",
+    "origin": "new",
+    "sources": [],
+    "text": "Lunae vi lu rilokan telivu.",
+    "english": "Tomorrow we will check the forecast.",
+    "status": "proposed",
+    "words": [
+      "L083",
+      "L026",
+      "L080",
+      "L912",
+      "L6825"
+    ],
+    "gloss": [
+      "tomorrow",
+      "1PL",
+      "FUT",
+      "check",
+      "forecast"
+    ],
+    "rules": [
+      "G15",
+      "G01"
+    ]
+  },
+  {
+    "id": "D30620",
+    "origin": "new",
+    "sources": [],
+    "text": "Tela ti sotaku retuna, rilokan nuselovelir.",
+    "english": "Check the observation date before copying the table.",
+    "status": "proposed",
+    "words": [
+      "L372",
+      "L024",
+      "L919",
+      "L22062",
+      "L912",
+      "L40112"
+    ],
+    "gloss": [
+      "before",
+      "2SG",
+      "copy",
+      "table",
+      "check",
+      "observation.date"
+    ],
+    "rules": [
+      "G08",
+      "G32",
+      "G13"
+    ]
+  },
+  {
+    "id": "D30621",
+    "origin": "new",
+    "sources": [],
+    "text": "Relairumeto ra rutori venturovunosu.",
+    "english": "The station announcer reported a platform change.",
+    "status": "proposed",
+    "words": [
+      "L36383",
+      "L079",
+      "L15978",
+      "L40122"
+    ],
+    "gloss": [
+      "station.announcer",
+      "PST",
+      "announce",
+      "platform.change"
+    ],
+    "rules": [
+      "G08",
+      "G15"
+    ]
+  },
+  {
+    "id": "D30622",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai rilokan venturoliriel en kathivoniraun.",
+    "english": "Please check the platform number on the departure screen.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L912",
+      "L40125",
+      "L057",
+      "L40128"
+    ],
+    "gloss": [
+      "please",
+      "check",
+      "platform.number",
+      "LOC",
+      "departure.screen"
+    ],
+    "rules": [
+      "G08",
+      "G24",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30623",
+    "origin": "new",
+    "sources": [],
+    "text": "Kathivovel ne vaira.",
+    "english": "The departure time does not change.",
+    "status": "proposed",
+    "words": [
+      "L21469",
+      "L027",
+      "L119"
+    ],
+    "gloss": [
+      "departure.time",
+      "NEG",
+      "change"
+    ],
+    "rules": [
+      "G08",
+      "G03"
+    ]
+  },
+  {
+    "id": "D30624",
+    "origin": "new",
+    "sources": [],
+    "text": "Li ti venael tetotovenamu?",
+    "english": "Do you need boarding assistance?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L024",
+      "L493",
+      "L40133"
+    ],
+    "gloss": [
+      "Q",
+      "2SG",
+      "need",
+      "boarding.assistance"
+    ],
+    "rules": [
+      "G08",
+      "G06"
+    ]
+  },
+  {
+    "id": "D30625",
+    "origin": "new",
+    "sources": [],
+    "text": "Ne. Mi venael semunovenamu.",
+    "english": "No. I need assistance changing services.",
+    "status": "proposed",
+    "words": [
+      "L027",
+      "L023",
+      "L493",
+      "L40134"
+    ],
+    "gloss": [
+      "no",
+      "1SG",
+      "need",
+      "transfer.assistance"
+    ],
+    "rules": [
+      "G08",
+      "G09"
+    ]
+  },
+  {
+    "id": "D30626",
+    "origin": "new",
+    "sources": [],
+    "text": "Ka venamutasamu es?",
+    "english": "Where is the assistance point?",
+    "status": "proposed",
+    "words": [
+      "L040",
+      "L40137",
+      "L030"
+    ],
+    "gloss": [
+      "where",
+      "assistance.point",
+      "COP"
+    ],
+    "rules": [
+      "G08",
+      "G12",
+      "G05"
+    ]
+  },
+  {
+    "id": "D30627",
+    "origin": "new",
+    "sources": [],
+    "text": "Reshiku na tiren es kimoran.",
+    "english": "The host’s voice is clear.",
+    "status": "proposed",
+    "words": [
+      "L852",
+      "L044",
+      "L169",
+      "L030",
+      "L1080"
+    ],
+    "gloss": [
+      "voice",
+      "GEN",
+      "host",
+      "COP",
+      "clear"
+    ],
+    "rules": [
+      "G04",
+      "G10"
+    ]
+  },
+  {
+    "id": "D30628",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi laviun suthere en vaniarrekita.",
+    "english": "I hear an echo on the guest track.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L504",
+      "L22329",
+      "L057",
+      "L40163"
+    ],
+    "gloss": [
+      "1SG",
+      "hear",
+      "echo",
+      "LOC",
+      "guest.track"
+    ],
+    "rules": [
+      "G01",
+      "G12",
+      "G08"
+    ]
+  },
+  {
+    "id": "D30629",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai oshakun tirenrekita. Lai kurethim vaniarrekita.",
+    "english": "Please mute the host track and replay the guest track.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L888",
+      "L40162",
+      "L074",
+      "L889",
+      "L40163"
+    ],
+    "gloss": [
+      "please",
+      "mute",
+      "host.track",
+      "please",
+      "replay",
+      "guest.track"
+    ],
+    "rules": [
+      "G24",
+      "G08"
+    ]
+  },
+  {
+    "id": "D30630",
+    "origin": "new",
+    "sources": [],
+    "text": "Velan mi laviun morashan.",
+    "english": "I hear the speaker now.",
+    "status": "proposed",
+    "words": [
+      "L086",
+      "L023",
+      "L504",
+      "L922"
+    ],
+    "gloss": [
+      "now",
+      "1SG",
+      "hear",
+      "speaker"
+    ],
+    "rules": [
+      "G15",
+      "G01"
+    ]
+  },
+  {
+    "id": "D30631",
+    "origin": "new",
+    "sources": [],
+    "text": "Ri nulivunakome es lorin.",
+    "english": "The live captions are late.",
+    "status": "proposed",
+    "words": [
+      "L133",
+      "L40160",
+      "L030",
+      "L362"
+    ],
+    "gloss": [
+      "PL",
+      "live.caption",
+      "COP",
+      "late"
+    ],
+    "rules": [
+      "G19",
+      "G08",
+      "G04"
+    ]
+  },
+  {
+    "id": "D30632",
+    "origin": "new",
+    "sources": [],
+    "text": "Nakomeoshan es tu tilan.",
+    "english": "The caption delay is two seconds.",
+    "status": "proposed",
+    "words": [
+      "L40161",
+      "L030",
+      "L076",
+      "L354"
+    ],
+    "gloss": [
+      "caption.delay",
+      "COP",
+      "two",
+      "second"
+    ],
+    "rules": [
+      "G08",
+      "G23",
+      "G04"
+    ]
+  },
+  {
+    "id": "D30633",
+    "origin": "new",
+    "sources": [],
+    "text": "Kukusirisunon ra katishel tu kukusimateme.",
+    "english": "The stargazing club postponed two observing sessions.",
+    "status": "proposed",
+    "words": [
+      "L33133",
+      "L079",
+      "L2128",
+      "L076",
+      "L40164"
+    ],
+    "gloss": [
+      "stargazing.club",
+      "PST",
+      "postpone",
+      "two",
+      "stargazing.session"
+    ],
+    "rules": [
+      "G08",
+      "G15",
+      "G14"
+    ]
+  },
+  {
+    "id": "D30634",
+    "origin": "new",
+    "sources": [],
+    "text": "Ka vi lu reni?",
+    "english": "Where will we meet?",
+    "status": "proposed",
+    "words": [
+      "L040",
+      "L026",
+      "L080",
+      "L477"
+    ],
+    "gloss": [
+      "where",
+      "1PL",
+      "FUT",
+      "meet"
+    ],
+    "rules": [
+      "G05",
+      "G15"
+    ]
+  },
+  {
+    "id": "D30635",
+    "origin": "new",
+    "sources": [],
+    "text": "Vi lu reni kaviun vosil.",
+    "english": "We will meet beside the telescope.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L080",
+      "L477",
+      "L316",
+      "L3908"
+    ],
+    "gloss": [
+      "1PL",
+      "FUT",
+      "meet",
+      "beside",
+      "telescope"
+    ],
+    "rules": [
+      "G12",
+      "G15"
+    ]
+  },
+  {
+    "id": "D30636",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi vena sol en vosilnasati.",
+    "english": "I see a star in the finder.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L087",
+      "L001",
+      "L057",
+      "L40166"
+    ],
+    "gloss": [
+      "1SG",
+      "see",
+      "star",
+      "LOC",
+      "telescope.finder"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30637",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi ne vena sol en vosilkumutu.",
+    "english": "I do not see the star through the eyepiece.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L027",
+      "L087",
+      "L001",
+      "L057",
+      "L25079"
+    ],
+    "gloss": [
+      "1SG",
+      "NEG",
+      "see",
+      "star",
+      "LOC",
+      "telescope.eyepiece"
+    ],
+    "rules": [
+      "G08",
+      "G03",
+      "G12"
+    ]
+  },
+  {
+    "id": "D30638",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai rilokan vosilkumutu.",
+    "english": "Please check the eyepiece.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L912",
+      "L25079"
+    ],
+    "gloss": [
+      "please",
+      "check",
+      "telescope.eyepiece"
+    ],
+    "rules": [
+      "G24",
+      "G08"
+    ]
+  },
+  {
+    "id": "D30639",
+    "origin": "new",
+    "sources": [],
+    "text": "Li tin vela tu ilankovasun?",
+    "english": "Would you like two individual servings?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L049",
+      "L031",
+      "L076",
+      "L40171"
+    ],
+    "gloss": [
+      "Q",
+      "2PL",
+      "want",
+      "two",
+      "single-serving.portion"
+    ],
+    "rules": [
+      "G06",
+      "G08",
+      "G14"
+    ]
+  },
+  {
+    "id": "D30640",
+    "origin": "new",
+    "sources": [],
+    "text": "Ne, vi vela ena lunikokovasun.",
+    "english": "No, we would like one portion to share.",
+    "status": "proposed",
+    "words": [
+      "L027",
+      "L026",
+      "L031",
+      "L075",
+      "L40170"
+    ],
+    "gloss": [
+      "no",
+      "1PL",
+      "want",
+      "one",
+      "portion.intended.for.sharing"
+    ],
+    "rules": [
+      "G09",
+      "G07",
+      "G08"
+    ]
+  },
+  {
+    "id": "D30641",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai tavai tu varael.",
+    "english": "Please bring two plates.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L480",
+      "L076",
+      "L227"
+    ],
+    "gloss": [
+      "please",
+      "bring",
+      "two",
+      "plate"
+    ],
+    "rules": [
+      "G24",
+      "G14"
+    ]
+  },
+  {
+    "id": "D30642",
+    "origin": "new",
+    "sources": [],
+    "text": "Nukitothukosi es san ten liraun.",
+    "english": "The bill total is thirty units.",
+    "status": "proposed",
+    "words": [
+      "L40172",
+      "L030",
+      "L077",
+      "L149",
+      "L546"
+    ],
+    "gloss": [
+      "bill.total",
+      "COP",
+      "three",
+      "ten",
+      "unit.of.money"
+    ],
+    "rules": [
+      "G08",
+      "G26",
+      "G23"
+    ]
+  },
+  {
+    "id": "D30643",
+    "origin": "new",
+    "sources": [],
+    "text": "Rushelimthukosi es tu ten liraun.",
+    "english": "The payments received total twenty units.",
+    "status": "proposed",
+    "words": [
+      "L40173",
+      "L030",
+      "L076",
+      "L149",
+      "L546"
+    ],
+    "gloss": [
+      "payment.total",
+      "COP",
+      "two",
+      "ten",
+      "unit.of.money"
+    ],
+    "rules": [
+      "G08",
+      "G26",
+      "G23"
+    ]
+  },
+  {
+    "id": "D30644",
+    "origin": "new",
+    "sources": [],
+    "text": "Vai lu kirael ten liraun?",
+    "english": "Who will pay ten units?",
+    "status": "proposed",
+    "words": [
+      "L139",
+      "L080",
+      "L495",
+      "L149",
+      "L546"
+    ],
+    "gloss": [
+      "who",
+      "FUT",
+      "pay",
+      "ten",
+      "unit.of.money"
+    ],
+    "rules": [
+      "G22",
+      "G15",
+      "G26"
+    ]
   }
 ]

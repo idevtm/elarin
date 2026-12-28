@@ -1,0 +1,940 @@
+[
+  {
+    "code": "a",
+    "title": "Archives and exhibits",
+    "probe": "A visitor asks for the original but is handed a duplicate. Which identifiers should the catalog entry and shelf label carry?",
+    "finding": "The original, a facsimile and an archive record already have words. A catalog database entry needs to be distinguished from the record of an object’s history.",
+    "entries": [
+      {
+        "word": "L40002",
+        "example": "D30428",
+        "need": "Duplicate the catalog metadata while retaining the source record."
+      },
+      {
+        "word": "L40003",
+        "example": "D30429",
+        "need": "Locate a paper entry when the database is unavailable."
+      },
+      {
+        "word": "L40004",
+        "example": "D30430",
+        "need": "Match an exhibition listing to a displayed object."
+      },
+      {
+        "word": "L40005",
+        "example": "D30431",
+        "need": "Update the precise shelf after a move."
+      },
+      {
+        "word": "L40006",
+        "example": "D30432",
+        "need": "Relabel the shelving without changing box identifiers."
+      },
+      {
+        "word": "L40007",
+        "example": "D30433",
+        "need": "Retrieve a named folder from a numbered container."
+      },
+      {
+        "word": "L40008",
+        "example": "D30434",
+        "need": "Report an illegible container label after a leak."
+      },
+      {
+        "word": "L40009",
+        "example": "D30435",
+        "need": "Select one folder from a box for consultation."
+      },
+      {
+        "word": "L40010",
+        "example": "D30436",
+        "need": "Reconstruct the last move of an artifact."
+      },
+      {
+        "word": "L40011",
+        "example": "D30437",
+        "need": "Distinguish a home location from the current display site."
+      },
+      {
+        "word": "L40012",
+        "example": "D30438",
+        "need": "Identify an object across changing exhibition catalogs."
+      },
+      {
+        "word": "L40013",
+        "example": "D30439",
+        "need": "Find uncataloged items during a stock check."
+      },
+      {
+        "word": "L40014",
+        "example": "D30440",
+        "need": "Trace successive title holders separately from exhibition venues."
+      },
+      {
+        "word": "L40015",
+        "example": "D30441",
+        "need": "Verify restrictions accompanying a gift."
+      },
+      {
+        "word": "L40016",
+        "example": "D30442",
+        "need": "Ask staff to retrieve a particular archival unit."
+      },
+      {
+        "word": "L40017",
+        "example": "D30443",
+        "need": "Separate a seat booking from a request for documents. Read lenatorin + koshem. Lena + torinkoshem would separate the verb read from a room booking."
+      },
+      {
+        "word": "L40018",
+        "example": "D30444",
+        "need": "Direct researchers to the list of handwritten holdings."
+      },
+      {
+        "word": "L40019",
+        "example": "D30445",
+        "need": "Route object inquiries to the person responsible for a collection."
+      },
+      {
+        "word": "L40020",
+        "example": "D30446",
+        "need": "Plan preventive care for a whole collection."
+      },
+      {
+        "word": "L40021",
+        "example": "D30447",
+        "need": "Keep digital holdings usable across software changes."
+      },
+      {
+        "word": "L40022",
+        "example": "D30448",
+        "need": "Set aside a protected copy distinct from the copy for readers."
+      },
+      {
+        "word": "L40023",
+        "example": "D30449",
+        "need": "File a report after an object is broken."
+      },
+      {
+        "word": "L40024",
+        "example": "D30450",
+        "need": "Document a specific defect for subsequent comparison."
+      },
+      {
+        "word": "L40025",
+        "example": "D30451",
+        "need": "Distinguish wetting from ordinary wear."
+      },
+      {
+        "word": "L40026",
+        "example": "D30452",
+        "need": "Record smoke deposits separately from direct burning."
+      },
+      {
+        "word": "L40027",
+        "example": "D30453",
+        "need": "Identify fungal deterioration in previously wet papers."
+      },
+      {
+        "word": "L40028",
+        "example": "D30454",
+        "need": "Distinguish feeding holes from a torn cover."
+      },
+      {
+        "word": "L40029",
+        "example": "D30455",
+        "need": "Explain fading caused by prolonged illumination."
+      },
+      {
+        "word": "L40030",
+        "example": "D30456",
+        "need": "Record moisture conditions alongside temperature."
+      },
+      {
+        "word": "L40031",
+        "example": "D30457",
+        "need": "Verify that excessive moisture triggers a warning."
+      },
+      {
+        "word": "L40032",
+        "example": "D30458",
+        "need": "Check security on the case independently of gallery doors."
+      },
+      {
+        "word": "L40033",
+        "example": "D30459",
+        "need": "Adjust the illumination inside one case."
+      },
+      {
+        "word": "L40034",
+        "example": "D30460",
+        "need": "Identify damage to glazing independently of the object behind it."
+      },
+      {
+        "word": "L40035",
+        "example": "D30461",
+        "need": "Track moisture inside an enclosed exhibit."
+      },
+      {
+        "word": "L40036",
+        "example": "D30462",
+        "need": "Trace earlier interventions before another repair."
+      },
+      {
+        "word": "L40037",
+        "example": "D30463",
+        "need": "Document the outcome of restoration separately from the plan."
+      },
+      {
+        "word": "L40038",
+        "example": "D30464",
+        "need": "Record a manuscript before intervention."
+      },
+      {
+        "word": "L40039",
+        "example": "D30465",
+        "need": "Specify resewing work separately from page repairs."
+      },
+      {
+        "word": "L40040",
+        "example": "D30466",
+        "need": "Request work limited to the back of a volume."
+      },
+      {
+        "word": "L40041",
+        "example": "D30467",
+        "need": "Locate a rip near the fold of a leaf."
+      },
+      {
+        "word": "L40042",
+        "example": "D30468",
+        "need": "Identify an accidental ink mark before cleaning."
+      },
+      {
+        "word": "L40043",
+        "example": "D30469",
+        "need": "Order an enclosure specifically for loose manuscript material."
+      },
+      {
+        "word": "L40044",
+        "example": "D30470",
+        "need": "Offer a three-dimensional representation visitors can explore by touch."
+      },
+      {
+        "word": "L40045",
+        "example": "D30471",
+        "need": "Explain a mechanism through raised outlines."
+      },
+      {
+        "word": "L40046",
+        "example": "D30472",
+        "need": "Identify objects designed for hands-on exploration."
+      },
+      {
+        "word": "L40047",
+        "example": "D30473",
+        "need": "Schedule a guided session with supervised handling."
+      },
+      {
+        "word": "L40048",
+        "example": "D30474",
+        "need": "Offer portable information beyond individual braille labels."
+      },
+      {
+        "word": "L40049",
+        "example": "D30475",
+        "need": "Let readers browse the holdings in braille."
+      },
+      {
+        "word": "L40050",
+        "example": "D30476",
+        "need": "Offer a signed tour separately from spoken tours."
+      },
+      {
+        "word": "L40051",
+        "example": "D30477",
+        "need": "Provide signed content when an interpreter is unavailable."
+      },
+      {
+        "word": "L40052",
+        "example": "D30478",
+        "need": "Give readers the full text of the recorded commentary."
+      },
+      {
+        "word": "L40053",
+        "example": "D30479",
+        "need": "Link a displayed object to its commentary track."
+      },
+      {
+        "word": "L40054",
+        "example": "D30480",
+        "need": "Replace outdated recorded commentary separately from the headset."
+      },
+      {
+        "word": "L40055",
+        "example": "D30481",
+        "need": "Edit only the duplicate during catalog reconciliation."
+      },
+      {
+        "word": "L40056",
+        "example": "D30482",
+        "need": "Flag a transcription mistake introduced by the cataloger."
+      },
+      {
+        "word": "L40057",
+        "example": "D30483",
+        "need": "Submit an amended entry without modifying the object label."
+      },
+      {
+        "word": "L40058",
+        "example": "D30484",
+        "need": "Request reproductions of selected leaves."
+      },
+      {
+        "word": "L40059",
+        "example": "D30485",
+        "need": "Demonstrate authorization to photograph restricted material."
+      },
+      {
+        "word": "L40060",
+        "example": "D30486",
+        "need": "Trace previous displays independently of changes in ownership."
+      },
+      {
+        "word": "L40061",
+        "example": "D30487",
+        "need": "Arrange a temporary transfer without transferring ownership."
+      },
+      {
+        "word": "L40062",
+        "example": "D30488",
+        "need": "Track borrowed items against named borrowers."
+      },
+      {
+        "word": "L40063",
+        "example": "D30489",
+        "need": "Protect flat sheets in a shallow drawer during relocation."
+      },
+      {
+        "word": "L40064",
+        "example": "D30490",
+        "need": "Direct a researcher to cartographic holdings."
+      },
+      {
+        "word": "L40065",
+        "example": "D30491",
+        "need": "Inspect protective packaging before an artwork travels."
+      },
+      {
+        "word": "L40066",
+        "example": "D30492",
+        "need": "Check the base separately when planning installation."
+      },
+      {
+        "word": "L40067",
+        "example": "D30493",
+        "need": "Show the suggested sequence of galleries on a visitor map."
+      },
+      {
+        "word": "L40068",
+        "example": "D30494",
+        "need": "Plan room lighting for a specific installation."
+      },
+      {
+        "word": "L40069",
+        "example": "D30495",
+        "need": "Provide spoken narration alongside a silent exhibition video."
+      }
+    ]
+  },
+  {
+    "code": "b",
+    "title": "Water and weather",
+    "probe": "Two readings were taken at different stations. Which coordinates locate the gauge, and which times describe the observations?",
+    "finding": "The M19 glossary already distinguishes river discharge and current speed. Keep those words. Separate a gauge’s position from what it measured and when.",
+    "entries": [
+      {
+        "word": "L40070",
+        "example": "D30496",
+        "need": "Locate the instrument when the observer stands on a distant bridge."
+      },
+      {
+        "word": "L40071",
+        "example": "D30497",
+        "need": "Identify the zero reference before comparing river stages."
+      },
+      {
+        "word": "L40072",
+        "example": "D30498",
+        "need": "Tie a local zero to the vertical reference used in a survey."
+      },
+      {
+        "word": "L40073",
+        "example": "D30499",
+        "need": "Join observations to the right station when names repeat."
+      },
+      {
+        "word": "L40074",
+        "example": "D30500",
+        "need": "Locate a submerged probe in the water column."
+      },
+      {
+        "word": "L40075",
+        "example": "D30501",
+        "need": "Compare wind readings taken at different heights."
+      },
+      {
+        "word": "L40076",
+        "example": "D30502",
+        "need": "Determine which calibration applied on the observation day."
+      },
+      {
+        "word": "L40077",
+        "example": "D30503",
+        "need": "Distinguish the region surveyed from the point sampled."
+      },
+      {
+        "word": "L40078",
+        "example": "D30504",
+        "need": "Separate tabulated survey results from the survey map."
+      },
+      {
+        "word": "L40079",
+        "example": "D30505",
+        "need": "Check whether a mapped boundary follows the channel."
+      },
+      {
+        "word": "L40080",
+        "example": "D30506",
+        "need": "Recover a specific surveyed position after a channel shift."
+      },
+      {
+        "word": "L40081",
+        "example": "D30507",
+        "need": "Date the visit separately from publication."
+      },
+      {
+        "word": "L40082",
+        "example": "D30508",
+        "need": "Check whether the water came from the observation point."
+      },
+      {
+        "word": "L40083",
+        "example": "D30509",
+        "need": "Separate bottle collection from a later instrument observation."
+      },
+      {
+        "word": "L40084",
+        "example": "D30510",
+        "need": "Distinguish sample depth from the full river depth."
+      },
+      {
+        "word": "L40085",
+        "example": "D30511",
+        "need": "Describe spacing between repeated collections."
+      },
+      {
+        "word": "L40086",
+        "example": "D30512",
+        "need": "Match a bottle to its entry in a register."
+      },
+      {
+        "word": "L40087",
+        "example": "D30513",
+        "need": "Identify where collection details are physically recorded."
+      },
+      {
+        "word": "L40088",
+        "example": "D30514",
+        "need": "Distinguish the collection vessel from a drinking bottle."
+      },
+      {
+        "word": "L40089",
+        "example": "D30515",
+        "need": "Distinguish material taken at the surface from a full core."
+      },
+      {
+        "word": "L40090",
+        "example": "D30516",
+        "need": "Record the span of one channel in a divided river."
+      },
+      {
+        "word": "L40091",
+        "example": "D30517",
+        "need": "Report a difference over time separately from the absolute level."
+      },
+      {
+        "word": "L40092",
+        "example": "D30518",
+        "need": "Document a field determination of volume per time apart from a speed test."
+      },
+      {
+        "word": "L40093",
+        "example": "D30519",
+        "need": "Check unit compatibility before comparing two flows."
+      },
+      {
+        "word": "L40094",
+        "example": "D30520",
+        "need": "Identify which plot tracks discharge rather than stage."
+      },
+      {
+        "word": "L40095",
+        "example": "D30521",
+        "need": "Keep mass per volume distinct from optical turbidity."
+      },
+      {
+        "word": "L40096",
+        "example": "D30522",
+        "need": "Record how much material was recovered independently of its bulk volume."
+      },
+      {
+        "word": "L40097",
+        "example": "D30523",
+        "need": "Identify the instrument behind a sudden clarity change."
+      },
+      {
+        "word": "L40098",
+        "example": "D30524",
+        "need": "Distinguish an observation well from a natural groundwater outlet."
+      },
+      {
+        "word": "L40099",
+        "example": "D30525",
+        "need": "Relate runoff volume to the land area draining to the gauge."
+      },
+      {
+        "word": "L40100",
+        "example": "D30526",
+        "need": "Check which streams belong to the basin under study."
+      },
+      {
+        "word": "L40101",
+        "example": "D30527",
+        "need": "Express runoff as a depth spread over the watershed."
+      },
+      {
+        "word": "L40102",
+        "example": "D30528",
+        "need": "Document how long flooding lasted separately from its depth."
+      },
+      {
+        "word": "L40103",
+        "example": "D30529",
+        "need": "Quantify inundated land separately from the mapped hazard zone."
+      },
+      {
+        "word": "L40104",
+        "example": "D30530",
+        "need": "Separate the first arrival of floodwater from the highest level."
+      },
+      {
+        "word": "L40105",
+        "example": "D30531",
+        "need": "Compare crest timing across gauges without comparing peak magnitudes."
+      },
+      {
+        "word": "L40106",
+        "example": "D30532",
+        "need": "Name the upper turning point alongside the existing low tide."
+      },
+      {
+        "word": "L40107",
+        "example": "D30533",
+        "need": "Identify the time column rather than the height column in a tide table."
+      },
+      {
+        "word": "L40108",
+        "example": "D30534",
+        "need": "Check whether a prediction covers the same hours as a later observation."
+      },
+      {
+        "word": "L40109",
+        "example": "D30535",
+        "need": "Quantify one weather prediction’s discrepancy separately from instrument error."
+      },
+      {
+        "word": "L40110",
+        "example": "D30536",
+        "need": "Distinguish a predictive chart from a chart of measured values."
+      },
+      {
+        "word": "L40111",
+        "example": "D30537",
+        "need": "Keep a dated sequence of local weather observations apart from a single report."
+      },
+      {
+        "word": "L40112",
+        "example": "D30538",
+        "need": "Separate readings at the same hour on consecutive days."
+      },
+      {
+        "word": "L40113",
+        "example": "D30539",
+        "need": "Distinguish tabulated observations from model output in a mixed report."
+      },
+      {
+        "word": "L40114",
+        "example": "D30540",
+        "need": "Accumulate rainfall for a single event across calendar days."
+      },
+      {
+        "word": "L40115",
+        "example": "D30541",
+        "need": "Recover short bursts obscured by daily totals."
+      },
+      {
+        "word": "L40116",
+        "example": "D30542",
+        "need": "Identify a field survey documenting snowpack conditions."
+      },
+      {
+        "word": "L40117",
+        "example": "D30543",
+        "need": "Compare the pace of melting with the river response."
+      },
+      {
+        "word": "L40118",
+        "example": "D30544",
+        "need": "Distinguish hours of actual sunshine from daylight hours."
+      },
+      {
+        "word": "L40119",
+        "example": "D30545",
+        "need": "Match a brief wind peak to the weather log."
+      },
+      {
+        "word": "L40120",
+        "example": "D30546",
+        "need": "Keep averaged wind speed separate from a short gust."
+      },
+      {
+        "word": "L40121",
+        "example": "D30547",
+        "need": "Compare pressure changes over observation windows of unequal lengths."
+      }
+    ]
+  },
+  {
+    "code": "c",
+    "title": "Accessible travel",
+    "probe": "A passenger needs help changing trains after a platform change. Did the departure time also change?",
+    "finding": "Existing terms cover step-free access, assisted boarding and departure time. The key distinction is which part of the trip changed and which help is needed.",
+    "entries": [
+      {
+        "word": "L40122",
+        "example": "D30548",
+        "need": "Tell riders to check where the train leaves even when the time is unchanged."
+      },
+      {
+        "word": "L40123",
+        "example": "D30549",
+        "need": "Describe a retimed departure that could be earlier as well as later."
+      },
+      {
+        "word": "L40124",
+        "example": "D30550",
+        "need": "Distinguish a reassigned airport gate from a change of terminal."
+      },
+      {
+        "word": "L40125",
+        "example": "D30551",
+        "need": "Ask for the numeral missed in a station announcement."
+      },
+      {
+        "word": "L40126",
+        "example": "D30552",
+        "need": "Find the platform for the onward leg during a transfer."
+      },
+      {
+        "word": "L40127",
+        "example": "D30553",
+        "need": "Arrange a pickup where a train arrives rather than where the next one leaves."
+      },
+      {
+        "word": "L40128",
+        "example": "D30554",
+        "need": "Direct a passenger to outbound information when arrival screens are nearby."
+      },
+      {
+        "word": "L40129",
+        "example": "D30555",
+        "need": "Distinguish a notice of lateness from a cancellation notice."
+      },
+      {
+        "word": "L40130",
+        "example": "D30556",
+        "need": "Explain missing the name of a stop during a ride."
+      },
+      {
+        "word": "L40131",
+        "example": "D30557",
+        "need": "Report which channel of a station message failed to reach the passenger."
+      },
+      {
+        "word": "L40132",
+        "example": "D30558",
+        "need": "Request the visible counterpart of a spoken announcement."
+      },
+      {
+        "word": "L40133",
+        "example": "D30559",
+        "need": "Request staff help getting on board as a separate bookable service."
+      },
+      {
+        "word": "L40134",
+        "example": "D30560",
+        "need": "Arrange an escort between services when the passenger can board independently."
+      },
+      {
+        "word": "L40135",
+        "example": "D30561",
+        "need": "Arrange help at the destination even if none was needed at departure."
+      },
+      {
+        "word": "L40136",
+        "example": "D30562",
+        "need": "Check whether a request for help was received separately from a travel booking."
+      },
+      {
+        "word": "L40137",
+        "example": "D30563",
+        "need": "Agree where to meet station assistance staff away from a ticket counter."
+      },
+      {
+        "word": "L40138",
+        "example": "D30564",
+        "need": "Locate the physical control that summons staff instead of calling the elevator."
+      },
+      {
+        "word": "L40139",
+        "example": "D30565",
+        "need": "Check room for a passenger remaining in a wheelchair separately from seat availability."
+      },
+      {
+        "word": "L40140",
+        "example": "D30566",
+        "need": "Check whether an entire change of services can be made without stairs."
+      },
+      {
+        "word": "L40141",
+        "example": "D30567",
+        "need": "Plan a way out when the accessible entrance serves only incoming passengers."
+      },
+      {
+        "word": "L40142",
+        "example": "D30568",
+        "need": "Ask about the step into the vehicle separately from the approach to the stop."
+      },
+      {
+        "word": "L40143",
+        "example": "D30569",
+        "need": "Ask how passengers reach a platform beyond the ticket gates."
+      },
+      {
+        "word": "L40144",
+        "example": "D30570",
+        "need": "Locate an ordinary station lift separately from a vehicle wheelchair lift."
+      },
+      {
+        "word": "L40145",
+        "example": "D30571",
+        "need": "Report loss of the lift while train service continues."
+      },
+      {
+        "word": "L40146",
+        "example": "D30572",
+        "need": "Explain why one entrance is unavailable while the station remains open."
+      },
+      {
+        "word": "L40147",
+        "example": "D30573",
+        "need": "Distinguish loss of access to a platform from reassignment of a single train."
+      },
+      {
+        "word": "L40148",
+        "example": "D30574",
+        "need": "Find facilities inside a building when the network map shows only routes."
+      },
+      {
+        "word": "L40149",
+        "example": "D30575",
+        "need": "Identify which sign needs to be legible from the accessible route."
+      },
+      {
+        "word": "L40150",
+        "example": "D30576",
+        "need": "Request an alternative without stairs during a closure."
+      },
+      {
+        "word": "L40151",
+        "example": "D30577",
+        "need": "Find where to board a rail replacement bus when regular buses stop elsewhere. Read tavemunoka + akuron. The alternative tavemu + nokaakuron would suggest a replacement for the stop itself."
+      },
+      {
+        "word": "L40152",
+        "example": "D30578",
+        "need": "Describe a short-term stop location on a route that continues to run."
+      },
+      {
+        "word": "L40153",
+        "example": "D30579",
+        "need": "Ask how much time is available to change vehicles without invoking data transfer."
+      },
+      {
+        "word": "L40154",
+        "example": "D30580",
+        "need": "Identify a change of vehicle that can take place outside a formal interchange station."
+      },
+      {
+        "word": "L40155",
+        "example": "D30581",
+        "need": "Distinguish the exact place to board from the larger waiting area."
+      },
+      {
+        "word": "L40156",
+        "example": "D30582",
+        "need": "Ask for an accessible link between a terminal and a station."
+      }
+    ]
+  },
+  {
+    "code": "d",
+    "title": "Sound and interpreting",
+    "probe": "A listener needs a volume change while the editor needs to identify the right track. Which controls affect playback and which belong to recording?",
+    "finding": "A transcript is available as text, while captions can lag behind live speech. Preserve the difference between the recorded track and the person speaking.",
+    "entries": [
+      {
+        "word": "L40157",
+        "example": "D30583",
+        "need": "A distorted take calls for checking the captured signal level. Sound level alone could send the engineer to measure the room."
+      },
+      {
+        "word": "L40158",
+        "example": "D30584",
+        "need": "A listener wants louder playback while the engineer keeps the input gain fixed. The generic volume control leaves the signal stage open."
+      },
+      {
+        "word": "L40159",
+        "example": "D30585",
+        "need": "A delegate hears the floor speaker and needs the interpreted feed. Asking for an interpreter or a transcript does not identify which audio channel to select."
+      },
+      {
+        "word": "L40160",
+        "example": "D30586",
+        "need": "A viewer needs readable text during the discussion. A transcript could arrive afterwards and captioning names the service."
+      },
+      {
+        "word": "L40161",
+        "example": "D30587",
+        "need": "The viewer reports a two-second lag in the displayed text alone. Audio latency would send the editor to the wrong stream."
+      },
+      {
+        "word": "L40162",
+        "example": "D30588",
+        "need": "A podcast editor must silence handling noise on the host’s recorded track while keeping the guest audible. Muting the microphone only affects new input."
+      },
+      {
+        "word": "L40163",
+        "example": "D30589",
+        "need": "A remote interview has echo confined to the guest’s isolated track. The podcast recording names the whole session."
+      }
+    ]
+  },
+  {
+    "code": "e",
+    "title": "Observational astronomy",
+    "probe": "The observer sees a star in one part of a telescope and the club postpones two sessions. Which optical view and scheduling unit are meant?",
+    "finding": "Existing terms already cover eyepiece, moonlight and light pollution. Record where a target was seen without implying why another view was empty.",
+    "entries": [
+      {
+        "word": "L40164",
+        "example": "D30590",
+        "need": "The club can postpone two bookings on one night. Observation time records when someone looked, and a stargazing night can contain several sessions."
+      },
+      {
+        "word": "L40165",
+        "example": "D30591",
+        "need": "The observer needs the angular width of sky visible at once to decide whether the lunar disk fits. Celestial coordinates locate the target and angular resolution concerns detail."
+      },
+      {
+        "word": "L40166",
+        "example": "D30592",
+        "need": "A setup report must distinguish the auxiliary aiming device from the main eyepiece and a camera viewfinder when the star appears in only one of them."
+      },
+      {
+        "word": "L40167",
+        "example": "D30593",
+        "need": "The log calls for the faintest detectable magnitude under the observing conditions, distinct from the apparent magnitude of a chosen star and the brightness of the sky."
+      }
+    ]
+  },
+  {
+    "code": "f",
+    "title": "Hospitality",
+    "probe": "Two diners share one portion but receive separate checks. Has the whole bill been paid?",
+    "finding": "Sharing food does not imply a particular payment arrangement. Distinguish the bill total, what has been paid and what remains.",
+    "entries": [
+      {
+        "word": "L40168",
+        "example": "D30594",
+        "need": "Two parties at a table can ask for one bill each. A restaurant bill alone does not specify that every diner is included."
+      },
+      {
+        "word": "L40169",
+        "example": "D30595",
+        "need": "Two guests paying different amounts need their own checks. Splitting a payment on a single check leaves the charges grouped."
+      },
+      {
+        "word": "L40170",
+        "example": "D30596",
+        "need": "The server needs to know which menu size to send. Sharing a regular portion is also possible."
+      },
+      {
+        "word": "L40171",
+        "example": "D30597",
+        "need": "A count of one can refer to a whole sharing platter. The customer needs the price for the one-person size."
+      },
+      {
+        "word": "L40172",
+        "example": "D30598",
+        "need": "The kitchen order total may exclude charges added at checkout."
+      },
+      {
+        "word": "L40173",
+        "example": "D30599",
+        "need": "A cashier reconciling several cards needs the amount already collected independently of the amount billed."
+      },
+      {
+        "word": "L40174",
+        "example": "D30600",
+        "need": "The server needs a seating identifier to deliver a café order. The booking can cover several tables."
+      },
+      {
+        "word": "L40175",
+        "example": "D30601",
+        "need": "The café prepares counter orders and orders to go. A pickup time alone does not specify how to pack the food."
+      },
+      {
+        "word": "L40176",
+        "example": "D30602",
+        "need": "The cook must distinguish how much goes into each bowl from the number of bowls."
+      },
+      {
+        "word": "L40177",
+        "example": "D30603",
+        "need": "A cooking demonstration and a tasting have different aims. The guest wants instruction in preparing food."
+      },
+      {
+        "word": "L40178",
+        "example": "D30604",
+        "need": "The menu carries a separate warning for guests with allergies. Reading the ingredients alone misses this notice."
+      },
+      {
+        "word": "L40179",
+        "example": "D30605",
+        "need": "A host recording foods to avoid needs a category that also covers nonmedical restrictions."
+      }
+    ]
+  }
+]

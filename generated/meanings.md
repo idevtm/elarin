@@ -14,7 +14,7 @@ Keroma is a monetary allowance. Rusonu highlights a recurring payment. In travel
 
 Use nurin for a crossing, sulitu for the card game and nathosho for a network device.
 
-- [nurin](elarin.md#L279) · bridge · 3 direct uses · 57 formations
+- [nurin](elarin.md#L279) · bridge · 5 direct uses · 57 formations
 - [sulitu](elarin.md#L6540) · bridge (card game) · 0 direct uses · 3 formations
 - [nathosho](elarin.md#L22344) · bridge (network) · 0 direct uses · 3 formations
 
@@ -36,15 +36,15 @@ Tenar tells time. Nushoto names an electronic clock in a device. Give the settin
 
 A locker code uses tesule. A program is written in roketha. Do not infer the digital sense from the word code alone.
 
-- [tesule](elarin.md#L16390) · code · 0 direct uses · 5 formations
+- [tesule](elarin.md#L16390) · code · 0 direct uses · 6 formations
 - [roketha](elarin.md#L22451) · code (computing) · 0 direct uses · 21 formations
 
 ## Copy
 
 Sotaku names the action of copying. Themason names the resulting copy.
 
-- [sotaku](elarin.md#L919) · copy (verb) · 71 direct uses · 3 formations
-- [themason](elarin.md#L1469) · copy (noun) · 3 direct uses · 19 formations
+- [sotaku](elarin.md#L919) · copy (verb) · 73 direct uses · 4 formations
+- [themason](elarin.md#L1469) · copy (noun) · 3 direct uses · 21 formations
 
 ## Data
 
@@ -95,7 +95,7 @@ Borrow a book from muneko. Use sorovi when discussing a collection of reusable s
 
 Mir is illumination. Mirul describes weight. Sevumi names a light fixture.
 
-- [Mir](elarin.md#L005) · Light · 5 direct uses · 100 formations
+- [Mir](elarin.md#L005) · Light · 5 direct uses · 101 formations
 - [mirul](elarin.md#L440) · light (weight) · 1 direct uses · 0 formations
 - [sevumi](elarin.md#L10632) · light (lamp) · 0 direct uses · 5 formations
 
@@ -118,7 +118,7 @@ Velmir evokes a particular memory. Esison also names the faculty of remembering.
 
 Nuvina is a physical replica. Kimoku is a model used to explain observations or make predictions.
 
-- [nuvina](elarin.md#L6659) · model (scale replica) · 0 direct uses · 9 formations
+- [nuvina](elarin.md#L6659) · model (scale replica) · 0 direct uses · 10 formations
 - [kimoku](elarin.md#L22003) · model (scientific) · 1 direct uses · 40 formations
 
 ## Pharmacy
@@ -132,7 +132,7 @@ Voshil and lemaserai can name the same shop. Lema and serai make the second form
 
 Luniko means to share something. Rolesa is the portion or proportion itself.
 
-- [luniko](elarin.md#L1700) · share · 184 direct uses · 1 formations
+- [luniko](elarin.md#L1700) · share · 184 direct uses · 2 formations
 - [rolesa](elarin.md#L15702) · share (proportion) · 0 direct uses · 1 formations
 
 ## Shift
@@ -146,5 +146,5 @@ For a work schedule use lasevo. A shift in phase or frequency uses litotu.
 
 Use telar for furniture, retuna for rows and columns.
 
-- [telar](elarin.md#L215) · table · 1 direct uses · 44 formations
-- [retuna](elarin.md#L22062) · table (data) · 2 direct uses · 8 formations
+- [telar](elarin.md#L215) · table · 1 direct uses · 46 formations
+- [retuna](elarin.md#L22062) · table (data) · 7 direct uses · 10 formations

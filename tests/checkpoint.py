@@ -20,6 +20,10 @@ def audit(stage):
             raise ValueError(f"{name} differs from the approved version, check decisions before changing the baseline")
     counts=Counter(r["family"] for r in tables["lexicon"] if r["status"]!="retired")
     if stage==20:
+        additions={w["id"] for w in tables["lexicon"] if int(w["id"][1:])>40001}
+        documented=[e["word"] for d in load("domains") for e in d["entries"]]
+        if len(set(documented))!=len(documented) or set(documented)!=additions:
+            raise ValueError("Specialist additions require a unique translation need")
         if counts["core"]!=10000 or not 30000<counts["compound"]<=50000:
             raise ValueError(f"Outside the specialist expansion range {counts}")
     elif (counts["core"],counts["compound"])!=targets[stage]:

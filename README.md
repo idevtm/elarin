@@ -7,9 +7,9 @@ Its proposed name joins *ela* (thought) and *rin* (language).
 
 [Download Elarin 1.0](https://github.com/idevtm/elarin/releases/tag/v1.0.0) · Private learner edition
 
-The owner-approved edition includes **5,000 core words and 10,000 compounds**, 10,249 analyzed corpus records and 36 grammar rules. The development checkout adds 5,000 proposed core words and 20,000 proposed compounds. It also preserves one unresolved word and three unresolved archival records.
+The owner-approved edition includes **5,000 core words and 10,000 compounds**, 10,249 analyzed corpus records and 36 grammar rules. The development checkout adds 5,000 proposed core words and 20,178 proposed compounds. It also preserves one unresolved word and three unresolved archival records.
 
-[Open the local studio](web/index.html) · [Public life](web/index.html#public) · [Practice conversation](web/index.html#tutor) · [Read Three cups](web/index.html#reader)
+[Open the local studio](web/index.html) · [Public life](web/index.html#public) · [Workshop](web/index.html#workshop) · [Practice conversation](web/index.html#tutor) · [Read Three cups](web/index.html#reader)
 
 **M1 · Speakable core.** Start with [the pronunciation guide and dialogue](docs/start.md). See the [three owner decisions](docs/decisions.md). The owner approved the reviewed M16 edition. Later additions require a separate decision.
 
@@ -55,7 +55,7 @@ See [contributing](CONTRIBUTING.md) for editing conventions.
 
 ## Roadmap
 
-The [M9–M20 roadmap](docs/roadmap.md) targets **10,000 core words** and **30,000–50,000 additional derived words and compounds**. M12 is the first major vocabulary checkpoint, with 1,500 core words and 500 documented formations.
+The [M9–M20 roadmap](docs/roadmap.md) targets **10,000 core words** and **30,000–50,000 additional derived words and compounds**. The working edition includes 10,000 core words and 30,178 documented compounds. Further specialist additions require translation evidence and review.
 
 **M9 · Elarin Orbit.** Download [fonts and tracing sheets](script/README.md#m9--elarin-orbit) or open `script/keyboard.html` locally. The [family audit](docs/trials.md#m9--families-and-writing) distinguishes proposals from accepted vocabulary.
 
@@ -75,8 +75,12 @@ The [M9–M20 roadmap](docs/roadmap.md) targets **10,000 core words** and **30,0
 
 **M17 · Public life.** Practice [twelve situations](web/index.html#public) in education, public services, work and travel. Listen at either speed, answer by choosing a meaning and try a short reply. No microphone or typing is required. See the [printable packet](generated/public-life.md), [key](generated/public-key.md) and [facilitator notes](docs/public-life.md).
 
-The working dictionary has **40,001 entries** including the unresolved item. The 30,444 corpus records include both teaching and archival material. The [review log](docs/trials.md) records remaining gaps. The private 1.0 download stays fixed at the M16 checkpoint.
-
 **M18 · Abstract and technical language.** Open [Workshop](web/index.html#workshop) to explain a concept in ordinary language. Tap unfamiliar words and compare interpretations. For a blind reading, use the [prompt packet](generated/explain.md) before the [models](generated/explain-key.md).
 
 **M19 · Words in context.** Try the [conversation, essay and technical readings](generated/transfer.md). Compare [English senses](generated/meanings.md) and see [entries awaiting context](generated/gaps.md). The dictionary can filter by approval, shared senses, example use and family membership.
+
+**M20 · Specialist expansion.** Try [twelve field cases](generated/specialist.md) before reading the [models](generated/specialist-key.md). The [register](generated/specialties.md) links 178 proposals to specific translation needs across six fields.
+
+## Review status
+
+The working dictionary has **40,179 entries** including one unresolved item. The 30,661 corpus records include both teaching and archival material. Of 44 numbered grammar rules, 36 are approved and eight proposed. The [review log](docs/trials.md) records remaining gaps. The private 1.0 download stays fixed at the M16 checkpoint.

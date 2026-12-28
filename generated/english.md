@@ -161,6 +161,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |accessible room|vanekitorin|[L20811](elarin.md#L20811)|
 |accessible route|vanekitukano|[L20813](elarin.md#L20813)|
 |accessible seat|vanekilokesh|[L20812](elarin.md#L20812)|
+|accessible shuttle|vanekithokona|[L40156](elarin.md#L40156)|
 |accessible taxi|vanekikustel|[L20814](elarin.md#L20814)|
 |accessible toilet|vanekikushan|[L20810](elarin.md#L20810)|
 |accident|shiluthe|[L1560](elarin.md#L1560)|
@@ -657,6 +658,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |allergy|oshenu|[L599](elarin.md#L599)|
 |allergy medicine|oshenulema|[L1158](elarin.md#L1158)|
 |allergy pill|oshenurumaki|[L7817](elarin.md#L7817)|
+|allergy warning|oshenulemotha|[L40178](elarin.md#L40178)|
 |alley|titheso|[L1530](elarin.md#L1530)|
 |alley shortcut|tithesotathuthe|[L9086](elarin.md#L9086)|
 |alleyway|saruti|[L31168](elarin.md#L31168)|
@@ -1346,6 +1348,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |archive folder|nesakamasher|[L26636](elarin.md#L26636)|
 |archive preservation|renetoronute|[L35728](elarin.md#L35728)|
 |archive record|renetomotiven|[L19829](elarin.md#L19829)|
+|archive request|renetosevamo|[L40016](elarin.md#L40016)|
 |archive restoration|renetonalosi|[L35746](elarin.md#L35746)|
 |archive room|renetotorin|[L12527](elarin.md#L12527)|
 |archive shelf|renetosovika|[L12528](elarin.md#L12528)|
@@ -1409,6 +1412,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |arrival gate|rakunialkivo|[L21477](elarin.md#L21477)|
 |arrival hall|rakunivalike|[L21479](elarin.md#L21479)|
 |arrival notice|rakunimiseru|[L21484](elarin.md#L21484)|
+|arrival platform|rakuniventuro|[L40127](elarin.md#L40127)|
 |arrival screen|rakuniniraun|[L21480](elarin.md#L21480)|
 |arrival terminal|rakunivesetu|[L21482](elarin.md#L21482)|
 |arrival time|rakunivel|[L21478](elarin.md#L21478)|
@@ -1505,6 +1509,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |artifact collection|seshosusosheral|[L12374](elarin.md#L12374)|
 |artifact fragment|seshosusenoko|[L12378](elarin.md#L12378)|
 |artifact label|seshosuthosashe|[L12375](elarin.md#L12375)|
+|artifact loan|seshosutekamo|[L40061](elarin.md#L40061)|
 |artifact photo|seshosukemoro|[L12377](elarin.md#L12377)|
 |artificial|tusume|[L31529](elarin.md#L31529)|
 |artificial lake|tusumesanai|[L37884](elarin.md#L37884)|
@@ -1522,6 +1527,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |artistic talent|lushinallerina|[L36989](elarin.md#L36989)|
 |artistry|savori|[L31145](elarin.md#L31145)|
 |artwork|siruto|[L31158](elarin.md#L31158)|
+|artwork crate|sirutoumusi|[L40065](elarin.md#L40065)|
 |artwork interpretation|sirutolesoka|[L35632](elarin.md#L35632)|
 |artwork label|sirutothosashe|[L37185](elarin.md#L37185)|
 |arugula|mathotho|[L6016](elarin.md#L6016)|
@@ -1599,6 +1605,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |assimilation (cultural)|okushe|[L22920](elarin.md#L22920)|
 |assist (sport)|metiko|[L30312](elarin.md#L30312)|
 |assistance|venamu|[L16411](elarin.md#L16411)|
+|assistance call button|venamuvisomi|[L40138](elarin.md#L40138)|
+|assistance point|venamutasamu|[L40137](elarin.md#L40137)|
 |assistant|nathate|[L10668](elarin.md#L10668)|
 |assistant editor|nathateshenar|[L36234](elarin.md#L36234)|
 |assistant manager|nathatevesaku|[L16617](elarin.md#L16617)|
@@ -1770,13 +1778,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |audio format|ashlemisushivi|[L26573](elarin.md#L26573)|
 |audio guide|tasele|[L16322](elarin.md#L16322)|
 |audio guide headset|taselevekoti|[L21214](elarin.md#L21214)|
+|audio guide number|taseleliriel|[L40053](elarin.md#L40053)|
+|audio guide recording|taseleverimu|[L40054](elarin.md#L40054)|
 |audio guide rental|taselethulako|[L21213](elarin.md#L21213)|
+|audio guide transcript|taseleethunol|[L40052](elarin.md#L40052)|
 |audio import|ashleminisaki|[L26749](elarin.md#L26749)|
 |audio input|ashleminurathu|[L27423](elarin.md#L27423)|
 |audio interface|ashlemisashano|[L26162](elarin.md#L26162)|
 |audio latency|ashlemirakethe|[L26896](elarin.md#L26896)|
 |audio lesson|ashlemilanel|[L2999](elarin.md#L2999)|
 |audio message|ashlemivalen|[L27080](elarin.md#L27080)|
+|audio narration|ashlemisashavi|[L40069](elarin.md#L40069)|
 |audio output|ashlemirishovi|[L27433](elarin.md#L27433)|
 |audio packet|ashlemiruthuli|[L26917](elarin.md#L26917)|
 |audio playback|ashleminoshothe|[L27627](elarin.md#L27627)|
@@ -2954,6 +2966,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bilingual teacher|liveramaren|[L16515](elarin.md#L16515)|
 |bilingualism|alimun|[L22863](elarin.md#L22863)|
 |bill (payment)|nukito|[L698](elarin.md#L698)|
+|bill total|nukitothukosi|[L40172](elarin.md#L40172)|
 |billboard|rakoso|[L15909](elarin.md#L15909)|
 |billiards|naramo|[L10406](elarin.md#L10406)|
 |billiards club|naramorisunon|[L12590](elarin.md#L12590)|
@@ -2984,6 +2997,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |binary variable|mukonokamato|[L23209](elarin.md#L23209)|
 |binder (stationery)|kerema|[L15233](elarin.md#L15233)|
 |binding (book)|shuler|[L3546](elarin.md#L3546)|
+|binding repair|shulersavirun|[L40039](elarin.md#L40039)|
 |bingo|sorisal|[L6537](elarin.md#L6537)|
 |bingo card|sorisalkarel|[L8577](elarin.md#L8577)|
 |bingo game|sorisalkivamu|[L34664](elarin.md#L34664)|
@@ -3286,10 +3300,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |board vote|reseletumer|[L18417](elarin.md#L18417)|
 |boarding (transport)|tetoto|[L6908](elarin.md#L6908)|
 |boarding area|tetototamevo|[L21489](elarin.md#L21489)|
+|boarding assistance|tetotovenamu|[L40133](elarin.md#L40133)|
 |boarding delay|tetotooshan|[L21490](elarin.md#L21490)|
 |boarding gate|tetotoalkivo|[L21487](elarin.md#L21487)|
 |boarding pass|taluso|[L16027](elarin.md#L16027)|
 |boarding pass barcode|talusovethoshu|[L20051](elarin.md#L20051)|
+|boarding point|tetototasamu|[L40155](elarin.md#L40155)|
 |boarding procedure|tetotokilatu|[L21491](elarin.md#L21491)|
 |boarding queue|tetotonulasho|[L21488](elarin.md#L21488)|
 |boarding ramp|tetotoshithokul|[L21493](elarin.md#L21493)|
@@ -3428,6 +3444,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |book reviewer|telirokomu|[L36223](elarin.md#L36223)|
 |book signing|levema|[L30521](elarin.md#L30521)|
 |book spine|telirilon|[L5968](elarin.md#L5968)|
+|book spine repair|rilonsavirun|[L40040](elarin.md#L40040)|
 |book summary|telimukoma|[L37200](elarin.md#L37200)|
 |book supplement|telisuvasu|[L34896](elarin.md#L34896)|
 |book title|telitekani|[L13385](elarin.md#L13385)|
@@ -3549,6 +3566,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bowstring|thalikirune|[L5731](elarin.md#L5731)|
 |box|sorna|[L225](elarin.md#L225)|
 |box girder|sornatholisu|[L13915](elarin.md#L13915)|
+|box label|sornathosashe|[L40008](elarin.md#L40008)|
+|box number|sornaliriel|[L40007](elarin.md#L40007)|
 |box office|remini|[L10646](elarin.md#L10646)|
 |box office window|reminiliren|[L13293](elarin.md#L13293)|
 |boxcar|tenesu|[L31739](elarin.md#L31739)|
@@ -3592,6 +3611,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |braid (verb)|kemum|[L3988](elarin.md#L3988)|
 |braille|ratuki|[L15843](elarin.md#L15843)|
 |braille book|ratukiteli|[L19171](elarin.md#L19171)|
+|braille catalog|ratukisotheto|[L40049](elarin.md#L40049)|
+|braille guide|ratukinukonu|[L40048](elarin.md#L40048)|
 |braille label|ratukithosashe|[L19173](elarin.md#L19173)|
 |braille map|ratukitenai|[L19172](elarin.md#L19172)|
 |braille menu|ratukisevikon|[L19174](elarin.md#L19174)|
@@ -4254,6 +4275,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |calf tether|mivalmevori|[L4314](elarin.md#L4314)|
 |calibration|memivu|[L21945](elarin.md#L21945)|
 |calibration curve|memivumilare|[L23382](elarin.md#L23382)|
+|calibration date|memivuvelir|[L40076](elarin.md#L40076)|
 |calibration error|memivuvoltek|[L23134](elarin.md#L23134)|
 |calibration laboratory|memivukanusa|[L24700](elarin.md#L24700)|
 |calibration method|memivukavela|[L24717](elarin.md#L24717)|
@@ -4533,6 +4555,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |captain’s armband|ronivukisova|[L32880](elarin.md#L32880)|
 |caption|kenem|[L3961](elarin.md#L3961)|
 |caption (video)|nakome|[L22315](elarin.md#L22315)|
+|caption delay|nakomeoshan|[L40161](elarin.md#L40161)|
 |captioning|nutine|[L15845](elarin.md#L15845)|
 |captioning service|nutinetilesha|[L19910](elarin.md#L19910)|
 |captivity|neture|[L31060](elarin.md#L31060)|
@@ -4876,7 +4899,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cat food|miaumeni|[L1876](elarin.md#L1876)|
 |cat paw|miaumethun|[L4343](elarin.md#L4343)|
 |catalog|sotheto|[L10354](elarin.md#L10354)|
+|catalog card|sothetokarel|[L40003](elarin.md#L40003)|
+|catalog correction|sothetosethoril|[L40057](elarin.md#L40057)|
+|catalog number|sothetoliriel|[L40004](elarin.md#L40004)|
+|catalog record (database)|sothetonathisa|[L40002](elarin.md#L40002)|
 |cataloging|numome|[L31226](elarin.md#L31226)|
+|cataloging error|numomevoltek|[L40056](elarin.md#L40056)|
 |catamaran|amure|[L6779](elarin.md#L6779)|
 |catamaran ferry|amurenisula|[L20916](elarin.md#L20916)|
 |catamaran tour|amurekathetu|[L20917](elarin.md#L20917)|
@@ -5207,6 +5235,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |channel schedule|nituseviloku|[L19812](elarin.md#L19812)|
 |channel scour|uvunvikome|[L38074](elarin.md#L38074)|
 |channel sedimentation|uvunlivono|[L38123](elarin.md#L38123)|
+|channel width|uvunuvasa|[L40090](elarin.md#L40090)|
 |chant (noun)|ruthol|[L3404](elarin.md#L3404)|
 |chapbook|sokaru|[L30717](elarin.md#L30717)|
 |chapel|semiso|[L10375](elarin.md#L10375)|
@@ -6619,8 +6648,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |collection|sosheral|[L2348](elarin.md#L2348)|
 |collection (pickup)|anima|[L6970](elarin.md#L6970)|
 |collection catalog|sosheralsotheto|[L35398](elarin.md#L35398)|
+|collection curator|sosheralnetova|[L40019](elarin.md#L40019)|
+|collection inventory|sosheralasolu|[L40013](elarin.md#L40013)|
 |collection of quotations|lethessosheral|[L5965](elarin.md#L5965)|
 |collection preface|sosheralsuvem|[L35317](elarin.md#L35317)|
+|collection preservation|sosheralronute|[L40020](elarin.md#L40020)|
 |collective|vorenar|[L22636](elarin.md#L22636)|
 |collective agency|vorenartulukan|[L28034](elarin.md#L28034)|
 |collective authorship|vorenarleneki|[L29102](elarin.md#L29102)|
@@ -6765,6 +6797,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |columnist|rinevi|[L15919](elarin.md#L15919)|
 |comb|raveni|[L617](elarin.md#L617)|
 |combine (harvester)|tomoso|[L31970](elarin.md#L31970)|
+|combined bill for a table|telarnukito|[L40168](elarin.md#L40168)|
 |comedian|sikisa|[L31321](elarin.md#L31321)|
 |comedy|silukon|[L2376](elarin.md#L2376)|
 |comedy actor|silukonranimu|[L36386](elarin.md#L36386)|
@@ -7555,6 +7588,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cookie sheet|lathenlomovo|[L32478](elarin.md#L32478)|
 |cookie tin|lathennemusi|[L33991](elarin.md#L33991)|
 |cooking fire|marenaisair|[L4579](elarin.md#L4579)|
+|cooking lesson|kumalanel|[L40177](elarin.md#L40177)|
 |cookout|sukisu|[L15861](elarin.md#L15861)|
 |cool|lirenal|[L345](elarin.md#L345)|
 |cool (verb)|rithushen|[L1691](elarin.md#L1691)|
@@ -7628,6 +7662,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |copy button|sotakurukevi|[L26234](elarin.md#L26234)|
 |copy command|sotakusithasha|[L26187](elarin.md#L26187)|
 |copy editor|themasonshenar|[L36232](elarin.md#L36232)|
+|copy of a database record|nathisathemason|[L40055](elarin.md#L40055)|
+|copy request|sotakusevamo|[L40058](elarin.md#L40058)|
 |copying error|sotakuvoltek|[L5140](elarin.md#L5140)|
 |copywriter|nuvetu|[L30700](elarin.md#L30700)|
 |coral|meshir|[L3200](elarin.md#L3200)|
@@ -8574,6 +8610,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |dam water outlet|tolirvotoka|[L37448](elarin.md#L37448)|
 |damage|vuromo|[L16465](elarin.md#L16465)|
 |damage deductible|vuromovelune|[L20855](elarin.md#L20855)|
+|damage from light exposure|mirvuromo|[L40029](elarin.md#L40029)|
+|damage report|vuromokinova|[L40023](elarin.md#L40023)|
 |damaged|kimutha|[L1749](elarin.md#L1749)|
 |damask|noshithi|[L10497](elarin.md#L10497)|
 |damask curtain|noshithironiku|[L12857](elarin.md#L12857)|
@@ -8940,6 +8978,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |deity|nisheri|[L10381](elarin.md#L10381)|
 |deity statue|nisherikinetam|[L12473](elarin.md#L12473)|
 |delay|oshan|[L568](elarin.md#L568)|
+|delay notice|oshanmiseru|[L40129](elarin.md#L40129)|
 |delayed|torulo|[L16356](elarin.md#L16356)|
 |delayed arrival|torulorakuni|[L21360](elarin.md#L21360)|
 |delayed departure|torulokathivo|[L21359](elarin.md#L21359)|
@@ -9047,11 +9086,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |departure date|kathivovelir|[L21474](elarin.md#L21474)|
 |departure delay|kathivooshan|[L21470](elarin.md#L21470)|
 |departure gate|kathivoalkivo|[L21468](elarin.md#L21468)|
+|departure gate change|kathivoalkivovunosu|[L40124](elarin.md#L40124)|
 |departure hall|kathivovalike|[L21471](elarin.md#L21471)|
 |departure lounge|kathivovisari|[L21473](elarin.md#L21473)|
+|departure platform|kathivoventuro|[L40126](elarin.md#L40126)|
 |departure point|kathivotasamu|[L21472](elarin.md#L21472)|
+|departure screen|kathivoniraun|[L40128](elarin.md#L40128)|
 |departure terminal|kathivovesetu|[L21475](elarin.md#L21475)|
 |departure time|kathivovel|[L21469](elarin.md#L21469)|
+|departure time change|kathivovelvunosu|[L40123](elarin.md#L40123)|
 |dependence|onovir|[L22559](elarin.md#L22559)|
 |dependency (software)|rokuse|[L22145](elarin.md#L22145)|
 |dependent|uteror|[L22991](elarin.md#L22991)|
@@ -9319,6 +9362,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |diesel tank|tununuteviki|[L14141](elarin.md#L14141)|
 |diesel train|tununutavin|[L39657](elarin.md#L39657)|
 |diesel truck|tununuvokita|[L14853](elarin.md#L14853)|
+|dietary restriction|meniselaki|[L40179](elarin.md#L40179)|
 |difference|atosal|[L22543](elarin.md#L22543)|
 |difference (mathematics)|misuro|[L21522](elarin.md#L21522)|
 |difference quotient|misuromunite|[L25010](elarin.md#L25010)|
@@ -9390,6 +9434,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |digital photometer|ramuthimenuku|[L24653](elarin.md#L24653)|
 |digital playback|ramuthinoshothe|[L27630](elarin.md#L27630)|
 |digital presentation|ramuthilenatu|[L27646](elarin.md#L27646)|
+|digital preservation|ramuthironute|[L40021](elarin.md#L40021)|
 |digital projector|ramuthilikula|[L25542](elarin.md#L25542)|
 |digital publisher|ramuthinovin|[L36239](elarin.md#L36239)|
 |digital radio|ramuthivolesh|[L27763](elarin.md#L27763)|
@@ -9531,7 +9576,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |discard|kothimen|[L1276](elarin.md#L1276)|
 |discharge (electrical)|situvo|[L22497](elarin.md#L22497)|
 |discharge (water)|mokamo|[L21892](elarin.md#L21892)|
+|discharge graph|mokamomutone|[L40094](elarin.md#L40094)|
+|discharge measurement|mokamomemile|[L40092](elarin.md#L40092)|
 |discharge rate|mokamolonesu|[L23091](elarin.md#L23091)|
+|discharge unit|mokamomemolu|[L40093](elarin.md#L40093)|
 |discharge volume|mokamoluthera|[L23602](elarin.md#L23602)|
 |disciple|relesa|[L30944](elarin.md#L30944)|
 |discipline (conduct)|melato|[L15026](elarin.md#L15026)|
@@ -9581,6 +9629,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |discussion session|makenimateme|[L17187](elarin.md#L17187)|
 |discussion topic|makenirumival|[L18070](elarin.md#L18070)|
 |disembarkation|tasevo|[L16068](elarin.md#L16068)|
+|disembarkation assistance|tasevovenamu|[L40135](elarin.md#L40135)|
 |disembarkation point|tasevotasamu|[L20212](elarin.md#L20212)|
 |disembarkation port|tasevokothani|[L20213](elarin.md#L20213)|
 |disembarkation procedure|tasevokilatu|[L20214](elarin.md#L20214)|
@@ -9630,6 +9679,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |display brightness|velonisonumu|[L26463](elarin.md#L26463)|
 |display cable|velonirokima|[L14637](elarin.md#L14637)|
 |display case|solima|[L31162](elarin.md#L31162)|
+|display case glass|solimakeshiro|[L40034](elarin.md#L40034)|
+|display case humidity|solimaeshithe|[L40035](elarin.md#L40035)|
+|display case lighting|solimavinoti|[L40033](elarin.md#L40033)|
+|display case lock|solimasokethu|[L40032](elarin.md#L40032)|
 |display connector|velonithokosa|[L25618](elarin.md#L25618)|
 |display contrast|veloninakoro|[L26461](elarin.md#L26461)|
 |display controller|veloniosoto|[L25570](elarin.md#L25570)|
@@ -9847,6 +9900,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |domino set|sukivulmuthove|[L8570](elarin.md#L8570)|
 |donate|nisora|[L15972](elarin.md#L15972)|
 |donation|velisom|[L1435](elarin.md#L1435)|
+|donation agreement|velisomshosanu|[L40015](elarin.md#L40015)|
 |donation amount|velisomsheramo|[L18962](elarin.md#L18962)|
 |donation box|velisomsorna|[L18959](elarin.md#L18959)|
 |donation campaign|velisomsatesu|[L18965](elarin.md#L18965)|
@@ -10834,6 +10888,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |elevation model|tukasokimoku|[L24462](elarin.md#L24462)|
 |elevator|ravuto|[L572](elarin.md#L572)|
 |elevator cable|ravutorokima|[L14647](elarin.md#L14647)|
+|elevator outage|ravutoseleka|[L40145](elarin.md#L40145)|
 |elf (myth)|rereru|[L6634](elarin.md#L6634)|
 |elf queen|rererutharan|[L8862](elarin.md#L8862)|
 |elf village|rererulona|[L8863](elarin.md#L8863)|
@@ -11211,6 +11266,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |entourage|sunevo|[L15880](elarin.md#L15880)|
 |entrance|varoku|[L574](elarin.md#L574)|
 |entrance canopy|varokuterove|[L13965](elarin.md#L13965)|
+|entrance closure|varokutemuto|[L40146](elarin.md#L40146)|
 |entrance cue|varokunatun|[L4910](elarin.md#L4910)|
 |entrance door|varokulenaer|[L13994](elarin.md#L13994)|
 |entrance exam|varokutharuni|[L17350](elarin.md#L17350)|
@@ -11687,13 +11743,16 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |exhibition display|kulaseveloni|[L36865](elarin.md#L36865)|
 |exhibition guide|kulasekethira|[L13486](elarin.md#L13486)|
 |exhibition hall|kulaserotuko|[L19571](elarin.md#L19571)|
+|exhibition history|kulasevelsen|[L40060](elarin.md#L40060)|
 |exhibition invitation|kulasekaleshi|[L36793](elarin.md#L36793)|
+|exhibition lighting|kulasevinoti|[L40068](elarin.md#L40068)|
 |exhibition map|kulasetenai|[L13485](elarin.md#L13485)|
 |exhibition opening|kulaseriveta|[L19572](elarin.md#L19572)|
 |exhibition organizer|kulaseshikone|[L36444](elarin.md#L36444)|
 |exhibition plan|kulaserelan|[L36778](elarin.md#L36778)|
 |exhibition poster|kulasesumoki|[L13484](elarin.md#L13484)|
 |exhibition review|kulasesithare|[L35179](elarin.md#L35179)|
+|exhibition route|kulasetukano|[L40067](elarin.md#L40067)|
 |exhibition schedule|kulaseviloku|[L13487](elarin.md#L13487)|
 |exhibition theme|kulasenonem|[L35559](elarin.md#L35559)|
 |exhibition ticket|kulaselirenai|[L13483](elarin.md#L13483)|
@@ -12533,6 +12592,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |field soil|sivaluteren|[L38268](elarin.md#L38268)|
 |field stile|sivaluvusheno|[L9121](elarin.md#L9121)|
 |field strength|momarolomunu|[L23677](elarin.md#L23677)|
+|field survey date|lesokovelir|[L40081](elarin.md#L40081)|
+|field survey site|lesokosikoshe|[L40077](elarin.md#L40077)|
 |field theory|momarokasina|[L24057](elarin.md#L24057)|
 |field tillage|sivalutilole|[L39145](elarin.md#L39145)|
 |field topsoil|sivalutenamu|[L38257](elarin.md#L38257)|
@@ -12905,6 +12966,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |flood|letun|[L3127](elarin.md#L3127)|
 |flood alarm|letunluthivol|[L14732](elarin.md#L14732)|
 |flood alert|letunnutamu|[L19896](elarin.md#L19896)|
+|flood arrival|letunrakuni|[L40104](elarin.md#L40104)|
 |flood barricade|letuntuthusi|[L9617](elarin.md#L9617)|
 |flood barrier|letuntovavi|[L14275](elarin.md#L14275)|
 |flood basin|letunesur|[L38343](elarin.md#L38343)|
@@ -12913,6 +12975,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |flood dam|letuntolir|[L37898](elarin.md#L37898)|
 |flood debris|letuntakama|[L9877](elarin.md#L9877)|
 |flood depth|letunkunolo|[L38209](elarin.md#L38209)|
+|flood duration|letunmosolu|[L40102](elarin.md#L40102)|
 |flood embankment|letunvukathe|[L37916](elarin.md#L37916)|
 |flood evacuation|letunoluvi|[L9551](elarin.md#L9551)|
 |flood forecast|letuntelivu|[L9454](elarin.md#L9454)|
@@ -12939,6 +13002,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |flood warning|letunlemotha|[L9589](elarin.md#L9589)|
 |flood wave|letunkolisan|[L38206](elarin.md#L38206)|
 |flood zone|letunkasoru|[L11326](elarin.md#L11326)|
+|flooded area|letuntamevo|[L40103](elarin.md#L40103)|
 |floodplain meadow|letunkethelrokanul|[L37591](elarin.md#L37591)|
 |floor|mera|[L213](elarin.md#L213)|
 |floor (level)|sharuvi|[L1532](elarin.md#L1532)|
@@ -13113,6 +13177,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |folder icon|mashernosita|[L26266](elarin.md#L26266)|
 |folder list|masherlerai|[L27115](elarin.md#L27115)|
 |folder name|mashernara|[L2988](elarin.md#L2988)|
+|folder number|masherliriel|[L40009](elarin.md#L40009)|
 |folder path|masherrikomi|[L26675](elarin.md#L26675)|
 |folder shortcut|masherrushetha|[L26251](elarin.md#L26251)|
 |folder size|masherteramu|[L26432](elarin.md#L26432)|
@@ -13237,6 +13302,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |ford stepping stone|lokirthukite|[L9133](elarin.md#L9133)|
 |forecast (weather)|telivu|[L6825](elarin.md#L6825)|
 |forecast accuracy|telivulokoru|[L23149](elarin.md#L23149)|
+|forecast period|telivunumoku|[L40108](elarin.md#L40108)|
 |foreclosure|samuri|[L15725](elarin.md#L15725)|
 |foreclosure hearing|samurinevere|[L19270](elarin.md#L19270)|
 |foreclosure notice|samurisuvalu|[L19269](elarin.md#L19269)|
@@ -14118,6 +14184,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |gathering|shitekom|[L2256](elarin.md#L2256)|
 |gauge (instrument)|vumishu|[L6831](elarin.md#L6831)|
 |gauge calibration|vumishumemivu|[L24525](elarin.md#L24525)|
+|gauge datum|vumishulavolo|[L40071](elarin.md#L40071)|
+|gauge location|vumishuvilemo|[L40070](elarin.md#L40070)|
 |gauge reading|vumishutolasi|[L24515](elarin.md#L24515)|
 |gauze|livoshu|[L6269](elarin.md#L6269)|
 |gauze bandage|livoshukanuvo|[L7835](elarin.md#L7835)|
@@ -15067,6 +15135,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |guest suite|vaniartakuso|[L34623](elarin.md#L34623)|
 |guest table|vaniartelar|[L7961](elarin.md#L7961)|
 |guest towel|vaniarmeri|[L33920](elarin.md#L33920)|
+|guest track|vaniarrekita|[L40163](elarin.md#L40163)|
 |guest user|vaniarnushali|[L27746](elarin.md#L27746)|
 |guestbook|vaniarteli|[L5109](elarin.md#L5109)|
 |guesthouse|tarole|[L16247](elarin.md#L16247)|
@@ -15132,6 +15201,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |gust of wind|liriunorova|[L9481](elarin.md#L9481)|
 |gust off the sea|naveorova|[L9482](elarin.md#L9482)|
 |gust speed|orovakesithu|[L24426](elarin.md#L24426)|
+|gust time|orovavel|[L40119](elarin.md#L40119)|
 |gusty|vilova|[L31455](elarin.md#L31455)|
 |gutter|uruvu|[L6953](elarin.md#L6953)|
 |gutter (page)|sonitol|[L6510](elarin.md#L6510)|
@@ -15677,6 +15747,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |high plateau|vekuvulile|[L37749](elarin.md#L37749)|
 |high school|ruloto|[L31216](elarin.md#L31216)|
 |high snowfield|vekuvutiselu|[L37844](elarin.md#L37844)|
+|high tide|vekuvurunevol|[L40106](elarin.md#L40106)|
 |high water table|vekuvuureru|[L38149](elarin.md#L38149)|
 |high-pitched|karithu|[L1083](elarin.md#L1083)|
 |high-speed|turane|[L16102](elarin.md#L16102)|
@@ -16169,6 +16240,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |host family|tirensora|[L7920](elarin.md#L7920)|
 |host gift|tirensakithu|[L33674](elarin.md#L33674)|
 |host name|rushovinara|[L26659](elarin.md#L26659)|
+|host track|tirenrekita|[L40162](elarin.md#L40162)|
 |hostel|thikal|[L3737](elarin.md#L3737)|
 |hostel bathroom|thikallurai|[L14990](elarin.md#L14990)|
 |hostel bed|thikalsima|[L5512](elarin.md#L5512)|
@@ -16263,6 +16335,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |hour|tirael|[L352](elarin.md#L352)|
 |hourly|mesevi|[L15446](elarin.md#L15446)|
 |hourly employee|mesevisavokun|[L16720](elarin.md#L16720)|
+|hourly rainfall|meseviterake|[L40115](elarin.md#L40115)|
 |hourly rate|mesevinikore|[L34107](elarin.md#L34107)|
 |hourly wage|mesevikamesu|[L17933](elarin.md#L17933)|
 |house|lar|[L056](elarin.md#L056)|
@@ -16382,6 +16455,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |humid climate|milonothuthule|[L24395](elarin.md#L24395)|
 |humidifier|kashire|[L6337](elarin.md#L6337)|
 |humidity|eshithe|[L6827](elarin.md#L6827)|
+|humidity alarm|eshitheluthivol|[L40031](elarin.md#L40031)|
 |humidity chart|eshithesukivo|[L25313](elarin.md#L25313)|
 |humidity gradient|eshithemaneke|[L24908](elarin.md#L24908)|
 |humidity measurement|eshithememile|[L24486](elarin.md#L24486)|
@@ -16987,6 +17061,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |ink drawing|nanemkethimum|[L5164](elarin.md#L5164)|
 |ink hatching|nanemrarilol|[L8994](elarin.md#L8994)|
 |ink sketch|nanemshenos|[L13501](elarin.md#L13501)|
+|ink stain|nanemrivetal|[L40042](elarin.md#L40042)|
 |inkjet printer|nanemamul|[L25430](elarin.md#L25430)|
 |inland|tekane|[L31386](elarin.md#L31386)|
 |inland delta|tekaneloshal|[L37539](elarin.md#L37539)|
@@ -17053,6 +17128,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |inquiry (investigation)|revika|[L15534](elarin.md#L15534)|
 |inscription|nuris|[L3489](elarin.md#L3489)|
 |insect|lumin|[L337](elarin.md#L337)|
+|insect damage|luminvuromo|[L40028](elarin.md#L40028)|
 |insect egg|luminlenaun|[L11605](elarin.md#L11605)|
 |insect fossil|luminlukale|[L11239](elarin.md#L11239)|
 |insect pest|luminmutheno|[L12017](elarin.md#L12017)|
@@ -17286,6 +17362,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |interpret (explain)|kemuri|[L15181](elarin.md#L15181)|
 |interpretation (languages)|sikuni|[L15846](elarin.md#L15846)|
 |interpretation (meaning)|lesoka|[L15081](elarin.md#L15081)|
+|interpretation channel|sikunithukutu|[L40159](elarin.md#L40159)|
 |interpreter|lethuna|[L924](elarin.md#L924)|
 |interpreter (software)|nevaki|[L22135](elarin.md#L22135)|
 |interpreter fee|lethunalisheval|[L19911](elarin.md#L19911)|
@@ -17374,6 +17451,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |invasive vine|tuluvukekar|[L38372](elarin.md#L38372)|
 |invasive weed|tuluvukare|[L38371](elarin.md#L38371)|
 |inventory|asolu|[L10865](elarin.md#L10865)|
+|inventory number|asoluliriel|[L40012](elarin.md#L40012)|
 |inventory software|asoluthike|[L25875](elarin.md#L25875)|
 |inverse (mathematics)|minavu|[L21539](elarin.md#L21539)|
 |inverse function|minavulesoso|[L23250](elarin.md#L23250)|
@@ -18088,6 +18166,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |land reform|ralaresetele|[L19282](elarin.md#L19282)|
 |land register|uthene|[L6704](elarin.md#L6704)|
 |land subsidence|vusitumenelu|[L25151](elarin.md#L25151)|
+|land survey map|thikenotenai|[L40079](elarin.md#L40079)|
+|land survey point|thikenotasamu|[L40080](elarin.md#L40080)|
+|land survey table|thikenoretuna|[L40078](elarin.md#L40078)|
 |land tax|ralarethorek|[L19280](elarin.md#L19280)|
 |land title|ralaresunomi|[L19279](elarin.md#L19279)|
 |landfill|tanino|[L6960](elarin.md#L6960)|
@@ -18880,6 +18961,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |limited-stop bus|vunusinoka|[L20327](elarin.md#L20327)|
 |limited-stop route|vunusitukano|[L20328](elarin.md#L20328)|
 |limited-stop service|vunusitilesha|[L20326](elarin.md#L20326)|
+|limiting magnitude|memonotosimi|[L40167](elarin.md#L40167)|
 |limousine|vamili|[L16166](elarin.md#L16166)|
 |limousine driver|vamilirathelu|[L20637](elarin.md#L20637)|
 |limousine rental|vamilithulako|[L20638](elarin.md#L20638)|
@@ -19124,6 +19206,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |live (reside)|telosi|[L2132](elarin.md#L2132)|
 |live audience|nulivutomelu|[L19736](elarin.md#L19736)|
 |live broadcast|nulivunikoko|[L19730](elarin.md#L19730)|
+|live caption|nulivunakome|[L40160](elarin.md#L40160)|
 |live chat|nulivusarunel|[L27077](elarin.md#L27077)|
 |live commentary|nulivurikusa|[L19737](elarin.md#L19737)|
 |live concert|nulivuvikole|[L36091](elarin.md#L36091)|
@@ -19168,6 +19251,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |loan|tekamo|[L1422](elarin.md#L1422)|
 |loan balance|tekamovuseka|[L34057](elarin.md#L34057)|
 |loan payment|tekamorushelim|[L34025](elarin.md#L34025)|
+|loan register|tekamoramaku|[L40062](elarin.md#L40062)|
 |loan repayment|tekamokoloke|[L33051](elarin.md#L33051)|
 |loanword|sevomar|[L6386](elarin.md#L6386)|
 |loanword spelling|sevomareshavon|[L8135](elarin.md#L8135)|
@@ -19816,6 +19900,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |manure fork|kekellaviur|[L4542](elarin.md#L4542)|
 |manuscript|setur|[L3536](elarin.md#L3536)|
 |manuscript annotation|setursikothen|[L35325](elarin.md#L35325)|
+|manuscript box|setursorna|[L40043](elarin.md#L40043)|
+|manuscript catalog|setursotheto|[L40018](elarin.md#L40018)|
 |manuscript copy|seturthemason|[L13441](elarin.md#L13441)|
 |manuscript draft|seturnekin|[L35252](elarin.md#L35252)|
 |manuscript editor|seturshenar|[L13442](elarin.md#L13442)|
@@ -19824,6 +19910,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |manuscript page|seturtarin|[L13440](elarin.md#L13440)|
 |manuscript preservation|seturronute|[L35729](elarin.md#L35729)|
 |manuscript rediscovery|seturnevika|[L35768](elarin.md#L35768)|
+|manuscript restoration|seturnalosi|[L40038](elarin.md#L40038)|
 |many|min|[L078](elarin.md#L078)|
 |map|tenai|[L298](elarin.md#L298)|
 |map (data structure)|nathosha|[L22104](elarin.md#L22104)|
@@ -19832,8 +19919,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |map app|nathoshalitoku|[L25921](elarin.md#L25921)|
 |map appendix|tenaisaras|[L35357](elarin.md#L35357)|
 |map caption|tenaikenem|[L5967](elarin.md#L5967)|
+|map collection|tenaisosheral|[L40064](elarin.md#L40064)|
 |map coordinate|tenaitotiku|[L9023](elarin.md#L9023)|
 |map data|nathoshavomar|[L27319](elarin.md#L27319)|
+|map drawer|tenaikunemo|[L40063](elarin.md#L40063)|
 |map editor|nathoshasoluvo|[L26129](elarin.md#L26129)|
 |map file|nathoshavikusto|[L26624](elarin.md#L26624)|
 |map grid|tenaithusuvi|[L9025](elarin.md#L9025)|
@@ -20180,6 +20269,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mean deviation|kalukumimalo|[L23119](elarin.md#L23119)|
 |mean diameter|kalukuthiluso|[L23475](elarin.md#L23475)|
 |mean radius|kalukuvemovi|[L24973](elarin.md#L24973)|
+|mean wind speed|livoleliriunkesithu|[L40120](elarin.md#L40120)|
 |meander|vateku|[L31397](elarin.md#L31397)|
 |meaning|mokaru|[L881](elarin.md#L881)|
 |meaning theory|mokarukasina|[L29600](elarin.md#L29600)|
@@ -20983,6 +21073,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mold (casting)|rumilu|[L10545](elarin.md#L10545)|
 |mold (casting)|tilive|[L10778](elarin.md#L10778)|
 |mold (fungus)|shathuvi|[L1292](elarin.md#L1292)|
+|mold damage|shathuvivuromo|[L40027](elarin.md#L40027)|
 |mold inspection|shathuvitutiki|[L19435](elarin.md#L19435)|
 |mold problem|shathuvikoshasem|[L19436](elarin.md#L19436)|
 |molding (trim)|mamena|[L6167](elarin.md#L6167)|
@@ -21034,6 +21125,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |monitor resolution|taranesavithu|[L26456](elarin.md#L26456)|
 |monitoring|oseter|[L22822](elarin.md#L22822)|
 |monitoring station|oseterrelai|[L38348](elarin.md#L38348)|
+|monitoring well|oseterlithal|[L40098](elarin.md#L40098)|
 |monk|rotuki|[L30948](elarin.md#L30948)|
 |monkey|kimano|[L10150](elarin.md#L10150)|
 |monkey sanctuary|kimanokemisu|[L11754](elarin.md#L11754)|
@@ -22691,6 +22783,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |observance (custom)|ruveki|[L15850](elarin.md#L15850)|
 |observation|nuselo|[L6439](elarin.md#L6439)|
 |observation checklist|nuseloluvula|[L17517](elarin.md#L17517)|
+|observation data table|nuselokikiseretuna|[L40113](elarin.md#L40113)|
+|observation date|nuselovelir|[L40112](elarin.md#L40112)|
 |observation deck|tusamo|[L16324](elarin.md#L16324)|
 |observation deck entrance|tusamovaroku|[L21227](elarin.md#L21227)|
 |observation deck ticket|tusamolirenai|[L21226](elarin.md#L21226)|
@@ -23509,6 +23603,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |own (possess)|luvonel|[L2142](elarin.md#L2142)|
 |own goal|lokovu|[L30305](elarin.md#L30305)|
 |owner|thunorem|[L1504](elarin.md#L1504)|
+|ownership history|sunomivelsen|[L40014](elarin.md#L40014)|
 |ox|kesir|[L3157](elarin.md#L3157)|
 |ox yoke|kesirlalan|[L4312](elarin.md#L4312)|
 |oxbow|vakale|[L31395](elarin.md#L31395)|
@@ -23586,6 +23681,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |page preview|tarinsimino|[L26502](elarin.md#L26502)|
 |page proof|tarinravashor|[L8474](elarin.md#L8474)|
 |page size|tarinteramu|[L26422](elarin.md#L26422)|
+|page tear|tarinlitutha|[L40041](elarin.md#L40041)|
 |page template|tarinsonasho|[L26360](elarin.md#L26360)|
 |page title|tarintekani|[L27711](elarin.md#L27711)|
 |page transition|tarinnovemo|[L26498](elarin.md#L26498)|
@@ -24051,6 +24147,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |pass mark|kanimo|[L15248](elarin.md#L15248)|
 |passbook|komoru|[L30571](elarin.md#L30571)|
 |passenger|mishokun|[L958](elarin.md#L958)|
+|passenger access to the platform|venturotamuvu|[L40143](elarin.md#L40143)|
 |passenger assistance|mishokunvenamu|[L21457](elarin.md#L21457)|
 |passenger boat|mishokunnava|[L21466](elarin.md#L21466)|
 |passenger cabin|mishokuntukavu|[L39566](elarin.md#L39566)|
@@ -24815,6 +24912,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |photocopier|siruvu|[L22415](elarin.md#L22415)|
 |photodiode|nakasho|[L22487](elarin.md#L22487)|
 |photograph|kemoro|[L684](elarin.md#L684)|
+|photograph of damage|vuromokemoro|[L40024](elarin.md#L40024)|
 |photographer|thashekum|[L2217](elarin.md#L2217)|
 |photographer badge|thashekummosaru|[L19753](elarin.md#L19753)|
 |photographer interview|thashekumnuveve|[L19754](elarin.md#L19754)|
@@ -24832,6 +24930,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |photography history|saromimvelsen|[L35698](elarin.md#L35698)|
 |photography magazine|saromimthumashen|[L13471](elarin.md#L13471)|
 |photography museum|saromimkethan|[L35856](elarin.md#L35856)|
+|photography permit|saromimsanire|[L40059](elarin.md#L40059)|
 |photography project|saromimsunar|[L34733](elarin.md#L34733)|
 |photography student|saromimselin|[L13719](elarin.md#L13719)|
 |photography studio|saromimnulisu|[L13451](elarin.md#L13451)|
@@ -25301,10 +25400,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |platform (computing)|sunike|[L22149](elarin.md#L22149)|
 |platform (policy program)|senoma|[L15689](elarin.md#L15689)|
 |platform (station)|venturo|[L554](elarin.md#L554)|
+|platform change|venturovunosu|[L40122](elarin.md#L40122)|
+|platform closure|venturotemuto|[L40147](elarin.md#L40147)|
 |platform edge|tunamo|[L16082](elarin.md#L16082)|
 |platform edge barrier|tunamotovavi|[L20272](elarin.md#L20272)|
 |platform edge marking|tunamovekane|[L20271](elarin.md#L20271)|
 |platform edge screen|tunamoniraun|[L20273](elarin.md#L20273)|
+|platform number|venturoliriel|[L40125](elarin.md#L40125)|
+|platform sign|venturonekoto|[L40149](elarin.md#L40149)|
 |platinum|keseva|[L10316](elarin.md#L10316)|
 |platter|mimulo|[L6331](elarin.md#L6331)|
 |platypus|virusa|[L31712](elarin.md#L31712)|
@@ -25330,6 +25433,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |playback slider|noshothenesathu|[L26301](elarin.md#L26301)|
 |playback speed|noshothekesithu|[L26547](elarin.md#L26547)|
 |playback time|noshothevel|[L27290](elarin.md#L27290)|
+|playback volume|noshothelusavi|[L40158](elarin.md#L40158)|
 |playdate|karusi|[L30485](elarin.md#L30485)|
 |player (media device)|rovumu|[L22445](elarin.md#L22445)|
 |player (sports)|sameku|[L2224](elarin.md#L2224)|
@@ -25952,6 +26056,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |porthole cover|telenotirevu|[L20902](elarin.md#L20902)|
 |portico|venume|[L31817](elarin.md#L31817)|
 |portion|kovasun|[L1037](elarin.md#L1037)|
+|portion intended for sharing|lunikokovasun|[L40170](elarin.md#L40170)|
+|portion size|kovasunteramu|[L40176](elarin.md#L40176)|
 |portrait|salothi|[L2354](elarin.md#L2354)|
 |portrait artist|salothithimakel|[L36320](elarin.md#L36320)|
 |portrait bust|salothirinolul|[L8923](elarin.md#L8923)|
@@ -26336,6 +26442,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |presenter|roveri|[L10592](elarin.md#L10592)|
 |presenter's voice|roverireshiku|[L13154](elarin.md#L13154)|
 |preservation|ronute|[L30994](elarin.md#L30994)|
+|preservation copy|ronutethemason|[L40022](elarin.md#L40022)|
 |preservation plan|ronuterelan|[L36781](elarin.md#L36781)|
 |preserves (fruit)|kumeku|[L30184](elarin.md#L30184)|
 |presidency|nurula|[L31109](elarin.md#L31109)|
@@ -27669,6 +27776,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |rate (price)|varile|[L16414](elarin.md#L16414)|
 |rate (proportion)|nikore|[L15806](elarin.md#L15806)|
 |rate constant|lonesumirovo|[L23221](elarin.md#L23221)|
+|rate of pressure change|mokivolonesu|[L40121](elarin.md#L40121)|
 |ratification|sukesa|[L15555](elarin.md#L15555)|
 |ratify|sinota|[L15962](elarin.md#L15962)|
 |rating|omitur|[L22741](elarin.md#L22741)|
@@ -27766,6 +27874,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |reading quiz|malisanutevul|[L17381](elarin.md#L17381)|
 |reading research|malisalutevi|[L29606](elarin.md#L29606)|
 |reading room|lenatorin|[L1917](elarin.md#L1917)|
+|reading room reservation|lenatorinkoshem|[L40017](elarin.md#L40017)|
 |reading score|malisalasuta|[L17915](elarin.md#L17915)|
 |reading session|malisamateme|[L17195](elarin.md#L17195)|
 |reading skill|malisamotoli|[L17971](elarin.md#L17971)|
@@ -27893,6 +28002,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |recording file|verimuvikusto|[L26609](elarin.md#L26609)|
 |recording for dubbing|nuthaluverimu|[L13198](elarin.md#L13198)|
 |recording format|verimusushivi|[L26574](elarin.md#L26574)|
+|recording level|verimukorinu|[L40157](elarin.md#L40157)|
 |recording mode|verimusarithi|[L26330](elarin.md#L26330)|
 |recording studio|verimurusulo|[L13447](elarin.md#L13447)|
 |recording time|verimuvel|[L27291](elarin.md#L27291)|
@@ -28047,6 +28157,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |reference (recommendation)|meseve|[L15415](elarin.md#L15415)|
 |reference book|suteru|[L31228](elarin.md#L31228)|
 |reference clock|lavolotenar|[L25196](elarin.md#L25196)|
+|reference elevation|lavolotukaso|[L40072](elarin.md#L40072)|
 |reference line|lavolotalir|[L23408](elarin.md#L23408)|
 |reference number|vusholem|[L1471](elarin.md#L1471)|
 |reference plane|lavololalevu|[L23450](elarin.md#L23450)|
@@ -28372,6 +28483,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |relocation grant|nivamethikir|[L19341](elarin.md#L19341)|
 |relocation notice|nivamesuvalu|[L19345](elarin.md#L19345)|
 |relocation plan|nivamerelan|[L19342](elarin.md#L19342)|
+|relocation record|nivamemotiven|[L40010](elarin.md#L40010)|
 |relocation service|nivametilesha|[L19343](elarin.md#L19343)|
 |remain|sera|[L118](elarin.md#L118)|
 |remainder (arithmetic)|miruku|[L21508](elarin.md#L21508)|
@@ -28457,6 +28569,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |repair fund|savirunvusu|[L19356](elarin.md#L19356)|
 |repair grant|savirunthikir|[L19360](elarin.md#L19360)|
 |repair mortar|savirunthishik|[L13803](elarin.md#L13803)|
+|repair record|savirunmotiven|[L40036](elarin.md#L40036)|
 |repair request|savirunsevamo|[L19357](elarin.md#L19357)|
 |repair service|saviruntilesha|[L19359](elarin.md#L19359)|
 |repair shop|savirunserai|[L9919](elarin.md#L9919)|
@@ -28528,6 +28641,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |request (network)|nitasi|[L22351](elarin.md#L22351)|
 |request (noun)|sevamo|[L1480](elarin.md#L1480)|
 |request (verb)|lakosun|[L1713](elarin.md#L1713)|
+|request for assistance|venamusevamo|[L40136](elarin.md#L40136)|
 |request for clarification|neteresevamo|[L8773](elarin.md#L8773)|
 |request form|sevamovasinol|[L17578](elarin.md#L17578)|
 |require|rovatu|[L1718](elarin.md#L1718)|
@@ -28775,6 +28889,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |restoration (ecology)|kethate|[L10098](elarin.md#L10098)|
 |restoration (heritage)|nalosi|[L30995](elarin.md#L30995)|
 |restoration plan|nalosirelan|[L36782](elarin.md#L36782)|
+|restoration report|nalosikinova|[L40037](elarin.md#L40037)|
 |restricted|votelu|[L16363](elarin.md#L16363)|
 |restricted access|votelutamuvu|[L21382](elarin.md#L21382)|
 |restricted airspace|votelutanavo|[L19997](elarin.md#L19997)|
@@ -29720,6 +29835,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |runoff ballot|rekeratemen|[L18902](elarin.md#L18902)|
 |runoff candidate|rekeraunon|[L18903](elarin.md#L18903)|
 |runoff debate|rekeravese|[L18905](elarin.md#L18905)|
+|runoff depth|kerivakunolo|[L40101](elarin.md#L40101)|
 |runoff election|rekeraaser|[L18901](elarin.md#L18901)|
 |runoff result|rekeranasamo|[L18904](elarin.md#L18904)|
 |runoff volume|kerivaatiti|[L38233](elarin.md#L38233)|
@@ -29970,7 +30086,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sample|rimavol|[L1399](elarin.md#L1399)|
 |sample (audio)|rosusha|[L22321](elarin.md#L22321)|
 |sample (survey group)|roniru|[L15936](elarin.md#L15936)|
+|sample bottle|rimavolnamiku|[L40088](elarin.md#L40088)|
+|sample label|rimavolthosashe|[L40087](elarin.md#L40087)|
 |sample mean|ronirukaluku|[L23110](elarin.md#L23110)|
+|sample number|rimavolliriel|[L40086](elarin.md#L40086)|
 |sample page|rimavoltarin|[L13686](elarin.md#L13686)|
 |sample rate|rosusharishovo|[L26561](elarin.md#L26561)|
 |sample selection|rimavolkomose|[L28967](elarin.md#L28967)|
@@ -29979,9 +30098,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sample variance|ronirukekuko|[L23122](elarin.md#L23122)|
 |sampling|tethutu|[L22729](elarin.md#L22729)|
 |sampling bias|ronirumikure|[L23207](elarin.md#L23207)|
+|sampling depth|tethutukunolo|[L40084](elarin.md#L40084)|
 |sampling error|roniruvoltek|[L23135](elarin.md#L23135)|
+|sampling interval|tethutunumoku|[L40085](elarin.md#L40085)|
 |sampling procedure|tethutukilatu|[L29092](elarin.md#L29092)|
 |sampling rate|ronirulonesu|[L23103](elarin.md#L23103)|
+|sampling site|tethutusikoshe|[L40082](elarin.md#L40082)|
+|sampling time|tethutuvel|[L40083](elarin.md#L40083)|
 |sanctity|rurera|[L30892](elarin.md#L30892)|
 |sanctuary (religion)|nokesa|[L30921](elarin.md#L30921)|
 |sanctuary (wildlife)|kemisu|[L10236](elarin.md#L10236)|
@@ -30604,6 +30727,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sculpture gallery|rushakelshavethim|[L5200](elarin.md#L5200)|
 |sculpture garden|rushakelsenuva|[L13462](elarin.md#L13462)|
 |sculpture park|rushakelselaiar|[L13463](elarin.md#L13463)|
+|sculpture pedestal|rushakelikovo|[L40066](elarin.md#L40066)|
 |sculpture studio|rushakelnulisu|[L13452](elarin.md#L13452)|
 |scythe|lave|[L3248](elarin.md#L3248)|
 |sea|nave|[L291](elarin.md#L291)|
@@ -30824,12 +30948,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sediment analysis|lekisamavira|[L25388](elarin.md#L25388)|
 |sediment basin|lekisakamuvo|[L24319](elarin.md#L24319)|
 |sediment compaction|lekisavilalu|[L38089](elarin.md#L38089)|
+|sediment concentration|lekisamovite|[L40095](elarin.md#L40095)|
 |sediment core|lekisalikasa|[L11209](elarin.md#L11209)|
 |sediment density|lekisamuthuka|[L25371](elarin.md#L25371)|
 |sediment deposit|lekisalemete|[L24306](elarin.md#L24306)|
 |sediment deposition|lekisakenuke|[L24341](elarin.md#L24341)|
 |sediment depth|lekisakunolo|[L25366](elarin.md#L25366)|
 |sediment layer|lekisakakova|[L11194](elarin.md#L11194)|
+|sediment mass|lekisamotole|[L40096](elarin.md#L40096)|
 |sediment particle|lekisalorame|[L25384](elarin.md#L25384)|
 |sediment porosity|lekisameleke|[L38135](elarin.md#L38135)|
 |sediment sample|lekisarimavol|[L12336](elarin.md#L12336)|
@@ -31024,6 +31150,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sensor chip|tevimvotum|[L25733](elarin.md#L25733)|
 |sensor circuit|tevimvonan|[L14706](elarin.md#L14706)|
 |sensor data|tevimkikise|[L24749](elarin.md#L24749)|
+|sensor depth|tevimkunolo|[L40074](elarin.md#L40074)|
+|sensor height|tevimtovata|[L40075](elarin.md#L40075)|
 |sensor network|tevimetumo|[L26833](elarin.md#L26833)|
 |sensor range|tevimluletu|[L24582](elarin.md#L24582)|
 |sensor reading|tevimtolasi|[L24514](elarin.md#L24514)|
@@ -31058,6 +31186,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sentence word order|rinalatetha|[L29485](elarin.md#L29485)|
 |sentence wording|rinalsosete|[L35490](elarin.md#L35490)|
 |sepal|vamoma|[L31472](elarin.md#L31472)|
+|separate bill for one diner|ilannukito|[L40169](elarin.md#L40169)|
 |separate check|kevuma|[L30531](elarin.md#L30531)|
 |separator (character)|sothesha|[L22079](elarin.md#L22079)|
 |sequel|rikol|[L3523](elarin.md#L3523)|
@@ -31315,6 +31444,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sheet thickness|vilivuvuneve|[L14939](elarin.md#L14939)|
 |shelf|sovika|[L619](elarin.md#L619)|
 |shelf bracket|sovikaamito|[L14537](elarin.md#L14537)|
+|shelf label|sovikathosashe|[L40006](elarin.md#L40006)|
+|shelf number|sovikaliriel|[L40005](elarin.md#L40005)|
 |shell (animal armor)|tirova|[L31672](elarin.md#L31672)|
 |shell (computing)|naruse|[L22159](elarin.md#L22159)|
 |shell (seashell)|themirol|[L2461](elarin.md#L2461)|
@@ -31600,6 +31731,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sign language class|namosarasose|[L19168](elarin.md#L19168)|
 |sign language interpreter|namosalethuna|[L19167](elarin.md#L19167)|
 |sign language service|namosatilesha|[L19169](elarin.md#L19169)|
+|sign language tour|namosakathetu|[L40050](elarin.md#L40050)|
+|sign language video|namosaathiko|[L40051](elarin.md#L40051)|
 |sign text|nekotosarimen|[L19641](elarin.md#L19641)|
 |signage|risume|[L15910](elarin.md#L15910)|
 |signal|shival|[L681](elarin.md#L681)|
@@ -31763,6 +31896,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |single bed|vurasosima|[L21026](elarin.md#L21026)|
 |single occupancy|vurasoritino|[L21018](elarin.md#L21018)|
 |single room|vurasotorin|[L21025](elarin.md#L21025)|
+|single-serving portion|ilankovasun|[L40171](elarin.md#L40171)|
 |singles (sport)|meloko|[L30420](elarin.md#L30420)|
 |singles final|melokotulon|[L32963](elarin.md#L32963)|
 |singles match|melokoshivare|[L32962](elarin.md#L32962)|
@@ -32013,6 +32147,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |smoke|lathol|[L3130](elarin.md#L3130)|
 |smoke alarm|latholluthivol|[L7626](elarin.md#L7626)|
 |smoke cloud|latholvalai|[L9627](elarin.md#L9627)|
+|smoke damage|latholvuromo|[L40026](elarin.md#L40026)|
 |smoke detector|lathollaviru|[L11072](elarin.md#L11072)|
 |smoke haze|latholmolur|[L4227](elarin.md#L4227)|
 |smoke sensor|latholtevim|[L14714](elarin.md#L14714)|
@@ -32100,6 +32235,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |snow shower|sunalenele|[L9498](elarin.md#L9498)|
 |snow squall|sunalakisho|[L9484](elarin.md#L9484)|
 |snow surface|sunallesheva|[L24900](elarin.md#L24900)|
+|snow survey|sunallesoko|[L40116](elarin.md#L40116)|
 |snow thickness|sunalvuneve|[L24359](elarin.md#L24359)|
 |snow tire|sunalshenoru|[L39716](elarin.md#L39716)|
 |snow volume|sunalatiti|[L38238](elarin.md#L38238)|
@@ -32119,6 +32255,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |snowflake|tishiki|[L6845](elarin.md#L6845)|
 |snowline|elulo|[L31461](elarin.md#L31461)|
 |snowmelt|sunaltira|[L2748](elarin.md#L2748)|
+|snowmelt rate|sunaltirarishovo|[L40117](elarin.md#L40117)|
 |snowmelt runoff|sunaltirakeriva|[L38112](elarin.md#L38112)|
 |snowpack|ikuso|[L6847](elarin.md#L6847)|
 |snowshoe|viriva|[L6817](elarin.md#L6817)|
@@ -32922,6 +33059,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |spoke (wheel)|thuvenu|[L6729](elarin.md#L6729)|
 |spoke reflector|thuvenuvorane|[L9202](elarin.md#L9202)|
 |spoken|tosaro|[L22901](elarin.md#L22901)|
+|spoken announcement|tosarorasusar|[L40131](elarin.md#L40131)|
 |spoken corpus|tosarouvenu|[L29522](elarin.md#L29522)|
 |spoken dialogue|tosaronomuva|[L29636](elarin.md#L29636)|
 |spoken discourse|tosarovisusur|[L29441](elarin.md#L29441)|
@@ -33257,6 +33395,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |stargazing|kukusi|[L30642](elarin.md#L30642)|
 |stargazing club|kukusirisunon|[L33133](elarin.md#L33133)|
 |stargazing night|kukusinora|[L33134](elarin.md#L33134)|
+|stargazing session|kukusimateme|[L40164](elarin.md#L40164)|
 |stargazing trip|kukusivotesal|[L34736](elarin.md#L34736)|
 |Starlight|Solmir|[L013](elarin.md#L013)|
 |starling|kotoso|[L10167](elarin.md#L10167)|
@@ -33301,12 +33440,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |station bike rack|relaivelisi|[L20682](elarin.md#L20682)|
 |station buffer stop|relaitavase|[L20393](elarin.md#L20393)|
 |station canopy|relaiterove|[L13968](elarin.md#L13968)|
+|station code|relaitesule|[L40073](elarin.md#L40073)|
 |station concourse|relaithomevu|[L9657](elarin.md#L9657)|
 |station elevation|relaitukaso|[L9036](elarin.md#L9036)|
+|station elevator|relairavuto|[L40144](elarin.md#L40144)|
 |station entrance|relaivaroku|[L39903](elarin.md#L39903)|
 |station escalator|relaivinale|[L9663](elarin.md#L9663)|
 |station exit|relaioshita|[L39908](elarin.md#L39908)|
 |station locker|relaiurova|[L9884](elarin.md#L9884)|
+|station map|relaitenai|[L40148](elarin.md#L40148)|
 |station moving walkway|relaitesolo|[L20795](elarin.md#L20795)|
 |station noticeboard|relaithuruko|[L9903](elarin.md#L9903)|
 |station parcel pickup|relaitemaki|[L9891](elarin.md#L9891)|
@@ -33530,9 +33672,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |stenciling kit|letukunukamo|[L33070](elarin.md#L33070)|
 |step-free|tunovi|[L16214](elarin.md#L16214)|
 |step-free access|tunovitamuvu|[L20806](elarin.md#L20806)|
+|step-free boarding|tunovitetoto|[L40142](elarin.md#L40142)|
+|step-free detour|tunovinatothi|[L40150](elarin.md#L40150)|
 |step-free entrance|tunovivaroku|[L20807](elarin.md#L20807)|
+|step-free exit|tunovioshita|[L40141](elarin.md#L40141)|
 |step-free route|tunovitukano|[L20808](elarin.md#L20808)|
 |step-free station|tunovirelai|[L20809](elarin.md#L20809)|
+|step-free transfer|tunovisemuno|[L40140](elarin.md#L40140)|
 |stepchild|mirono|[L30460](elarin.md#L30460)|
 |stepparent|masamu|[L30461](elarin.md#L30461)|
 |steppe|likevo|[L10068](elarin.md#L10068)|
@@ -33664,7 +33810,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |stool (seat)|lemutho|[L1310](elarin.md#L1310)|
 |stop|tariar|[L479](elarin.md#L479)|
 |stop (transit)|akuron|[L961](elarin.md#L961)|
+|stop announcement|akuronrasusar|[L40130](elarin.md#L40130)|
 |stop button|tariarsenure|[L25840](elarin.md#L25840)|
+|stop for a replacement bus|tavemunokaakuron|[L40151](elarin.md#L40151)|
 |stopover|vumeme|[L6907](elarin.md#L6907)|
 |stopover booking|vumemekoshem|[L19983](elarin.md#L19983)|
 |stopover city|vumemevalin|[L19981](elarin.md#L19981)|
@@ -33683,6 +33831,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |storage depot|maruvethunuko|[L39615](elarin.md#L39615)|
 |storage device|sathotoratoshi|[L27541](elarin.md#L27541)|
 |storage fee|ekorilisheval|[L9913](elarin.md#L9913)|
+|storage humidity|maruveeshithe|[L40030](elarin.md#L40030)|
+|storage location|maruvevilemo|[L40011](elarin.md#L40011)|
 |storage pond|maruvelethavum|[L37877](elarin.md#L37877)|
 |storage reservoir|maruvethilevo|[L37890](elarin.md#L37890)|
 |storage room|maruvetorin|[L17056](elarin.md#L17056)|
@@ -33720,6 +33870,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |storm forecast|mirauntelivu|[L9455](elarin.md#L9455)|
 |storm front|miraunkurite|[L11513](elarin.md#L11513)|
 |storm intensity|miraunmakoto|[L24433](elarin.md#L24433)|
+|storm rainfall|miraunterake|[L40114](elarin.md#L40114)|
 |storm refuge|miraunushema|[L9564](elarin.md#L9564)|
 |storm runoff|miraunkeriva|[L11493](elarin.md#L11493)|
 |storm sail|mirauntikam|[L5363](elarin.md#L5363)|
@@ -34296,6 +34447,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sulfur atom|maseromunile|[L11007](elarin.md#L11007)|
 |sulfur compound|maseroketuso|[L11026](elarin.md#L11026)|
 |sum (mathematics)|kuloku|[L22002](elarin.md#L22002)|
+|sum of payments received|rushelimthukosi|[L40173](elarin.md#L40173)|
 |sumac|lovero|[L30207](elarin.md#L30207)|
 |sumac chicken|loverokamuto|[L32658](elarin.md#L32658)|
 |sumac powder|loverokisuve|[L32657](elarin.md#L32657)|
@@ -34415,6 +34567,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sunset|miranai|[L358](elarin.md#L358)|
 |sunset afterglow|miranaitivethe|[L9535](elarin.md#L9535)|
 |sunshine|vuthoshe|[L6858](elarin.md#L6858)|
+|sunshine duration|vuthoshemosolu|[L40118](elarin.md#L40118)|
 |sunspot|lamomo|[L21793](elarin.md#L21793)|
 |sunspot cycle|lamomokukuso|[L24087](elarin.md#L24087)|
 |sunspot observation|lamomonuselo|[L25121](elarin.md#L25121)|
@@ -34481,6 +34634,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |surface rock|leshevataluar|[L38295](elarin.md#L38295)|
 |surface runoff|leshevakeriva|[L11495](elarin.md#L11495)|
 |surface salinity|leshevamasoki|[L24366](elarin.md#L24366)|
+|surface sample|leshevarimavol|[L40089](elarin.md#L40089)|
 |surface soil|leshevateren|[L38277](elarin.md#L38277)|
 |surface speed|leshevakesithu|[L23644](elarin.md#L23644)|
 |surface stress|leshevatilomo|[L23671](elarin.md#L23671)|
@@ -34760,6 +34914,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |table lamp|telarnorai|[L1104](elarin.md#L1104)|
 |table layout|retunasaketo|[L26358](elarin.md#L26358)|
 |table name|retunanara|[L26662](elarin.md#L26662)|
+|table number|telarliriel|[L40174](elarin.md#L40174)|
 |table of contents|semishi|[L10659](elarin.md#L10659)|
 |table reservation|telarkoshem|[L33942](elarin.md#L33942)|
 |table runner|lisome|[L30135](elarin.md#L30135)|
@@ -34805,8 +34960,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |taco|mekosu|[L30047](elarin.md#L30047)|
 |taco sauce|mekosulenoku|[L32172](elarin.md#L32172)|
 |tactile|tukanu|[L16213](elarin.md#L16213)|
+|tactile diagram|tukanuthesimu|[L40045](elarin.md#L40045)|
+|tactile exhibit|tukanusitamu|[L40046](elarin.md#L40046)|
 |tactile map|tukanutenai|[L20803](elarin.md#L20803)|
 |tactile paving|tukanuvosuko|[L20804](elarin.md#L20804)|
+|tactile scale model|tukanunuvina|[L40044](elarin.md#L40044)|
 |tactile sign|tukanuluretha|[L20805](elarin.md#L20805)|
 |tadpole|makali|[L10195](elarin.md#L10195)|
 |taekwondo|ramuro|[L10420](elarin.md#L10420)|
@@ -34845,6 +35003,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |takeout|kokame|[L30159](elarin.md#L30159)|
 |takeout box|kokamesorna|[L32506](elarin.md#L32506)|
 |takeout menu|kokamesevikon|[L32505](elarin.md#L32505)|
+|takeout order|kokamesomenam|[L40175](elarin.md#L40175)|
 |talc|temole|[L31430](elarin.md#L31430)|
 |tale of enchantment|reseshunlirael|[L8908](elarin.md#L8908)|
 |talent|lerina|[L15049](elarin.md#L15049)|
@@ -35160,11 +35319,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |telescope calibration|vosilmemivu|[L24532](elarin.md#L24532)|
 |telescope camera|vosilnuvare|[L24660](elarin.md#L24660)|
 |telescope eyepiece|vosilkumutu|[L25079](elarin.md#L25079)|
+|telescope finder|vosilnasati|[L40166](elarin.md#L40166)|
 |telescope image|vosilnirael|[L24248](elarin.md#L24248)|
 |telescope lens|vosilvotun|[L5879](elarin.md#L5879)|
 |telescope mirror|vosilumeko|[L11085](elarin.md#L11085)|
 |telescope observation|vosilnuselo|[L24241](elarin.md#L24241)|
 |telescope range|vosilluletu|[L24584](elarin.md#L24584)|
+|telescope’s angular field of view|vosilthakeko|[L40165](elarin.md#L40165)|
 |televised debate|rukavovese|[L5847](elarin.md#L5847)|
 |television|rukavo|[L687](elarin.md#L687)|
 |television actor|rukavoranimu|[L36385](elarin.md#L36385)|
@@ -35318,6 +35479,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |temporary roadblock|sikevunverumo|[L20767](elarin.md#L20767)|
 |temporary speed limit|sikevunvuloru|[L20755](elarin.md#L20755)|
 |temporary suspension|sikevunvomoni|[L21344](elarin.md#L21344)|
+|temporary transit stop|sikevunakuron|[L40152](elarin.md#L40152)|
 |temporary workplace|sikevunmilavi|[L17095](elarin.md#L17095)|
 |temptation|revemi|[L30870](elarin.md#L30870)|
 |tempura|luluta|[L30015](elarin.md#L30015)|
@@ -35814,6 +35976,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |tide pool|runevolmuke|[L11305](elarin.md#L11305)|
 |tide station|runevolrelai|[L38346](elarin.md#L38346)|
 |tide table|runevollerai|[L5427](elarin.md#L5427)|
+|tide time|runevolvel|[L40107](elarin.md#L40107)|
 |tidy up|shutheni|[L1274](elarin.md#L1274)|
 |tie|sunasho|[L1381](elarin.md#L1381)|
 |tie rod|tomulo|[L31835](elarin.md#L31835)|
@@ -35871,6 +36034,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |time management|velkilevo|[L18189](elarin.md#L18189)|
 |time measurement|velmemile|[L24476](elarin.md#L24476)|
 |time metaphor|velnusis|[L4984](elarin.md#L4984)|
+|time of peak discharge|lamurmokamovel|[L40105](elarin.md#L40105)|
 |time perception|veltarirur|[L28098](elarin.md#L28098)|
 |time resolution|velkileve|[L24588](elarin.md#L24588)|
 |time scale|velkevoke|[L24539](elarin.md#L24539)|
@@ -36096,6 +36260,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |touch interface|rethulusashano|[L26164](elarin.md#L26164)|
 |touch sensor|rethulutevim|[L25574](elarin.md#L25574)|
 |touch switch|rethuluvokuse|[L25580](elarin.md#L25580)|
+|touch tour|tukanukathetu|[L40047](elarin.md#L40047)|
 |touchdown|talumo|[L16032](elarin.md#L16032)|
 |touchdown point|talumotasamu|[L20071](elarin.md#L20071)|
 |touchdown time|talumovel|[L20070](elarin.md#L20070)|
@@ -36529,11 +36694,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |transfer (money)|rokule|[L1420](elarin.md#L1420)|
 |transfer (physics)|litero|[L21878](elarin.md#L21878)|
 |transfer (transit)|semuno|[L960](elarin.md#L960)|
+|transfer assistance (transit)|semunovenamu|[L40134](elarin.md#L40134)|
+|transfer point between services|semunotasamu|[L40154](elarin.md#L40154)|
 |transfer protocol|relomuruthele|[L26923](elarin.md#L26923)|
 |transfer rate|relomurishovo|[L26562](elarin.md#L26562)|
 |transfer speed|relomukesithu|[L26552](elarin.md#L26552)|
 |transfer station|semunorelai|[L39610](elarin.md#L39610)|
 |transfer time|relomuvel|[L27285](elarin.md#L27285)|
+|transfer time between services|semunovel|[L40153](elarin.md#L40153)|
 |transformation|niveku|[L30865](elarin.md#L30865)|
 |transformation (mathematics)|miviru|[L21589](elarin.md#L21589)|
 |transformation matrix|mivirukikilo|[L23322](elarin.md#L23322)|
@@ -36983,6 +37151,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |turban|sivosu|[L30916](elarin.md#L30916)|
 |turbidity|kolesu|[L21894](elarin.md#L21894)|
 |turbidity measurement|kolesumemile|[L25209](elarin.md#L25209)|
+|turbidity sensor|kolesutevim|[L40097](elarin.md#L40097)|
 |turbine|takem|[L3894](elarin.md#L3894)|
 |turbine blade|takemlumum|[L14364](elarin.md#L14364)|
 |turbine generator|takemosos|[L14627](elarin.md#L14627)|
@@ -38111,6 +38280,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |visitor's handbook|shekitonsakiror|[L35403](elarin.md#L35403)|
 |visual|umatha|[L22839](elarin.md#L22839)|
 |visual analogy|umathatimisol|[L28396](elarin.md#L28396)|
+|visual announcement|umatharasusar|[L40132](elarin.md#L40132)|
 |visual artist|umathathimakel|[L36321](elarin.md#L36321)|
 |visual attention|umathalisaro|[L29192](elarin.md#L29192)|
 |visual clarity|umathaatutho|[L28521](elarin.md#L28521)|
@@ -38600,6 +38770,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |water conservation|tirakevoka|[L11460](elarin.md#L11460)|
 |water contamination|tirakothonu|[L11480](elarin.md#L11480)|
 |water cycle|tirakukuso|[L11439](elarin.md#L11439)|
+|water damage|tiravuromo|[L40025](elarin.md#L40025)|
 |water density|tiramuthuka|[L23560](elarin.md#L23560)|
 |water depth|tirakunolo|[L11174](elarin.md#L11174)|
 |water drain|tiratasevu|[L11548](elarin.md#L11548)|
@@ -38623,6 +38794,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |water layer|tirakakova|[L24305](elarin.md#L24305)|
 |water leak|tiratukivo|[L19372](elarin.md#L19372)|
 |water level|tirakorinu|[L24352](elarin.md#L24352)|
+|water level change|tirakorinulasusu|[L40091](elarin.md#L40091)|
 |water level gauge|tiravumishu|[L9473](elarin.md#L9473)|
 |water lily|tiramekin|[L38701](elarin.md#L38701)|
 |water line|tiratalir|[L14846](elarin.md#L14846)|
@@ -38724,6 +38896,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |waterproof rainfly|vorunevekali|[L21140](elarin.md#L21140)|
 |waterproof sunscreen|voruneturoka|[L21292](elarin.md#L21292)|
 |watershed|mavure|[L21890](elarin.md#L21890)|
+|watershed area|mavuretamevo|[L40099](elarin.md#L40099)|
+|watershed boundary|mavuretanavi|[L40100](elarin.md#L40100)|
 |watershed map|mavuretenai|[L25167](elarin.md#L25167)|
 |waterspout|vevate|[L31464](elarin.md#L31464)|
 |watertight|ekare|[L31377](elarin.md#L31377)|
@@ -38803,6 +38977,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |weather bulletin|surenainoruma|[L8661](elarin.md#L8661)|
 |weather chart|surenaisukivo|[L24754](elarin.md#L24754)|
 |weather data|surenaikikise|[L24742](elarin.md#L24742)|
+|weather diary|surenaisoses|[L40111](elarin.md#L40111)|
+|weather forecast chart|telivusukivo|[L40110](elarin.md#L40110)|
+|weather forecast error|telivuvoltek|[L40109](elarin.md#L40109)|
 |weather map|surenaitenai|[L11105](elarin.md#L11105)|
 |weather model|surenaikimoku|[L24458](elarin.md#L24458)|
 |weather observation|surenainuselo|[L24797](elarin.md#L24797)|
@@ -39169,6 +39346,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |wheelchair lift|tavushiravuto|[L19176](elarin.md#L19176)|
 |wheelchair ramp|tavushishithokul|[L9803](elarin.md#L9803)|
 |wheelchair rental|tavushithulako|[L19177](elarin.md#L19177)|
+|wheelchair space|tavushitamevo|[L40139](elarin.md#L40139)|
 |wheeled|torola|[L31994](elarin.md#L31994)|
 |wheeled excavator|torolathetela|[L39680](elarin.md#L39680)|
 |wheeze (verb)|lushanu|[L6262](elarin.md#L6262)|

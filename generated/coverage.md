@@ -4,8 +4,8 @@ Each active ID counts once. Context means a linked, analyzed corpus example. A s
 
 |Family|Accepted|Proposed|Unresolved|With context|
 |---|---:|---:|---:|---:|
-|core|5000|5000|0|950|
-|compound|10000|20000|0|30000|
+|core|5000|5000|0|1003|
+|compound|10000|20178|0|30178|
 |unresolved|0|0|1|0|
 
 ## Competing boundaries
@@ -73,6 +73,8 @@ The analysis in the dictionary controls the reading. Other possible splits are l
 |[veriliren](elarin.md#L39425)|veri + liren|verilir + en|
 |[tiraentirateviki](elarin.md#L39772)|tiraentira + teviki|tiraen + tirateviki|
 |[larinmarenai](elarin.md#L39912)|larin + marenai|larinmaren + Ai|
+|[lenatorinkoshem](elarin.md#L40017)|lenatorin + koshem|lena + torinkoshem|
+|[tavemunokaakuron](elarin.md#L40151)|tavemunoka + akuron|tavemu + nokaakuron|
 |[menithukaro](elarin.md#L4318)|meni + thukaro|menithu + karo|
 |[kethumolima](elarin.md#L4385)|kethumo + lima|kethu + molima|
 |[limuran](elarin.md#L4611)|limu + ran|Li + muran|

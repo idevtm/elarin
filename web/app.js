@@ -53,12 +53,14 @@ function dictionary(id){
    list.querySelector(".selected")?.classList.remove("selected");
    if(!w){detail.textContent="No match. Try another word or clear your filters.";return}
    list.querySelector('[data-id="'+w.id+'"]')?.classList.add("selected");
+   const rationale=DATA.domains.flatMap(d=>d.entries).find(e=>e.word===w.id);
    const shared=lexIndex.synonyms(w), alternatives=lexIndex.splits(w);
    const note=DATA.notes.find(n=>n.ids.includes(w.id));
    const related=lexIndex.parts.get(w.id)||[];
    const examples=lexIndex.usage.get(w.id)||[];
    detail.innerHTML='<div class="row"><small>'+w.id+' · '+w.status+'</small><button id="deck"></button></div><h2>'+safe(w.form)+'</h2><div class="pron">'+w.ipa+'</div>'+listen(w.id)+
    '<div class="art" aria-label="Orbit writing">'+toNative(w.form)+'</div><h3>'+rich(w.senses.join(" · "))+'</h3><p class="muted">'+safe(topic(w))+' · '+w.family+'</p>'+
+   (rationale?'<hr><small>Translation need</small><p>'+safe(rationale.need)+'</p>':"")+
    (note?'<hr><small>Compare meanings</small><p>'+safe(note.note)+'</p>'+familyLinks(note.ids.filter(id=>id!==w.id)):"")+
    (w.parts?.length?'<small>Built from</small>'+familyLinks(w.parts):"")+
    (alternatives.length?'<details><summary>Other possible spelling splits</summary><p>These pieces also fit the spelling. Only the listed family above explains the entry.</p>'+alternatives.map(pair=>familyLinks(pair)).join("")+'</details>':"")+

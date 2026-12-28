@@ -51,6 +51,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L22718"></a>akuke|/a.ˈku.ke/|objective (unbiased)|L22718|proposed|
 |<a id="L28679"></a>akukevekata|/a.ku.ke.ve.ˈka.ta/|objective certainty|L28679|proposed|
 |<a id="L961"></a>akuron|/a.ˈku.ɾon/|stop (transit)|L961|accepted|
+|<a id="L40130"></a>akuronrasusar|/a.ku.ɾon.ɾa.ˈsu.saɾ/|stop announcement|L40130|proposed|
 |<a id="L117"></a>ala|/ˈa.la/|everything|L117|accepted|
 |<a id="L527"></a>ale|/ˈa.le/|or|L527|accepted|
 |<a id="L10877"></a>alemo|/a.ˈle.mo/|wiper|L10877|accepted|
@@ -522,6 +523,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L26491"></a>ashlemisamasho|/aʃ.le.mi.sa.ˈma.ʃo/|audio effect|L26491|proposed|
 |<a id="L26540"></a>ashlemisarulo|/aʃ.le.mi.sa.ˈɾu.lo/|audio codec|L26540|proposed|
 |<a id="L26162"></a>ashlemisashano|/aʃ.le.mi.sa.ˈʃa.no/|audio interface|L26162|proposed|
+|<a id="L40069"></a>ashlemisashavi|/aʃ.le.mi.sa.ˈʃa.vi/|audio narration|L40069|proposed|
 |<a id="L26544"></a>ashlemisathere|/aʃ.le.mi.sa.ˈθe.ɾe/|audio bit rate|L26544|proposed|
 |<a id="L26340"></a>ashlemiseshame|/aʃ.le.mi.se.ˈʃa.me/|audio setting|L26340|proposed|
 |<a id="L26848"></a>ashlemishival|/aʃ.le.mi.ˈʃi.val/|audio signal|L26848|proposed|
@@ -671,6 +673,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L7768"></a>ashunilvushito|/a.ʃu.nil.vu.ˈʃi.to/|rib fracture|L7768|accepted|
 |<a id="L6730"></a>ashushu|/a.ˈʃu.ʃu/|rim (wheel)|L6730|accepted|
 |<a id="L10865"></a>asolu|/a.ˈso.lu/|inventory|L10865|accepted|
+|<a id="L40012"></a>asoluliriel|/a.so.lu.li.ˈɾi.el/|inventory number|L40012|proposed|
 |<a id="L25875"></a>asoluthike|/a.so.lu.ˈθi.ke/|inventory software|L25875|proposed|
 |<a id="L22571"></a>asono|/a.ˈso.no/|self (person)|L22571|proposed|
 |<a id="L22638"></a>asumi|/a.ˈsu.mi/|utilitarianism|L22638|proposed|
@@ -1303,6 +1306,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L22908"></a>eshishol|/e.ˈʃi.ʃol/|political science|L22908|proposed|
 |<a id="L22827"></a>eshishur|/e.ˈʃi.ʃuɾ/|retrieval (memory)|L22827|proposed|
 |<a id="L6827"></a>eshithe|/e.ˈʃi.θe/|humidity|L6827|accepted|
+|<a id="L40031"></a>eshitheluthivol|/e.ʃi.θe.lu.ˈθi.vol/|humidity alarm|L40031|proposed|
 |<a id="L24908"></a>eshithemaneke|/e.ʃi.θe.ma.ˈne.ke/|humidity gradient|L24908|proposed|
 |<a id="L24486"></a>eshithememile|/e.ʃi.θe.me.ˈmi.le/|humidity measurement|L24486|proposed|
 |<a id="L25313"></a>eshithesukivo|/e.ʃi.θe.su.ˈki.vo/|humidity chart|L25313|proposed|
@@ -1659,6 +1663,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L27790"></a>ilaloruloshor|/i.la.lo.ɾu.ˈlo.ʃoɾ/|analytical philosopher|L27790|proposed|
 |<a id="L22743"></a>ilamu|/i.ˈla.mu/|factor (influence)|L22743|proposed|
 |<a id="L155"></a>ilan|/ˈi.lan/|person|L155|accepted|
+|<a id="L40171"></a>ilankovasun|/i.lan.ko.ˈva.sun/|single-serving portion|L40171|proposed|
+|<a id="L40169"></a>ilannukito|/i.lan.nu.ˈki.to/|separate bill for one diner|L40169|proposed|
 |<a id="L22808"></a>ilena|/i.ˈle.na/|self-control|L22808|proposed|
 |<a id="L3790"></a>ilil|/ˈi.lil/|linen (fabric)|L3790|accepted|
 |<a id="L22885"></a>ililal|/i.ˈli.lal/|politeness|L22885|proposed|
@@ -2954,12 +2960,16 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L34339"></a>kathithovarushi|/ka.θi.θo.va.ˈɾu.ʃi/|grapefruit salad|L34339|proposed|
 |<a id="L959"></a>kathivo|/ka.ˈθi.vo/|departure|L959|accepted|
 |<a id="L21468"></a>kathivoalkivo|/ka.θi.vo.al.ˈki.vo/|departure gate|L21468|proposed|
+|<a id="L40124"></a>kathivoalkivovunosu|/ka.θi.vo.al.ki.vo.vu.ˈno.su/|departure gate change|L40124|proposed|
 |<a id="L21476"></a>kathivokarel|/ka.θi.vo.ˈka.ɾel/|departure card|L21476|proposed|
+|<a id="L40128"></a>kathivoniraun|/ka.θi.vo.ni.ˈɾa.un/|departure screen|L40128|proposed|
 |<a id="L21470"></a>kathivooshan|/ka.θi.vo.ˈo.ʃan/|departure delay|L21470|proposed|
 |<a id="L21472"></a>kathivotasamu|/ka.θi.vo.ta.ˈsa.mu/|departure point|L21472|proposed|
 |<a id="L21471"></a>kathivovalike|/ka.θi.vo.va.ˈli.ke/|departure hall|L21471|proposed|
 |<a id="L21469"></a>kathivovel|/ka.θi.ˈvo.vel/|departure time|L21469|proposed|
 |<a id="L21474"></a>kathivovelir|/ka.θi.vo.ˈve.liɾ/|departure date|L21474|proposed|
+|<a id="L40123"></a>kathivovelvunosu|/ka.θi.vo.vel.vu.ˈno.su/|departure time change|L40123|proposed|
+|<a id="L40126"></a>kathivoventuro|/ka.θi.vo.ven.ˈtu.ɾo/|departure platform|L40126|proposed|
 |<a id="L21475"></a>kathivovesetu|/ka.θi.vo.ve.ˈse.tu/|departure terminal|L21475|proposed|
 |<a id="L21473"></a>kathivovisari|/ka.θi.vo.vi.ˈsa.ɾi/|departure lounge|L21473|proposed|
 |<a id="L2349"></a>kathomi|/ka.ˈθo.mi/|craft (handicraft)|L2349|accepted|
@@ -3678,6 +3688,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L30393"></a>kerita|/ke.ˈɾi.ta/|regatta|L30393|proposed|
 |<a id="L10103"></a>keriva|/ke.ˈɾi.va/|runoff|L10103|accepted|
 |<a id="L38233"></a>kerivaatiti|/ke.ɾi.va.a.ˈti.ti/|runoff volume|L38233|proposed|
+|<a id="L40101"></a>kerivakunolo|/ke.ɾi.va.ku.ˈno.lo/|runoff depth|L40101|proposed|
 |<a id="L21606"></a>kerole|/ke.ˈɾo.le/|interval (mathematics)|L21606|proposed|
 |<a id="L23201"></a>kerolemokito|/ke.ɾo.le.mo.ˈki.to/|interval estimate|L23201|proposed|
 |<a id="L10152"></a>kerolo|/ke.ˈɾo.lo/|chimpanzee|L10152|accepted|
@@ -5089,6 +5100,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L21924"></a>kivuvu|/ki.ˈvu.vu/|ionosphere|L21924|proposed|
 |<a id="L30159"></a>kokame|/ko.ˈka.me/|takeout|L30159|proposed|
 |<a id="L32505"></a>kokamesevikon|/ko.ka.me.se.ˈvi.kon/|takeout menu|L32505|proposed|
+|<a id="L40175"></a>kokamesomenam|/ko.ka.me.so.ˈme.nam/|takeout order|L40175|proposed|
 |<a id="L32506"></a>kokamesorna|/ko.ka.me.ˈsoɾ.na/|takeout box|L32506|proposed|
 |<a id="L10237"></a>kokami|/ko.ˈka.mi/|crop|L10237|accepted|
 |<a id="L39187"></a>kokamiaveta|/ko.ka.mi.a.ˈve.ta/|crop irrigation|L39187|proposed|
@@ -5185,6 +5197,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L29089"></a>kolesesukonil|/ko.le.se.su.ˈko.nil/|questionnaire design|L29089|proposed|
 |<a id="L21894"></a>kolesu|/ko.ˈle.su/|turbidity|L21894|proposed|
 |<a id="L25209"></a>kolesumemile|/ko.le.su.me.ˈmi.le/|turbidity measurement|L25209|proposed|
+|<a id="L40097"></a>kolesutevim|/ko.le.su.ˈte.vim/|turbidity sensor|L40097|proposed|
 |<a id="L2244"></a>kolethu|/ko.ˈle.θu/|romance|L2244|accepted|
 |<a id="L5024"></a>kolethukuramil|/ko.le.θu.ku.ˈɾa.mil/|romantic fiction|L5024|accepted|
 |<a id="L34907"></a>kolethunonova|/ko.le.θu.no.ˈno.va/|romance serial|L34907|proposed|
@@ -5609,6 +5622,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L2148"></a>kovasi|/ko.ˈva.si/|avoid|L2148|accepted|
 |<a id="L21599"></a>kovaso|/ko.ˈva.so/|convergence|L21599|proposed|
 |<a id="L1037"></a>kovasun|/ko.ˈva.sun/|portion|L1037|accepted|
+|<a id="L40176"></a>kovasunteramu|/ko.va.sun.te.ˈɾa.mu/|portion size|L40176|proposed|
 |<a id="L15133"></a>kovela|/ko.ˈve.la/|professor|L15133|proposed|
 |<a id="L564"></a>kovena|/ko.ˈve.na/|luggage · baggage|L564|accepted|
 |<a id="L9836"></a>kovenaekori|/ko.ve.na.e.ˈko.ɾi/|luggage storage|L9836|accepted|
@@ -5748,6 +5762,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L30040"></a>kukunu|/ku.ˈku.nu/|flatbread|L30040|proposed|
 |<a id="L6139"></a>kukuri|/ku.ˈku.ɾi/|chopstick|L6139|accepted|
 |<a id="L30642"></a>kukusi|/ku.ˈku.si/|stargazing|L30642|proposed|
+|<a id="L40164"></a>kukusimateme|/ku.ku.si.ma.ˈte.me/|stargazing session|L40164|proposed|
 |<a id="L33134"></a>kukusinora|/ku.ku.si.ˈno.ɾa/|stargazing night|L33134|proposed|
 |<a id="L33133"></a>kukusirisunon|/ku.ku.si.ɾi.ˈsu.non/|stargazing club|L33133|proposed|
 |<a id="L34736"></a>kukusivotesal|/ku.ku.si.vo.ˈte.sal/|stargazing trip|L34736|proposed|
@@ -5776,8 +5791,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L37155"></a>kulasesukonil|/ku.la.se.su.ˈko.nil/|exhibition design|L37155|proposed|
 |<a id="L13484"></a>kulasesumoki|/ku.la.se.su.ˈmo.ki/|exhibition poster|L13484|accepted|
 |<a id="L13485"></a>kulasetenai|/ku.la.se.ˈte.nai̯/|exhibition map|L13485|accepted|
+|<a id="L40067"></a>kulasetukano|/ku.la.se.tu.ˈka.no/|exhibition route|L40067|proposed|
 |<a id="L36865"></a>kulaseveloni|/ku.la.se.ve.ˈlo.ni/|exhibition display|L36865|proposed|
+|<a id="L40060"></a>kulasevelsen|/ku.la.se.ˈvel.sen/|exhibition history|L40060|proposed|
 |<a id="L13487"></a>kulaseviloku|/ku.la.se.vi.ˈlo.ku/|exhibition schedule|L13487|accepted|
+|<a id="L40068"></a>kulasevinoti|/ku.la.se.vi.ˈno.ti/|exhibition lighting|L40068|proposed|
 |<a id="L30041"></a>kulelu|/ku.ˈle.lu/|breadstick|L30041|proposed|
 |<a id="L10148"></a>kulemo|/ku.ˈle.mo/|mole (animal)|L10148|accepted|
 |<a id="L11648"></a>kulemomokal|/ku.le.mo.ˈmo.kal/|mole burrow|L11648|accepted|
@@ -5833,6 +5851,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L17588"></a>kuluvirima|/ku.lu.vi.ˈɾi.ma/|acceptance letter|L17588|proposed|
 |<a id="L35096"></a>kuluvitorekol|/ku.lu.vi.to.ˈɾe.kol/|acceptance speech|L35096|proposed|
 |<a id="L272"></a>kuma|/ˈku.ma/|cook|L272|accepted|
+|<a id="L40177"></a>kumalanel|/ku.ma.ˈla.nel/|cooking lesson|L40177|proposed|
 |<a id="L1391"></a>kumalo|/ku.ˈma.lo/|aisle|L1391|accepted|
 |<a id="L20424"></a>kumalolokesh|/ku.ma.lo.ˈlo.keʃ/|aisle seat|L20424|proposed|
 |<a id="L20426"></a>kumalomir|/ku.ma.ˈlo.miɾ/|aisle light|L20426|proposed|
@@ -6491,6 +6510,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L23050"></a>lamurlaronu|/la.muɾ.la.ˈɾo.nu/|peak value|L23050|proposed|
 |<a id="L23817"></a>lamurmamase|/la.muɾ.ma.ˈma.se/|peak wavelength|L23817|proposed|
 |<a id="L24348"></a>lamurmokamo|/la.muɾ.mo.ˈka.mo/|peak discharge|L24348|proposed|
+|<a id="L40105"></a>lamurmokamovel|/la.muɾ.mo.ka.ˈmo.vel/|time of peak discharge|L40105|proposed|
 |<a id="L25247"></a>lamurmokivo|/la.muɾ.mo.ˈki.vo/|peak pressure|L25247|proposed|
 |<a id="L38107"></a>lamurmutoku|/la.muɾ.mu.ˈto.ku/|peak flow|L38107|proposed|
 |<a id="L23827"></a>lamurolike|/la.mu.ɾo.ˈli.ke/|peak amplitude|L23827|proposed|
@@ -7127,6 +7147,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L4227"></a>latholmolur|/la.θol.ˈmo.luɾ/|smoke haze|L4227|accepted|
 |<a id="L14714"></a>latholtevim|/la.θol.ˈte.vim/|smoke sensor|L14714|accepted|
 |<a id="L9627"></a>latholvalai|/la.θol.ˈva.lai̯/|smoke cloud|L9627|accepted|
+|<a id="L40026"></a>latholvuromo|/la.θol.vu.ˈɾo.mo/|smoke damage|L40026|proposed|
 |<a id="L6294"></a>lathushe|/la.ˈθu.ʃe/|household|L6294|accepted|
 |<a id="L29881"></a>lathushekekato|/la.θu.ʃe.ke.ˈka.to/|household structure|L29881|proposed|
 |<a id="L18630"></a>lathusheleravom|/la.θu.ʃe.le.ˈɾa.vom/|household budget|L18630|proposed|
@@ -7289,6 +7310,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L24567"></a>lavolomiveko|/la.vo.lo.mi.ˈve.ko/|reference standard|L24567|proposed|
 |<a id="L23408"></a>lavolotalir|/la.vo.lo.ˈta.liɾ/|reference line|L23408|proposed|
 |<a id="L25196"></a>lavolotenar|/la.vo.lo.ˈte.naɾ/|reference clock|L25196|proposed|
+|<a id="L40072"></a>lavolotukaso|/la.vo.lo.tu.ˈka.so/|reference elevation|L40072|proposed|
 |<a id="L7996"></a>lavolrekuvan|/la.vol.ɾe.ˈku.van/|cotton napkin|L7996|accepted|
 |<a id="L12907"></a>lavolrikitu|/la.vol.ɾi.ˈki.tu/|cotton interfacing|L12907|accepted|
 |<a id="L7704"></a>lavolshulin|/la.vol.ˈʃu.lin/|cotton sock|L7704|accepted|
@@ -7404,6 +7426,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L25384"></a>lekisalorame|/le.ki.sa.lo.ˈɾa.me/|sediment particle|L25384|proposed|
 |<a id="L25388"></a>lekisamavira|/le.ki.sa.ma.ˈvi.ɾa/|sediment analysis|L25388|proposed|
 |<a id="L38135"></a>lekisameleke|/le.ki.sa.me.ˈle.ke/|sediment porosity|L38135|proposed|
+|<a id="L40096"></a>lekisamotole|/le.ki.sa.mo.ˈto.le/|sediment mass|L40096|proposed|
+|<a id="L40095"></a>lekisamovite|/le.ki.sa.mo.ˈvi.te/|sediment concentration|L40095|proposed|
 |<a id="L25371"></a>lekisamuthuka|/le.ki.sa.mu.ˈθu.ka/|sediment density|L25371|proposed|
 |<a id="L12336"></a>lekisarimavol|/le.ki.sa.ɾi.ˈma.vol/|sediment sample|L12336|accepted|
 |<a id="L38301"></a>lekisavataka|/le.ki.sa.va.ˈta.ka/|sediment stratum|L38301|proposed|
@@ -7712,6 +7736,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L5055"></a>lenasoses|/le.na.ˈso.ses/|reading diary|L5055|accepted|
 |<a id="L25748"></a>lenasulisho|/le.na.su.ˈli.ʃo/|read-only memory|L25748|proposed|
 |<a id="L1917"></a>lenatorin|/le.na.ˈto.ɾin/|reading room|L1917|accepted|
+|<a id="L40017"></a>lenatorinkoshem|/le.na.to.ɾin.ˈko.ʃem/|reading room reservation|L40017|proposed|
 |<a id="L15221"></a>lenatu|/le.ˈna.tu/|presentation (talk)|L15221|proposed|
 |<a id="L17186"></a>lenatumateme|/le.na.tu.ma.ˈte.me/|presentation session|L17186|proposed|
 |<a id="L17975"></a>lenatumotoli|/le.na.tu.mo.ˈto.li/|presentation skill|L17975|proposed|
@@ -8001,6 +8026,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L38106"></a>leshevamutoku|/le.ʃe.va.mu.ˈto.ku/|surface flow|L38106|proposed|
 |<a id="L38101"></a>leshevaovano|/le.ʃe.va.o.ˈva.no/|surface recharge|L38101|proposed|
 |<a id="L11157"></a>leshevaretami|/le.ʃe.va.ɾe.ˈta.mi/|surface temperature|L11157|accepted|
+|<a id="L40089"></a>leshevarimavol|/le.ʃe.va.ɾi.ˈma.vol/|surface sample|L40089|proposed|
 |<a id="L38295"></a>leshevataluar|/le.ʃe.va.ta.ˈlu.aɾ/|surface rock|L38295|proposed|
 |<a id="L23452"></a>leshevatamevo|/le.ʃe.va.ta.ˈme.vo/|surface area|L23452|proposed|
 |<a id="L38085"></a>leshevataveto|/le.ʃe.va.ta.ˈve.to/|surface erosion|L38085|proposed|
@@ -8077,6 +8103,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L23375"></a>lesivumutone|/le.si.vu.mu.ˈto.ne/|probability graph|L23375|proposed|
 |<a id="L15081"></a>lesoka|/le.ˈso.ka/|interpretation (meaning)|L15081|proposed|
 |<a id="L10095"></a>lesoko|/le.ˈso.ko/|survey (field study)|L10095|accepted|
+|<a id="L40077"></a>lesokosikoshe|/le.so.ko.si.ˈko.ʃe/|field survey site|L40077|proposed|
+|<a id="L40081"></a>lesokovelir|/le.so.ko.ˈve.liɾ/|field survey date|L40081|proposed|
 |<a id="L15285"></a>lesolo|/le.ˈso.lo/|workforce|L15285|proposed|
 |<a id="L21536"></a>lesoso|/le.ˈso.so/|function (mathematics)|L21536|proposed|
 |<a id="L25022"></a>lesosomirate|/le.so.so.mi.ˈɾa.te/|domain of a function|L25022|proposed|
@@ -8247,10 +8275,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L38254"></a>letunlusoni|/le.tun.lu.ˈso.ni/|flood silt|L38254|proposed|
 |<a id="L14732"></a>letunluthivol|/le.tun.lu.ˈθi.vol/|flood alarm|L14732|accepted|
 |<a id="L9604"></a>letunmeshuva|/le.tun.me.ˈʃu.va/|flood season|L9604|accepted|
+|<a id="L40102"></a>letunmosolu|/le.tun.mo.ˈso.lu/|flood duration|L40102|proposed|
 |<a id="L19896"></a>letunnutamu|/le.tun.nu.ˈta.mu/|flood alert|L19896|proposed|
 |<a id="L9551"></a>letunoluvi|/le.tu.no.ˈlu.vi/|flood evacuation|L9551|accepted|
+|<a id="L40104"></a>letunrakuni|/le.tun.ɾa.ˈku.ni/|flood arrival|L40104|proposed|
 |<a id="L34990"></a>letunshuson|/le.tun.ˈʃu.son/|flood myth|L34990|proposed|
 |<a id="L9877"></a>letuntakama|/le.tun.ta.ˈka.ma/|flood debris|L9877|accepted|
+|<a id="L40103"></a>letuntamevo|/le.tun.ta.ˈme.vo/|flooded area|L40103|proposed|
 |<a id="L9454"></a>letuntelivu|/le.tun.te.ˈli.vu/|flood forecast|L9454|accepted|
 |<a id="L11109"></a>letuntenai|/le.tun.ˈte.nai̯/|flood map|L11109|accepted|
 |<a id="L9934"></a>letuntheshishi|/le.tun.θe.ˈʃi.ʃi/|flood levee|L9934|accepted|
@@ -9465,6 +9496,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L23641"></a>livolekesithu|/li.vo.le.ke.ˈsi.θu/|average speed|L23641|proposed|
 |<a id="L39099"></a>livolekevalo|/li.vo.le.ke.ˈva.lo/|average yield|L39099|proposed|
 |<a id="L23038"></a>livolelaronu|/li.vo.le.la.ˈɾo.nu/|average value|L23038|proposed|
+|<a id="L40120"></a>livoleliriunkesithu|/li.vo.le.li.ɾi.un.ke.ˈsi.θu/|mean wind speed|L40120|proposed|
 |<a id="L23086"></a>livolelonesu|/li.vo.le.lo.ˈne.su/|average rate|L23086|proposed|
 |<a id="L23515"></a>livolelushure|/li.vo.le.lu.ˈʃu.ɾe/|average energy|L23515|proposed|
 |<a id="L23818"></a>livolemamase|/li.vo.le.ma.ˈma.se/|average wavelength|L23818|proposed|
@@ -10742,6 +10774,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L11367"></a>luminmatoke|/lu.min.ma.ˈto.ke/|insect species|L11367|accepted|
 |<a id="L11395"></a>luminmelosa|/lu.min.me.ˈlo.sa/|insect population|L11395|accepted|
 |<a id="L12017"></a>luminmutheno|/lu.min.mu.ˈθe.no/|insect pest|L12017|accepted|
+|<a id="L40028"></a>luminvuromo|/lu.min.vu.ˈɾo.mo/|insect damage|L40028|proposed|
 |<a id="L24173"></a>lumisol|/lu.ˈmi.sol/|bright star|L24173|proposed|
 |<a id="L1284"></a>lumitho|/lu.ˈmi.θo/|shake|L1284|accepted|
 |<a id="L1608"></a>lumithol|/lu.ˈmi.θol/|blister|L1608|accepted|
@@ -10839,6 +10872,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L8039"></a>luneteta|/lu.ne.ˈte.ta/|future tense|L8039|accepted|
 |<a id="L30501"></a>luneva|/lu.ˈne.va/|maid of honor|L30501|proposed|
 |<a id="L1700"></a>luniko|/lu.ˈni.ko/|share|L1700|accepted|
+|<a id="L40170"></a>lunikokovasun|/lu.ni.ko.ko.ˈva.sun/|portion intended for sharing|L40170|proposed|
 |<a id="L26237"></a>lunikorukevi|/lu.ni.ko.ɾu.ˈke.vi/|share button|L26237|proposed|
 |<a id="L30200"></a>lunine|/lu.ˈni.ne/|macadamia|L30200|proposed|
 |<a id="L32628"></a>luninelathen|/lu.ni.ne.ˈla.θen/|macadamia cookie|L32628|proposed|
@@ -12062,6 +12096,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L38512"></a>marutushovian|/ma.ɾu.tu.ʃo.ˈvi.an/|seedless lemon|L38512|proposed|
 |<a id="L38514"></a>marutuvontika|/ma.ɾu.tu.von.ˈti.ka/|seedless cucumber|L38514|proposed|
 |<a id="L10309"></a>maruve|/ma.ˈɾu.ve/|storage|L10309|accepted|
+|<a id="L40030"></a>maruveeshithe|/ma.ɾu.ve.e.ˈʃi.θe/|storage humidity|L40030|proposed|
 |<a id="L39888"></a>maruvekemeku|/ma.ɾu.ve.ke.ˈme.ku/|storage shed|L39888|proposed|
 |<a id="L39896"></a>maruvekulosin|/ma.ɾu.ve.ku.ˈlo.sin/|storage attic|L39896|proposed|
 |<a id="L37877"></a>maruvelethavum|/ma.ɾu.ve.le.ˈθa.vum/|storage pond|L37877|proposed|
@@ -12074,6 +12109,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L39615"></a>maruvethunuko|/ma.ɾu.ve.θu.ˈnu.ko/|storage depot|L39615|proposed|
 |<a id="L17056"></a>maruvetorin|/ma.ɾu.ve.ˈto.ɾin/|storage room|L17056|proposed|
 |<a id="L39894"></a>maruvevameke|/ma.ɾu.ve.va.ˈme.ke/|storage cellar|L39894|proposed|
+|<a id="L40011"></a>maruvevilemo|/ma.ɾu.ve.vi.ˈle.mo/|storage location|L40011|proposed|
 |<a id="L10284"></a>masake|/ma.ˈsa.ke/|yam|L10284|accepted|
 |<a id="L11967"></a>masakekikevi|/ma.sa.ke.ki.ˈke.vi/|yam tuber|L11967|accepted|
 |<a id="L32679"></a>masakekonera|/ma.sa.ke.ko.ˈne.ɾa/|yam stew|L32679|proposed|
@@ -12163,6 +12199,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L2067"></a>masheko|/ma.ˈʃe.ko/|respect (verb)|L2067|accepted|
 |<a id="L675"></a>masher|/ˈma.ʃeɾ/|folder|L675|accepted|
 |<a id="L27115"></a>masherlerai|/ma.ʃeɾ.ˈle.ɾai̯/|folder list|L27115|proposed|
+|<a id="L40009"></a>masherliriel|/ma.ʃeɾ.li.ˈɾi.el/|folder number|L40009|proposed|
 |<a id="L2988"></a>mashernara|/ma.ʃeɾ.ˈna.ɾa/|folder name|L2988|accepted|
 |<a id="L26266"></a>mashernosita|/ma.ʃeɾ.no.ˈsi.ta/|folder icon|L26266|proposed|
 |<a id="L26675"></a>masherrikomi|/ma.ʃeɾ.ɾi.ˈko.mi/|folder path|L26675|proposed|
@@ -12439,6 +12476,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L5606"></a>mavulvuthol|/ma.vul.ˈvu.θol/|blacksmith's apprentice|L5606|accepted|
 |<a id="L6175"></a>mavuno|/ma.ˈvu.no/|nightstand|L6175|accepted|
 |<a id="L21890"></a>mavure|/ma.ˈvu.ɾe/|watershed|L21890|proposed|
+|<a id="L40099"></a>mavuretamevo|/ma.vu.ɾe.ta.ˈme.vo/|watershed area|L40099|proposed|
+|<a id="L40100"></a>mavuretanavi|/ma.vu.ɾe.ta.ˈna.vi/|watershed boundary|L40100|proposed|
 |<a id="L25167"></a>mavuretenai|/ma.vu.ɾe.ˈte.nai̯/|watershed map|L25167|proposed|
 |<a id="L21920"></a>mavuse|/ma.ˈvu.se/|troposphere|L21920|proposed|
 |<a id="L25175"></a>mavuseretami|/ma.vu.se.ɾe.ˈta.mi/|tropospheric temperature|L25175|proposed|
@@ -12705,11 +12744,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L24717"></a>memivukavela|/me.mi.vu.ka.ˈve.la/|calibration method|L24717|proposed|
 |<a id="L23382"></a>memivumilare|/me.mi.vu.mi.ˈla.ɾe/|calibration curve|L23382|proposed|
 |<a id="L24574"></a>memivumiveko|/me.mi.vu.mi.ˈve.ko/|calibration standard|L24574|proposed|
+|<a id="L40076"></a>memivuvelir|/me.mi.vu.ˈve.liɾ/|calibration date|L40076|proposed|
 |<a id="L23134"></a>memivuvoltek|/me.mi.vu.ˈvol.tek/|calibration error|L23134|proposed|
 |<a id="L22007"></a>memolu|/me.ˈmo.lu/|unit (measurement)|L22007|proposed|
 |<a id="L23325"></a>memolukekame|/me.mo.lu.ke.ˈka.me/|unit vector|L23325|proposed|
 |<a id="L23431"></a>memolulekimu|/me.mo.lu.le.ˈki.mu/|unit circle|L23431|proposed|
 |<a id="L21812"></a>memono|/me.ˈmo.no/|magnitude (astronomy)|L21812|proposed|
+|<a id="L40167"></a>memonotosimi|/me.mo.no.to.ˈsi.mi/|limiting magnitude|L40167|proposed|
 |<a id="L6091"></a>memoro|/me.ˈmo.ɾo/|tuna|L6091|accepted|
 |<a id="L7153"></a>memorokemivo|/me.mo.ɾo.ke.ˈmi.vo/|tuna sushi|L7153|accepted|
 |<a id="L32161"></a>memorokuremu|/me.mo.ɾo.ku.ˈɾe.mu/|tuna toastie|L32161|proposed|
@@ -12810,6 +12851,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L33996"></a>menioketha|/me.ni.o.ˈke.θa/|food container|L33996|proposed|
 |<a id="L1159"></a>menioshenu|/me.ni.o.ˈʃe.nu/|food allergy|L1159|accepted|
 |<a id="L5263"></a>menirunul|/me.ni.ˈɾu.nul/|food offering|L5263|accepted|
+|<a id="L40179"></a>meniselaki|/me.ni.se.ˈla.ki/|dietary restriction|L40179|proposed|
 |<a id="L1939"></a>meniserai|/me.ni.ˈse.ɾai̯/|grocery store|L1939|accepted|
 |<a id="L19143"></a>menisevota|/me.ni.se.ˈvo.ta/|food voucher|L19143|proposed|
 |<a id="L19145"></a>menishosunil|/me.ni.ʃo.ˈsu.nil/|food parcel|L19145|proposed|
@@ -12951,6 +12993,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L17933"></a>mesevikamesu|/me.se.vi.ka.ˈme.su/|hourly wage|L17933|proposed|
 |<a id="L34107"></a>mesevinikore|/me.se.vi.ni.ˈko.ɾe/|hourly rate|L34107|proposed|
 |<a id="L16720"></a>mesevisavokun|/me.se.vi.sa.ˈvo.kun/|hourly employee|L16720|proposed|
+|<a id="L40115"></a>meseviterake|/me.se.vi.te.ˈɾa.ke/|hourly rainfall|L40115|proposed|
 |<a id="L10215"></a>meshami|/me.ˈʃa.mi/|cicada|L10215|accepted|
 |<a id="L610"></a>meshan|/ˈme.ʃan/|dentist|L610|accepted|
 |<a id="L2082"></a>meshatin|/me.ˈʃa.tin/|correct (verb)|L2082|accepted|
@@ -13716,6 +13759,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L9876"></a>mirauntakama|/mi.ɾa.un.ta.ˈka.ma/|storm debris|L9876|accepted|
 |<a id="L11547"></a>mirauntasevu|/mi.ɾa.un.ta.ˈse.vu/|storm drain|L11547|accepted|
 |<a id="L9455"></a>mirauntelivu|/mi.ɾa.un.te.ˈli.vu/|storm forecast|L9455|accepted|
+|<a id="L40114"></a>miraunterake|/mi.ɾa.un.te.ˈɾa.ke/|storm rainfall|L40114|proposed|
 |<a id="L5399"></a>miraunthesas|/mi.ɾa.un.ˈθe.sas/|storm anchor|L5399|accepted|
 |<a id="L5363"></a>mirauntikam|/mi.ɾa.un.ˈti.kam/|storm sail|L5363|accepted|
 |<a id="L9854"></a>mirauntishoku|/mi.ɾa.un.ti.ˈʃo.ku/|storm sewer|L9854|accepted|
@@ -13884,6 +13928,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L2263"></a>mirutha|/mi.ˈɾu.θa/|eager|L2263|accepted|
 |<a id="L21538"></a>mirutu|/mi.ˈɾu.tu/|range (function)|L21538|proposed|
 |<a id="L14677"></a>mirvokuse|/miɾ.vo.ˈku.se/|light switch|L14677|accepted|
+|<a id="L40029"></a>mirvuromo|/miɾ.vu.ˈɾo.mo/|damage from light exposure|L40029|proposed|
 |<a id="L30579"></a>misala|/mi.ˈsa.la/|exchange rate|L30579|proposed|
 |<a id="L2094"></a>misalu|/mi.ˈsa.lu/|resume|L2094|accepted|
 |<a id="L2238"></a>misanen|/mi.ˈsa.nen/|death|L2238|accepted|
@@ -14153,6 +14198,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L21892"></a>mokamo|/mo.ˈka.mo/|discharge (water)|L21892|proposed|
 |<a id="L23091"></a>mokamolonesu|/mo.ka.mo.lo.ˈne.su/|discharge rate|L23091|proposed|
 |<a id="L23602"></a>mokamoluthera|/mo.ka.mo.lu.ˈθe.ɾa/|discharge volume|L23602|proposed|
+|<a id="L40092"></a>mokamomemile|/mo.ka.mo.me.ˈmi.le/|discharge measurement|L40092|proposed|
+|<a id="L40093"></a>mokamomemolu|/mo.ka.mo.me.ˈmo.lu/|discharge unit|L40093|proposed|
+|<a id="L40094"></a>mokamomutone|/mo.ka.mo.mu.ˈto.ne/|discharge graph|L40094|proposed|
 |<a id="L3953"></a>mokan|/ˈmo.kan/|prequel|L3953|accepted|
 |<a id="L10178"></a>mokare|/mo.ˈka.ɾe/|gosling|L10178|accepted|
 |<a id="L881"></a>mokaru|/mo.ˈka.ɾu/|meaning|L881|accepted|
@@ -14220,6 +14268,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L23180"></a>mokivokotike|/mo.ki.vo.ko.ˈti.ke/|pressure distribution|L23180|proposed|
 |<a id="L24926"></a>mokivokuranu|/mo.ki.vo.ku.ˈɾa.nu/|pressure equation|L24926|proposed|
 |<a id="L24402"></a>mokivolasusu|/mo.ki.vo.la.ˈsu.su/|pressure change|L24402|proposed|
+|<a id="L40121"></a>mokivolonesu|/mo.ki.vo.lo.ˈne.su/|rate of pressure change|L40121|proposed|
 |<a id="L23071"></a>mokivolosano|/mo.ki.vo.lo.ˈsa.no/|pressure ratio|L23071|proposed|
 |<a id="L24576"></a>mokivoluletu|/mo.ki.vo.lu.ˈle.tu/|pressure range|L24576|proposed|
 |<a id="L14734"></a>mokivoluthivol|/mo.ki.vo.lu.ˈθi.vol/|pressure alarm|L14734|accepted|
@@ -15700,6 +15749,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L37427"></a>nakimoronute|/na.ki.mo.ɾo.ˈnu.te/|streetscape preservation|L37427|proposed|
 |<a id="L30978"></a>nakoli|/na.ˈko.li/|etiquette|L30978|proposed|
 |<a id="L22315"></a>nakome|/na.ˈko.me/|caption (video)|L22315|proposed|
+|<a id="L40161"></a>nakomeoshan|/na.ko.me.ˈo.ʃan/|caption delay|L40161|proposed|
 |<a id="L6411"></a>nakonul|/na.ˈko.nul/|semester|L6411|accepted|
 |<a id="L8210"></a>nakonulrelan|/na.ko.nul.ˈɾe.lan/|semester plan|L8210|accepted|
 |<a id="L17434"></a>nakonulsureva|/na.ko.nul.su.ˈɾe.va/|semester syllabus|L17434|proposed|
@@ -15806,6 +15856,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L30901"></a>nalomu|/na.ˈlo.mu/|fasting|L30901|proposed|
 |<a id="L22238"></a>nalosho|/na.ˈlo.ʃo/|dialog box|L22238|proposed|
 |<a id="L30995"></a>nalosi|/na.ˈlo.si/|restoration (heritage)|L30995|proposed|
+|<a id="L40037"></a>nalosikinova|/na.lo.si.ki.ˈno.va/|restoration report|L40037|proposed|
 |<a id="L36782"></a>nalosirelan|/na.lo.si.ˈɾe.lan/|restoration plan|L36782|proposed|
 |<a id="L22459"></a>nalota|/na.ˈlo.ta/|graphics (computer)|L22459|proposed|
 |<a id="L25750"></a>nalotakarel|/na.lo.ta.ˈka.ɾel/|graphics card|L25750|proposed|
@@ -15892,6 +15943,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L19803"></a>namorilsumoki|/na.mo.ɾil.su.ˈmo.ki/|publicity poster|L19803|proposed|
 |<a id="L31005"></a>namoro|/na.ˈmo.ɾo/|uprising|L31005|proposed|
 |<a id="L15844"></a>namosa|/na.ˈmo.sa/|sign language|L15844|proposed|
+|<a id="L40051"></a>namosaathiko|/na.mo.sa.a.ˈθi.ko/|sign language video|L40051|proposed|
+|<a id="L40050"></a>namosakathetu|/na.mo.sa.ka.ˈθe.tu/|sign language tour|L40050|proposed|
 |<a id="L19167"></a>namosalethuna|/na.mo.sa.le.ˈθu.na/|sign language interpreter|L19167|proposed|
 |<a id="L19168"></a>namosarasose|/na.mo.sa.ɾa.ˈso.se/|sign language class|L19168|proposed|
 |<a id="L19169"></a>namosatilesha|/na.mo.sa.ti.ˈle.ʃa/|sign language service|L19169|proposed|
@@ -15917,6 +15970,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L13422"></a>nanemlanai|/na.nem.ˈla.nai̯/|ink color|L13422|accepted|
 |<a id="L13423"></a>nanemnamiku|/na.nem.na.ˈmi.ku/|ink bottle|L13423|accepted|
 |<a id="L8994"></a>nanemrarilol|/na.nem.ɾa.ˈɾi.lol/|ink hatching|L8994|accepted|
+|<a id="L40042"></a>nanemrivetal|/na.nem.ɾi.ˈve.tal/|ink stain|L40042|proposed|
 |<a id="L13501"></a>nanemshenos|/na.nem.ˈʃe.nos/|ink sketch|L13501|accepted|
 |<a id="L5144"></a>nanemveshko|/na.nem.ˈveʃ.ko/|ink brush|L5144|accepted|
 |<a id="L3353"></a>nanen|/ˈna.nen/|synthesizer|L3353|accepted|
@@ -16198,6 +16252,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L12557"></a>nathinuvenol|/na.θi.nu.ˈve.nol/|rugby field|L12557|accepted|
 |<a id="L707"></a>nathira|/na.ˈθi.ɾa/|rent (as tenant)|L707|accepted|
 |<a id="L22064"></a>nathisa|/na.ˈθi.sa/|record (database)|L22064|proposed|
+|<a id="L40055"></a>nathisathemason|/na.θi.sa.θe.ˈma.son/|copy of a database record|L40055|proposed|
 |<a id="L2115"></a>nathito|/na.ˈθi.to/|flirt|L2115|accepted|
 |<a id="L22481"></a>nathitu|/na.ˈθi.tu/|terminal block|L22481|proposed|
 |<a id="L22104"></a>nathosha|/na.ˈθo.ʃa/|map (data structure)|L22104|proposed|
@@ -17459,6 +17514,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L30768"></a>nivaka|/ni.ˈva.ka/|conviction (belief)|L30768|proposed|
 |<a id="L22475"></a>nivali|/ni.ˈva.li/|chassis (electronics)|L22475|proposed|
 |<a id="L15762"></a>nivame|/ni.ˈva.me/|relocation|L15762|proposed|
+|<a id="L40010"></a>nivamemotiven|/ni.va.me.mo.ˈti.ven/|relocation record|L40010|proposed|
 |<a id="L19342"></a>nivamerelan|/ni.va.me.ˈɾe.lan/|relocation plan|L19342|proposed|
 |<a id="L19344"></a>nivamerusonu|/ni.va.me.ɾu.ˈso.nu/|relocation allowance|L19344|proposed|
 |<a id="L19345"></a>nivamesuvalu|/ni.va.me.su.ˈva.lu/|relocation notice|L19345|proposed|
@@ -17980,6 +18036,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L3377"></a>noshol|/ˈno.ʃol/|downbeat|L3377|accepted|
 |<a id="L22317"></a>noshothe|/no.ˈʃo.θe/|playback|L22317|proposed|
 |<a id="L26547"></a>noshothekesithu|/no.ʃo.θe.ke.ˈsi.θu/|playback speed|L26547|proposed|
+|<a id="L40158"></a>noshothelusavi|/no.ʃo.θe.lu.ˈsa.vi/|playback volume|L40158|proposed|
 |<a id="L26301"></a>noshothenesathu|/no.ʃo.θe.ne.ˈsa.θu/|playback slider|L26301|proposed|
 |<a id="L26329"></a>noshothesarithi|/no.ʃo.θe.sa.ˈɾi.θi/|playback mode|L26329|proposed|
 |<a id="L27290"></a>noshothevel|/no.ʃo.ˈθe.vel/|playback time|L27290|proposed|
@@ -18241,6 +18298,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L25455"></a>nukithuvethan|/nu.ki.θu.ˈve.θan/|tablet keyboard|L25455|proposed|
 |<a id="L698"></a>nukito|/nu.ˈki.to/|bill (payment)|L698|accepted|
 |<a id="L2900"></a>nukitolivar|/nu.ki.to.ˈli.vaɾ/|billing address|L2900|accepted|
+|<a id="L40172"></a>nukitothukosi|/nu.ki.to.θu.ˈko.si/|bill total|L40172|proposed|
 |<a id="L30855"></a>nukoku|/nu.ˈko.ku/|betrayal|L30855|proposed|
 |<a id="L15741"></a>nukola|/nu.ˈko.la/|limit (restriction)|L15741|proposed|
 |<a id="L15964"></a>nukoni|/nu.ˈko.ni/|abstain|L15964|proposed|
@@ -18281,6 +18339,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L15679"></a>nulite|/nu.ˈli.te/|candidacy|L15679|proposed|
 |<a id="L10606"></a>nulivu|/nu.ˈli.vu/|live (broadcast)|L10606|accepted|
 |<a id="L19731"></a>nulivukinova|/nu.li.vu.ki.ˈno.va/|live report|L19731|proposed|
+|<a id="L40160"></a>nulivunakome|/nu.li.vu.na.ˈko.me/|live caption|L40160|proposed|
 |<a id="L27065"></a>nulivunekelo|/nu.li.vu.ne.ˈke.lo/|live feed|L27065|proposed|
 |<a id="L19730"></a>nulivunikoko|/nu.li.vu.ni.ˈko.ko/|live broadcast|L19730|proposed|
 |<a id="L27634"></a>nulivuniliva|/nu.li.vu.ni.ˈli.va/|live streaming|L27634|proposed|
@@ -18349,6 +18408,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L15950"></a>numoku|/nu.ˈmo.ku/|period (interval)|L15950|proposed|
 |<a id="L24477"></a>numokumemile|/nu.mo.ku.me.ˈmi.le/|period measurement|L24477|proposed|
 |<a id="L31226"></a>numome|/nu.ˈmo.me/|cataloging|L31226|proposed|
+|<a id="L40056"></a>numomevoltek|/nu.mo.me.ˈvol.tek/|cataloging error|L40056|proposed|
 |<a id="L15714"></a>numone|/nu.ˈmo.ne/|march (protest)|L15714|proposed|
 |<a id="L18943"></a>numonesanire|/nu.mo.ne.sa.ˈni.ɾe/|march permit|L18943|proposed|
 |<a id="L18941"></a>numoneshikone|/nu.mo.ne.ʃi.ˈko.ne/|march organizer|L18941|proposed|
@@ -18603,6 +18663,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L6439"></a>nuselo|/nu.ˈse.lo/|observation|L6439|accepted|
 |<a id="L24718"></a>nuselokavela|/nu.se.lo.ka.ˈve.la/|observation method|L24718|proposed|
 |<a id="L24739"></a>nuselokikise|/nu.se.lo.ki.ˈki.se/|observational data|L24739|proposed|
+|<a id="L40113"></a>nuselokikiseretuna|/nu.se.lo.ki.ki.se.ɾe.ˈtu.na/|observation data table|L40113|proposed|
 |<a id="L8290"></a>nuselokinova|/nu.se.lo.ki.ˈno.va/|observation report|L8290|accepted|
 |<a id="L25279"></a>nuselolilivo|/nu.se.lo.li.ˈli.vo/|observation point|L25279|proposed|
 |<a id="L17517"></a>nuseloluvula|/nu.se.lo.lu.ˈvu.la/|observation checklist|L17517|proposed|
@@ -18610,6 +18671,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L24693"></a>nuselorelai|/nu.se.lo.ˈɾe.lai̯/|observation station|L24693|proposed|
 |<a id="L8291"></a>nuselososes|/nu.se.lo.ˈso.ses/|observation diary|L8291|accepted|
 |<a id="L23865"></a>nuselovel|/nu.se.ˈlo.vel/|observation time|L23865|proposed|
+|<a id="L40112"></a>nuselovelir|/nu.se.lo.ˈve.liɾ/|observation date|L40112|proposed|
 |<a id="L22043"></a>nusemi|/nu.ˈse.mi/|method (programming)|L22043|proposed|
 |<a id="L15801"></a>nusene|/nu.ˈse.ne/|mobility (movement)|L15801|proposed|
 |<a id="L15834"></a>nuseta|/nu.ˈse.ta/|partnership (collaboration)|L15834|proposed|
@@ -19335,6 +19397,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L10759"></a>orosu|/o.ˈɾo.su/|pavement|L10759|accepted|
 |<a id="L6833"></a>orova|/o.ˈɾo.va/|gust|L6833|accepted|
 |<a id="L24426"></a>orovakesithu|/o.ɾo.va.ke.ˈsi.θu/|gust speed|L24426|proposed|
+|<a id="L40119"></a>orovavel|/o.ɾo.ˈva.vel/|gust time|L40119|proposed|
 |<a id="L966"></a>orshena|/oɾ.ˈʃe.na/|playground|L966|accepted|
 |<a id="L8540"></a>orshenaraseson|/oɾ.ʃe.na.ɾa.ˈse.son/|playground seesaw|L8540|accepted|
 |<a id="L8547"></a>orshenasanulor|/oɾ.ʃe.na.sa.ˈnu.loɾ/|playground slide|L8547|accepted|
@@ -19401,6 +19464,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L27836"></a>osenenvusuvur|/o.se.nen.vu.ˈsu.vuɾ/|linguistic relativism|L27836|proposed|
 |<a id="L22573"></a>oseral|/o.ˈse.ɾal/|objectivity|L22573|proposed|
 |<a id="L22822"></a>oseter|/o.ˈse.teɾ/|monitoring|L22822|proposed|
+|<a id="L40098"></a>oseterlithal|/o.se.teɾ.ˈli.θal/|monitoring well|L40098|proposed|
 |<a id="L38348"></a>oseterrelai|/o.se.teɾ.ˈɾe.lai̯/|monitoring station|L38348|proposed|
 |<a id="L3931"></a>osha|/ˈo.ʃa/|penalty (sport)|L3931|accepted|
 |<a id="L5945"></a>oshakarel|/o.ʃa.ˈka.ɾel/|penalty card|L5945|accepted|
@@ -19410,6 +19474,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L5943"></a>oshamovelim|/o.ʃa.mo.ˈve.lim/|penalty kick|L5943|accepted|
 |<a id="L998"></a>oshamu|/o.ˈʃa.mu/|crutch|L998|accepted|
 |<a id="L568"></a>oshan|/ˈo.ʃan/|delay|L568|accepted|
+|<a id="L40129"></a>oshanmiseru|/o.ʃan.mi.ˈse.ɾu/|delay notice|L40129|proposed|
 |<a id="L1005"></a>oshanum|/o.ˈʃa.num/|basement|L1005|accepted|
 |<a id="L13979"></a>oshanumkeshun|/o.ʃa.num.ˈke.ʃun/|basement stairs|L13979|accepted|
 |<a id="L7581"></a>oshanumlenaer|/o.ʃa.num.le.ˈna.eɾ/|basement door|L7581|accepted|
@@ -19467,6 +19532,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L35692"></a>oshenelvelsen|/o.ʃe.nel.ˈvel.sen/|religion history|L35692|proposed|
 |<a id="L599"></a>oshenu|/o.ˈʃe.nu/|allergy|L599|accepted|
 |<a id="L1158"></a>oshenulema|/o.ʃe.nu.ˈle.ma/|allergy medicine|L1158|accepted|
+|<a id="L40178"></a>oshenulemotha|/o.ʃe.nu.le.ˈmo.θa/|allergy warning|L40178|proposed|
 |<a id="L7817"></a>oshenurumaki|/o.ʃe.nu.ɾu.ˈma.ki/|allergy pill|L7817|accepted|
 |<a id="L22624"></a>oshevar|/o.ˈʃe.vaɾ/|desert (worthiness)|L22624|proposed|
 |<a id="L903"></a>oshevi|/o.ˈʃe.vi/|warn|L903|accepted|
@@ -19709,6 +19775,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L21479"></a>rakunivalike|/ɾa.ku.ni.va.ˈli.ke/|arrival hall|L21479|proposed|
 |<a id="L21478"></a>rakunivel|/ɾa.ku.ˈni.vel/|arrival time|L21478|proposed|
 |<a id="L21481"></a>rakunivelir|/ɾa.ku.ni.ˈve.liɾ/|arrival date|L21481|proposed|
+|<a id="L40127"></a>rakuniventuro|/ɾa.ku.ni.ven.ˈtu.ɾo/|arrival platform|L40127|proposed|
 |<a id="L21482"></a>rakunivesetu|/ɾa.ku.ni.ve.ˈse.tu/|arrival terminal|L21482|proposed|
 |<a id="L4755"></a>rakunkiruvo|/ɾa.kun.ki.ˈɾu.vo/|jazz harmony|L4755|accepted|
 |<a id="L4673"></a>rakunkishaten|/ɾa.kun.ki.ˈʃa.ten/|jazz piano|L4673|accepted|
@@ -19876,6 +19943,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L25551"></a>ramuthirisoshi|/ɾa.mu.θi.ɾi.ˈso.ʃi/|digital recorder|L25551|proposed|
 |<a id="L12719"></a>ramuthirithethi|/ɾa.mu.θi.ɾi.ˈθe.θi/|digital stopwatch|L12719|accepted|
 |<a id="L26730"></a>ramuthiritoshi|/ɾa.mu.θi.ɾi.ˈto.ʃi/|digital compression|L26730|proposed|
+|<a id="L40021"></a>ramuthironute|/ɾa.mu.θi.ɾo.ˈnu.te/|digital preservation|L40021|proposed|
 |<a id="L27598"></a>ramuthirutali|/ɾa.mu.θi.ɾu.ˈta.li/|digital editing|L27598|proposed|
 |<a id="L27680"></a>ramuthisakisor|/ɾa.mu.θi.sa.ˈki.soɾ/|digital calculator|L27680|proposed|
 |<a id="L37114"></a>ramuthisaromim|/ɾa.mu.θi.sa.ˈɾo.mim/|digital photography|L37114|proposed|
@@ -20184,7 +20252,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L1565"></a>ratove|/ɾa.ˈto.ve/|miss (transport)|L1565|accepted|
 |<a id="L15843"></a>ratuki|/ɾa.ˈtu.ki/|braille|L15843|proposed|
 |<a id="L19170"></a>ratukinekoto|/ɾa.tu.ki.ne.ˈko.to/|braille sign|L19170|proposed|
+|<a id="L40048"></a>ratukinukonu|/ɾa.tu.ki.nu.ˈko.nu/|braille guide|L40048|proposed|
 |<a id="L19174"></a>ratukisevikon|/ɾa.tu.ki.se.ˈvi.kon/|braille menu|L19174|proposed|
+|<a id="L40049"></a>ratukisotheto|/ɾa.tu.ki.so.ˈθe.to/|braille catalog|L40049|proposed|
 |<a id="L19171"></a>ratukiteli|/ɾa.tu.ki.ˈte.li/|braille book|L19171|proposed|
 |<a id="L19172"></a>ratukitenai|/ɾa.tu.ki.ˈte.nai̯/|braille map|L19172|proposed|
 |<a id="L19173"></a>ratukithosashe|/ɾa.tu.ki.θo.ˈsa.ʃe/|braille label|L19173|proposed|
@@ -20244,6 +20314,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L19000"></a>ravutavusu|/ɾa.vu.ta.ˈvu.su/|foundation fund|L19000|proposed|
 |<a id="L572"></a>ravuto|/ɾa.ˈvu.to/|elevator · lift (elevator)|L572|accepted|
 |<a id="L14647"></a>ravutorokima|/ɾa.vu.to.ɾo.ˈki.ma/|elevator cable|L14647|accepted|
+|<a id="L40145"></a>ravutoseleka|/ɾa.vu.to.se.ˈle.ka/|elevator outage|L40145|proposed|
 |<a id="L1256"></a>rei|/ˈɾe.i/|relative clause opener|L1256|accepted|
 |<a id="L22346"></a>rekala|/ɾe.ˈka.la/|endpoint (network)|L22346|proposed|
 |<a id="L1694"></a>rekalo|/ɾe.ˈka.lo/|chop (food)|L1694|accepted|
@@ -20297,13 +20368,16 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L37247"></a>relainekoto|/ɾe.lai̯.ne.ˈko.to/|station sign|L37247|proposed|
 |<a id="L36015"></a>relainekure|/ɾe.lai̯.ne.ˈku.ɾe/|station plaza|L36015|proposed|
 |<a id="L39908"></a>relaioshita|/ɾe.lai̯.o.ˈʃi.ta/|station exit|L39908|proposed|
+|<a id="L40144"></a>relairavuto|/ɾe.lai̯.ɾa.ˈvu.to/|station elevator|L40144|proposed|
 |<a id="L36383"></a>relairumeto|/ɾe.lai̯.ɾu.ˈme.to/|station announcer|L36383|proposed|
 |<a id="L35764"></a>relaisomuma|/ɾe.lai̯.so.ˈmu.ma/|station renaming|L35764|proposed|
 |<a id="L20393"></a>relaitavase|/ɾe.lai̯.ta.ˈva.se/|station buffer stop|L20393|proposed|
 |<a id="L20690"></a>relaitekine|/ɾe.lai̯.te.ˈki.ne/|station bike pump|L20690|proposed|
 |<a id="L9891"></a>relaitemaki|/ɾe.lai̯.te.ˈma.ki/|station parcel pickup|L9891|accepted|
+|<a id="L40148"></a>relaitenai|/ɾe.lai̯.ˈte.nai̯/|station map|L40148|proposed|
 |<a id="L13968"></a>relaiterove|/ɾe.lai̯.te.ˈɾo.ve/|station canopy|L13968|accepted|
 |<a id="L20795"></a>relaitesolo|/ɾe.lai̯.te.ˈso.lo/|station moving walkway|L20795|proposed|
+|<a id="L40073"></a>relaitesule|/ɾe.lai̯.te.ˈsu.le/|station code|L40073|proposed|
 |<a id="L20269"></a>relaithinola|/ɾe.lai̯.θi.ˈno.la/|station turnstile|L20269|proposed|
 |<a id="L9638"></a>relaithokona|/ɾe.lai̯.θo.ˈko.na/|station shuttle|L9638|accepted|
 |<a id="L9657"></a>relaithomevu|/ɾe.lai̯.θo.ˈme.vu/|station concourse|L9657|accepted|
@@ -20591,6 +20665,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L35746"></a>renetonalosi|/ɾe.ne.to.na.ˈlo.si/|archive restoration|L35746|proposed|
 |<a id="L19833"></a>renetorasethi|/ɾe.ne.to.ɾa.ˈse.θi/|archival footage|L19833|proposed|
 |<a id="L35728"></a>renetoronute|/ɾe.ne.to.ɾo.ˈnu.te/|archive preservation|L35728|proposed|
+|<a id="L40016"></a>renetosevamo|/ɾe.ne.to.se.ˈva.mo/|archive request|L40016|proposed|
 |<a id="L19832"></a>renetositiku|/ɾe.ne.to.si.ˈti.ku/|archive access|L19832|proposed|
 |<a id="L12526"></a>renetosorna|/ɾe.ne.to.ˈsoɾ.na/|archive box|L12526|accepted|
 |<a id="L19831"></a>renetosotheto|/ɾe.ne.to.so.ˈθe.to/|archive catalog|L19831|proposed|
@@ -21166,6 +21241,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L22053"></a>rilite|/ɾi.ˈli.te/|reference (programming)|L22053|proposed|
 |<a id="L912"></a>rilokan|/ɾi.ˈlo.kan/|check (verify)|L912|accepted|
 |<a id="L3965"></a>rilon|/ˈɾi.lon/|spine (book)|L3965|accepted|
+|<a id="L40040"></a>rilonsavirun|/ɾi.lon.sa.ˈvi.ɾun/|book spine repair|L40040|proposed|
 |<a id="L3364"></a>rilor|/ˈɾi.loɾ/|plucking (music)|L3364|accepted|
 |<a id="L30758"></a>rilote|/ɾi.ˈlo.te/|witticism|L30758|proposed|
 |<a id="L15952"></a>riloti|/ɾi.ˈlo.ti/|airtime|L15952|proposed|
@@ -21247,9 +21323,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L35491"></a>rimasosete|/ɾi.ma.so.ˈse.te/|letter wording|L35491|proposed|
 |<a id="L1399"></a>rimavol|/ɾi.ˈma.vol/|sample|L1399|accepted|
 |<a id="L28967"></a>rimavolkomose|/ɾi.ma.vol.ko.ˈmo.se/|sample selection|L28967|proposed|
+|<a id="L40086"></a>rimavolliriel|/ɾi.ma.vol.li.ˈɾi.el/|sample number|L40086|proposed|
+|<a id="L40088"></a>rimavolnamiku|/ɾi.ma.vol.na.ˈmi.ku/|sample bottle|L40088|proposed|
 |<a id="L29132"></a>rimavolreviror|/ɾi.ma.vol.ɾe.ˈvi.ɾoɾ/|sample survey|L29132|proposed|
 |<a id="L13686"></a>rimavoltarin|/ɾi.ma.vol.ˈta.ɾin/|sample page|L13686|accepted|
 |<a id="L29916"></a>rimavolteramu|/ɾi.ma.vol.te.ˈɾa.mu/|sample size|L29916|proposed|
+|<a id="L40087"></a>rimavolthosashe|/ɾi.ma.vol.θo.ˈsa.ʃe/|sample label|L40087|proposed|
 |<a id="L5516"></a>rimavulom|/ɾi.ma.ˈvu.lom/|mail coach|L5516|accepted|
 |<a id="L10549"></a>rimeko|/ɾi.ˈme.ko/|bridesmaid|L10549|accepted|
 |<a id="L13036"></a>rimekonithoko|/ɾi.me.ko.ni.ˈθo.ko/|bridesmaid's bouquet|L13036|accepted|
@@ -22207,6 +22286,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L22446"></a>ronusa|/ɾo.ˈnu.sa/|alarm clock|L22446|proposed|
 |<a id="L30994"></a>ronute|/ɾo.ˈnu.te/|preservation|L30994|proposed|
 |<a id="L36781"></a>ronuterelan|/ɾo.nu.te.ˈɾe.lan/|preservation plan|L36781|proposed|
+|<a id="L40022"></a>ronutethemason|/ɾo.nu.te.θe.ˈma.son/|preservation copy|L40022|proposed|
 |<a id="L22401"></a>ronuthu|/ɾo.ˈnu.θu/|beacon (radio)|L22401|proposed|
 |<a id="L15829"></a>ronuvu|/ɾo.ˈnu.vu/|trust (fund arrangement)|L15829|proposed|
 |<a id="L30796"></a>rorako|/ɾo.ˈɾa.ko/|lament|L30796|proposed|
@@ -22780,6 +22860,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L5428"></a>runevoltenar|/ɾu.ne.vol.ˈte.naɾ/|tide clock|L5428|accepted|
 |<a id="L9376"></a>runevolthatoshe|/ɾu.ne.vol.θa.ˈto.ʃe/|tidal eddy|L9376|accepted|
 |<a id="L25252"></a>runevoltovata|/ɾu.ne.vol.to.ˈva.ta/|tidal height|L25252|proposed|
+|<a id="L40107"></a>runevolvel|/ɾu.ne.ˈvol.vel/|tide time|L40107|proposed|
 |<a id="L9472"></a>runevolvumishu|/ɾu.ne.vol.vu.ˈmi.ʃu/|tide gauge|L9472|accepted|
 |<a id="L9550"></a>runevolvutheko|/ɾu.ne.vol.vu.ˈθe.ko/|tidal surge|L9550|accepted|
 |<a id="L31201"></a>runiku|/ɾu.ˈni.ku/|silent film|L31201|proposed|
@@ -22849,6 +22930,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L18475"></a>rusetothitam|/ɾu.se.to.ˈθi.tam/|tribunal chairperson|L18475|proposed|
 |<a id="L22441"></a>rusevi|/ɾu.ˈse.vi/|game controller|L22441|proposed|
 |<a id="L2356"></a>rushakel|/ɾu.ˈʃa.kel/|sculpture|L2356|accepted|
+|<a id="L40066"></a>rushakelikovo|/ɾu.ʃa.ke.li.ˈko.vo/|sculpture pedestal|L40066|proposed|
 |<a id="L13464"></a>rushakelkulase|/ɾu.ʃa.kel.ku.ˈla.se/|sculpture exhibition|L13464|accepted|
 |<a id="L13452"></a>rushakelnulisu|/ɾu.ʃa.kel.nu.ˈli.su/|sculpture studio|L13452|accepted|
 |<a id="L13465"></a>rushakelrasose|/ɾu.ʃa.kel.ɾa.ˈso.se/|sculpture class|L13465|accepted|
@@ -22871,6 +22953,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L17966"></a>rushelimshitaro|/ɾu.ʃe.lim.ʃi.ˈta.ɾo/|payment option|L17966|proposed|
 |<a id="L8777"></a>rushelimsumolo|/ɾu.ʃe.lim.su.ˈmo.lo/|payment confirmation|L8777|accepted|
 |<a id="L25999"></a>rushelimsunike|/ɾu.ʃe.lim.su.ˈni.ke/|payment platform|L25999|proposed|
+|<a id="L40173"></a>rushelimthukosi|/ɾu.ʃe.lim.θu.ˈko.si/|sum of payments received|L40173|proposed|
 |<a id="L27705"></a>rushelimvasinol|/ɾu.ʃe.lim.va.ˈsi.nol/|payment form|L27705|proposed|
 |<a id="L17884"></a>rushelimvelir|/ɾu.ʃe.lim.ˈve.liɾ/|payment date|L17884|proposed|
 |<a id="L27141"></a>rushelimvitoman|/ɾu.ʃe.lim.vi.ˈto.man/|payment notification|L27141|proposed|
@@ -23856,6 +23939,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L13468"></a>saromimrisunon|/sa.ɾo.mim.ɾi.ˈsu.non/|photography club|L13468|accepted|
 |<a id="L13469"></a>saromimrokusho|/sa.ɾo.mim.ɾo.ˈku.ʃo/|photography award|L13469|accepted|
 |<a id="L13470"></a>saromimruvome|/sa.ɾo.mim.ɾu.ˈvo.me/|photography workshop|L13470|accepted|
+|<a id="L40059"></a>saromimsanire|/sa.ɾo.mim.sa.ˈni.ɾe/|photography permit|L40059|proposed|
 |<a id="L13719"></a>saromimselin|/sa.ɾo.mim.ˈse.lin/|photography student|L13719|accepted|
 |<a id="L34733"></a>saromimsunar|/sa.ɾo.mim.ˈsu.naɾ/|photography project|L34733|proposed|
 |<a id="L13718"></a>saromimteli|/sa.ɾo.mim.ˈte.li/|photography book|L13718|accepted|
@@ -24121,6 +24205,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L29531"></a>savirrinal|/sa.viɾ.ˈɾi.nal/|long sentence|L29531|proposed|
 |<a id="L522"></a>savirun|/sa.ˈvi.ɾun/|repair|L522|accepted|
 |<a id="L19361"></a>savirunkela|/sa.vi.ɾun.ˈke.la/|repair work|L19361|proposed|
+|<a id="L40036"></a>savirunmotiven|/sa.vi.ɾun.mo.ˈti.ven/|repair record|L40036|proposed|
 |<a id="L19358"></a>savirunnukito|/sa.vi.ɾun.nu.ˈki.to/|repair bill|L19358|proposed|
 |<a id="L9919"></a>savirunserai|/sa.vi.ɾun.ˈse.ɾai̯/|repair shop|L9919|accepted|
 |<a id="L19357"></a>savirunsevamo|/sa.vi.ɾun.se.ˈva.mo/|repair request|L19357|proposed|
@@ -24548,6 +24633,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L33743"></a>semovasalothi|/se.mo.va.sa.ˈlo.θi/|couple portrait|L33743|proposed|
 |<a id="L960"></a>semuno|/se.ˈmu.no/|transfer (transit)|L960|accepted|
 |<a id="L39610"></a>semunorelai|/se.mu.no.ˈɾe.lai̯/|transfer station|L39610|proposed|
+|<a id="L40154"></a>semunotasamu|/se.mu.no.ta.ˈsa.mu/|transfer point between services|L40154|proposed|
+|<a id="L40153"></a>semunovel|/se.mu.ˈno.vel/|transfer time between services|L40153|proposed|
+|<a id="L40134"></a>semunovenamu|/se.mu.no.ve.ˈna.mu/|transfer assistance (transit)|L40134|proposed|
 |<a id="L31339"></a>semura|/se.ˈmu.ɾa/|polka|L31339|proposed|
 |<a id="L31015"></a>semuri|/se.ˈmu.ɾi/|federation|L31015|proposed|
 |<a id="L31059"></a>semusi|/se.ˈmu.si/|displacement (people)|L31059|proposed|
@@ -24974,6 +25062,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L12378"></a>seshosusenoko|/se.ʃo.su.se.ˈno.ko/|artifact fragment|L12378|accepted|
 |<a id="L12374"></a>seshosusosheral|/se.ʃo.su.so.ˈʃe.ɾal/|artifact collection|L12374|accepted|
 |<a id="L12376"></a>seshosusotheto|/se.ʃo.su.so.ˈθe.to/|artifact catalog|L12376|accepted|
+|<a id="L40061"></a>seshosutekamo|/se.ʃo.su.te.ˈka.mo/|artifact loan|L40061|proposed|
 |<a id="L12375"></a>seshosuthosashe|/se.ʃo.su.θo.ˈsa.ʃe/|artifact label|L12375|accepted|
 |<a id="L22150"></a>seshulo|/se.ˈʃu.lo/|system (computing)|L22150|proposed|
 |<a id="L27231"></a>seshulokinova|/se.ʃu.lo.ki.ˈno.va/|system report|L27231|proposed|
@@ -25155,6 +25244,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L15701"></a>setoru|/se.ˈto.ɾu/|margin (votes)|L15701|proposed|
 |<a id="L22164"></a>setovo|/se.ˈto.vo/|scheduler (software)|L22164|proposed|
 |<a id="L3536"></a>setur|/ˈse.tuɾ/|manuscript|L3536|accepted|
+|<a id="L40038"></a>seturnalosi|/se.tuɾ.na.ˈlo.si/|manuscript restoration|L40038|proposed|
 |<a id="L35252"></a>seturnekin|/se.tuɾ.ˈne.kin/|manuscript draft|L35252|proposed|
 |<a id="L35768"></a>seturnevika|/se.tuɾ.ne.ˈvi.ka/|manuscript rediscovery|L35768|proposed|
 |<a id="L35729"></a>seturronute|/se.tuɾ.ɾo.ˈnu.te/|manuscript preservation|L35729|proposed|
@@ -25162,6 +25252,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L12390"></a>setursenoko|/se.tuɾ.se.ˈno.ko/|manuscript fragment|L12390|accepted|
 |<a id="L13442"></a>seturshenar|/se.tuɾ.ˈʃe.naɾ/|manuscript editor|L13442|accepted|
 |<a id="L35325"></a>setursikothen|/se.tuɾ.si.ˈko.θen/|manuscript annotation|L35325|proposed|
+|<a id="L40043"></a>setursorna|/se.tuɾ.ˈsoɾ.na/|manuscript box|L40043|proposed|
+|<a id="L40018"></a>setursotheto|/se.tuɾ.so.ˈθe.to/|manuscript catalog|L40018|proposed|
 |<a id="L13440"></a>seturtarin|/se.tuɾ.ˈta.ɾin/|manuscript page|L13440|accepted|
 |<a id="L13441"></a>seturthemason|/se.tuɾ.θe.ˈma.son/|manuscript copy|L13441|accepted|
 |<a id="L31135"></a>setute|/se.ˈtu.te/|diplomatic|L31135|proposed|
@@ -25299,6 +25391,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L1292"></a>shathuvi|/ʃa.ˈθu.vi/|mold (fungus) · mould (fungus)|L1292|accepted|
 |<a id="L19436"></a>shathuvikoshasem|/ʃa.θu.vi.ko.ˈʃa.sem/|mold problem|L19436|proposed|
 |<a id="L19435"></a>shathuvitutiki|/ʃa.θu.vi.tu.ˈti.ki/|mold inspection|L19435|proposed|
+|<a id="L40027"></a>shathuvivuromo|/ʃa.θu.vi.vu.ˈɾo.mo/|mold damage|L40027|proposed|
 |<a id="L3438"></a>shatis|/ˈʃa.tis/|dance step|L3438|accepted|
 |<a id="L2053"></a>shatithu|/ʃa.ˈti.θu/|verb|L2053|accepted|
 |<a id="L29487"></a>shatithuekeren|/ʃa.ti.θu.e.ˈke.ɾen/|verb inflection|L29487|proposed|
@@ -25986,6 +26079,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L1444"></a>shukothe|/ʃu.ˈko.θe/|withdraw (money)|L1444|accepted|
 |<a id="L1320"></a>shuleko|/ʃu.ˈle.ko/|air conditioner|L1320|accepted|
 |<a id="L3546"></a>shuler|/ˈʃu.leɾ/|binding (book)|L3546|accepted|
+|<a id="L40039"></a>shulersavirun|/ʃu.leɾ.sa.ˈvi.ɾun/|binding repair|L40039|proposed|
 |<a id="L1699"></a>shuletom|/ʃu.ˈle.tom/|subtract|L1699|accepted|
 |<a id="L3393"></a>shulil|/ˈʃu.lil/|blues (music)|L3393|accepted|
 |<a id="L4787"></a>shulilramen|/ʃu.lil.ˈɾa.men/|blues rock|L4787|accepted|
@@ -26197,6 +26291,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L2218"></a>sikeshom|/si.ˈke.ʃom/|director (film)|L2218|accepted|
 |<a id="L22060"></a>sikevi|/si.ˈke.vi/|schema|L22060|proposed|
 |<a id="L1742"></a>sikevun|/si.ˈke.vun/|temporary|L1742|accepted|
+|<a id="L40152"></a>sikevunakuron|/si.ke.vu.na.ˈku.ɾon/|temporary transit stop|L40152|proposed|
 |<a id="L36100"></a>sikevunkulase|/si.ke.vun.ku.ˈla.se/|temporary exhibition|L36100|proposed|
 |<a id="L17095"></a>sikevunmilavi|/si.ke.vun.mi.ˈla.vi/|temporary workplace|L17095|proposed|
 |<a id="L17730"></a>sikevunotaru|/si.ke.vu.no.ˈta.ɾu/|temporary contract|L17730|proposed|
@@ -26234,6 +26329,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L22471"></a>sikule|/si.ˈku.le/|board (electronics)|L22471|proposed|
 |<a id="L31370"></a>sikuna|/si.ˈku.na/|capitol|L31370|proposed|
 |<a id="L15846"></a>sikuni|/si.ˈku.ni/|interpretation (languages)|L15846|proposed|
+|<a id="L40159"></a>sikunithukutu|/si.ku.ni.θu.ˈku.tu/|interpretation channel|L40159|proposed|
 |<a id="L1683"></a>sikushel|/si.ˈku.ʃel/|salty|L1683|accepted|
 |<a id="L145"></a>sil|/sil/|six|L145|accepted|
 |<a id="L046"></a>sila|/ˈsi.la/|well|L046|accepted|
@@ -26751,6 +26847,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L31158"></a>siruto|/si.ˈɾu.to/|artwork|L31158|proposed|
 |<a id="L35632"></a>sirutolesoka|/si.ɾu.to.le.ˈso.ka/|artwork interpretation|L35632|proposed|
 |<a id="L37185"></a>sirutothosashe|/si.ɾu.to.θo.ˈsa.ʃe/|artwork label|L37185|proposed|
+|<a id="L40065"></a>sirutoumusi|/si.ɾu.to.u.ˈmu.si/|artwork crate|L40065|proposed|
 |<a id="L22415"></a>siruvu|/si.ˈɾu.vu/|photocopier|L22415|proposed|
 |<a id="L30805"></a>sisaka|/si.ˈsa.ka/|servant|L30805|proposed|
 |<a id="L30834"></a>sisanu|/si.ˈsa.nu/|nymph|L30834|proposed|
@@ -27184,6 +27281,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L31223"></a>soleta|/so.ˈle.ta/|memorization|L31223|proposed|
 |<a id="L30822"></a>soleva|/so.ˈle.va/|demon|L30822|proposed|
 |<a id="L31162"></a>solima|/so.ˈli.ma/|display case|L31162|proposed|
+|<a id="L40035"></a>solimaeshithe|/so.li.ma.e.ˈʃi.θe/|display case humidity|L40035|proposed|
+|<a id="L40034"></a>solimakeshiro|/so.li.ma.ke.ˈʃi.ɾo/|display case glass|L40034|proposed|
+|<a id="L40032"></a>solimasokethu|/so.li.ma.so.ˈke.θu/|display case lock|L40032|proposed|
+|<a id="L40033"></a>solimavinoti|/so.li.ma.vi.ˈno.ti/|display case lighting|L40033|proposed|
 |<a id="L15946"></a>soline|/so.ˈli.ne/|item (entry)|L15946|proposed|
 |<a id="L22036"></a>solishu|/so.ˈli.ʃu/|data type|L22036|proposed|
 |<a id="L30759"></a>solite|/so.ˈli.te/|sarcasm|L30759|proposed|
@@ -27744,7 +27845,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L27496"></a>sorishunuluko|/so.ɾi.ʃu.nu.ˈlu.ko/|exception handler|L27496|proposed|
 |<a id="L37702"></a>sorivosikam|/so.ɾi.vo.ˈsi.kam/|east coast|L37702|proposed|
 |<a id="L225"></a>sorna|/ˈsoɾ.na/|box|L225|accepted|
+|<a id="L40007"></a>sornaliriel|/soɾ.na.li.ˈɾi.el/|box number|L40007|proposed|
 |<a id="L13915"></a>sornatholisu|/soɾ.na.θo.ˈli.su/|box girder|L13915|accepted|
+|<a id="L40008"></a>sornathosashe|/soɾ.na.θo.ˈsa.ʃe/|box label|L40008|proposed|
 |<a id="L22126"></a>sorone|/so.ˈɾo.ne/|branch (programming)|L22126|proposed|
 |<a id="L31325"></a>soroto|/so.ˈɾo.to/|trapeze|L31325|proposed|
 |<a id="L22142"></a>sorovi|/so.ˈɾo.vi/|library (software)|L22142|proposed|
@@ -27776,6 +27879,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L22186"></a>soshatho|/so.ˈʃa.θo/|trace (computing)|L22186|proposed|
 |<a id="L2083"></a>soshemi|/so.ˈʃe.mi/|rephrase|L2083|accepted|
 |<a id="L2348"></a>sosheral|/so.ˈʃe.ɾal/|collection|L2348|accepted|
+|<a id="L40013"></a>sosheralasolu|/so.ʃe.ɾa.la.ˈso.lu/|collection inventory|L40013|proposed|
+|<a id="L40019"></a>sosheralnetova|/so.ʃe.ɾal.ne.ˈto.va/|collection curator|L40019|proposed|
+|<a id="L40020"></a>sosheralronute|/so.ʃe.ɾal.ɾo.ˈnu.te/|collection preservation|L40020|proposed|
 |<a id="L35398"></a>sosheralsotheto|/so.ʃe.ɾal.so.ˈθe.to/|collection catalog|L35398|proposed|
 |<a id="L35317"></a>sosheralsuvem|/so.ʃe.ɾal.ˈsu.vem/|collection preface|L35317|proposed|
 |<a id="L22361"></a>sosheti|/so.ˈʃe.ti/|cellular (communications)|L22361|proposed|
@@ -27825,6 +27931,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L8524"></a>sosunituri|/so.su.ni.ˈtu.ɾi/|marble bag|L8524|accepted|
 |<a id="L919"></a>sotaku|/so.ˈta.ku/|copy (verb)|L919|accepted|
 |<a id="L26234"></a>sotakurukevi|/so.ta.ku.ɾu.ˈke.vi/|copy button|L26234|proposed|
+|<a id="L40058"></a>sotakusevamo|/so.ta.ku.se.ˈva.mo/|copy request|L40058|proposed|
 |<a id="L26187"></a>sotakusithasha|/so.ta.ku.si.ˈθa.ʃa/|copy command|L26187|proposed|
 |<a id="L5140"></a>sotakuvoltek|/so.ta.ku.ˈvol.tek/|copying error|L5140|accepted|
 |<a id="L22334"></a>sotali|/so.ˈta.li/|bookmark (web)|L22334|proposed|
@@ -27895,6 +28002,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L27708"></a>sotheniraneka|/so.θe.ni.ɾa.ˈne.ka/|layers panel|L27708|proposed|
 |<a id="L22079"></a>sothesha|/so.ˈθe.ʃa/|separator (character)|L22079|proposed|
 |<a id="L10354"></a>sotheto|/so.ˈθe.to/|catalog|L10354|accepted|
+|<a id="L40003"></a>sothetokarel|/so.θe.to.ˈka.ɾel/|catalog card|L40003|proposed|
+|<a id="L40004"></a>sothetoliriel|/so.θe.to.li.ˈɾi.el/|catalog number|L40004|proposed|
+|<a id="L40002"></a>sothetonathisa|/so.θe.to.na.ˈθi.sa/|catalog record (database)|L40002|proposed|
+|<a id="L40057"></a>sothetosethoril|/so.θe.to.se.ˈθo.ɾil/|catalog correction|L40057|proposed|
 |<a id="L10566"></a>sothimo|/so.ˈθi.mo/|place card|L10566|accepted|
 |<a id="L13063"></a>sothimosakeno|/so.θi.mo.sa.ˈke.no/|place card holder|L13063|accepted|
 |<a id="L22488"></a>sothina|/so.ˈθi.na/|photocell|L22488|proposed|
@@ -27977,6 +28088,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L22363"></a>sovethu|/so.ˈve.θu/|hotspot (wireless)|L22363|proposed|
 |<a id="L619"></a>sovika|/so.ˈvi.ka/|shelf|L619|accepted|
 |<a id="L14537"></a>sovikaamito|/so.vi.ka.a.ˈmi.to/|shelf bracket|L14537|accepted|
+|<a id="L40005"></a>sovikaliriel|/so.vi.ka.li.ˈɾi.el/|shelf number|L40005|proposed|
+|<a id="L40006"></a>sovikathosashe|/so.vi.ka.θo.ˈsa.ʃe/|shelf label|L40006|proposed|
 |<a id="L22083"></a>sovisha|/so.ˈvi.ʃa/|suffix (filename)|L22083|proposed|
 |<a id="L30792"></a>sovoka|/so.ˈvo.ka/|melodrama|L30792|proposed|
 |<a id="L31110"></a>sovome|/so.ˈvo.me/|court (royal)|L31110|proposed|
@@ -28300,6 +28413,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L38220"></a>sunalkorinu|/su.nal.ko.ˈɾi.nu/|snow level|L38220|proposed|
 |<a id="L11177"></a>sunalkunolo|/su.nal.ku.ˈno.lo/|snow depth|L11177|accepted|
 |<a id="L24900"></a>sunallesheva|/su.nal.le.ˈʃe.va/|snow surface|L24900|proposed|
+|<a id="L40116"></a>sunallesoko|/su.nal.le.ˈso.ko/|snow survey|L40116|proposed|
 |<a id="L23104"></a>sunallonesu|/su.nal.lo.ˈne.su/|snowfall rate|L23104|proposed|
 |<a id="L1871"></a>sunalmilai|/su.nal.ˈmi.lai̯/|blanket of snow|L1871|accepted|
 |<a id="L840"></a>sunalmiraun|/su.nal.mi.ˈɾa.un/|snowstorm|L840|accepted|
@@ -28319,6 +28433,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L5468"></a>sunalthetho|/su.nal.ˈθe.θo/|snow shovel|L5468|accepted|
 |<a id="L2748"></a>sunaltira|/su.nal.ˈti.ɾa/|snowmelt|L2748|accepted|
 |<a id="L38112"></a>sunaltirakeriva|/su.nal.ti.ɾa.ke.ˈɾi.va/|snowmelt runoff|L38112|proposed|
+|<a id="L40117"></a>sunaltirarishovo|/su.nal.ti.ɾa.ɾi.ˈʃo.vo/|snowmelt rate|L40117|proposed|
 |<a id="L24447"></a>sunaltirevu|/su.nal.ti.ˈɾe.vu/|snow cover|L24447|proposed|
 |<a id="L38212"></a>sunaltovata|/su.nal.to.ˈva.ta/|snow height|L38212|proposed|
 |<a id="L9618"></a>sunaltuthusi|/su.nal.tu.ˈθu.si/|snow barricade|L9618|accepted|
@@ -28421,6 +28536,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L15755"></a>sunomi|/su.ˈno.mi/|title (ownership)|L15755|proposed|
 |<a id="L19285"></a>sunomiramaku|/su.no.mi.ɾa.ˈma.ku/|title register|L19285|proposed|
 |<a id="L19284"></a>sunomisivoso|/su.no.mi.si.ˈvo.so/|title deed|L19284|proposed|
+|<a id="L40014"></a>sunomivelsen|/su.no.mi.ˈvel.sen/|ownership history|L40014|proposed|
 |<a id="L3481"></a>sunor|/ˈsu.noɾ/|simile|L3481|accepted|
 |<a id="L30879"></a>sunoro|/su.ˈno.ɾo/|madness|L30879|proposed|
 |<a id="L15564"></a>sunosu|/su.ˈno.su/|commissioner|L15564|proposed|
@@ -28490,6 +28606,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L27727"></a>surenairishisa|/su.ɾe.nai̯.ɾi.ˈʃi.sa/|weather widget|L27727|proposed|
 |<a id="L36370"></a>surenairoveri|/su.ɾe.nai̯.ɾo.ˈve.ɾi/|weather presenter|L36370|proposed|
 |<a id="L24887"></a>surenaisamiko|/su.ɾe.nai̯.sa.ˈmi.ko/|weather pattern|L24887|proposed|
+|<a id="L40111"></a>surenaisoses|/su.ɾe.nai̯.ˈso.ses/|weather diary|L40111|proposed|
 |<a id="L24754"></a>surenaisukivo|/su.ɾe.nai̯.su.ˈki.vo/|weather chart|L24754|proposed|
 |<a id="L19927"></a>surenaisumoti|/su.ɾe.nai̯.su.ˈmo.ti/|weather advisory|L19927|proposed|
 |<a id="L11105"></a>surenaitenai|/su.ɾe.nai̯.ˈte.nai̯/|weather map|L11105|accepted|
@@ -29378,6 +29495,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L387"></a>tarin|/ˈta.ɾin/|page|L387|accepted|
 |<a id="L27150"></a>tarinkurota|/ta.ɾin.ku.ˈɾo.ta/|page link|L27150|proposed|
 |<a id="L5094"></a>tarinliriel|/ta.ɾin.li.ˈɾi.el/|page number|L5094|accepted|
+|<a id="L40041"></a>tarinlitutha|/ta.ɾin.li.ˈtu.θa/|page tear|L40041|proposed|
 |<a id="L27000"></a>tarinlivar|/ta.ɾin.ˈli.vaɾ/|page address|L27000|proposed|
 |<a id="L26468"></a>tarinnishumo|/ta.ɾin.ni.ˈʃu.mo/|page alignment|L26468|proposed|
 |<a id="L26498"></a>tarinnovemo|/ta.ɾin.no.ˈve.mo/|page transition|L26498|proposed|
@@ -29486,8 +29604,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L39742"></a>tasanothisiki|/ta.sa.no.θi.ˈsi.ki/|disc clutch|L39742|proposed|
 |<a id="L16015"></a>tasavu|/ta.ˈsa.vu/|airstrip|L16015|proposed|
 |<a id="L16322"></a>tasele|/ta.ˈse.le/|audio guide|L16322|proposed|
+|<a id="L40052"></a>taseleethunol|/ta.se.le.e.ˈθu.nol/|audio guide transcript|L40052|proposed|
+|<a id="L40053"></a>taseleliriel|/ta.se.le.li.ˈɾi.el/|audio guide number|L40053|proposed|
 |<a id="L21213"></a>taselethulako|/ta.se.le.θu.ˈla.ko/|audio guide rental|L21213|proposed|
 |<a id="L21214"></a>taselevekoti|/ta.se.le.ve.ˈko.ti/|audio guide headset|L21214|proposed|
+|<a id="L40054"></a>taseleverimu|/ta.se.le.ve.ˈɾi.mu/|audio guide recording|L40054|proposed|
 |<a id="L16434"></a>taselo|/ta.ˈse.lo/|minimum|L16434|proposed|
 |<a id="L23777"></a>taseloirima|/ta.se.lo.i.ˈɾi.ma/|minimum voltage|L23777|proposed|
 |<a id="L23643"></a>taselokesithu|/ta.se.lo.ke.ˈsi.θu/|minimum speed|L23643|proposed|
@@ -29517,6 +29638,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L20213"></a>tasevokothani|/ta.se.vo.ko.ˈθa.ni/|disembarkation port|L20213|proposed|
 |<a id="L20212"></a>tasevotasamu|/ta.se.vo.ta.ˈsa.mu/|disembarkation point|L20212|proposed|
 |<a id="L20215"></a>tasevovel|/ta.se.ˈvo.vel/|disembarkation time|L20215|proposed|
+|<a id="L40135"></a>tasevovenamu|/ta.se.vo.ve.ˈna.mu/|disembarkation assistance|L40135|proposed|
 |<a id="L1312"></a>tasevu|/ta.ˈse.vu/|drain (noun)|L1312|accepted|
 |<a id="L13767"></a>tasevulikosi|/ta.se.vu.li.ˈko.si/|drain tube|L13767|accepted|
 |<a id="L14012"></a>tasevumakure|/ta.se.vu.ma.ˈku.ɾe/|drain pipe|L14012|accepted|
@@ -29725,6 +29847,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L21352"></a>tavemuaertal|/ta.ve.mu.a.ˈeɾ.tal/|replacement flight|L21352|proposed|
 |<a id="L21351"></a>tavemulirenai|/ta.ve.mu.li.ˈɾe.nai̯/|replacement ticket|L21351|proposed|
 |<a id="L21350"></a>tavemunoka|/ta.ve.mu.ˈno.ka/|replacement bus|L21350|proposed|
+|<a id="L40151"></a>tavemunokaakuron|/ta.ve.mu.no.ka.a.ˈku.ɾon/|stop for a replacement bus|L40151|proposed|
 |<a id="L20054"></a>tavemutaluso|/ta.ve.mu.ta.ˈlu.so/|replacement boarding pass|L20054|proposed|
 |<a id="L21353"></a>tavemutilesha|/ta.ve.mu.ti.ˈle.ʃa/|replacement service|L21353|proposed|
 |<a id="L20101"></a>tavemutunali|/ta.ve.mu.tu.ˈna.li/|replacement claim tag|L20101|proposed|
@@ -29860,6 +29983,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L19176"></a>tavushiravuto|/ta.vu.ʃi.ɾa.ˈvu.to/|wheelchair lift|L19176|proposed|
 |<a id="L9803"></a>tavushishithokul|/ta.vu.ʃi.ʃi.ˈθo.kul/|wheelchair ramp|L9803|accepted|
 |<a id="L19175"></a>tavushisitiku|/ta.vu.ʃi.si.ˈti.ku/|wheelchair access|L19175|proposed|
+|<a id="L40139"></a>tavushitamevo|/ta.vu.ʃi.ta.ˈme.vo/|wheelchair space|L40139|proposed|
 |<a id="L19177"></a>tavushithulako|/ta.vu.ʃi.θu.ˈla.ko/|wheelchair rental|L19177|proposed|
 |<a id="L135"></a>tei|/ˈte.i/|completed action|L135|accepted|
 |<a id="L8042"></a>teirurutul|/te.i.ɾu.ˈɾu.tul/|completive aspect|L8042|accepted|
@@ -29869,6 +29993,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L14243"></a>tekaliviruno|/te.ka.li.vi.ˈɾu.no/|propane cylinder|L14243|accepted|
 |<a id="L1422"></a>tekamo|/te.ˈka.mo/|loan|L1422|accepted|
 |<a id="L33051"></a>tekamokoloke|/te.ka.mo.ko.ˈlo.ke/|loan repayment|L33051|proposed|
+|<a id="L40062"></a>tekamoramaku|/te.ka.mo.ɾa.ˈma.ku/|loan register|L40062|proposed|
 |<a id="L34025"></a>tekamorushelim|/te.ka.mo.ɾu.ˈʃe.lim/|loan payment|L34025|proposed|
 |<a id="L34057"></a>tekamovuseka|/te.ka.mo.vu.ˈse.ka/|loan balance|L34057|proposed|
 |<a id="L31386"></a>tekane|/te.ˈka.ne/|inland|L31386|proposed|
@@ -29978,7 +30103,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L33986"></a>telarkiri|/te.laɾ.ˈki.ɾi/|table knife|L33986|proposed|
 |<a id="L33942"></a>telarkoshem|/te.laɾ.ˈko.ʃem/|table reservation|L33942|proposed|
 |<a id="L7630"></a>telarlemothul|/te.laɾ.le.ˈmo.θul/|table fan|L7630|accepted|
+|<a id="L40174"></a>telarliriel|/te.laɾ.li.ˈɾi.el/|table number|L40174|proposed|
 |<a id="L1104"></a>telarnorai|/te.laɾ.ˈno.ɾai̯/|table lamp|L1104|accepted|
+|<a id="L40168"></a>telarnukito|/te.laɾ.nu.ˈki.to/|combined bill for a table|L40168|proposed|
 |<a id="L5207"></a>telarsiman|/te.laɾ.ˈsi.man/|tabletop easel|L5207|accepted|
 |<a id="L14353"></a>telartathiru|/te.laɾ.ta.ˈθi.ɾu/|table saw|L14353|accepted|
 |<a id="L33941"></a>telartilesha|/te.laɾ.ti.ˈle.ʃa/|table service|L33941|proposed|
@@ -30099,6 +30226,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L21132"></a>telivovaroku|/te.li.vo.va.ˈɾo.ku/|caravan park entrance|L21132|proposed|
 |<a id="L6825"></a>telivu|/te.ˈli.vu/|forecast (weather)|L6825|accepted|
 |<a id="L23149"></a>telivulokoru|/te.li.vu.lo.ˈko.ɾu/|forecast accuracy|L23149|proposed|
+|<a id="L40108"></a>telivunumoku|/te.li.vu.nu.ˈmo.ku/|forecast period|L40108|proposed|
+|<a id="L40110"></a>telivusukivo|/te.li.vu.su.ˈki.vo/|weather forecast chart|L40110|proposed|
+|<a id="L40109"></a>telivuvoltek|/te.li.vu.ˈvol.tek/|weather forecast error|L40109|proposed|
 |<a id="L31754"></a>telolu|/te.ˈlo.lu/|trawler|L31754|proposed|
 |<a id="L16321"></a>telomo|/te.ˈlo.mo/|tour guide|L16321|proposed|
 |<a id="L21209"></a>telomolisheval|/te.lo.mo.li.ˈʃe.val/|tour guide fee|L21209|proposed|
@@ -30247,11 +30377,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L487"></a>tena|/ˈte.na/|hold|L487|accepted|
 |<a id="L298"></a>tenai|/ˈte.nai̯/|map|L298|accepted|
 |<a id="L5967"></a>tenaikenem|/te.nai̯.ˈke.nem/|map caption|L5967|accepted|
+|<a id="L40063"></a>tenaikunemo|/te.nai̯.ku.ˈne.mo/|map drawer|L40063|proposed|
 |<a id="L13414"></a>tenairemal|/te.nai̯.ˈɾe.mal/|map symbol|L13414|accepted|
 |<a id="L13370"></a>tenaironati|/te.nai̯.ɾo.ˈna.ti/|map infographic|L13370|accepted|
 |<a id="L35357"></a>tenaisaras|/te.nai̯.ˈsa.ɾas/|map appendix|L35357|proposed|
 |<a id="L35327"></a>tenaisikothen|/te.nai̯.si.ˈko.θen/|map annotation|L35327|proposed|
 |<a id="L37347"></a>tenaisinim|/te.nai̯.ˈsi.nim/|map illustration|L37347|proposed|
+|<a id="L40064"></a>tenaisosheral|/te.nai̯.so.ˈʃe.ɾal/|map collection|L40064|proposed|
 |<a id="L9028"></a>tenaithothoki|/te.nai̯.θo.ˈθo.ki/|map scale|L9028|accepted|
 |<a id="L9025"></a>tenaithusuvi|/te.nai̯.θu.ˈsu.vi/|map grid|L9025|accepted|
 |<a id="L9053"></a>tenaithuthusho|/te.nai̯.θu.ˈθu.ʃo/|map orientation|L9053|accepted|
@@ -30831,6 +30963,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L2301"></a>tethunan|/te.ˈθu.nan/|feeling (noun)|L2301|accepted|
 |<a id="L22729"></a>tethutu|/te.ˈθu.tu/|sampling|L22729|proposed|
 |<a id="L29092"></a>tethutukilatu|/te.θu.tu.ki.ˈla.tu/|sampling procedure|L29092|proposed|
+|<a id="L40084"></a>tethutukunolo|/te.θu.tu.ku.ˈno.lo/|sampling depth|L40084|proposed|
+|<a id="L40085"></a>tethutunumoku|/te.θu.tu.nu.ˈmo.ku/|sampling interval|L40085|proposed|
+|<a id="L40082"></a>tethutusikoshe|/te.θu.tu.si.ˈko.ʃe/|sampling site|L40082|proposed|
+|<a id="L40083"></a>tethutuvel|/te.θu.ˈtu.vel/|sampling time|L40083|proposed|
 |<a id="L3664"></a>tetik|/ˈte.tik/|ship|L3664|accepted|
 |<a id="L14903"></a>tetikaliro|/te.ti.ka.ˈli.ɾo/|ship manifest|L14903|accepted|
 |<a id="L5375"></a>tetikamam|/te.ti.ˈka.mam/|ship captain|L5375|accepted|
@@ -30868,7 +31004,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L21490"></a>tetotooshan|/te.to.to.ˈo.ʃan/|boarding delay|L21490|proposed|
 |<a id="L21493"></a>tetotoshithokul|/te.to.to.ʃi.ˈθo.kul/|boarding ramp|L21493|proposed|
 |<a id="L21489"></a>tetototamevo|/te.to.to.ta.ˈme.vo/|boarding area|L21489|proposed|
+|<a id="L40155"></a>tetototasamu|/te.to.to.ta.ˈsa.mu/|boarding point|L40155|proposed|
 |<a id="L21486"></a>tetotovel|/te.to.ˈto.vel/|boarding time|L21486|proposed|
+|<a id="L40133"></a>tetotovenamu|/te.to.to.ve.ˈna.mu/|boarding assistance|L40133|proposed|
 |<a id="L31951"></a>tetove|/te.ˈto.ve/|shorebird|L31951|proposed|
 |<a id="L31423"></a>tetovo|/te.ˈto.vo/|kaolin|L31423|proposed|
 |<a id="L31787"></a>tetuso|/te.ˈtu.so/|shingle (roof)|L31787|proposed|
@@ -30914,6 +31052,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L26833"></a>tevimetumo|/te.vi.me.ˈtu.mo/|sensor network|L26833|proposed|
 |<a id="L13732"></a>tevimkevishu|/te.vim.ke.ˈvi.ʃu/|sensor wire|L13732|accepted|
 |<a id="L24749"></a>tevimkikise|/te.vim.ki.ˈki.se/|sensor data|L24749|proposed|
+|<a id="L40074"></a>tevimkunolo|/te.vim.ku.ˈno.lo/|sensor depth|L40074|proposed|
 |<a id="L24582"></a>tevimluletu|/te.vim.lu.ˈle.tu/|sensor range|L24582|proposed|
 |<a id="L24524"></a>tevimmemivu|/te.vim.me.ˈmi.vu/|sensor calibration|L24524|proposed|
 |<a id="L24597"></a>tevimmetuke|/te.vim.me.ˈtu.ke/|sensor sensitivity|L24597|proposed|
@@ -30921,6 +31060,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L25722"></a>tevimsikule|/te.vim.si.ˈku.le/|sensor board|L25722|proposed|
 |<a id="L25293"></a>tevimthateko|/te.vim.θa.ˈte.ko/|sensor test|L25293|proposed|
 |<a id="L24514"></a>tevimtolasi|/te.vim.to.ˈla.si/|sensor reading|L24514|proposed|
+|<a id="L40075"></a>tevimtovata|/te.vim.to.ˈva.ta/|sensor height|L40075|proposed|
 |<a id="L14706"></a>tevimvonan|/te.vim.ˈvo.nan/|sensor circuit|L14706|accepted|
 |<a id="L25733"></a>tevimvotum|/te.vim.ˈvo.tum/|sensor chip|L25733|proposed|
 |<a id="L16261"></a>teviro|/te.ˈvi.ɾo/|accommodation|L16261|proposed|
@@ -31527,6 +31667,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L27244"></a>thikeniratha|/θi.ke.ni.ˈɾa.θa/|software performance|L27244|proposed|
 |<a id="L6694"></a>thikeno|/θi.ˈke.no/|survey (land)|L6694|accepted|
 |<a id="L9102"></a>thikenoonir|/θi.ke.no.ˈo.niɾ/|survey marker|L9102|accepted|
+|<a id="L40078"></a>thikenoretuna|/θi.ke.no.ɾe.ˈtu.na/|land survey table|L40078|proposed|
+|<a id="L40080"></a>thikenotasamu|/θi.ke.no.ta.ˈsa.mu/|land survey point|L40080|proposed|
+|<a id="L40079"></a>thikenotenai|/θi.ke.no.ˈte.nai̯/|land survey map|L40079|proposed|
 |<a id="L9027"></a>thikenothusuvi|/θi.ke.no.θu.ˈsu.vi/|survey grid|L9027|accepted|
 |<a id="L27530"></a>thikenumike|/θi.ke.nu.ˈmi.ke/|software automation|L27530|proposed|
 |<a id="L27233"></a>thikenuseke|/θi.ke.nu.ˈse.ke/|software documentation|L27233|proposed|
@@ -32829,6 +32972,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L11460"></a>tirakevoka|/ti.ɾa.ke.ˈvo.ka/|water conservation|L11460|accepted|
 |<a id="L25160"></a>tirakolesu|/ti.ɾa.ko.ˈle.su/|water turbidity|L25160|proposed|
 |<a id="L24352"></a>tirakorinu|/ti.ɾa.ko.ˈɾi.nu/|water level|L24352|proposed|
+|<a id="L40091"></a>tirakorinulasusu|/ti.ɾa.ko.ɾi.nu.la.ˈsu.su/|water level change|L40091|proposed|
 |<a id="L11480"></a>tirakothonu|/ti.ɾa.ko.ˈθo.nu/|water contamination|L11480|accepted|
 |<a id="L16358"></a>tiraku|/ti.ˈɾa.ku/|diverted|L16358|proposed|
 |<a id="L21365"></a>tirakuaertal|/ti.ɾa.ku.a.ˈeɾ.tal/|diverted flight|L21365|proposed|
@@ -32917,9 +33061,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L9352"></a>tiravokomo|/ti.ɾa.vo.ˈko.mo/|water ballast|L9352|accepted|
 |<a id="L9533"></a>tiravulire|/ti.ɾa.vu.ˈli.ɾe/|glare off the water|L9533|accepted|
 |<a id="L9473"></a>tiravumishu|/ti.ɾa.vu.ˈmi.ʃu/|water level gauge|L9473|accepted|
+|<a id="L40025"></a>tiravuromo|/ti.ɾa.vu.ˈɾo.mo/|water damage|L40025|proposed|
 |<a id="L16466"></a>tireli|/ti.ˈɾe.li/|knob|L16466|proposed|
 |<a id="L169"></a>tiren|/ˈti.ɾen/|host|L169|accepted|
 |<a id="L367"></a>tirenai|/ti.ˈɾe.nai̯/|often|L367|accepted|
+|<a id="L40162"></a>tirenrekita|/ti.ɾen.ɾe.ˈki.ta/|host track|L40162|proposed|
 |<a id="L33674"></a>tirensakithu|/ti.ɾen.sa.ˈki.θu/|host gift|L33674|proposed|
 |<a id="L7920"></a>tirensora|/ti.ɾen.ˈso.ɾa/|host family|L7920|accepted|
 |<a id="L16282"></a>tireso|/ti.ˈɾe.so/|minibar|L16282|proposed|
@@ -33820,6 +33966,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L31624"></a>tosano|/to.ˈsa.no/|earthworm|L31624|proposed|
 |<a id="L22901"></a>tosaro|/to.ˈsa.ɾo/|spoken|L22901|proposed|
 |<a id="L29636"></a>tosaronomuva|/to.sa.ɾo.no.ˈmu.va/|spoken dialogue|L29636|proposed|
+|<a id="L40131"></a>tosarorasusar|/to.sa.ɾo.ɾa.ˈsu.saɾ/|spoken announcement|L40131|proposed|
 |<a id="L29401"></a>tosarorin|/to.sa.ˈɾo.ɾin/|spoken language|L29401|proposed|
 |<a id="L29525"></a>tosarorinai|/to.sa.ɾo.ˈɾi.nai̯/|spoken word|L29525|proposed|
 |<a id="L29532"></a>tosarorinal|/to.sa.ɾo.ˈɾi.nal/|spoken sentence|L29532|proposed|
@@ -34159,8 +34306,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L9005"></a>tukanothithive|/tu.ka.no.θi.ˈθi.ve/|route waypoint|L9005|accepted|
 |<a id="L9075"></a>tukanovokenu|/tu.ka.no.vo.ˈke.nu/|route segment|L9075|accepted|
 |<a id="L16213"></a>tukanu|/tu.ˈka.nu/|tactile|L16213|proposed|
+|<a id="L40047"></a>tukanukathetu|/tu.ka.nu.ka.ˈθe.tu/|touch tour|L40047|proposed|
 |<a id="L20805"></a>tukanuluretha|/tu.ka.nu.lu.ˈɾe.θa/|tactile sign|L20805|proposed|
+|<a id="L40044"></a>tukanunuvina|/tu.ka.nu.nu.ˈvi.na/|tactile scale model|L40044|proposed|
+|<a id="L40046"></a>tukanusitamu|/tu.ka.nu.si.ˈta.mu/|tactile exhibit|L40046|proposed|
 |<a id="L20803"></a>tukanutenai|/tu.ka.nu.ˈte.nai̯/|tactile map|L20803|proposed|
+|<a id="L40045"></a>tukanuthesimu|/tu.ka.nu.θe.ˈsi.mu/|tactile diagram|L40045|proposed|
 |<a id="L20804"></a>tukanuvosuko|/tu.ka.nu.vo.ˈsu.ko/|tactile paving|L20804|proposed|
 |<a id="L6692"></a>tukaso|/tu.ˈka.so/|elevation (height)|L6692|accepted|
 |<a id="L24462"></a>tukasokimoku|/tu.ka.so.ki.ˈmo.ku/|elevation model|L24462|proposed|
@@ -34391,8 +34542,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L20166"></a>tunolulisheval|/tu.no.lu.li.ˈʃe.val/|extension fee|L20166|proposed|
 |<a id="L31969"></a>tunote|/tu.ˈno.te/|cultivator (machine)|L31969|proposed|
 |<a id="L16214"></a>tunovi|/tu.ˈno.vi/|step-free|L16214|proposed|
+|<a id="L40150"></a>tunovinatothi|/tu.no.vi.na.ˈto.θi/|step-free detour|L40150|proposed|
+|<a id="L40141"></a>tunovioshita|/tu.no.vi.o.ˈʃi.ta/|step-free exit|L40141|proposed|
 |<a id="L20809"></a>tunovirelai|/tu.no.vi.ˈɾe.lai̯/|step-free station|L20809|proposed|
+|<a id="L40140"></a>tunovisemuno|/tu.no.vi.se.ˈmu.no/|step-free transfer|L40140|proposed|
 |<a id="L20806"></a>tunovitamuvu|/tu.no.vi.ta.ˈmu.vu/|step-free access|L20806|proposed|
+|<a id="L40142"></a>tunovitetoto|/tu.no.vi.te.ˈto.to/|step-free boarding|L40142|proposed|
 |<a id="L20808"></a>tunovitukano|/tu.no.vi.tu.ˈka.no/|step-free route|L20808|proposed|
 |<a id="L20807"></a>tunovivaroku|/tu.no.vi.va.ˈɾo.ku/|step-free entrance|L20807|proposed|
 |<a id="L31878"></a>tunule|/tu.ˈnu.le/|idler (pulley)|L31878|proposed|
@@ -35084,6 +35239,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L29341"></a>umathaoshishin|/u.ma.θa.o.ˈʃi.ʃin/|visual illusion|L29341|proposed|
 |<a id="L29204"></a>umathaotitha|/u.ma.θa.o.ˈti.θa/|visual stimulus|L29204|proposed|
 |<a id="L29367"></a>umathaovumur|/u.ma.θa.o.ˈvu.muɾ/|visual communication|L29367|proposed|
+|<a id="L40132"></a>umatharasusar|/u.ma.θa.ɾa.ˈsu.saɾ/|visual announcement|L40132|proposed|
 |<a id="L29668"></a>umatharetusin|/u.ma.θa.ɾe.ˈtu.sin/|visual culture|L29668|proposed|
 |<a id="L29411"></a>umatharin|/u.ma.ˈθa.ɾin/|visual language|L29411|proposed|
 |<a id="L35411"></a>umatharinaiteli|/u.ma.θa.ɾi.nai̯.ˈte.li/|visual dictionary|L35411|proposed|
@@ -35586,6 +35742,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L38103"></a>uvunmutoku|/u.vun.mu.ˈto.ku/|channel flow|L38103|proposed|
 |<a id="L38086"></a>uvuntaveto|/u.vun.ta.ˈve.to/|channel erosion|L38086|proposed|
 |<a id="L5415"></a>uvuntomir|/u.vun.ˈto.miɾ/|channel marker buoy|L5415|accepted|
+|<a id="L40090"></a>uvunuvasa|/u.vu.nu.ˈva.sa/|channel width|L40090|proposed|
 |<a id="L37533"></a>uvunvateku|/u.vun.va.ˈte.ku/|channel meander|L37533|proposed|
 |<a id="L38074"></a>uvunvikome|/u.vun.vi.ˈko.me/|channel scour|L38074|proposed|
 |<a id="L31746"></a>uvuro|/u.ˈvu.ɾo/|tailgate|L31746|proposed|
@@ -35981,6 +36138,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L20814"></a>vanekikustel|/va.ne.ki.ˈkus.tel/|accessible taxi|L20814|proposed|
 |<a id="L20812"></a>vanekilokesh|/va.ne.ki.ˈlo.keʃ/|accessible seat|L20812|proposed|
 |<a id="L20815"></a>vanekithevino|/va.ne.ki.θe.ˈvi.no/|accessible parking space|L20815|proposed|
+|<a id="L40156"></a>vanekithokona|/va.ne.ki.θo.ˈko.na/|accessible shuttle|L40156|proposed|
 |<a id="L20811"></a>vanekitorin|/va.ne.ki.ˈto.ɾin/|accessible room|L20811|proposed|
 |<a id="L20813"></a>vanekitukano|/va.ne.ki.tu.ˈka.no/|accessible route|L20813|proposed|
 |<a id="L22894"></a>vanelen|/va.ˈne.len/|syntactic|L22894|proposed|
@@ -36020,6 +36178,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L33930"></a>vaniarrani|/va.ni.aɾ.ˈɾa.ni/|guest pillow|L33930|proposed|
 |<a id="L36388"></a>vaniarranimu|/va.ni.aɾ.ɾa.ˈni.mu/|guest actor|L36388|proposed|
 |<a id="L17169"></a>vaniarravevo|/va.ni.aɾ.ɾa.ˈve.vo/|guest lecture|L17169|proposed|
+|<a id="L40163"></a>vaniarrekita|/va.ni.aɾ.ɾe.ˈki.ta/|guest track|L40163|proposed|
 |<a id="L35204"></a>vaniarrikusa|/va.ni.aɾ.ɾi.ˈku.sa/|guest commentary|L35204|proposed|
 |<a id="L36230"></a>vaniarrokomu|/va.ni.aɾ.ɾo.ˈko.mu/|guest reviewer|L36230|proposed|
 |<a id="L36415"></a>vaniarrorom|/va.ni.aɾ.ˈɾo.ɾom/|guest conductor|L36415|proposed|
@@ -36148,6 +36307,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L4910"></a>varokunatun|/va.ɾo.ku.ˈna.tun/|entrance cue|L4910|accepted|
 |<a id="L37248"></a>varokunekoto|/va.ɾo.ku.ne.ˈko.to/|entrance sign|L37248|proposed|
 |<a id="L9807"></a>varokushithokul|/va.ɾo.ku.ʃi.ˈθo.kul/|entrance ramp|L9807|accepted|
+|<a id="L40146"></a>varokutemuto|/va.ɾo.ku.te.ˈmu.to/|entrance closure|L40146|proposed|
 |<a id="L13965"></a>varokuterove|/va.ɾo.ku.te.ˈɾo.ve/|entrance canopy|L13965|accepted|
 |<a id="L17350"></a>varokutharuni|/va.ɾo.ku.θa.ˈɾu.ni/|entrance exam|L17350|proposed|
 |<a id="L37364"></a>varokuvalike|/va.ɾo.ku.va.ˈli.ke/|entrance hall|L37364|proposed|
@@ -36519,6 +36679,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L10828"></a>vekuva|/ve.ˈku.va/|cartridge|L10828|accepted|
 |<a id="L31580"></a>vekuvu|/ve.ˈku.vu/|high (elevation)|L31580|proposed|
 |<a id="L37749"></a>vekuvulile|/ve.ku.vu.ˈli.le/|high plateau|L37749|proposed|
+|<a id="L40106"></a>vekuvurunevol|/ve.ku.vu.ɾu.ˈne.vol/|high tide|L40106|proposed|
 |<a id="L37844"></a>vekuvutiselu|/ve.ku.vu.ti.ˈse.lu/|high snowfield|L37844|proposed|
 |<a id="L38149"></a>vekuvuureru|/ve.ku.vu.u.ˈɾe.ɾu/|high water table|L38149|proposed|
 |<a id="L009"></a>Vel|/vel/|Time|L009|accepted|
@@ -36581,6 +36742,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L18960"></a>velisomreshanu|/ve.li.som.ɾe.ˈʃa.nu/|donation receipt|L18960|proposed|
 |<a id="L18965"></a>velisomsatesu|/ve.li.som.sa.ˈte.su/|donation campaign|L18965|proposed|
 |<a id="L18962"></a>velisomsheramo|/ve.li.som.ʃe.ˈɾa.mo/|donation amount|L18962|proposed|
+|<a id="L40015"></a>velisomshosanu|/ve.li.som.ʃo.ˈsa.nu/|donation agreement|L40015|proposed|
 |<a id="L18959"></a>velisomsorna|/ve.li.som.ˈsoɾ.na/|donation box|L18959|proposed|
 |<a id="L18961"></a>velisomvasinol|/ve.li.som.va.ˈsi.nol/|donation form|L18961|proposed|
 |<a id="L24539"></a>velkevoke|/vel.ke.ˈvo.ke/|time scale|L24539|proposed|
@@ -36818,6 +36980,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L34801"></a>venakovunus|/ve.na.ko.ˈvu.nus/|ancient chronicle|L34801|proposed|
 |<a id="L21314"></a>venakovusamo|/ve.na.ko.vu.ˈsa.mo/|ancient pilgrimage site|L21314|proposed|
 |<a id="L16411"></a>venamu|/ve.ˈna.mu/|assistance|L16411|proposed|
+|<a id="L40136"></a>venamusevamo|/ve.na.mu.se.ˈva.mo/|request for assistance|L40136|proposed|
+|<a id="L40137"></a>venamutasamu|/ve.na.mu.ta.ˈsa.mu/|assistance point|L40137|proposed|
+|<a id="L40138"></a>venamuvisomi|/ve.na.mu.vi.ˈso.mi/|assistance call button|L40138|proposed|
 |<a id="L31963"></a>venano|/ve.ˈna.no/|dairy farming|L31963|proposed|
 |<a id="L31630"></a>venaru|/ve.ˈna.ɾu/|weevil|L31630|proposed|
 |<a id="L969"></a>venashi|/ve.ˈna.ʃi/|gym|L969|accepted|
@@ -36870,6 +37035,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L16306"></a>venori|/ve.ˈno.ɾi/|pack animal|L16306|proposed|
 |<a id="L21160"></a>venoritimita|/ve.no.ɾi.ti.ˈmi.ta/|pack animal load|L21160|proposed|
 |<a id="L554"></a>venturo|/ven.ˈtu.ɾo/|platform (station)|L554|accepted|
+|<a id="L40125"></a>venturoliriel|/ven.tu.ɾo.li.ˈɾi.el/|platform number|L40125|proposed|
+|<a id="L40149"></a>venturonekoto|/ven.tu.ɾo.ne.ˈko.to/|platform sign|L40149|proposed|
+|<a id="L40143"></a>venturotamuvu|/ven.tu.ɾo.ta.ˈmu.vu/|passenger access to the platform|L40143|proposed|
+|<a id="L40147"></a>venturotemuto|/ven.tu.ɾo.te.ˈmu.to/|platform closure|L40147|proposed|
+|<a id="L40122"></a>venturovunosu|/ven.tu.ɾo.vu.ˈno.su/|platform change|L40122|proposed|
 |<a id="L31593"></a>venuke|/ve.ˈnu.ke/|dairy (milk production)|L31593|proposed|
 |<a id="L39284"></a>venukeesola|/ve.nu.ke.e.ˈso.la/|dairy cattle|L39284|proposed|
 |<a id="L39283"></a>venukekethumo|/ve.nu.ke.ke.ˈθu.mo/|dairy cow|L39283|proposed|
@@ -36972,6 +37142,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L39431"></a>verimir|/ve.ˈɾi.miɾ/|car light|L39431|proposed|
 |<a id="L1898"></a>verimothikal|/ve.ɾi.mo.ˈθi.kal/|car engine|L1898|accepted|
 |<a id="L872"></a>verimu|/ve.ˈɾi.mu/|recording (audio)|L872|accepted|
+|<a id="L40157"></a>verimukorinu|/ve.ɾi.mu.ko.ˈɾi.nu/|recording level|L40157|proposed|
 |<a id="L25912"></a>verimulitoku|/ve.ɾi.mu.li.ˈto.ku/|recording app|L25912|proposed|
 |<a id="L13605"></a>verimuotaru|/ve.ɾi.mu.o.ˈta.ɾu/|recording contract|L13605|accepted|
 |<a id="L27544"></a>verimuratoshi|/ve.ɾi.mu.ɾa.ˈto.ʃi/|recording device|L27544|proposed|
@@ -39170,9 +39341,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L25079"></a>vosilkumutu|/vo.sil.ku.ˈmu.tu/|telescope eyepiece|L25079|proposed|
 |<a id="L24584"></a>vosilluletu|/vo.sil.lu.ˈle.tu/|telescope range|L24584|proposed|
 |<a id="L24532"></a>vosilmemivu|/vo.sil.me.ˈmi.vu/|telescope calibration|L24532|proposed|
+|<a id="L40166"></a>vosilnasati|/vo.sil.na.ˈsa.ti/|telescope finder|L40166|proposed|
 |<a id="L24248"></a>vosilnirael|/vo.sil.ni.ˈɾa.el/|telescope image|L24248|proposed|
 |<a id="L24241"></a>vosilnuselo|/vo.sil.nu.ˈse.lo/|telescope observation|L24241|proposed|
 |<a id="L24660"></a>vosilnuvare|/vo.sil.nu.ˈva.ɾe/|telescope camera|L24660|proposed|
+|<a id="L40165"></a>vosilthakeko|/vo.sil.θa.ˈke.ko/|telescope’s angular field of view|L40165|proposed|
 |<a id="L11085"></a>vosilumeko|/vo.si.lu.ˈme.ko/|telescope mirror|L11085|accepted|
 |<a id="L5879"></a>vosilvotun|/vo.sil.ˈvo.tun/|telescope lens|L5879|accepted|
 |<a id="L1361"></a>vosinu|/vo.ˈsi.nu/|install|L1361|accepted|
@@ -39528,8 +39701,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L20246"></a>vumiletenaru|/vu.mi.le.te.ˈna.ɾu/|repatriation cost|L20246|proposed|
 |<a id="L20247"></a>vumilevenamu|/vu.mi.le.ve.ˈna.mu/|repatriation assistance|L20247|proposed|
 |<a id="L6831"></a>vumishu|/vu.ˈmi.ʃu/|gauge (instrument)|L6831|accepted|
+|<a id="L40071"></a>vumishulavolo|/vu.mi.ʃu.la.ˈvo.lo/|gauge datum|L40071|proposed|
 |<a id="L24525"></a>vumishumemivu|/vu.mi.ʃu.me.ˈmi.vu/|gauge calibration|L24525|proposed|
 |<a id="L24515"></a>vumishutolasi|/vu.mi.ʃu.to.ˈla.si/|gauge reading|L24515|proposed|
+|<a id="L40070"></a>vumishuvilemo|/vu.mi.ʃu.vi.ˈle.mo/|gauge location|L40070|proposed|
 |<a id="L16349"></a>vumole|/vu.ˈmo.le/|self-guided|L16349|proposed|
 |<a id="L21327"></a>vumolekathetu|/vu.mo.le.ka.ˈθe.tu/|self-guided tour|L21327|proposed|
 |<a id="L21329"></a>vumoletukano|/vu.mo.le.tu.ˈka.no/|self-guided route|L21329|proposed|
@@ -39680,6 +39855,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L31450"></a>vuroko|/vu.ˈɾo.ko/|snowy|L31450|proposed|
 |<a id="L37784"></a>vurokolamur|/vu.ɾo.ko.ˈla.muɾ/|snowy peak|L37784|proposed|
 |<a id="L16465"></a>vuromo|/vu.ˈɾo.mo/|damage|L16465|proposed|
+|<a id="L40024"></a>vuromokemoro|/vu.ɾo.mo.ke.ˈmo.ɾo/|photograph of damage|L40024|proposed|
+|<a id="L40023"></a>vuromokinova|/vu.ɾo.mo.ki.ˈno.va/|damage report|L40023|proposed|
 |<a id="L20855"></a>vuromovelune|/vu.ɾo.mo.ve.ˈlu.ne/|damage deductible|L20855|proposed|
 |<a id="L31903"></a>vurovo|/vu.ˈɾo.vo/|misalignment|L31903|proposed|
 |<a id="L3727"></a>vuruk|/ˈvu.ɾuk/|pass (mountains)|L3727|accepted|
@@ -39887,6 +40064,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |<a id="L17311"></a>vutholkaviki|/vu.θol.ka.ˈvi.ki/|apprentice training|L17311|proposed|
 |<a id="L16669"></a>vutholkisome|/vu.θol.ki.ˈso.me/|apprentice technician|L16669|proposed|
 |<a id="L6858"></a>vuthoshe|/vu.ˈθo.ʃe/|sunshine|L6858|accepted|
+|<a id="L40118"></a>vuthoshemosolu|/vu.θo.ʃe.mo.ˈso.lu/|sunshine duration|L40118|proposed|
 |<a id="L2245"></a>vuthosim|/vu.ˈθo.sim/|date (romantic)|L2245|accepted|
 |<a id="L10845"></a>vutika|/vu.ˈti.ka/|refrigerant|L10845|accepted|
 |<a id="L14252"></a>vutikatinolu|/vu.ti.ka.ti.ˈno.lu/|refrigerant compressor|L14252|accepted|

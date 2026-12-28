@@ -3,8 +3,12 @@ from pathlib import Path
 import json
 
 
+from specialties import register
+
+
 GROUPS = {
     "explain": ("Explain it in your own words", "Explain what you inferred from each passage and what remains uncertain."),
+    "specialist": ("Field cases", "Describe the observation, request or decision. Contrast the two closest meanings and identify what the speaker leaves open."),
     "transfer": ("Words in context", "Retell each exchange, summarize the argument or act on the note. Explain which sense of each ambiguous word fits."),
 }
 
@@ -34,13 +38,13 @@ def workshop_pages(records,lex):
             seen.add(sid)
             prompts.extend([f'## {sid} · {task["field"]}',""])
             answers.extend([f'## {sid} · {task["title"]}',"",task["model"],""])
-            if task["field"]=="Conversation" and (len(task.get("speakers",""))!=len(task["lines"]) or set(task["speakers"])!={"A","B"}):
+            if (task["field"]=="Conversation" or "speakers" in task) and (len(task.get("speakers",""))!=len(task["lines"]) or set(task["speakers"])!={"A","B"}):
                 raise ValueError(f"{sid} check speaker labels")
             for i,rid in enumerate(task["lines"]):
                 r=records[rid]
                 if not r.get("words") or not r.get("rules"):
                     raise ValueError(f"{sid} missing annotations {rid}")
-                speaker=task["speakers"][i]+" · " if task["field"]=="Conversation" else ""
+                speaker=task["speakers"][i]+" · " if task.get("speakers") else ""
                 prompts.append(f'> {speaker}{r["text"]}<br>')
                 answers.append(f'- [{rid}](examples.md#{rid.lower()}--new) {r["english"]}')
             if task.get("terms"):
@@ -50,4 +54,4 @@ def workshop_pages(records,lex):
             answers.append("")
         files[f"generated/{name}.md"]="\n".join(prompts)
         files[f"generated/{name}-key.md"]="\n".join(answers)
-    return files
+    return files | register(lex, records)

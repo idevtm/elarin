@@ -6,7 +6,7 @@ At M8 the [working lexicon](../data/lexicon.json) contained 551 entries, includi
 
 ## Current position
 
-The [private v1.0 learner edition](https://github.com/idevtm/elarin/releases/tag/v1.0.0) is frozen at M16. M17–M19 are available on main for review. The M19 working dictionary reaches the 40,000 classified-entry checkpoint. The [coverage report](../generated/coverage.md) separates accepted, proposed and unresolved counts. Human completion of both extended M15 tasks remains open. See [the trial log](trials.md).
+The [private v1.0 learner edition](https://github.com/idevtm/elarin/releases/tag/v1.0.0) is frozen at M16. M17–M20 are available on main for review. M19 reached 40,000 classified entries. M20 added 178 [specialist proposals](../generated/specialties.md) supported by individual translation needs, for 40,178 classified entries. Further expansion toward 60,000 depends on new evidence. The [coverage report](../generated/coverage.md) separates accepted, proposed and unresolved counts. Human completion of both extended M15 tasks remains open. See [the trial log](trials.md).
 
 ## M9–M16 · First release
 

@@ -243531,3 +243531,1739 @@ The archaeologist showed the antiquities to students in the museum.
 I want to study international relations.
 
 [G07](../docs/grammar.md#G07) [G01](../docs/grammar.md#G01)
+
+### D30428 · new
+
+[Letisa](elarin.md#L15137) [sotaku](elarin.md#L919) [sothetonathisa](elarin.md#L40002) [e](elarin.md#L100) [sa](elarin.md#L047) [someva](elarin.md#L2143) [thuvota.](elarin.md#L1470)<br>
+librarian · copy · catalog.record · and · 3SG · keep · original<br>
+The librarian copies the catalog record and keeps the original.
+
+[G08](../docs/grammar.md#G08)
+
+### D30429 · new
+
+[Surumu](elarin.md#L31225) [renaer](elarin.md#L488) [sothetokarel](elarin.md#L40003) [en](elarin.md#L057) [kunemo.](elarin.md#L620)<br>
+archivist · find · catalog.card · LOC · drawer<br>
+The archivist finds the catalog card in a drawer.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30430 · new
+
+[Emeshi](elarin.md#L907) [sothetoliriel](elarin.md#L40004) [e](elarin.md#L100) [liriel](elarin.md#L395) [na](elarin.md#L044) [thosashe.](elarin.md#L1396)<br>
+compare · catalog.number · and · number · GEN · label<br>
+Compare the catalog number and the number on the label.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30431 · new
+
+[Silia](elarin.md#L526) [sovikaliriel](elarin.md#L40005) [luvi](elarin.md#L426) [en](elarin.md#L057) [renetomotiven.](elarin.md#L19829)<br>
+write.down · shelf.number · new · LOC · archive.record<br>
+Write down the new shelf number in the archive record.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30432 · new
+
+[Sothushi](elarin.md#L1362) [sovikathosashe](elarin.md#L40006) [ma](elarin.md#L101) [someva](elarin.md#L2143) [thosashe](elarin.md#L1396) [na](elarin.md#L044) [sorna.](elarin.md#L225)<br>
+replace · shelf.label · but · keep · label · GEN · box<br>
+Replace the shelf label but keep the box label.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30433 · new
+
+[Surumu](elarin.md#L31225) [rilokan](elarin.md#L912) [sornaliriel](elarin.md#L40007) [e](elarin.md#L100) [nara](elarin.md#L043) [na](elarin.md#L044) [masher.](elarin.md#L675)<br>
+archivist · check · box.number · and · name · GEN · folder<br>
+The archivist checks the box number and folder name.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30434 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [mai](elarin.md#L136) [lena](elarin.md#L088) [sornathosashe](elarin.md#L40008) [nalia.](elarin.md#L347)<br>
+1SG · NEG · can · read · box.label · wet<br>
+I cannot read the wet box label.
+
+[G08](../docs/grammar.md#G08) [G03](../docs/grammar.md#G03) [G20](../docs/grammar.md#G20)
+
+### D30435 · new
+
+[Sira](elarin.md#L089) [masherliriel](elarin.md#L40009) [en](elarin.md#L057) [sevamo.](elarin.md#L1480)<br>
+write · folder.number · LOC · request<br>
+Write the folder number on the request.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30436 · new
+
+[Netova](elarin.md#L31154) [shekithul](elarin.md#L2090) [vilemo](elarin.md#L16450) [tanei](elarin.md#L427) [e](elarin.md#L100) [vilemo](elarin.md#L16450) [luvi](elarin.md#L426) [en](elarin.md#L057) [nivamemotiven.](elarin.md#L40010)<br>
+curator · include · location · old · and · location · new · LOC · relocation.record<br>
+The curator includes the old and new locations in the relocation record.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30437 · new
+
+[Rilokan](elarin.md#L912) [maruvevilemo](elarin.md#L40011) [na](elarin.md#L044) [setur](elarin.md#L3536) [tela](elarin.md#L372) [nivame.](elarin.md#L15762)<br>
+check · storage.location · GEN · manuscript · before · relocation<br>
+Check the manuscript’s storage location before the move.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30438 · new
+
+[Netova](elarin.md#L31154) [rilokan](elarin.md#L912) [asoluliriel](elarin.md#L40012) [na](elarin.md#L044) [seshosu.](elarin.md#L10349)<br>
+curator · check · inventory.number · GEN · artifact<br>
+The curator checks the artifact’s inventory number.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30439 · new
+
+[Surumu](elarin.md#L31225) [emeshi](elarin.md#L907) [sosheralasolu](elarin.md#L40013) [e](elarin.md#L100) [sotheto.](elarin.md#L10354)<br>
+archivist · compare · collection.inventory · and · catalog<br>
+The archivist compares the collection inventory and the catalog.
+
+[G08](../docs/grammar.md#G08)
+
+### D30440 · new
+
+[Netova](elarin.md#L31154) [remutan](elarin.md#L892) [sunomivelsen](elarin.md#L40014) [na](elarin.md#L044) [vemoshan.](elarin.md#L2352)<br>
+curator · describe · ownership.history · GEN · painting<br>
+The curator describes the ownership history of the painting.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30441 · new
+
+[Relake](elarin.md#L15695) [e](elarin.md#L100) [netova](elarin.md#L31154) [lena](elarin.md#L088) [velisomshosanu.](elarin.md#L40015)<br>
+donor · and · curator · read · donation.agreement<br>
+The donor and curator read the donation agreement.
+
+[G08](../docs/grammar.md#G08)
+
+### D30442 · new
+
+[Shekithul](elarin.md#L2090) [liriel](elarin.md#L395) [na](elarin.md#L044) [sorna](elarin.md#L225) [en](elarin.md#L057) [renetosevamo.](elarin.md#L40016)<br>
+include · number · GEN · box · LOC · archive.request<br>
+Include the box number in the archive request.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10) [G12](../docs/grammar.md#G12)
+
+### D30443 · new
+
+[Li](elarin.md#L033) [surumu](elarin.md#L31225) [ra](elarin.md#L079) [vetusi](elarin.md#L705) [lenatorinkoshem](elarin.md#L40017) [na](elarin.md#L044) [ti?](elarin.md#L024)<br>
+Q · archivist · PST · confirm · reading.room.reservation · GEN · 2SG<br>
+Did the archivist confirm your reading room reservation?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06) [G10](../docs/grammar.md#G10) [G15](../docs/grammar.md#G15)
+
+### D30444 · new
+
+[Thalirem](elarin.md#L2229) [renaer](elarin.md#L488) [tekani](elarin.md#L2059) [en](elarin.md#L057) [setursotheto.](elarin.md#L40018)<br>
+reader · find · title · LOC · manuscript.catalog<br>
+The reader finds the title in the manuscript catalog.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30445 · new
+
+[Suriar](elarin.md#L481) [kemoro](elarin.md#L684) [na](elarin.md#L044) [seshosu](elarin.md#L10349) [ta](elarin.md#L058) [sosheralnetova.](elarin.md#L40019)<br>
+send · photo · GEN · artifact · ALL · collection.curator<br>
+Send the artifact photo to the collection curator.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10) [G12](../docs/grammar.md#G12)
+
+### D30446 · new
+
+[Vi](elarin.md#L026) [venael](elarin.md#L493) [relan](elarin.md#L377) [na](elarin.md#L044) [sosheralronute.](elarin.md#L40020)<br>
+1PL · need · plan · GEN · collection.preservation<br>
+We need a plan for collection preservation.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30447 · new
+
+[Surumu](elarin.md#L31225) [silaen](elarin.md#L502) [ramuthironute](elarin.md#L40021) [ta](elarin.md#L058) [letisa.](elarin.md#L15137)<br>
+archivist · explain · digital.preservation · ALL · librarian<br>
+The archivist explains digital preservation to the librarian.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30448 · new
+
+[Someva](elarin.md#L2143) [ronutethemason](elarin.md#L40022) [en](elarin.md#L057) [reneto.](elarin.md#L10386)<br>
+keep · preservation.copy · LOC · archive<br>
+Keep the preservation copy in the archive.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30449 · new
+
+[Remutan](elarin.md#L892) [olate](elarin.md#L10986) [en](elarin.md#L057) [vuromokinova.](elarin.md#L40023)<br>
+describe · crack · LOC · damage.report<br>
+Describe the crack in the damage report.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30450 · new
+
+[Surumu](elarin.md#L31225) [emeshi](elarin.md#L907) [vuromokemoro](elarin.md#L40024) [e](elarin.md#L100) [kemoro](elarin.md#L684) [tanei.](elarin.md#L427)<br>
+archivist · compare · photograph.of.damage · and · photo · old<br>
+The archivist compares the photograph of the damage with an old photo.
+
+[G08](../docs/grammar.md#G08)
+
+### D30451 · new
+
+[Surumu](elarin.md#L31225) [vena](elarin.md#L087) [tiravuromo](elarin.md#L40025) [en](elarin.md#L057) [setur.](elarin.md#L3536)<br>
+archivist · see · water.damage · LOC · manuscript<br>
+The archivist sees water damage on the manuscript.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30452 · new
+
+[Netova](elarin.md#L31154) [rilokan](elarin.md#L912) [latholvuromo](elarin.md#L40026) [na](elarin.md#L044) [vemoshan.](elarin.md#L2352)<br>
+curator · check · smoke.damage · GEN · painting<br>
+The curator checks the painting for smoke damage.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30453 · new
+
+[Silia](elarin.md#L526) [shathuvivuromo](elarin.md#L40027) [en](elarin.md#L057) [kinova](elarin.md#L689) [na](elarin.md#L044) [vi.](elarin.md#L026)<br>
+write.down · mold.damage · LOC · report · GEN · 1PL<br>
+Note the mold damage in our report.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10) [G12](../docs/grammar.md#G12)
+
+### D30454 · new
+
+[Sathin](elarin.md#L3973) [kiria](elarin.md#L503) [luminvuromo](elarin.md#L40028) [en](elarin.md#L057) [senir.](elarin.md#L3547)<br>
+bookbinder · show · insect.damage · LOC · cover<br>
+The bookbinder points out insect damage on the cover.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30455 · new
+
+[Netova](elarin.md#L31154) [silaen](elarin.md#L502) [mirvuromo](elarin.md#L40029) [na](elarin.md#L044) [siral.](elarin.md#L385)<br>
+curator · explain · damage.from.light.exposure · GEN · paper<br>
+The curator explains how light damages paper.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30456 · new
+
+[Vi](elarin.md#L026) [ovitun](elarin.md#L915) [maruveeshithe](elarin.md#L40030) [e](elarin.md#L100) [maruveretami.](elarin.md#L11162)<br>
+1PL · measure · storage.humidity · and · storage.temperature<br>
+We measure storage humidity and storage temperature.
+
+[G08](../docs/grammar.md#G08)
+
+### D30457 · new
+
+[Rilokan](elarin.md#L912) [eshitheluthivol](elarin.md#L40031) [en](elarin.md#L057) [renetotorin.](elarin.md#L12527)<br>
+check · humidity.alarm · LOC · archive.room<br>
+Check the humidity alarm in the archive room.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30458 · new
+
+[Nutholi](elarin.md#L1508) [rilokan](elarin.md#L912) [solimasokethu](elarin.md#L40032) [tela](elarin.md#L372) [kulase.](elarin.md#L2358)<br>
+guard · check · display.case.lock · before · exhibition<br>
+The guard checks the display case lock before the exhibition.
+
+[G08](../docs/grammar.md#G08)
+
+### D30459 · new
+
+[Netova](elarin.md#L31154) [vaira](elarin.md#L119) [solimavinoti](elarin.md#L40033) [na](elarin.md#L044) [setur.](elarin.md#L3536)<br>
+curator · change · display.case.lighting · GEN · manuscript<br>
+The curator changes the manuscript’s display case lighting.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30460 · new
+
+[Vi](elarin.md#L026) [vena](elarin.md#L087) [olate](elarin.md#L10986) [en](elarin.md#L057) [solimakeshiro.](elarin.md#L40034)<br>
+1PL · see · crack · LOC · display.case.glass<br>
+We see a crack in the display case glass.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30461 · new
+
+[Emeshi](elarin.md#L907) [solimaeshithe](elarin.md#L40035) [e](elarin.md#L100) [eshithe](elarin.md#L6827) [na](elarin.md#L044) [torin.](elarin.md#L209)<br>
+compare · display.case.humidity · and · humidity · GEN · room<br>
+Compare display case humidity and room humidity.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30462 · new
+
+[Sathin](elarin.md#L3973) [silia](elarin.md#L526) [velir](elarin.md#L359) [en](elarin.md#L057) [savirunmotiven.](elarin.md#L40036)<br>
+bookbinder · write.down · date · LOC · repair.record<br>
+The bookbinder notes the date in the repair record.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30463 · new
+
+[Netova](elarin.md#L31154) [shekithul](elarin.md#L2090) [kemoro](elarin.md#L684) [tanei](elarin.md#L427) [en](elarin.md#L057) [nalosikinova.](elarin.md#L40037)<br>
+curator · include · photograph · old · LOC · restoration.report<br>
+The curator includes an old photograph in the restoration report.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30464 · new
+
+[Surumu](elarin.md#L31225) [lakosun](elarin.md#L1713) [kemoro](elarin.md#L684) [tela](elarin.md#L372) [seturnalosi.](elarin.md#L40038)<br>
+archivist · request · photo · before · manuscript.restoration<br>
+The archivist requests photographs before manuscript restoration.
+
+[G08](../docs/grammar.md#G08)
+
+### D30465 · new
+
+[Sathin](elarin.md#L3973) [shokitam](elarin.md#L2126) [relan](elarin.md#L377) [na](elarin.md#L044) [shulersavirun.](elarin.md#L40039)<br>
+bookbinder · prepare · plan · GEN · binding.repair<br>
+The bookbinder prepares a plan for the binding repair.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30466 · new
+
+[Mi](elarin.md#L023) [lakosun](elarin.md#L1713) [rilonsavirun.](elarin.md#L40040)<br>
+1SG · request · book.spine.repair<br>
+I request a spine repair.
+
+[G08](../docs/grammar.md#G08)
+
+### D30467 · new
+
+[Sathin](elarin.md#L3973) [vena](elarin.md#L087) [tarinlitutha](elarin.md#L40041) [kaviun](elarin.md#L316) [sonitol.](elarin.md#L6510)<br>
+bookbinder · see · page.tear · beside · gutter<br>
+The bookbinder sees a page tear beside the gutter.
+
+[G08](../docs/grammar.md#G08)
+
+### D30468 · new
+
+[Mi](elarin.md#L023) [vena](elarin.md#L087) [nanemrivetal](elarin.md#L40042) [en](elarin.md#L057) [lolas.](elarin.md#L3966)<br>
+1SG · see · ink.stain · LOC · endpaper<br>
+I see an ink stain on the endpaper.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30469 · new
+
+[Sothushi](elarin.md#L1362) [setursorna](elarin.md#L40043) [nalia.](elarin.md#L347)<br>
+replace · manuscript.box · wet<br>
+Replace the wet manuscript box.
+
+[G08](../docs/grammar.md#G08)
+
+### D30470 · new
+
+[Shekiton](elarin.md#L2203) [tavael](elarin.md#L519) [tukanunuvina](elarin.md#L40044) [na](elarin.md#L044) [tukovi.](elarin.md#L1531)<br>
+visitor · use · tactile.scale.model · GEN · building<br>
+The visitor uses a tactile scale model of the building.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30471 · new
+
+[Kethira](elarin.md#L934) [kiria](elarin.md#L503) [tukanuthesimu](elarin.md#L40045) [ta](elarin.md#L058) [shekiton.](elarin.md#L2203)<br>
+guide · show · tactile.diagram · ALL · visitor<br>
+The guide shows a visitor the tactile diagram.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30472 · new
+
+[Kethira](elarin.md#L934) [maletun](elarin.md#L1578) [shekiton](elarin.md#L2203) [ta](elarin.md#L058) [tukanusitamu.](elarin.md#L40046)<br>
+guide · guide · visitor · ALL · tactile.exhibit<br>
+The guide leads the visitor to the tactile exhibit.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30473 · new
+
+[Li](elarin.md#L033) [vi](elarin.md#L026) [shoven](elarin.md#L703) [tukanukathetu](elarin.md#L40047) [en](elarin.md#L057) [kethan?](elarin.md#L580)<br>
+Q · 1PL · reserve · touch.tour · LOC · museum<br>
+Do we book a touch tour at the museum?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06) [G12](../docs/grammar.md#G12)
+
+### D30474 · new
+
+[Lakosun](elarin.md#L1713) [ratukinukonu](elarin.md#L40048) [en](elarin.md#L057) [varoku.](elarin.md#L574)<br>
+request · braille.guide · LOC · entrance<br>
+Ask for a braille guide at the entrance.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30475 · new
+
+[Letisa](elarin.md#L15137) [tava](elarin.md#L072) [ratukisotheto](elarin.md#L40049) [ta](elarin.md#L058) [thalirem.](elarin.md#L2229)<br>
+librarian · give · braille.catalog · ALL · reader<br>
+The librarian gives the reader a braille catalog.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30476 · new
+
+[Mi](elarin.md#L023) [shoven](elarin.md#L703) [namosakathetu](elarin.md#L40050) [ta](elarin.md#L058) [tu](elarin.md#L076) [shekiton.](elarin.md#L2203)<br>
+1SG · reserve · sign.language.tour · ALL · two · visitor<br>
+I book a sign language tour for two visitors.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30477 · new
+
+[Kethira](elarin.md#L934) [kiria](elarin.md#L503) [namosaathiko](elarin.md#L40051) [en](elarin.md#L057) [lenatorin.](elarin.md#L1917)<br>
+guide · show · sign.language.video · LOC · reading.room<br>
+The guide shows a sign language video in the reading room.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30478 · new
+
+[Shekiton](elarin.md#L2203) [lena](elarin.md#L088) [taseleethunol](elarin.md#L40052) [kaviun](elarin.md#L316) [vemoshan.](elarin.md#L2352)<br>
+visitor · read · audio.guide.transcript · beside · painting<br>
+The visitor reads the audio guide transcript beside the painting.
+
+[G08](../docs/grammar.md#G08)
+
+### D30479 · new
+
+[Sira](elarin.md#L089) [taseleliriel](elarin.md#L40053) [en](elarin.md#L057) [sitamuthosashe.](elarin.md#L37183)<br>
+write · audio.guide.number · LOC · exhibit.label<br>
+Write the audio guide number on the exhibit label.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30480 · new
+
+[Netova](elarin.md#L31154) [sothushi](elarin.md#L1362) [taseleverimu](elarin.md#L40054) [tanei.](elarin.md#L427)<br>
+curator · replace · audio.guide.recording · old<br>
+The curator replaces the old audio guide recording.
+
+[G08](../docs/grammar.md#G08)
+
+### D30481 · new
+
+[Letisa](elarin.md#L15137) [meshatin](elarin.md#L2082) [nathisathemason](elarin.md#L40055) [ma](elarin.md#L101) [sa](elarin.md#L047) [ne](elarin.md#L027) [vaira](elarin.md#L119) [thuvota.](elarin.md#L1470)<br>
+librarian · correct · copy.of.a.database.record · but · 3SG · NEG · change · original<br>
+The librarian corrects the copy of the database record but leaves the original unchanged.
+
+[G08](../docs/grammar.md#G08) [G03](../docs/grammar.md#G03)
+
+### D30482 · new
+
+[Letisa](elarin.md#L15137) [renaer](elarin.md#L488) [numomevoltek](elarin.md#L40056) [en](elarin.md#L057) [tekani.](elarin.md#L2059)<br>
+librarian · find · cataloging.error · LOC · title<br>
+The librarian finds a cataloging error in the title.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30483 · new
+
+[Suriar](elarin.md#L481) [sothetosethoril](elarin.md#L40057) [ta](elarin.md#L058) [letisa.](elarin.md#L15137)<br>
+send · catalog.correction · ALL · librarian<br>
+Send the catalog correction to the librarian.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30484 · new
+
+[Surumu](elarin.md#L31225) [rilokan](elarin.md#L912) [liriel](elarin.md#L395) [na](elarin.md#L044) [tarin](elarin.md#L387) [en](elarin.md#L057) [sotakusevamo.](elarin.md#L40058)<br>
+archivist · check · number · GEN · page · LOC · copy.request<br>
+The archivist verifies the page number on the copy request.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10) [G12](../docs/grammar.md#G12)
+
+### D30485 · new
+
+[Kiria](elarin.md#L503) [saromimsanire](elarin.md#L40059) [ta](elarin.md#L058) [nutholi.](elarin.md#L1508)<br>
+show · photography.permit · ALL · guard<br>
+Show the photography permit to the guard.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30486 · new
+
+[Netova](elarin.md#L31154) [rilokan](elarin.md#L912) [kulasevelsen](elarin.md#L40060) [na](elarin.md#L044) [rushakel.](elarin.md#L2356)<br>
+curator · check · exhibition.history · GEN · sculpture<br>
+The curator checks the sculpture’s exhibition history.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30487 · new
+
+[Kethan](elarin.md#L580) [lakosun](elarin.md#L1713) [seshosutekamo](elarin.md#L40061) [su](elarin.md#L059) [kethan](elarin.md#L580) [tanei.](elarin.md#L427)<br>
+museum · request · artifact.loan · from · museum · old<br>
+The museum requests an artifact loan from the old museum.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30488 · new
+
+[Letisa](elarin.md#L15137) [silia](elarin.md#L526) [nara](elarin.md#L043) [na](elarin.md#L044) [lalumo](elarin.md#L30582) [en](elarin.md#L057) [tekamoramaku.](elarin.md#L40062)<br>
+librarian · write.down · name · GEN · borrower · LOC · loan.register<br>
+The librarian enters the borrower’s name in the loan register.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10) [G12](../docs/grammar.md#G12)
+
+### D30489 · new
+
+[Navael](elarin.md#L485) [tenaikunemo](elarin.md#L40063) [tela](elarin.md#L372) [nivame.](elarin.md#L15762)<br>
+close · map.drawer · before · relocation<br>
+Close the map drawer before the move.
+
+[G08](../docs/grammar.md#G08)
+
+### D30490 · new
+
+[Surumu](elarin.md#L31225) [kiria](elarin.md#L503) [tenaisosheral](elarin.md#L40064) [ta](elarin.md#L058) [munuve.](elarin.md#L15134)<br>
+archivist · show · map.collection · ALL · researcher<br>
+The archivist shows the map collection to the researcher.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30491 · new
+
+[Vi](elarin.md#L026) [rilokan](elarin.md#L912) [sirutoumusi](elarin.md#L40065) [tela](elarin.md#L372) [nokalin.](elarin.md#L1406)<br>
+1PL · check · artwork.crate · before · delivery<br>
+We check the artwork crate before delivery.
+
+[G08](../docs/grammar.md#G08)
+
+### D30492 · new
+
+[Netova](elarin.md#L31154) [ovitun](elarin.md#L915) [rushakelikovo](elarin.md#L40066) [e](elarin.md#L100) [rushakel.](elarin.md#L2356)<br>
+curator · measure · sculpture.pedestal · and · sculpture<br>
+The curator measures the sculpture pedestal and the sculpture.
+
+[G08](../docs/grammar.md#G08)
+
+### D30493 · new
+
+[Kethira](elarin.md#L934) [kiria](elarin.md#L503) [kulasetukano](elarin.md#L40067) [en](elarin.md#L057) [tenai.](elarin.md#L298)<br>
+guide · show · exhibition.route · LOC · map<br>
+The guide shows the exhibition route on the map.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30494 · new
+
+[Vi](elarin.md#L026) [vaira](elarin.md#L119) [kulasevinoti](elarin.md#L40068) [tela](elarin.md#L372) [kulaseriveta.](elarin.md#L19572)<br>
+1PL · change · exhibition.lighting · before · exhibition.opening<br>
+We change the exhibition lighting before the opening.
+
+[G08](../docs/grammar.md#G08)
+
+### D30495 · new
+
+[Shekiton](elarin.md#L2203) [venael](elarin.md#L493) [ashlemisashavi](elarin.md#L40069) [na](elarin.md#L044) [athiko.](elarin.md#L685)<br>
+visitor · need · audio.narration · GEN · video<br>
+The visitor needs audio narration for the video.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30496 · new
+
+[Tenai](elarin.md#L298) [kiria](elarin.md#L503) [vumishuvilemo](elarin.md#L40070) [e](elarin.md#L100) [nurin.](elarin.md#L279)<br>
+map · show · gauge.location · and · bridge<br>
+The map shows the gauge location and the bridge.
+
+[G08](../docs/grammar.md#G08)
+
+### D30497 · new
+
+[Vi](elarin.md#L026) [rilokan](elarin.md#L912) [vumishulavolo](elarin.md#L40071) [na](elarin.md#L044) [liraenvumishu.](elarin.md#L38349)<br>
+1PL · check · gauge.datum · GEN · river.gauge<br>
+We check the datum of the river gauge.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30498 · new
+
+[Retuna](elarin.md#L22062) [tena](elarin.md#L487) [lavolotukaso](elarin.md#L40072) [e](elarin.md#L100) [relaitukaso.](elarin.md#L9036)<br>
+table · hold · reference.elevation · and · station.elevation<br>
+The table contains the reference elevation and station elevation.
+
+[G08](../docs/grammar.md#G08)
+
+### D30499 · new
+
+[Nalir](elarin.md#L533) [notuthu](elarin.md#L22058) [tena](elarin.md#L487) [relaitesule](elarin.md#L40073) [e](elarin.md#L100) [nuselovel.](elarin.md#L23865)<br>
+each · row · hold · station.code · and · observation.time<br>
+Each row contains a station code and an observation time.
+
+[G08](../docs/grammar.md#G08)
+
+### D30500 · new
+
+[Umoko](elarin.md#L31373) [mi](elarin.md#L023) [silia](elarin.md#L526) [tevimkunolo](elarin.md#L40074) [e](elarin.md#L100) [tiraretami.](elarin.md#L11153)<br>
+upstream · 1SG · write.down · sensor.depth · and · water.temperature<br>
+Upstream I note the sensor depth and water temperature.
+
+[G08](../docs/grammar.md#G08)
+
+### D30501 · new
+
+[Li](elarin.md#L033) [kinova](elarin.md#L689) [shekithul](elarin.md#L2090) [tevimtovata](elarin.md#L40075) [na](elarin.md#L044) [liriuntevim?](elarin.md#L11083)<br>
+Q · report · include · sensor.height · GEN · wind.sensor<br>
+Does the report include the height of the wind sensor?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06) [G10](../docs/grammar.md#G10)
+
+### D30502 · new
+
+[Vi](elarin.md#L026) [rilokan](elarin.md#L912) [memivuvelir](elarin.md#L40076) [na](elarin.md#L044) [tikuto.](elarin.md#L10921)<br>
+1PL · check · calibration.date · GEN · meter.instrument<br>
+We check the calibration date of the meter.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30503 · new
+
+[Sai](elarin.md#L098) [tenai](elarin.md#L298) [kiria](elarin.md#L503) [tu](elarin.md#L076) [lesokosikoshe.](elarin.md#L40077)<br>
+this · map · show · two · field.survey.site<br>
+This map shows two field survey sites.
+
+[G08](../docs/grammar.md#G08)
+
+### D30504 · new
+
+[Mi](elarin.md#L023) [renaer](elarin.md#L488) [relaitukaso](elarin.md#L9036) [en](elarin.md#L057) [thikenoretuna.](elarin.md#L40078)<br>
+1SG · find · station.elevation · LOC · land.survey.table<br>
+I find the station elevation in the land survey table.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30505 · new
+
+[Thikenotenai](elarin.md#L40079) [kiria](elarin.md#L503) [tivika](elarin.md#L6695) [e](elarin.md#L100) [uvun.](elarin.md#L3698)<br>
+land.survey.map · show · boundary · and · channel<br>
+The land survey map shows the property boundary and the channel.
+
+[G08](../docs/grammar.md#G08)
+
+### D30506 · new
+
+[Unava](elarin.md#L31372) [vi](elarin.md#L026) [renaer](elarin.md#L488) [thikenotasamu](elarin.md#L40080) [salen](elarin.md#L304) [nurin.](elarin.md#L279)<br>
+downstream · 1PL · find · land.survey.point · near · bridge<br>
+Downstream we find the land survey point near the bridge.
+
+[G08](../docs/grammar.md#G08)
+
+### D30507 · new
+
+[Li](elarin.md#L033) [lesokovelir](elarin.md#L40081) [e](elarin.md#L100) [velir](elarin.md#L359) [na](elarin.md#L044) [kinova](elarin.md#L689) [es](elarin.md#L030) [nuiar?](elarin.md#L538)<br>
+Q · field.survey.date · and · date · GEN · report · COP · same<br>
+Are the field survey date and report date the same?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06) [G10](../docs/grammar.md#G10) [G04](../docs/grammar.md#G04)
+
+### D30508 · new
+
+[Vi](elarin.md#L026) [emeshi](elarin.md#L907) [tethutusikoshe](elarin.md#L40082) [e](elarin.md#L100) [nuselolilivo.](elarin.md#L25279)<br>
+1PL · compare · sampling.site · and · observation.point<br>
+We compare the sampling site and the observation point.
+
+[G08](../docs/grammar.md#G08)
+
+### D30509 · new
+
+[Silia](elarin.md#L526) [tethutuvel](elarin.md#L40083) [e](elarin.md#L100) [nuselovel.](elarin.md#L23865)<br>
+write.down · sampling.time · and · observation.time<br>
+Write down the sampling time and observation time.
+
+[G08](../docs/grammar.md#G08)
+
+### D30510 · new
+
+[Li](elarin.md#L033) [thosashe](elarin.md#L1396) [tena](elarin.md#L487) [tethutukunolo?](elarin.md#L40084)<br>
+Q · label · hold · sampling.depth<br>
+Does the label include the sampling depth?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06)
+
+### D30511 · new
+
+[Vi](elarin.md#L026) [rilokan](elarin.md#L912) [tethutunumoku](elarin.md#L40085) [na](elarin.md#L044) [tevim.](elarin.md#L3898)<br>
+1PL · check · sampling.interval · GEN · sensor<br>
+We check the sensor’s sampling interval.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30512 · new
+
+[Mi](elarin.md#L023) [rilokan](elarin.md#L912) [rimavolliriel](elarin.md#L40086) [na](elarin.md#L044) [tirarimavol.](elarin.md#L12332)<br>
+1SG · check · sample.number · GEN · water.sample<br>
+I check the sample number of the water sample.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30513 · new
+
+[Rimavolthosashe](elarin.md#L40087) [tena](elarin.md#L487) [velir](elarin.md#L359) [ma](elarin.md#L101) [nara](elarin.md#L043) [es](elarin.md#L030) [tethora.](elarin.md#L1748)<br>
+sample.label · hold · date · but · name · COP · missing<br>
+The sample label has a date but the name is missing.
+
+[G08](../docs/grammar.md#G08) [G04](../docs/grammar.md#G04)
+
+### D30514 · new
+
+[Li](elarin.md#L033) [rimavolnamiku](elarin.md#L40088) [tena](elarin.md#L487) [natitholtira?](elarin.md#L4194)<br>
+Q · sample.bottle · hold · stream.water<br>
+Does the sample bottle hold stream water?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06)
+
+### D30515 · new
+
+[Umoko](elarin.md#L31373) [vi](elarin.md#L026) [emeshi](elarin.md#L907) [leshevarimavol](elarin.md#L40089) [e](elarin.md#L100) [lekisalikasa.](elarin.md#L11209)<br>
+upstream · 1PL · compare · surface.sample · and · sediment.core<br>
+Upstream we compare a surface sample and a sediment core.
+
+[G08](../docs/grammar.md#G08)
+
+### D30516 · new
+
+[Unava](elarin.md#L31372) [vi](elarin.md#L026) [ovitun](elarin.md#L915) [uvunuvasa](elarin.md#L40090) [salen](elarin.md#L304) [liraenuniku.](elarin.md#L9935)<br>
+downstream · 1PL · measure · channel.width · near · river.weir<br>
+Downstream we measure the channel width near the river weir.
+
+[G08](../docs/grammar.md#G08)
+
+### D30517 · new
+
+[Mutone](elarin.md#L21994) [kiria](elarin.md#L503) [tirakorinulasusu](elarin.md#L40091) [na](elarin.md#L044) [sanai.](elarin.md#L293)<br>
+graph · show · water.level.change · GEN · lake<br>
+The graph shows the change in the lake’s water level.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30518 · new
+
+[Unava](elarin.md#L31372) [vi](elarin.md#L026) [suvan](elarin.md#L547) [mokamomemile.](elarin.md#L40092)<br>
+downstream · 1PL · repeat · discharge.measurement<br>
+Downstream we repeat the discharge measurement.
+
+[G08](../docs/grammar.md#G08)
+
+### D30519 · new
+
+[Li](elarin.md#L033) [retuna](elarin.md#L22062) [e](elarin.md#L100) [mutone](elarin.md#L21994) [tavael](elarin.md#L519) [mokamomemolu](elarin.md#L40093) [nuiar?](elarin.md#L538)<br>
+Q · table · and · graph · use · discharge.unit · same<br>
+Do the table and graph use the same discharge unit?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06)
+
+### D30520 · new
+
+[Mokamomutone](elarin.md#L40094) [kiria](elarin.md#L503) [lamurmokamo](elarin.md#L24348) [na](elarin.md#L044) [liraen.](elarin.md#L292)<br>
+discharge.graph · show · peak.discharge · GEN · river<br>
+The discharge graph shows the river’s peak discharge.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30521 · new
+
+[Umoko](elarin.md#L31373) [vi](elarin.md#L026) [ovitun](elarin.md#L915) [lekisamovite](elarin.md#L40095) [na](elarin.md#L044) [tirarimavol.](elarin.md#L12332)<br>
+upstream · 1PL · measure · sediment.concentration · GEN · water.sample<br>
+Upstream we measure the sediment concentration of the water sample.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30522 · new
+
+[Mi](elarin.md#L023) [silia](elarin.md#L526) [lekisamotole](elarin.md#L40096) [e](elarin.md#L100) [lekisaatiti.](elarin.md#L38236)<br>
+1SG · write.down · sediment.mass · and · sediment.volume<br>
+I note the sediment mass and volume.
+
+[G08](../docs/grammar.md#G08)
+
+### D30523 · new
+
+[Vi](elarin.md#L026) [rilokan](elarin.md#L912) [kolesutevim](elarin.md#L40097) [na](elarin.md#L044) [unavarelai.](elarin.md#L37951)<br>
+1PL · check · turbidity.sensor · GEN · downstream.station<br>
+We check the downstream station’s turbidity sensor.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30524 · new
+
+[Tenai](elarin.md#L298) [kiria](elarin.md#L503) [oseterlithal](elarin.md#L40098) [e](elarin.md#L100) [kema.](elarin.md#L3096)<br>
+map · show · monitoring.well · and · spring<br>
+The map shows the monitoring well and the spring.
+
+[G08](../docs/grammar.md#G08)
+
+### D30525 · new
+
+[Vi](elarin.md#L026) [kevashi](elarin.md#L914) [mavuretamevo](elarin.md#L40099) [mali](elarin.md#L102) [mavuretenai.](elarin.md#L25167)<br>
+1PL · calculate · watershed.area · with · watershed.map<br>
+We calculate the watershed area using the watershed map.
+
+[G08](../docs/grammar.md#G08)
+
+### D30526 · new
+
+[Tenai](elarin.md#L298) [kiria](elarin.md#L503) [mavuretanavi](elarin.md#L40100) [e](elarin.md#L100) [merumu.](elarin.md#L21891)<br>
+map · show · watershed.boundary · and · tributary<br>
+The map shows the watershed boundary and a tributary.
+
+[G08](../docs/grammar.md#G08)
+
+### D30527 · new
+
+[Vi](elarin.md#L026) [kevashi](elarin.md#L914) [kerivakunolo](elarin.md#L40101) [mali](elarin.md#L102) [kerivaatiti](elarin.md#L38233) [e](elarin.md#L100) [tamevo](elarin.md#L16388) [na](elarin.md#L044) [mavure.](elarin.md#L21890)<br>
+1PL · calculate · runoff.depth · with · runoff.volume · and · area · GEN · watershed<br>
+We calculate runoff depth using runoff volume and watershed area.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30528 · new
+
+[Retuna](elarin.md#L22062) [tena](elarin.md#L487) [letunkunolo](elarin.md#L38209) [e](elarin.md#L100) [letunmosolu.](elarin.md#L40102)<br>
+table · hold · flood.depth · and · flood.duration<br>
+The table contains flood depth and flood duration.
+
+[G08](../docs/grammar.md#G08)
+
+### D30529 · new
+
+[Vi](elarin.md#L026) [ovitun](elarin.md#L915) [letuntamevo](elarin.md#L40103) [mali](elarin.md#L102) [letuntenai.](elarin.md#L11109)<br>
+1PL · measure · flooded.area · with · flood.map<br>
+We measure the flooded area using a flood map.
+
+[G08](../docs/grammar.md#G08)
+
+### D30530 · new
+
+[Unava](elarin.md#L31372) [sa](elarin.md#L047) [silia](elarin.md#L526) [vel](elarin.md#L009) [na](elarin.md#L044) [letunrakuni.](elarin.md#L40104)<br>
+downstream · 3SG · write.down · time · GEN · flood.arrival<br>
+Downstream they note the time of flood arrival.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30531 · new
+
+[Vi](elarin.md#L026) [emeshi](elarin.md#L907) [lamurmokamovel](elarin.md#L40105) [na](elarin.md#L044) [tu](elarin.md#L076) [relai.](elarin.md#L280)<br>
+1PL · compare · time.of.peak.discharge · GEN · two · station<br>
+We compare peak discharge times at two stations.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30532 · new
+
+[Vi](elarin.md#L026) [emeshi](elarin.md#L907) [vekuvurunevol](elarin.md#L40106) [e](elarin.md#L100) [sinalrunevol.](elarin.md#L11537)<br>
+1PL · compare · high.tide · and · low.tide<br>
+We compare high tide and low tide.
+
+[G08](../docs/grammar.md#G08)
+
+### D30533 · new
+
+[Runevollerai](elarin.md#L5427) [tena](elarin.md#L487) [runevolvel](elarin.md#L40107) [e](elarin.md#L100) [runevoltovata.](elarin.md#L25252)<br>
+tide.table · hold · tide.time · and · tidal.height<br>
+The tide table contains tide times and heights.
+
+[G08](../docs/grammar.md#G08)
+
+### D30534 · new
+
+[Vi](elarin.md#L026) [emeshi](elarin.md#L907) [telivunumoku](elarin.md#L40108) [e](elarin.md#L100) [nuselonumoku.](elarin.md#L24976)<br>
+1PL · compare · forecast.period · and · observation.period<br>
+We compare the forecast period and the observation period.
+
+[G08](../docs/grammar.md#G08)
+
+### D30535 · new
+
+[Vi](elarin.md#L026) [kevashi](elarin.md#L914) [telivuvoltek](elarin.md#L40109) [mali](elarin.md#L102) [surenaikikise.](elarin.md#L24742)<br>
+1PL · calculate · weather.forecast.error · with · weather.data<br>
+We calculate the forecast error using weather data.
+
+[G08](../docs/grammar.md#G08)
+
+### D30536 · new
+
+[Vi](elarin.md#L026) [emeshi](elarin.md#L907) [telivusukivo](elarin.md#L40110) [e](elarin.md#L100) [surenainuselo.](elarin.md#L24797)<br>
+1PL · compare · weather.forecast.chart · and · weather.observation<br>
+We compare the forecast chart with weather observations.
+
+[G08](../docs/grammar.md#G08)
+
+### D30537 · new
+
+[Mi](elarin.md#L023) [silia](elarin.md#L526) [virairetami](elarin.md#L11155) [en](elarin.md#L057) [surenaisoses.](elarin.md#L40111)<br>
+1SG · write.down · air.temperature · LOC · weather.diary<br>
+I note the air temperature in the weather diary.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30538 · new
+
+[Nalir](elarin.md#L533) [notuthu](elarin.md#L22058) [tena](elarin.md#L487) [nuselovelir](elarin.md#L40112) [e](elarin.md#L100) [nuselovel.](elarin.md#L23865)<br>
+each · row · hold · observation.date · and · observation.time<br>
+Each row contains the observation date and time.
+
+[G08](../docs/grammar.md#G08)
+
+### D30539 · new
+
+[Nuselokikiseretuna](elarin.md#L40113) [tena](elarin.md#L487) [tevimtolasi](elarin.md#L24514) [e](elarin.md#L100) [nuselovel.](elarin.md#L23865)<br>
+observation.data.table · hold · sensor.reading · and · observation.time<br>
+The observation data table contains sensor readings and observation times.
+
+[G08](../docs/grammar.md#G08)
+
+### D30540 · new
+
+[Vi](elarin.md#L026) [kevashi](elarin.md#L914) [miraunterake.](elarin.md#L40114)<br>
+1PL · calculate · storm.rainfall<br>
+We calculate the storm rainfall.
+
+[G08](../docs/grammar.md#G08)
+
+### D30541 · new
+
+[Vi](elarin.md#L026) [kevashi](elarin.md#L914) [lekuniterake](elarin.md#L38151) [mali](elarin.md#L102) [meseviterake.](elarin.md#L40115)<br>
+1PL · calculate · daily.rainfall · with · hourly.rainfall<br>
+We calculate daily rainfall using hourly rainfall.
+
+[G08](../docs/grammar.md#G08)
+
+### D30542 · new
+
+[Kinova](elarin.md#L689) [na](elarin.md#L044) [sunallesoko](elarin.md#L40116) [shekithul](elarin.md#L2090) [sunalkunolo](elarin.md#L11177) [e](elarin.md#L100) [sunalmuthuka.](elarin.md#L25373)<br>
+report · GEN · snow.survey · include · snow.depth · and · snow.density<br>
+The snow survey report includes snow depth and density.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30543 · new
+
+[Vi](elarin.md#L026) [emeshi](elarin.md#L907) [sunaltirarishovo](elarin.md#L40117) [e](elarin.md#L100) [liraenmokamo.](elarin.md#L24345)<br>
+1PL · compare · snowmelt.rate · and · river.discharge<br>
+We compare the snowmelt rate and river discharge.
+
+[G08](../docs/grammar.md#G08)
+
+### D30544 · new
+
+[Vi](elarin.md#L026) [emeshi](elarin.md#L907) [vuthoshemosolu](elarin.md#L40118) [e](elarin.md#L100) [tiraenmosolu.](elarin.md#L24979)<br>
+1PL · compare · sunshine.duration · and · rain.duration<br>
+We compare sunshine duration and rain duration.
+
+[G08](../docs/grammar.md#G08)
+
+### D30545 · new
+
+[Mi](elarin.md#L023) [silia](elarin.md#L526) [orovavel](elarin.md#L40119) [e](elarin.md#L100) [orovakesithu.](elarin.md#L24426)<br>
+1SG · write.down · gust.time · and · gust.speed<br>
+I write down the gust time and gust speed.
+
+[G08](../docs/grammar.md#G08)
+
+### D30546 · new
+
+[Retuna](elarin.md#L22062) [tena](elarin.md#L487) [livoleliriunkesithu](elarin.md#L40120) [e](elarin.md#L100) [orovakesithu.](elarin.md#L24426)<br>
+table · hold · mean.wind.speed · and · gust.speed<br>
+The table contains mean wind speed and gust speed.
+
+[G08](../docs/grammar.md#G08)
+
+### D30547 · new
+
+[Vi](elarin.md#L026) [kevashi](elarin.md#L914) [mokivolonesu](elarin.md#L40121) [mali](elarin.md#L102) [mokivolasusu](elarin.md#L24402) [e](elarin.md#L100) [velmisuro.](elarin.md#L24917)<br>
+1PL · calculate · rate.of.pressure.change · with · pressure.change · and · time.difference<br>
+We calculate the rate of pressure change using the pressure change and the time difference.
+
+[G08](../docs/grammar.md#G08)
+
+### D30548 · new
+
+[Relairumeto](elarin.md#L36383) [rutori](elarin.md#L15978) [venturovunosu](elarin.md#L40122) [ma](elarin.md#L101) [kathivovel](elarin.md#L21469) [ne](elarin.md#L027) [vaira.](elarin.md#L119)<br>
+station.announcer · announce · platform.change · but · departure.time · NEG · change<br>
+The station announcer reports a platform change, but the departure time stays the same.
+
+[G08](../docs/grammar.md#G08) [G03](../docs/grammar.md#G03)
+
+### D30549 · new
+
+[Silesaveloni](elarin.md#L25485) [kiria](elarin.md#L503) [kathivovelvunosu](elarin.md#L40123) [ma](elarin.md#L101) [venturo](elarin.md#L554) [ne](elarin.md#L027) [vaira.](elarin.md#L119)<br>
+information.display · show · departure.time.change · but · platform · NEG · change<br>
+The information display shows a departure time change, but the platform stays the same.
+
+[G08](../docs/grammar.md#G08) [G03](../docs/grammar.md#G03)
+
+### D30550 · new
+
+[Sarimenvalen](elarin.md#L27079) [kiria](elarin.md#L503) [kathivoalkivovunosu.](elarin.md#L40124)<br>
+text.message · show · departure.gate.change<br>
+The text message shows a departure gate change.
+
+[G08](../docs/grammar.md#G08)
+
+### D30551 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [mai](elarin.md#L136) [suvan](elarin.md#L547) [venturoliriel?](elarin.md#L40125)<br>
+Q · 2SG · can · repeat · platform.number<br>
+Can you repeat the platform number?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06) [G20](../docs/grammar.md#G20)
+
+### D30552 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [mai](elarin.md#L136) [renaer](elarin.md#L488) [kathivoventuro](elarin.md#L40126) [na](elarin.md#L044) [sai](elarin.md#L098) [tavin.](elarin.md#L287)<br>
+1SG · NEG · can · find · departure.platform · GEN · this · train<br>
+I cannot find the departure platform for this train.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10) [G03](../docs/grammar.md#G03) [G20](../docs/grammar.md#G20)
+
+### D30553 · new
+
+[Vi](elarin.md#L026) [lu](elarin.md#L080) [narae](elarin.md#L476) [ti](elarin.md#L024) [en](elarin.md#L057) [rakuniventuro.](elarin.md#L40127)<br>
+1PL · FUT · wait · 2SG · LOC · arrival.platform<br>
+We will wait for you on the arrival platform.
+
+[G08](../docs/grammar.md#G08) [G15](../docs/grammar.md#G15) [G12](../docs/grammar.md#G12)
+
+### D30554 · new
+
+[Kathivoniraun](elarin.md#L40128) [kiria](elarin.md#L503) [venturo](elarin.md#L554) [e](elarin.md#L100) [kathivovel.](elarin.md#L21469)<br>
+departure.screen · show · platform · and · departure.time<br>
+The departure screen shows the platform and departure time.
+
+[G08](../docs/grammar.md#G08)
+
+### D30555 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [liria](elarin.md#L482) [oshanmiseru](elarin.md#L40129) [tela](elarin.md#L372) [tetoto.](elarin.md#L6908)<br>
+1SG · PST · receive · delay.notice · before · boarding<br>
+I received a delay notice before boarding.
+
+[G08](../docs/grammar.md#G08) [G15](../docs/grammar.md#G15)
+
+### D30556 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [ne](elarin.md#L027) [laviun](elarin.md#L504) [akuronrasusar](elarin.md#L40130) [en](elarin.md#L057) [noka.](elarin.md#L288)<br>
+1SG · PST · NEG · hear · stop.announcement · LOC · bus<br>
+I did not hear the stop announcement on the bus.
+
+[G08](../docs/grammar.md#G08) [G03](../docs/grammar.md#G03) [G15](../docs/grammar.md#G15) [G12](../docs/grammar.md#G12)
+
+### D30557 · new
+
+[Mi](elarin.md#L023) [vena](elarin.md#L087) [valen](elarin.md#L403) [ma](elarin.md#L101) [mi](elarin.md#L023) [ne](elarin.md#L027) [mai](elarin.md#L136) [laviun](elarin.md#L504) [tosarorasusar.](elarin.md#L40131)<br>
+1SG · see · message · but · 1SG · NEG · can · hear · spoken.announcement<br>
+I see the message but I cannot hear the spoken announcement.
+
+[G08](../docs/grammar.md#G08) [G03](../docs/grammar.md#G03) [G20](../docs/grammar.md#G20)
+
+### D30558 · new
+
+[Li](elarin.md#L033) [umatharasusar](elarin.md#L40132) [es](elarin.md#L030) [en](elarin.md#L057) [niraun?](elarin.md#L402)<br>
+Q · visual.announcement · COP · LOC · screen<br>
+Is the visual announcement on the screen?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06) [G04](../docs/grammar.md#G04) [G12](../docs/grammar.md#G12)
+
+### D30559 · new
+
+[Li](elarin.md#L033) [mi](elarin.md#L023) [mai](elarin.md#L136) [lakosun](elarin.md#L1713) [tetotovenamu](elarin.md#L40133) [en](elarin.md#L057) [relai?](elarin.md#L280)<br>
+Q · 1SG · can · request · boarding.assistance · LOC · station<br>
+Can I request boarding assistance at the station?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06) [G12](../docs/grammar.md#G12) [G20](../docs/grammar.md#G20)
+
+### D30560 · new
+
+[Mi](elarin.md#L023) [venael](elarin.md#L493) [semunovenamu](elarin.md#L40134) [en](elarin.md#L057) [tavinrelai.](elarin.md#L545)<br>
+1SG · need · transfer.assistance · LOC · train.station<br>
+I need help changing trains at the train station.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30561 · new
+
+[Nisulamishokun](elarin.md#L39491) [ra](elarin.md#L079) [lakosun](elarin.md#L1713) [tasevovenamu](elarin.md#L40135) [tela](elarin.md#L372) [rakuni.](elarin.md#L1552)<br>
+ferry.passenger · PST · request · disembarkation.assistance · before · arrival<br>
+The ferry passenger requested help getting off before arrival.
+
+[G08](../docs/grammar.md#G08) [G15](../docs/grammar.md#G15)
+
+### D30562 · new
+
+[Relaitirishe](elarin.md#L9814) [vetusi](elarin.md#L705) [venamusevamo](elarin.md#L40136) [na](elarin.md#L044) [mi.](elarin.md#L023)<br>
+station.attendant · confirm · request.for.assistance · GEN · 1SG<br>
+The station attendant confirms my request for assistance.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30563 · new
+
+[Vi](elarin.md#L026) [narae](elarin.md#L476) [en](elarin.md#L057) [venamutasamu](elarin.md#L40137) [salen](elarin.md#L304) [varoku.](elarin.md#L574)<br>
+1PL · wait · LOC · assistance.point · near · entrance<br>
+We are waiting at the assistance point near the entrance.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30564 · new
+
+[Venamuvisomi](elarin.md#L40138) [es](elarin.md#L030) [kaviun](elarin.md#L316) [tavushiravuto.](elarin.md#L19176)<br>
+assistance.call.button · COP · beside · wheelchair.lift<br>
+The assistance call button is beside the wheelchair lift.
+
+[G08](../docs/grammar.md#G08) [G04](../docs/grammar.md#G04)
+
+### D30565 · new
+
+[Li](elarin.md#L033) [tavushitamevo](elarin.md#L40139) [es](elarin.md#L030) [kuniva](elarin.md#L733) [en](elarin.md#L057) [sai](elarin.md#L098) [tavin?](elarin.md#L287)<br>
+Q · wheelchair.space · COP · available · LOC · this · train<br>
+Is a wheelchair space available on this train?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06) [G04](../docs/grammar.md#G04) [G12](../docs/grammar.md#G12)
+
+### D30566 · new
+
+[Li](elarin.md#L033) [tunovisemuno](elarin.md#L40140) [es](elarin.md#L030) [kuniva](elarin.md#L733) [en](elarin.md#L057) [sai](elarin.md#L098) [relai?](elarin.md#L280)<br>
+Q · step-free.transfer · COP · available · LOC · this · station<br>
+Is a step-free transfer available at this station?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06) [G04](../docs/grammar.md#G04) [G12](../docs/grammar.md#G12)
+
+### D30567 · new
+
+[Tenai](elarin.md#L298) [kiria](elarin.md#L503) [tunovioshita](elarin.md#L40141) [salen](elarin.md#L304) [nokaakuron.](elarin.md#L1877)<br>
+map · show · step-free.exit · near · bus.stop<br>
+The map shows a step-free exit near the bus stop.
+
+[G08](../docs/grammar.md#G08)
+
+### D30568 · new
+
+[Li](elarin.md#L033) [sai](elarin.md#L098) [noka](elarin.md#L288) [shunosal](elarin.md#L1712) [tunovitetoto?](elarin.md#L40142)<br>
+Q · this · bus · offer · step-free.boarding<br>
+Does this bus offer step-free boarding?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06)
+
+### D30569 · new
+
+[Relaitirishe](elarin.md#L9814) [silaen](elarin.md#L502) [venturotamuvu](elarin.md#L40143) [ta](elarin.md#L058) [mishokun.](elarin.md#L958)<br>
+station.attendant · explain · passenger.access.to.the.platform · ALL · passenger<br>
+The station attendant explains platform access to the passenger.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30570 · new
+
+[Relairavuto](elarin.md#L40144) [es](elarin.md#L030) [lorel](elarin.md#L314) [lirenaiimoro.](elarin.md#L9900)<br>
+station.elevator · COP · behind · ticket.booth<br>
+The station elevator is behind the ticket booth.
+
+[G08](../docs/grammar.md#G08) [G04](../docs/grammar.md#G04)
+
+### D30571 · new
+
+[Relaitirishe](elarin.md#L9814) [rutori](elarin.md#L15978) [ravutoseleka](elarin.md#L40145) [ma](elarin.md#L101) [tavintilesha](elarin.md#L39399) [ne](elarin.md#L027) [vaira.](elarin.md#L119)<br>
+station.attendant · announce · elevator.outage · but · train.service · NEG · change<br>
+The station attendant announces an elevator outage, but train service is unchanged.
+
+[G08](../docs/grammar.md#G08) [G03](../docs/grammar.md#G03)
+
+### D30572 · new
+
+[Natothisuvalu](elarin.md#L19616) [silaen](elarin.md#L502) [varokutemuto.](elarin.md#L40146)<br>
+detour.notice · explain · entrance.closure<br>
+The detour notice explains the entrance closure.
+
+[G08](../docs/grammar.md#G08)
+
+### D30573 · new
+
+[Relairumeto](elarin.md#L36383) [rutori](elarin.md#L15978) [venturotemuto](elarin.md#L40147) [tela](elarin.md#L372) [kathivo.](elarin.md#L959)<br>
+station.announcer · announce · platform.closure · before · departure<br>
+The station announcer reports a platform closure before departure.
+
+[G08](../docs/grammar.md#G08)
+
+### D30574 · new
+
+[Relaitenai](elarin.md#L40148) [kiria](elarin.md#L503) [ravuto](elarin.md#L572) [e](elarin.md#L100) [vinale.](elarin.md#L6896)<br>
+station.map · show · elevator · and · escalator<br>
+The station map shows the elevator and escalator.
+
+[G08](../docs/grammar.md#G08)
+
+### D30575 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [mai](elarin.md#L136) [lena](elarin.md#L088) [venturonekoto](elarin.md#L40149) [su](elarin.md#L059) [ravuto.](elarin.md#L572)<br>
+1SG · NEG · can · read · platform.sign · from · elevator<br>
+I cannot read the platform sign from the elevator.
+
+[G08](../docs/grammar.md#G08) [G03](../docs/grammar.md#G03) [G12](../docs/grammar.md#G12) [G20](../docs/grammar.md#G20)
+
+### D30576 · new
+
+[Relaitirishe](elarin.md#L9814) [kiria](elarin.md#L503) [tunovinatothi](elarin.md#L40150) [ta](elarin.md#L058) [mi.](elarin.md#L023)<br>
+station.attendant · show · step-free.detour · ALL · 1SG<br>
+The station attendant shows me a step-free detour.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30577 · new
+
+[Ka](elarin.md#L040) [tavemunokaakuron](elarin.md#L40151) [es?](elarin.md#L030)<br>
+where · stop.for.a.replacement.bus · COP<br>
+Where is the stop for the replacement bus?
+
+[G08](../docs/grammar.md#G08) [G05](../docs/grammar.md#G05) [G04](../docs/grammar.md#G04)
+
+### D30578 · new
+
+[Sikevunakuron](elarin.md#L40152) [es](elarin.md#L030) [kaviun](elarin.md#L316) [relaioshita.](elarin.md#L39908)<br>
+temporary.transit.stop · COP · beside · station.exit<br>
+The temporary stop is beside the station exit.
+
+[G08](../docs/grammar.md#G08) [G04](../docs/grammar.md#G04)
+
+### D30579 · new
+
+[Li](elarin.md#L033) [semunovel](elarin.md#L40153) [es](elarin.md#L030) [savir?](elarin.md#L429)<br>
+Q · transfer.time.between.services · COP · long<br>
+Is the transfer time long?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06) [G04](../docs/grammar.md#G04)
+
+### D30580 · new
+
+[Tukanotenai](elarin.md#L9095) [kiria](elarin.md#L503) [semunotasamu](elarin.md#L40154) [na](elarin.md#L044) [vi.](elarin.md#L026)<br>
+route.map · show · transfer.point.between.services · GEN · 1PL<br>
+The route map shows where we change services.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D30581 · new
+
+[Tetototasamu](elarin.md#L40155) [na](elarin.md#L044) [thokona](elarin.md#L6881) [es](elarin.md#L030) [salen](elarin.md#L304) [relai.](elarin.md#L280)<br>
+boarding.point · GEN · shuttle · COP · near · station<br>
+The shuttle boarding point is near the station.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10) [G04](../docs/grammar.md#G04)
+
+### D30582 · new
+
+[Li](elarin.md#L033) [vanekithokona](elarin.md#L40156) [tala](elarin.md#L028) [ta](elarin.md#L058) [relai?](elarin.md#L280)<br>
+Q · accessible.shuttle · go · ALL · station<br>
+Does an accessible shuttle go to the station?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06) [G12](../docs/grammar.md#G12)
+
+### D30583 · new
+
+[Ise](elarin.md#L138) [ti](elarin.md#L024) [laviun](elarin.md#L504) [rothuli,](elarin.md#L22331) [rilokan](elarin.md#L912) [verimukorinu.](elarin.md#L40157)<br>
+if · 2SG · hear · distortion · check · recording.level<br>
+If you hear distortion, check the recording level.
+
+[G08](../docs/grammar.md#G08)
+
+### D30584 · new
+
+[Vaira](elarin.md#L119) [noshothelusavi](elarin.md#L40158) [ma](elarin.md#L101) [ne](elarin.md#L027) [vaira](elarin.md#L119) [nushure.](elarin.md#L22328)<br>
+change · playback.volume · but · NEG · change · gain<br>
+Change the playback volume but leave the gain alone.
+
+[G08](../docs/grammar.md#G08) [G03](../docs/grammar.md#G03)
+
+### D30585 · new
+
+[Ise](elarin.md#L138) [ti](elarin.md#L024) [ne](elarin.md#L027) [mai](elarin.md#L136) [laviun](elarin.md#L504) [lethuna,](elarin.md#L924) [kesu](elarin.md#L494) [sikunithukutu.](elarin.md#L40159)<br>
+if · 2SG · NEG · can · hear · interpreter · choose · interpretation.channel<br>
+If you cannot hear the interpreter, select the interpretation channel.
+
+[G08](../docs/grammar.md#G08) [G03](../docs/grammar.md#G03) [G20](../docs/grammar.md#G20)
+
+### D30586 · new
+
+[Lien](elarin.md#L1260) [morashan](elarin.md#L922) [vani,](elarin.md#L109) [mi](elarin.md#L023) [venael](elarin.md#L493) [nulivunakome.](elarin.md#L40160)<br>
+while · speaker · speak · 1SG · need · live.caption<br>
+I need live captions while the speaker talks.
+
+[G08](../docs/grammar.md#G08)
+
+### D30587 · new
+
+[Nakomeoshan](elarin.md#L40161) [es](elarin.md#L030) [tu](elarin.md#L076) [tilan.](elarin.md#L354)<br>
+caption.delay · COP · two · second<br>
+The caption delay is two seconds.
+
+[G08](../docs/grammar.md#G08) [G04](../docs/grammar.md#G04)
+
+### D30588 · new
+
+[Lien](elarin.md#L1260) [vaniar](elarin.md#L168) [vani,](elarin.md#L109) [oshakun](elarin.md#L888) [tirenrekita.](elarin.md#L40162)<br>
+while · guest · speak · mute · host.track<br>
+Mute the host track while the guest speaks.
+
+[G08](../docs/grammar.md#G08)
+
+### D30589 · new
+
+[Mi](elarin.md#L023) [laviun](elarin.md#L504) [suthere](elarin.md#L22329) [en](elarin.md#L057) [vaniarrekita.](elarin.md#L40163)<br>
+1SG · hear · echo · LOC · guest.track<br>
+I hear an echo on the guest track.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30590 · new
+
+[Kukusirisunon](elarin.md#L33133) [ra](elarin.md#L079) [katishel](elarin.md#L2128) [tu](elarin.md#L076) [kukusimateme.](elarin.md#L40164)<br>
+stargazing.club · PST · postpone · two · stargazing.session<br>
+The stargazing club postponed two stargazing sessions.
+
+[G08](../docs/grammar.md#G08) [G15](../docs/grammar.md#G15)
+
+### D30591 · new
+
+[Vona](elarin.md#L373) [mi](elarin.md#L023) [ra](elarin.md#L079) [sothushi](elarin.md#L1362) [vosilkumutu,](elarin.md#L25079) [vosilthakeko](elarin.md#L40165) [ra](elarin.md#L079) [es](elarin.md#L030) [mei](elarin.md#L1252) [rethain](elarin.md#L757) [kei](elarin.md#L1255) [lun.](elarin.md#L002)<br>
+after · 1SG · PST · replace · telescope.eyepiece · telescope’s.angular.field.of.view · PST · COP · more · wide · than · moon<br>
+After I replaced the eyepiece, the telescope’s angular field of view was wider than the Moon.
+
+[G08](../docs/grammar.md#G08) [G04](../docs/grammar.md#G04) [G15](../docs/grammar.md#G15)
+
+### D30592 · new
+
+[Mi](elarin.md#L023) [vena](elarin.md#L087) [sol](elarin.md#L001) [en](elarin.md#L057) [vosilnasati](elarin.md#L40166) [ma](elarin.md#L101) [mi](elarin.md#L023) [ne](elarin.md#L027) [vena](elarin.md#L087) [sol](elarin.md#L001) [en](elarin.md#L057) [vosilkumutu.](elarin.md#L25079)<br>
+1SG · see · star · LOC · telescope.finder · but · 1SG · NEG · see · star · LOC · telescope.eyepiece<br>
+I see the star in the telescope finder but I don’t see it in the telescope eyepiece.
+
+[G08](../docs/grammar.md#G08) [G03](../docs/grammar.md#G03) [G12](../docs/grammar.md#G12)
+
+### D30593 · new
+
+[Silia](elarin.md#L526) [aerkemoke](elarin.md#L24147) [e](elarin.md#L100) [memonotosimi](elarin.md#L40167) [en](elarin.md#L057) [nuselososes.](elarin.md#L8291)<br>
+write.down · sky.brightness · and · limiting.magnitude · LOC · observation.diary<br>
+Write down the sky brightness and limiting magnitude in the observation diary.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30594 · new
+
+[Tin](elarin.md#L049) [vela](elarin.md#L031) [ena](elarin.md#L075) [telarnukito](elarin.md#L40168) [ale](elarin.md#L527) [tu](elarin.md#L076) [nukito?](elarin.md#L698)<br>
+2PL · want · one · combined.bill.for.a.table · or · two · bill<br>
+Would you like one bill for the whole table or two bills?
+
+[G08](../docs/grammar.md#G08) [G07](../docs/grammar.md#G07)
+
+### D30595 · new
+
+[Lai](elarin.md#L074) [tava](elarin.md#L072) [ilannukito](elarin.md#L40169) [ta](elarin.md#L058) [nalir](elarin.md#L533) [vaniar.](elarin.md#L168)<br>
+please · give · separate.bill.for.one.diner · ALL · each · guest<br>
+Please give each guest an individual bill.
+
+[G08](../docs/grammar.md#G08) [G24](../docs/grammar.md#G24) [G12](../docs/grammar.md#G12)
+
+### D30596 · new
+
+[Vi](elarin.md#L026) [vela](elarin.md#L031) [ena](elarin.md#L075) [lunikokovasun](elarin.md#L40170) [e](elarin.md#L100) [tu](elarin.md#L076) [varael.](elarin.md#L227)<br>
+1PL · want · one · portion.intended.for.sharing · and · two · plate<br>
+We’d like one portion to share and two plates.
+
+[G08](../docs/grammar.md#G08) [G07](../docs/grammar.md#G07)
+
+### D30597 · new
+
+[Li](elarin.md#L033) [sai](elarin.md#L098) [ilankovasun](elarin.md#L40171) [es](elarin.md#L030) [sil](elarin.md#L145) [liraun?](elarin.md#L546)<br>
+Q · this · single-serving.portion · COP · six · unit.of.money<br>
+Is this single serving six liraun?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06) [G04](../docs/grammar.md#G04)
+
+### D30598 · new
+
+[Li](elarin.md#L033) [nukitothukosi](elarin.md#L40172) [shekithul](elarin.md#L2090) [kisatu?](elarin.md#L30556)<br>
+Q · bill.total · include · service.charge<br>
+Does the bill total include the service charge?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06)
+
+### D30599 · new
+
+[Nukito](elarin.md#L698) [es](elarin.md#L030) [san](elarin.md#L077) [ten](elarin.md#L149) [liraun](elarin.md#L546) [ma](elarin.md#L101) [rushelimthukosi](elarin.md#L40173) [es](elarin.md#L030) [tu](elarin.md#L076) [ten](elarin.md#L149) [liraun.](elarin.md#L546)<br>
+bill · COP · three · ten · unit.of.money · but · sum.of.payments.received · COP · two · ten · unit.of.money<br>
+The bill is thirty liraun, but payments so far total twenty.
+
+[G08](../docs/grammar.md#G08) [G04](../docs/grammar.md#G04)
+
+### D30600 · new
+
+[Lai](elarin.md#L074) [silia](elarin.md#L526) [telarliriel](elarin.md#L40174) [e](elarin.md#L100) [liriel](elarin.md#L395) [na](elarin.md#L044) [koshem.](elarin.md#L570)<br>
+please · write.down · table.number · and · number · GEN · reservation<br>
+Please write down the table number and the reservation number.
+
+[G08](../docs/grammar.md#G08) [G24](../docs/grammar.md#G24) [G10](../docs/grammar.md#G10)
+
+### D30601 · new
+
+[Li](elarin.md#L033) [kokamesomenam](elarin.md#L40175) [na](elarin.md#L044) [mi](elarin.md#L023) [es](elarin.md#L030) [turel?](elarin.md#L449)<br>
+Q · takeout.order · GEN · 1SG · COP · ready<br>
+Is my takeout order ready?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06) [G10](../docs/grammar.md#G10) [G04](../docs/grammar.md#G04)
+
+### D30602 · new
+
+[Tela](elarin.md#L372) [ti](elarin.md#L024) [motiru](elarin.md#L711) [senae,](elarin.md#L069) [lai](elarin.md#L074) [rilokan](elarin.md#L912) [kovasunteramu.](elarin.md#L40176)<br>
+before · 2SG · serve · soup · please · check · portion.size<br>
+Please check the portion size before you serve the soup.
+
+[G08](../docs/grammar.md#G08)
+
+### D30603 · new
+
+[Meka](elarin.md#L140) [kumalanel](elarin.md#L40177) [teliun?](elarin.md#L517)<br>
+when · cooking.lesson · start<br>
+When does the cooking lesson start?
+
+[G08](../docs/grammar.md#G08) [G22](../docs/grammar.md#G22)
+
+### D30604 · new
+
+[Lai](elarin.md#L074) [lena](elarin.md#L088) [oshenulemotha](elarin.md#L40178) [e](elarin.md#L100) [namethinlerai.](elarin.md#L34017)<br>
+please · read · allergy.warning · and · ingredient.list<br>
+Please read the allergy warning and the ingredient list.
+
+[G08](../docs/grammar.md#G08) [G24](../docs/grammar.md#G24)
+
+### D30605 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [vela](elarin.md#L031) [silia](elarin.md#L526) [meniselaki](elarin.md#L40179) [na](elarin.md#L044) [vaniar?](elarin.md#L168)<br>
+Q · 2SG · want · write.down · dietary.restriction · GEN · guest<br>
+Would you like to note the guest’s dietary restriction?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06) [G10](../docs/grammar.md#G10) [G07](../docs/grammar.md#G07)
+
+### D30606 · new
+
+[Sovikaliriel](elarin.md#L40005) [ra](elarin.md#L079) [vaira.](elarin.md#L119)<br>
+shelf.number · PST · change<br>
+The shelf number changed.
+
+[G08](../docs/grammar.md#G08) [G15](../docs/grammar.md#G15)
+
+### D30607 · new
+
+[Sornaliriel](elarin.md#L40007) [ra](elarin.md#L079) [ne](elarin.md#L027) [vaira.](elarin.md#L119)<br>
+box.number · PST · NEG · change<br>
+The box number did not change.
+
+[G08](../docs/grammar.md#G08) [G15](../docs/grammar.md#G15) [G03](../docs/grammar.md#G03)
+
+### D30608 · new
+
+[Lai](elarin.md#L074) [sothushi](elarin.md#L1362) [sovikathosashe.](elarin.md#L40006)<br>
+please · replace · shelf.label<br>
+Please replace the shelf label.
+
+[G08](../docs/grammar.md#G08) [G24](../docs/grammar.md#G24)
+
+### D30609 · new
+
+[Silia](elarin.md#L526) [vilemo](elarin.md#L16450) [tanei](elarin.md#L427) [e](elarin.md#L100) [vilemo](elarin.md#L16450) [luvi](elarin.md#L426) [en](elarin.md#L057) [nivamemotiven.](elarin.md#L40010)<br>
+write.down · location · old · and · location · new · LOC · relocation.record<br>
+Enter the old and new locations in the relocation record.
+
+[G08](../docs/grammar.md#G08) [G13](../docs/grammar.md#G13) [G16](../docs/grammar.md#G16)
+
+### D30610 · new
+
+[Letisa](elarin.md#L15137) [ra](elarin.md#L079) [renaer](elarin.md#L488) [voltek](elarin.md#L692) [en](elarin.md#L057) [tekani](elarin.md#L2059) [na](elarin.md#L044) [sothetonathisa.](elarin.md#L40002)<br>
+librarian · PST · find · mistake · LOC · title · GEN · catalog.record<br>
+The librarian found an error in the title of the catalog record.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10) [G15](../docs/grammar.md#G15)
+
+### D30611 · new
+
+[Sa](elarin.md#L047) [ra](elarin.md#L079) [meshatin](elarin.md#L2082) [nathisathemason.](elarin.md#L40055)<br>
+3SG · PST · correct · record.copy<br>
+They corrected the duplicate record.
+
+[G08](../docs/grammar.md#G08) [G15](../docs/grammar.md#G15)
+
+### D30612 · new
+
+[Sa](elarin.md#L047) [ra](elarin.md#L079) [ne](elarin.md#L027) [vaira](elarin.md#L119) [thuvota.](elarin.md#L1470)<br>
+3SG · PST · NEG · change · original<br>
+They did not change the original document.
+
+[G15](../docs/grammar.md#G15) [G03](../docs/grammar.md#G03)
+
+### D30613 · new
+
+[Vi](elarin.md#L026) [ra](elarin.md#L079) [lareni](elarin.md#L1573) [tu](elarin.md#L076) [tethutusikoshe.](elarin.md#L40082)<br>
+1PL · PST · visit · two · sampling.site<br>
+We visited two sampling sites.
+
+[G08](../docs/grammar.md#G08) [G14](../docs/grammar.md#G14) [G15](../docs/grammar.md#G15)
+
+### D30614 · new
+
+[Umoko](elarin.md#L31373) [tevimkunolo](elarin.md#L40074) [ra](elarin.md#L079) [es](elarin.md#L030) [tu](elarin.md#L076) [metar.](elarin.md#L153)<br>
+upstream · sensor.depth · PST · COP · two · meter<br>
+Upstream the sensor depth was two meters.
+
+[G44](../docs/grammar.md#G44) [G08](../docs/grammar.md#G08) [G15](../docs/grammar.md#G15) [G04](../docs/grammar.md#G04)
+
+### D30615 · new
+
+[Unava](elarin.md#L31372) [tevimkunolo](elarin.md#L40074) [ra](elarin.md#L079) [es](elarin.md#L030) [tu](elarin.md#L076) [metar.](elarin.md#L153)<br>
+downstream · sensor.depth · PST · COP · two · meter<br>
+Downstream the sensor depth was two meters.
+
+[G44](../docs/grammar.md#G44) [G08](../docs/grammar.md#G08) [G15](../docs/grammar.md#G15) [G04](../docs/grammar.md#G04)
+
+### D30616 · new
+
+[Umoko](elarin.md#L31373) [tiraretami](elarin.md#L11153) [ra](elarin.md#L079) [es](elarin.md#L030) [ten.](elarin.md#L149) [Unava](elarin.md#L31372) [tiraretami](elarin.md#L11153) [ra](elarin.md#L079) [es](elarin.md#L030) [oru.](elarin.md#L147)<br>
+upstream · water.temperature · PST · COP · ten · downstream · water.temperature · PST · COP · eight<br>
+The water temperature was ten upstream and eight downstream.
+
+[G44](../docs/grammar.md#G44) [G08](../docs/grammar.md#G08) [G15](../docs/grammar.md#G15) [G04](../docs/grammar.md#G04)
+
+### D30617 · new
+
+[Eran](elarin.md#L082) [vi](elarin.md#L026) [ra](elarin.md#L079) [ovitun](elarin.md#L915) [terake.](elarin.md#L31460)<br>
+yesterday · 1PL · PST · measure · rainfall<br>
+Yesterday we measured rainfall.
+
+[G15](../docs/grammar.md#G15) [G01](../docs/grammar.md#G01)
+
+### D30618 · new
+
+[Ira](elarin.md#L081) [vi](elarin.md#L026) [ra](elarin.md#L079) [sira](elarin.md#L089) [kinova.](elarin.md#L689)<br>
+today · 1PL · PST · write · report<br>
+Today we wrote the report.
+
+[G15](../docs/grammar.md#G15) [G01](../docs/grammar.md#G01)
+
+### D30619 · new
+
+[Lunae](elarin.md#L083) [vi](elarin.md#L026) [lu](elarin.md#L080) [rilokan](elarin.md#L912) [telivu.](elarin.md#L6825)<br>
+tomorrow · 1PL · FUT · check · forecast<br>
+Tomorrow we will check the forecast.
+
+[G15](../docs/grammar.md#G15) [G01](../docs/grammar.md#G01)
+
+### D30620 · new
+
+[Tela](elarin.md#L372) [ti](elarin.md#L024) [sotaku](elarin.md#L919) [retuna,](elarin.md#L22062) [rilokan](elarin.md#L912) [nuselovelir.](elarin.md#L40112)<br>
+before · 2SG · copy · table · check · observation.date<br>
+Check the observation date before copying the table.
+
+[G08](../docs/grammar.md#G08) [G32](../docs/grammar.md#G32) [G13](../docs/grammar.md#G13)
+
+### D30621 · new
+
+[Relairumeto](elarin.md#L36383) [ra](elarin.md#L079) [rutori](elarin.md#L15978) [venturovunosu.](elarin.md#L40122)<br>
+station.announcer · PST · announce · platform.change<br>
+The station announcer reported a platform change.
+
+[G08](../docs/grammar.md#G08) [G15](../docs/grammar.md#G15)
+
+### D30622 · new
+
+[Lai](elarin.md#L074) [rilokan](elarin.md#L912) [venturoliriel](elarin.md#L40125) [en](elarin.md#L057) [kathivoniraun.](elarin.md#L40128)<br>
+please · check · platform.number · LOC · departure.screen<br>
+Please check the platform number on the departure screen.
+
+[G08](../docs/grammar.md#G08) [G24](../docs/grammar.md#G24) [G12](../docs/grammar.md#G12)
+
+### D30623 · new
+
+[Kathivovel](elarin.md#L21469) [ne](elarin.md#L027) [vaira.](elarin.md#L119)<br>
+departure.time · NEG · change<br>
+The departure time does not change.
+
+[G08](../docs/grammar.md#G08) [G03](../docs/grammar.md#G03)
+
+### D30624 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [venael](elarin.md#L493) [tetotovenamu?](elarin.md#L40133)<br>
+Q · 2SG · need · boarding.assistance<br>
+Do you need boarding assistance?
+
+[G08](../docs/grammar.md#G08) [G06](../docs/grammar.md#G06)
+
+### D30625 · new
+
+[Ne.](elarin.md#L027) [Mi](elarin.md#L023) [venael](elarin.md#L493) [semunovenamu.](elarin.md#L40134)<br>
+no · 1SG · need · transfer.assistance<br>
+No. I need assistance changing services.
+
+[G08](../docs/grammar.md#G08) [G09](../docs/grammar.md#G09)
+
+### D30626 · new
+
+[Ka](elarin.md#L040) [venamutasamu](elarin.md#L40137) [es?](elarin.md#L030)<br>
+where · assistance.point · COP<br>
+Where is the assistance point?
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12) [G05](../docs/grammar.md#G05)
+
+### D30627 · new
+
+[Reshiku](elarin.md#L852) [na](elarin.md#L044) [tiren](elarin.md#L169) [es](elarin.md#L030) [kimoran.](elarin.md#L1080)<br>
+voice · GEN · host · COP · clear<br>
+The host’s voice is clear.
+
+[G04](../docs/grammar.md#G04) [G10](../docs/grammar.md#G10)
+
+### D30628 · new
+
+[Mi](elarin.md#L023) [laviun](elarin.md#L504) [suthere](elarin.md#L22329) [en](elarin.md#L057) [vaniarrekita.](elarin.md#L40163)<br>
+1SG · hear · echo · LOC · guest.track<br>
+I hear an echo on the guest track.
+
+[G01](../docs/grammar.md#G01) [G12](../docs/grammar.md#G12) [G08](../docs/grammar.md#G08)
+
+### D30629 · new
+
+[Lai](elarin.md#L074) [oshakun](elarin.md#L888) [tirenrekita.](elarin.md#L40162) [Lai](elarin.md#L074) [kurethim](elarin.md#L889) [vaniarrekita.](elarin.md#L40163)<br>
+please · mute · host.track · please · replay · guest.track<br>
+Please mute the host track and replay the guest track.
+
+[G24](../docs/grammar.md#G24) [G08](../docs/grammar.md#G08)
+
+### D30630 · new
+
+[Velan](elarin.md#L086) [mi](elarin.md#L023) [laviun](elarin.md#L504) [morashan.](elarin.md#L922)<br>
+now · 1SG · hear · speaker<br>
+I hear the speaker now.
+
+[G15](../docs/grammar.md#G15) [G01](../docs/grammar.md#G01)
+
+### D30631 · new
+
+[Ri](elarin.md#L133) [nulivunakome](elarin.md#L40160) [es](elarin.md#L030) [lorin.](elarin.md#L362)<br>
+PL · live.caption · COP · late<br>
+The live captions are late.
+
+[G19](../docs/grammar.md#G19) [G08](../docs/grammar.md#G08) [G04](../docs/grammar.md#G04)
+
+### D30632 · new
+
+[Nakomeoshan](elarin.md#L40161) [es](elarin.md#L030) [tu](elarin.md#L076) [tilan.](elarin.md#L354)<br>
+caption.delay · COP · two · second<br>
+The caption delay is two seconds.
+
+[G08](../docs/grammar.md#G08) [G23](../docs/grammar.md#G23) [G04](../docs/grammar.md#G04)
+
+### D30633 · new
+
+[Kukusirisunon](elarin.md#L33133) [ra](elarin.md#L079) [katishel](elarin.md#L2128) [tu](elarin.md#L076) [kukusimateme.](elarin.md#L40164)<br>
+stargazing.club · PST · postpone · two · stargazing.session<br>
+The stargazing club postponed two observing sessions.
+
+[G08](../docs/grammar.md#G08) [G15](../docs/grammar.md#G15) [G14](../docs/grammar.md#G14)
+
+### D30634 · new
+
+[Ka](elarin.md#L040) [vi](elarin.md#L026) [lu](elarin.md#L080) [reni?](elarin.md#L477)<br>
+where · 1PL · FUT · meet<br>
+Where will we meet?
+
+[G05](../docs/grammar.md#G05) [G15](../docs/grammar.md#G15)
+
+### D30635 · new
+
+[Vi](elarin.md#L026) [lu](elarin.md#L080) [reni](elarin.md#L477) [kaviun](elarin.md#L316) [vosil.](elarin.md#L3908)<br>
+1PL · FUT · meet · beside · telescope<br>
+We will meet beside the telescope.
+
+[G12](../docs/grammar.md#G12) [G15](../docs/grammar.md#G15)
+
+### D30636 · new
+
+[Mi](elarin.md#L023) [vena](elarin.md#L087) [sol](elarin.md#L001) [en](elarin.md#L057) [vosilnasati.](elarin.md#L40166)<br>
+1SG · see · star · LOC · telescope.finder<br>
+I see a star in the finder.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D30637 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [vena](elarin.md#L087) [sol](elarin.md#L001) [en](elarin.md#L057) [vosilkumutu.](elarin.md#L25079)<br>
+1SG · NEG · see · star · LOC · telescope.eyepiece<br>
+I do not see the star through the eyepiece.
+
+[G08](../docs/grammar.md#G08) [G03](../docs/grammar.md#G03) [G12](../docs/grammar.md#G12)
+
+### D30638 · new
+
+[Lai](elarin.md#L074) [rilokan](elarin.md#L912) [vosilkumutu.](elarin.md#L25079)<br>
+please · check · telescope.eyepiece<br>
+Please check the eyepiece.
+
+[G24](../docs/grammar.md#G24) [G08](../docs/grammar.md#G08)
+
+### D30639 · new
+
+[Li](elarin.md#L033) [tin](elarin.md#L049) [vela](elarin.md#L031) [tu](elarin.md#L076) [ilankovasun?](elarin.md#L40171)<br>
+Q · 2PL · want · two · single-serving.portion<br>
+Would you like two individual servings?
+
+[G06](../docs/grammar.md#G06) [G08](../docs/grammar.md#G08) [G14](../docs/grammar.md#G14)
+
+### D30640 · new
+
+[Ne,](elarin.md#L027) [vi](elarin.md#L026) [vela](elarin.md#L031) [ena](elarin.md#L075) [lunikokovasun.](elarin.md#L40170)<br>
+no · 1PL · want · one · portion.intended.for.sharing<br>
+No, we would like one portion to share.
+
+[G09](../docs/grammar.md#G09) [G07](../docs/grammar.md#G07) [G08](../docs/grammar.md#G08)
+
+### D30641 · new
+
+[Lai](elarin.md#L074) [tavai](elarin.md#L480) [tu](elarin.md#L076) [varael.](elarin.md#L227)<br>
+please · bring · two · plate<br>
+Please bring two plates.
+
+[G24](../docs/grammar.md#G24) [G14](../docs/grammar.md#G14)
+
+### D30642 · new
+
+[Nukitothukosi](elarin.md#L40172) [es](elarin.md#L030) [san](elarin.md#L077) [ten](elarin.md#L149) [liraun.](elarin.md#L546)<br>
+bill.total · COP · three · ten · unit.of.money<br>
+The bill total is thirty units.
+
+[G08](../docs/grammar.md#G08) [G26](../docs/grammar.md#G26) [G23](../docs/grammar.md#G23)
+
+### D30643 · new
+
+[Rushelimthukosi](elarin.md#L40173) [es](elarin.md#L030) [tu](elarin.md#L076) [ten](elarin.md#L149) [liraun.](elarin.md#L546)<br>
+payment.total · COP · two · ten · unit.of.money<br>
+The payments received total twenty units.
+
+[G08](../docs/grammar.md#G08) [G26](../docs/grammar.md#G26) [G23](../docs/grammar.md#G23)
+
+### D30644 · new
+
+[Vai](elarin.md#L139) [lu](elarin.md#L080) [kirael](elarin.md#L495) [ten](elarin.md#L149) [liraun?](elarin.md#L546)<br>
+who · FUT · pay · ten · unit.of.money<br>
+Who will pay ten units?
+
+[G22](../docs/grammar.md#G22) [G15](../docs/grammar.md#G15) [G26](../docs/grammar.md#G26)

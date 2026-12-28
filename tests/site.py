@@ -166,6 +166,8 @@ with sync_playwright() as pw:
                 find(f'[data-group="{group}"]').click()
                 for n,pick in enumerate(answers):
                     find(f'[data-open="{n}"]').click()
+                    expected_roles=p.evaluate("([g,i])=>DATA.workshop[g][i].speakers || ''",[group,n])
+                    assert "".join(find("#exercise section .line small").all_text_contents()).replace(" · ","")==expected_roles
                     if n==0:
                         find("[data-words]").first.click()
                         p.wait_for_function('document.querySelectorAll("[data-term]")[1].classList.contains("speaking")')

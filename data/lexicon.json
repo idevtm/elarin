@@ -650120,5 +650120,3031 @@
       "L31728"
     ],
     "topic": "Trades"
+  },
+  {
+    "id": "L40002",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sothetonathisa",
+    "senses": [
+      "catalog record (database)"
+    ],
+    "parts": [
+      "L10354",
+      "L22064"
+    ],
+    "topic": "Computing"
+  },
+  {
+    "id": "L40003",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sothetokarel",
+    "senses": [
+      "catalog card"
+    ],
+    "parts": [
+      "L10354",
+      "L399"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40004",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sothetoliriel",
+    "senses": [
+      "catalog number"
+    ],
+    "parts": [
+      "L10354",
+      "L395"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40005",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sovikaliriel",
+    "senses": [
+      "shelf number"
+    ],
+    "parts": [
+      "L619",
+      "L395"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40006",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sovikathosashe",
+    "senses": [
+      "shelf label"
+    ],
+    "parts": [
+      "L619",
+      "L1396"
+    ],
+    "topic": "Shopping and services"
+  },
+  {
+    "id": "L40007",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sornaliriel",
+    "senses": [
+      "box number"
+    ],
+    "parts": [
+      "L225",
+      "L395"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40008",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sornathosashe",
+    "senses": [
+      "box label"
+    ],
+    "parts": [
+      "L225",
+      "L1396"
+    ],
+    "topic": "Shopping and services"
+  },
+  {
+    "id": "L40009",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "masherliriel",
+    "senses": [
+      "folder number"
+    ],
+    "parts": [
+      "L675",
+      "L395"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40010",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "nivamemotiven",
+    "senses": [
+      "relocation record"
+    ],
+    "parts": [
+      "L15762",
+      "L1468"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40011",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "maruvevilemo",
+    "senses": [
+      "storage location"
+    ],
+    "parts": [
+      "L10309",
+      "L16450"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40012",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "asoluliriel",
+    "senses": [
+      "inventory number"
+    ],
+    "parts": [
+      "L10865",
+      "L395"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40013",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sosheralasolu",
+    "senses": [
+      "collection inventory"
+    ],
+    "parts": [
+      "L2348",
+      "L10865"
+    ],
+    "topic": "Trades"
+  },
+  {
+    "id": "L40014",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sunomivelsen",
+    "senses": [
+      "ownership history"
+    ],
+    "parts": [
+      "L15755",
+      "L015"
+    ],
+    "topic": "Compounds"
+  },
+  {
+    "id": "L40015",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "velisomshosanu",
+    "senses": [
+      "donation agreement"
+    ],
+    "parts": [
+      "L1435",
+      "L1478"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40016",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "renetosevamo",
+    "senses": [
+      "archive request"
+    ],
+    "parts": [
+      "L10386",
+      "L1480"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40017",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "lenatorinkoshem",
+    "senses": [
+      "reading room reservation"
+    ],
+    "parts": [
+      "L1917",
+      "L570"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40018",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "setursotheto",
+    "senses": [
+      "manuscript catalog"
+    ],
+    "parts": [
+      "L3536",
+      "L10354"
+    ],
+    "topic": "Humanities"
+  },
+  {
+    "id": "L40019",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sosheralnetova",
+    "senses": [
+      "collection curator"
+    ],
+    "parts": [
+      "L2348",
+      "L31154"
+    ],
+    "topic": "Visual art"
+  },
+  {
+    "id": "L40020",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sosheralronute",
+    "senses": [
+      "collection preservation"
+    ],
+    "parts": [
+      "L2348",
+      "L30994"
+    ],
+    "topic": "History and power"
+  },
+  {
+    "id": "L40021",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "ramuthironute",
+    "senses": [
+      "digital preservation"
+    ],
+    "parts": [
+      "L10442",
+      "L30994"
+    ],
+    "topic": "History and power"
+  },
+  {
+    "id": "L40022",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "ronutethemason",
+    "senses": [
+      "preservation copy"
+    ],
+    "parts": [
+      "L30994",
+      "L1469"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40023",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "vuromokinova",
+    "senses": [
+      "damage report"
+    ],
+    "parts": [
+      "L16465",
+      "L689"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40024",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "vuromokemoro",
+    "senses": [
+      "photograph of damage"
+    ],
+    "parts": [
+      "L16465",
+      "L684"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40025",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tiravuromo",
+    "senses": [
+      "water damage"
+    ],
+    "parts": [
+      "L066",
+      "L16465"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40026",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "latholvuromo",
+    "senses": [
+      "smoke damage"
+    ],
+    "parts": [
+      "L3130",
+      "L16465"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40027",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "shathuvivuromo",
+    "senses": [
+      "mold damage"
+    ],
+    "parts": [
+      "L1292",
+      "L16465"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40028",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "luminvuromo",
+    "senses": [
+      "insect damage"
+    ],
+    "parts": [
+      "L337",
+      "L16465"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40029",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "mirvuromo",
+    "senses": [
+      "damage from light exposure"
+    ],
+    "parts": [
+      "L005",
+      "L16465"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40030",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "maruveeshithe",
+    "senses": [
+      "storage humidity"
+    ],
+    "parts": [
+      "L10309",
+      "L6827"
+    ],
+    "topic": "Weather and hazards"
+  },
+  {
+    "id": "L40031",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "eshitheluthivol",
+    "senses": [
+      "humidity alarm"
+    ],
+    "parts": [
+      "L6827",
+      "L1333"
+    ],
+    "topic": "Home"
+  },
+  {
+    "id": "L40032",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "solimasokethu",
+    "senses": [
+      "display case lock"
+    ],
+    "parts": [
+      "L31162",
+      "L1329"
+    ],
+    "topic": "Home"
+  },
+  {
+    "id": "L40033",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "solimavinoti",
+    "senses": [
+      "display case lighting"
+    ],
+    "parts": [
+      "L31162",
+      "L16370"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40034",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "solimakeshiro",
+    "senses": [
+      "display case glass"
+    ],
+    "parts": [
+      "L31162",
+      "L633"
+    ],
+    "topic": "Home"
+  },
+  {
+    "id": "L40035",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "solimaeshithe",
+    "senses": [
+      "display case humidity"
+    ],
+    "parts": [
+      "L31162",
+      "L6827"
+    ],
+    "topic": "Weather and hazards"
+  },
+  {
+    "id": "L40036",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "savirunmotiven",
+    "senses": [
+      "repair record"
+    ],
+    "parts": [
+      "L522",
+      "L1468"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40037",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "nalosikinova",
+    "senses": [
+      "restoration report"
+    ],
+    "parts": [
+      "L30995",
+      "L689"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40038",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "seturnalosi",
+    "senses": [
+      "manuscript restoration"
+    ],
+    "parts": [
+      "L3536",
+      "L30995"
+    ],
+    "topic": "History and power"
+  },
+  {
+    "id": "L40039",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "shulersavirun",
+    "senses": [
+      "binding repair"
+    ],
+    "parts": [
+      "L3546",
+      "L522"
+    ],
+    "topic": "Actions"
+  },
+  {
+    "id": "L40040",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "rilonsavirun",
+    "senses": [
+      "book spine repair"
+    ],
+    "parts": [
+      "L3965",
+      "L522"
+    ],
+    "topic": "Actions"
+  },
+  {
+    "id": "L40041",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tarinlitutha",
+    "senses": [
+      "page tear"
+    ],
+    "parts": [
+      "L387",
+      "L1379"
+    ],
+    "topic": "Actions"
+  },
+  {
+    "id": "L40042",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "nanemrivetal",
+    "senses": [
+      "ink stain"
+    ],
+    "parts": [
+      "L3539",
+      "L1288"
+    ],
+    "topic": "Home"
+  },
+  {
+    "id": "L40043",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "setursorna",
+    "senses": [
+      "manuscript box"
+    ],
+    "parts": [
+      "L3536",
+      "L225"
+    ],
+    "topic": "Home"
+  },
+  {
+    "id": "L40044",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tukanunuvina",
+    "senses": [
+      "tactile scale model"
+    ],
+    "parts": [
+      "L16213",
+      "L6659"
+    ],
+    "topic": "Visual art"
+  },
+  {
+    "id": "L40045",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tukanuthesimu",
+    "senses": [
+      "tactile diagram"
+    ],
+    "parts": [
+      "L16213",
+      "L10998"
+    ],
+    "topic": "Technology"
+  },
+  {
+    "id": "L40046",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tukanusitamu",
+    "senses": [
+      "tactile exhibit"
+    ],
+    "parts": [
+      "L16213",
+      "L31159"
+    ],
+    "topic": "Visual art"
+  },
+  {
+    "id": "L40047",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tukanukathetu",
+    "senses": [
+      "touch tour"
+    ],
+    "parts": [
+      "L16213",
+      "L2499"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40048",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "ratukinukonu",
+    "senses": [
+      "braille guide"
+    ],
+    "parts": [
+      "L15843",
+      "L15904"
+    ],
+    "topic": "Public information"
+  },
+  {
+    "id": "L40049",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "ratukisotheto",
+    "senses": [
+      "braille catalog"
+    ],
+    "parts": [
+      "L15843",
+      "L10354"
+    ],
+    "topic": "Humanities"
+  },
+  {
+    "id": "L40050",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "namosakathetu",
+    "senses": [
+      "sign language tour"
+    ],
+    "parts": [
+      "L15844",
+      "L2499"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40051",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "namosaathiko",
+    "senses": [
+      "sign language video"
+    ],
+    "parts": [
+      "L15844",
+      "L685"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40052",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "taseleethunol",
+    "senses": [
+      "audio guide transcript"
+    ],
+    "parts": [
+      "L16322",
+      "L879"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40053",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "taseleliriel",
+    "senses": [
+      "audio guide number"
+    ],
+    "parts": [
+      "L16322",
+      "L395"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40054",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "taseleverimu",
+    "senses": [
+      "audio guide recording"
+    ],
+    "parts": [
+      "L16322",
+      "L872"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40055",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "nathisathemason",
+    "senses": [
+      "copy of a database record"
+    ],
+    "parts": [
+      "L22064",
+      "L1469"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40056",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "numomevoltek",
+    "senses": [
+      "cataloging error"
+    ],
+    "parts": [
+      "L31226",
+      "L692"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40057",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sothetosethoril",
+    "senses": [
+      "catalog correction"
+    ],
+    "parts": [
+      "L10354",
+      "L2008"
+    ],
+    "topic": "Conversation"
+  },
+  {
+    "id": "L40058",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sotakusevamo",
+    "senses": [
+      "copy request"
+    ],
+    "parts": [
+      "L919",
+      "L1480"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40059",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "saromimsanire",
+    "senses": [
+      "photography permit"
+    ],
+    "parts": [
+      "L2360",
+      "L1463"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40060",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "kulasevelsen",
+    "senses": [
+      "exhibition history"
+    ],
+    "parts": [
+      "L2358",
+      "L015"
+    ],
+    "topic": "Compounds"
+  },
+  {
+    "id": "L40061",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "seshosutekamo",
+    "senses": [
+      "artifact loan"
+    ],
+    "parts": [
+      "L10349",
+      "L1422"
+    ],
+    "topic": "Shopping and services"
+  },
+  {
+    "id": "L40062",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tekamoramaku",
+    "senses": [
+      "loan register"
+    ],
+    "parts": [
+      "L1422",
+      "L15587"
+    ],
+    "topic": "Public administration"
+  },
+  {
+    "id": "L40063",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tenaikunemo",
+    "senses": [
+      "map drawer"
+    ],
+    "parts": [
+      "L298",
+      "L620"
+    ],
+    "topic": "Home"
+  },
+  {
+    "id": "L40064",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tenaisosheral",
+    "senses": [
+      "map collection"
+    ],
+    "parts": [
+      "L298",
+      "L2348"
+    ],
+    "topic": "Arts and hobbies"
+  },
+  {
+    "id": "L40065",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sirutoumusi",
+    "senses": [
+      "artwork crate"
+    ],
+    "parts": [
+      "L31158",
+      "L10862"
+    ],
+    "topic": "Trades"
+  },
+  {
+    "id": "L40066",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "rushakelikovo",
+    "senses": [
+      "sculpture pedestal"
+    ],
+    "parts": [
+      "L2356",
+      "L10749"
+    ],
+    "topic": "Materials and industry"
+  },
+  {
+    "id": "L40067",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "kulasetukano",
+    "senses": [
+      "exhibition route"
+    ],
+    "parts": [
+      "L2358",
+      "L560"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40068",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "kulasevinoti",
+    "senses": [
+      "exhibition lighting"
+    ],
+    "parts": [
+      "L2358",
+      "L16370"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40069",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "ashlemisashavi",
+    "senses": [
+      "audio narration"
+    ],
+    "parts": [
+      "L876",
+      "L10608"
+    ],
+    "topic": "Broadcasting"
+  },
+  {
+    "id": "L40070",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "vumishuvilemo",
+    "senses": [
+      "gauge location"
+    ],
+    "parts": [
+      "L6831",
+      "L16450"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40071",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "vumishulavolo",
+    "senses": [
+      "gauge datum"
+    ],
+    "parts": [
+      "L6831",
+      "L21948"
+    ],
+    "topic": "Measurement"
+  },
+  {
+    "id": "L40072",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "lavolotukaso",
+    "senses": [
+      "reference elevation"
+    ],
+    "parts": [
+      "L21948",
+      "L6692"
+    ],
+    "topic": "Wayfinding"
+  },
+  {
+    "id": "L40073",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "relaitesule",
+    "senses": [
+      "station code"
+    ],
+    "parts": [
+      "L280",
+      "L16390"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40074",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tevimkunolo",
+    "senses": [
+      "sensor depth"
+    ],
+    "parts": [
+      "L3898",
+      "L10046"
+    ],
+    "topic": "Natural science"
+  },
+  {
+    "id": "L40075",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tevimtovata",
+    "senses": [
+      "sensor height"
+    ],
+    "parts": [
+      "L3898",
+      "L10981"
+    ],
+    "topic": "Technology"
+  },
+  {
+    "id": "L40076",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "memivuvelir",
+    "senses": [
+      "calibration date"
+    ],
+    "parts": [
+      "L21945",
+      "L359"
+    ],
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L40077",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "lesokosikoshe",
+    "senses": [
+      "field survey site"
+    ],
+    "parts": [
+      "L10095",
+      "L10368"
+    ],
+    "topic": "Humanities"
+  },
+  {
+    "id": "L40078",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "thikenoretuna",
+    "senses": [
+      "land survey table"
+    ],
+    "parts": [
+      "L6694",
+      "L22062"
+    ],
+    "topic": "Computing"
+  },
+  {
+    "id": "L40079",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "thikenotenai",
+    "senses": [
+      "land survey map"
+    ],
+    "parts": [
+      "L6694",
+      "L298"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40080",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "thikenotasamu",
+    "senses": [
+      "land survey point"
+    ],
+    "parts": [
+      "L6694",
+      "L16382"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40081",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "lesokovelir",
+    "senses": [
+      "field survey date"
+    ],
+    "parts": [
+      "L10095",
+      "L359"
+    ],
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L40082",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tethutusikoshe",
+    "senses": [
+      "sampling site"
+    ],
+    "parts": [
+      "L22729",
+      "L10368"
+    ],
+    "topic": "Humanities"
+  },
+  {
+    "id": "L40083",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tethutuvel",
+    "senses": [
+      "sampling time"
+    ],
+    "parts": [
+      "L22729",
+      "L009"
+    ],
+    "topic": "Compounds"
+  },
+  {
+    "id": "L40084",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tethutukunolo",
+    "senses": [
+      "sampling depth"
+    ],
+    "parts": [
+      "L22729",
+      "L10046"
+    ],
+    "topic": "Natural science"
+  },
+  {
+    "id": "L40085",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tethutunumoku",
+    "senses": [
+      "sampling interval"
+    ],
+    "parts": [
+      "L22729",
+      "L15950"
+    ],
+    "topic": "Public information"
+  },
+  {
+    "id": "L40086",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "rimavolliriel",
+    "senses": [
+      "sample number"
+    ],
+    "parts": [
+      "L1399",
+      "L395"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40087",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "rimavolthosashe",
+    "senses": [
+      "sample label"
+    ],
+    "parts": [
+      "L1399",
+      "L1396"
+    ],
+    "topic": "Shopping and services"
+  },
+  {
+    "id": "L40088",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "rimavolnamiku",
+    "senses": [
+      "sample bottle"
+    ],
+    "parts": [
+      "L1399",
+      "L631"
+    ],
+    "topic": "Home"
+  },
+  {
+    "id": "L40089",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "leshevarimavol",
+    "senses": [
+      "surface sample"
+    ],
+    "parts": [
+      "L10052",
+      "L1399"
+    ],
+    "topic": "Shopping and services"
+  },
+  {
+    "id": "L40090",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "uvunuvasa",
+    "senses": [
+      "channel width"
+    ],
+    "parts": [
+      "L3698",
+      "L10979"
+    ],
+    "topic": "Technology"
+  },
+  {
+    "id": "L40091",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tirakorinulasusu",
+    "senses": [
+      "water level change"
+    ],
+    "parts": [
+      "L24352",
+      "L22012"
+    ],
+    "topic": "Mathematics"
+  },
+  {
+    "id": "L40092",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "mokamomemile",
+    "senses": [
+      "discharge measurement"
+    ],
+    "parts": [
+      "L21892",
+      "L22011"
+    ],
+    "topic": "Measurement"
+  },
+  {
+    "id": "L40093",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "mokamomemolu",
+    "senses": [
+      "discharge unit"
+    ],
+    "parts": [
+      "L21892",
+      "L22007"
+    ],
+    "topic": "Measurement"
+  },
+  {
+    "id": "L40094",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "mokamomutone",
+    "senses": [
+      "discharge graph"
+    ],
+    "parts": [
+      "L21892",
+      "L21994"
+    ],
+    "topic": "Mathematics"
+  },
+  {
+    "id": "L40095",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "lekisamovite",
+    "senses": [
+      "sediment concentration"
+    ],
+    "parts": [
+      "L10055",
+      "L10048"
+    ],
+    "topic": "Natural science"
+  },
+  {
+    "id": "L40096",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "lekisamotole",
+    "senses": [
+      "sediment mass"
+    ],
+    "parts": [
+      "L10055",
+      "L10041"
+    ],
+    "topic": "Natural science"
+  },
+  {
+    "id": "L40097",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "kolesutevim",
+    "senses": [
+      "turbidity sensor"
+    ],
+    "parts": [
+      "L21894",
+      "L3898"
+    ],
+    "topic": "Technology"
+  },
+  {
+    "id": "L40098",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "oseterlithal",
+    "senses": [
+      "monitoring well"
+    ],
+    "parts": [
+      "L22822",
+      "L3285"
+    ],
+    "topic": "Home"
+  },
+  {
+    "id": "L40099",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "mavuretamevo",
+    "senses": [
+      "watershed area"
+    ],
+    "parts": [
+      "L21890",
+      "L16388"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40100",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "mavuretanavi",
+    "senses": [
+      "watershed boundary"
+    ],
+    "parts": [
+      "L21890",
+      "L16423"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40101",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "kerivakunolo",
+    "senses": [
+      "runoff depth"
+    ],
+    "parts": [
+      "L10103",
+      "L10046"
+    ],
+    "topic": "Natural science"
+  },
+  {
+    "id": "L40102",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "letunmosolu",
+    "senses": [
+      "flood duration"
+    ],
+    "parts": [
+      "L3127",
+      "L15517"
+    ],
+    "topic": "Employment"
+  },
+  {
+    "id": "L40103",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "letuntamevo",
+    "senses": [
+      "flooded area"
+    ],
+    "parts": [
+      "L3127",
+      "L16388"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40104",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "letunrakuni",
+    "senses": [
+      "flood arrival"
+    ],
+    "parts": [
+      "L3127",
+      "L1552"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40105",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "lamurmokamovel",
+    "senses": [
+      "time of peak discharge"
+    ],
+    "parts": [
+      "L24348",
+      "L009"
+    ],
+    "topic": "Compounds"
+  },
+  {
+    "id": "L40106",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "vekuvurunevol",
+    "senses": [
+      "high tide"
+    ],
+    "parts": [
+      "L31580",
+      "L2456"
+    ],
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L40107",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "runevolvel",
+    "senses": [
+      "tide time"
+    ],
+    "parts": [
+      "L2456",
+      "L009"
+    ],
+    "topic": "Compounds"
+  },
+  {
+    "id": "L40108",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "telivunumoku",
+    "senses": [
+      "forecast period"
+    ],
+    "parts": [
+      "L6825",
+      "L15950"
+    ],
+    "topic": "Public information"
+  },
+  {
+    "id": "L40109",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "telivuvoltek",
+    "senses": [
+      "weather forecast error"
+    ],
+    "parts": [
+      "L6825",
+      "L692"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40110",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "telivusukivo",
+    "senses": [
+      "weather forecast chart"
+    ],
+    "parts": [
+      "L6825",
+      "L10445"
+    ],
+    "topic": "Sports and games"
+  },
+  {
+    "id": "L40111",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "surenaisoses",
+    "senses": [
+      "weather diary"
+    ],
+    "parts": [
+      "L339",
+      "L3531"
+    ],
+    "topic": "Storytelling"
+  },
+  {
+    "id": "L40112",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "nuselovelir",
+    "senses": [
+      "observation date"
+    ],
+    "parts": [
+      "L6439",
+      "L359"
+    ],
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L40113",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "nuselokikiseretuna",
+    "senses": [
+      "observation data table"
+    ],
+    "parts": [
+      "L24739",
+      "L22062"
+    ],
+    "topic": "Computing"
+  },
+  {
+    "id": "L40114",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "miraunterake",
+    "senses": [
+      "storm rainfall"
+    ],
+    "parts": [
+      "L322",
+      "L31460"
+    ],
+    "topic": "Earth science"
+  },
+  {
+    "id": "L40115",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "meseviterake",
+    "senses": [
+      "hourly rainfall"
+    ],
+    "parts": [
+      "L15446",
+      "L31460"
+    ],
+    "topic": "Earth science"
+  },
+  {
+    "id": "L40116",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sunallesoko",
+    "senses": [
+      "snow survey"
+    ],
+    "parts": [
+      "L320",
+      "L10095"
+    ],
+    "topic": "Natural science"
+  },
+  {
+    "id": "L40117",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sunaltirarishovo",
+    "senses": [
+      "snowmelt rate"
+    ],
+    "parts": [
+      "L2748",
+      "L22412"
+    ],
+    "topic": "Technology"
+  },
+  {
+    "id": "L40118",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "vuthoshemosolu",
+    "senses": [
+      "sunshine duration"
+    ],
+    "parts": [
+      "L6858",
+      "L15517"
+    ],
+    "topic": "Employment"
+  },
+  {
+    "id": "L40119",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "orovavel",
+    "senses": [
+      "gust time"
+    ],
+    "parts": [
+      "L6833",
+      "L009"
+    ],
+    "topic": "Compounds"
+  },
+  {
+    "id": "L40120",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "livoleliriunkesithu",
+    "senses": [
+      "mean wind speed"
+    ],
+    "parts": [
+      "L22014",
+      "L23639"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40121",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "mokivolonesu",
+    "senses": [
+      "rate of pressure change"
+    ],
+    "parts": [
+      "L10039",
+      "L22004"
+    ],
+    "topic": "Mathematics"
+  },
+  {
+    "id": "L40122",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "venturovunosu",
+    "senses": [
+      "platform change"
+    ],
+    "parts": [
+      "L554",
+      "L16494"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40123",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "kathivovelvunosu",
+    "senses": [
+      "departure time change"
+    ],
+    "parts": [
+      "L21469",
+      "L16494"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40124",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "kathivoalkivovunosu",
+    "senses": [
+      "departure gate change"
+    ],
+    "parts": [
+      "L21468",
+      "L16494"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40125",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "venturoliriel",
+    "senses": [
+      "platform number"
+    ],
+    "parts": [
+      "L554",
+      "L395"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40126",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "kathivoventuro",
+    "senses": [
+      "departure platform"
+    ],
+    "parts": [
+      "L959",
+      "L554"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40127",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "rakuniventuro",
+    "senses": [
+      "arrival platform"
+    ],
+    "parts": [
+      "L1552",
+      "L554"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40128",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "kathivoniraun",
+    "senses": [
+      "departure screen"
+    ],
+    "parts": [
+      "L959",
+      "L402"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40129",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "oshanmiseru",
+    "senses": [
+      "delay notice"
+    ],
+    "parts": [
+      "L568",
+      "L15502"
+    ],
+    "topic": "Employment"
+  },
+  {
+    "id": "L40130",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "akuronrasusar",
+    "senses": [
+      "stop announcement"
+    ],
+    "parts": [
+      "L961",
+      "L6565"
+    ],
+    "topic": "Communication"
+  },
+  {
+    "id": "L40131",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tosarorasusar",
+    "senses": [
+      "spoken announcement"
+    ],
+    "parts": [
+      "L22901",
+      "L6565"
+    ],
+    "topic": "Communication"
+  },
+  {
+    "id": "L40132",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "umatharasusar",
+    "senses": [
+      "visual announcement"
+    ],
+    "parts": [
+      "L22839",
+      "L6565"
+    ],
+    "topic": "Communication"
+  },
+  {
+    "id": "L40133",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tetotovenamu",
+    "senses": [
+      "boarding assistance"
+    ],
+    "parts": [
+      "L6908",
+      "L16411"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40134",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "semunovenamu",
+    "senses": [
+      "transfer assistance (transit)"
+    ],
+    "parts": [
+      "L960",
+      "L16411"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40135",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tasevovenamu",
+    "senses": [
+      "disembarkation assistance"
+    ],
+    "parts": [
+      "L16068",
+      "L16411"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40136",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "venamusevamo",
+    "senses": [
+      "request for assistance"
+    ],
+    "parts": [
+      "L16411",
+      "L1480"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40137",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "venamutasamu",
+    "senses": [
+      "assistance point"
+    ],
+    "parts": [
+      "L16411",
+      "L16382"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40138",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "venamuvisomi",
+    "senses": [
+      "assistance call button"
+    ],
+    "parts": [
+      "L16411",
+      "L16122"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40139",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tavushitamevo",
+    "senses": [
+      "wheelchair space"
+    ],
+    "parts": [
+      "L997",
+      "L16388"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40140",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tunovisemuno",
+    "senses": [
+      "step-free transfer"
+    ],
+    "parts": [
+      "L16214",
+      "L960"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40141",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tunovioshita",
+    "senses": [
+      "step-free exit"
+    ],
+    "parts": [
+      "L16214",
+      "L575"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40142",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tunovitetoto",
+    "senses": [
+      "step-free boarding"
+    ],
+    "parts": [
+      "L16214",
+      "L6908"
+    ],
+    "topic": "Local transport"
+  },
+  {
+    "id": "L40143",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "venturotamuvu",
+    "senses": [
+      "passenger access to the platform"
+    ],
+    "parts": [
+      "L554",
+      "L16380"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40144",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "relairavuto",
+    "senses": [
+      "station elevator"
+    ],
+    "parts": [
+      "L280",
+      "L572"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40145",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "ravutoseleka",
+    "senses": [
+      "elevator outage"
+    ],
+    "parts": [
+      "L572",
+      "L15770"
+    ],
+    "topic": "Housing and neighborhoods"
+  },
+  {
+    "id": "L40146",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "varokutemuto",
+    "senses": [
+      "entrance closure"
+    ],
+    "parts": [
+      "L574",
+      "L6877"
+    ],
+    "topic": "Weather and hazards"
+  },
+  {
+    "id": "L40147",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "venturotemuto",
+    "senses": [
+      "platform closure"
+    ],
+    "parts": [
+      "L554",
+      "L6877"
+    ],
+    "topic": "Weather and hazards"
+  },
+  {
+    "id": "L40148",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "relaitenai",
+    "senses": [
+      "station map"
+    ],
+    "parts": [
+      "L280",
+      "L298"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40149",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "venturonekoto",
+    "senses": [
+      "platform sign"
+    ],
+    "parts": [
+      "L554",
+      "L15715"
+    ],
+    "topic": "Elections"
+  },
+  {
+    "id": "L40150",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tunovinatothi",
+    "senses": [
+      "step-free detour"
+    ],
+    "parts": [
+      "L16214",
+      "L1546"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40151",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tavemunokaakuron",
+    "senses": [
+      "stop for a replacement bus"
+    ],
+    "parts": [
+      "L21350",
+      "L961"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40152",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sikevunakuron",
+    "senses": [
+      "temporary transit stop"
+    ],
+    "parts": [
+      "L1742",
+      "L961"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40153",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "semunovel",
+    "senses": [
+      "transfer time between services"
+    ],
+    "parts": [
+      "L960",
+      "L009"
+    ],
+    "topic": "Compounds"
+  },
+  {
+    "id": "L40154",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "semunotasamu",
+    "senses": [
+      "transfer point between services"
+    ],
+    "parts": [
+      "L960",
+      "L16382"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40155",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tetototasamu",
+    "senses": [
+      "boarding point"
+    ],
+    "parts": [
+      "L6908",
+      "L16382"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40156",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "vanekithokona",
+    "senses": [
+      "accessible shuttle"
+    ],
+    "parts": [
+      "L16215",
+      "L6881"
+    ],
+    "topic": "Local transport"
+  },
+  {
+    "id": "L40157",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "verimukorinu",
+    "senses": [
+      "recording level"
+    ],
+    "parts": [
+      "L872",
+      "L22005"
+    ],
+    "topic": "Measurement"
+  },
+  {
+    "id": "L40158",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "noshothelusavi",
+    "senses": [
+      "playback volume"
+    ],
+    "parts": [
+      "L22317",
+      "L860"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40159",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "sikunithukutu",
+    "senses": [
+      "interpretation channel"
+    ],
+    "parts": [
+      "L15846",
+      "L10895"
+    ],
+    "topic": "Technology"
+  },
+  {
+    "id": "L40160",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "nulivunakome",
+    "senses": [
+      "live caption"
+    ],
+    "parts": [
+      "L10606",
+      "L22315"
+    ],
+    "topic": "Digital design"
+  },
+  {
+    "id": "L40161",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "nakomeoshan",
+    "senses": [
+      "caption delay"
+    ],
+    "parts": [
+      "L22315",
+      "L568"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40162",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "tirenrekita",
+    "senses": [
+      "host track"
+    ],
+    "parts": [
+      "L169",
+      "L22322"
+    ],
+    "topic": "Digital design"
+  },
+  {
+    "id": "L40163",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "vaniarrekita",
+    "senses": [
+      "guest track"
+    ],
+    "parts": [
+      "L168",
+      "L22322"
+    ],
+    "topic": "Digital design"
+  },
+  {
+    "id": "L40164",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "kukusimateme",
+    "senses": [
+      "stargazing session"
+    ],
+    "parts": [
+      "L30642",
+      "L15222"
+    ],
+    "topic": "Education"
+  },
+  {
+    "id": "L40165",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "vosilthakeko",
+    "senses": [
+      "telescope’s angular field of view"
+    ],
+    "parts": [
+      "L3908",
+      "L10982"
+    ],
+    "topic": "Technology"
+  },
+  {
+    "id": "L40166",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "vosilnasati",
+    "senses": [
+      "telescope finder"
+    ],
+    "parts": [
+      "L3908",
+      "L22429"
+    ],
+    "topic": "Consumer devices"
+  },
+  {
+    "id": "L40167",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "memonotosimi",
+    "senses": [
+      "limiting magnitude"
+    ],
+    "parts": [
+      "L21812",
+      "L16376"
+    ],
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L40168",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "telarnukito",
+    "senses": [
+      "combined bill for a table"
+    ],
+    "parts": [
+      "L215",
+      "L698"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40169",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "ilannukito",
+    "senses": [
+      "separate bill for one diner"
+    ],
+    "parts": [
+      "L155",
+      "L698"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40170",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "lunikokovasun",
+    "senses": [
+      "portion intended for sharing"
+    ],
+    "parts": [
+      "L1700",
+      "L1037"
+    ],
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L40171",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "ilankovasun",
+    "senses": [
+      "single-serving portion"
+    ],
+    "parts": [
+      "L155",
+      "L1037"
+    ],
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L40172",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "nukitothukosi",
+    "senses": [
+      "bill total"
+    ],
+    "parts": [
+      "L698",
+      "L1414"
+    ],
+    "topic": "Shopping and services"
+  },
+  {
+    "id": "L40173",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "rushelimthukosi",
+    "senses": [
+      "sum of payments received"
+    ],
+    "parts": [
+      "L1430",
+      "L1414"
+    ],
+    "topic": "Shopping and services"
+  },
+  {
+    "id": "L40174",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "telarliriel",
+    "senses": [
+      "table number"
+    ],
+    "parts": [
+      "L215",
+      "L395"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40175",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "kokamesomenam",
+    "senses": [
+      "takeout order"
+    ],
+    "parts": [
+      "L30159",
+      "L1407"
+    ],
+    "topic": "Shopping and services"
+  },
+  {
+    "id": "L40176",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "kovasunteramu",
+    "senses": [
+      "portion size"
+    ],
+    "parts": [
+      "L1037",
+      "L1395"
+    ],
+    "topic": "Shopping and services"
+  },
+  {
+    "id": "L40177",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "kumalanel",
+    "senses": [
+      "cooking lesson"
+    ],
+    "parts": [
+      "L272",
+      "L379"
+    ],
+    "topic": "Work and study"
+  },
+  {
+    "id": "L40178",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "oshenulemotha",
+    "senses": [
+      "allergy warning"
+    ],
+    "parts": [
+      "L599",
+      "L2031"
+    ],
+    "topic": "Conversation"
+  },
+  {
+    "id": "L40179",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "kind": "compound",
+    "family": "compound",
+    "form": "meniselaki",
+    "senses": [
+      "dietary restriction"
+    ],
+    "parts": [
+      "L239",
+      "L15622"
+    ],
+    "topic": "Public administration"
   }
 ]

@@ -1,6 +1,6 @@
 # Core entries awaiting context
 
-2,886 active base entries have neither a direct glossed use nor a link as a component. Prioritize them in new translations. The list excludes attested components even if they have no standalone example.
+2,867 active base entries have neither a direct glossed use nor a link as a component. Prioritize them in new translations. The list excludes attested components even if they have no standalone example.
 
 |Entry|Form|First sense|Status|
 |---|---|---|---|
@@ -22,7 +22,6 @@
 |[L611](elarin.md#L611)|thosai|deaf|accepted|
 |[L744](elarin.md#L744)|riskai|brave|accepted|
 |[L754](elarin.md#L754)|tivora|rough (texture)|accepted|
-|[L888](elarin.md#L888)|oshakun|mute (audio)|accepted|
 |[L891](elarin.md#L891)|nosikul|chat|accepted|
 |[L896](elarin.md#L896)|lushemin|apologize|accepted|
 |[L897](elarin.md#L897)|uthoki|forgive|accepted|
@@ -48,7 +47,6 @@
 |[L998](elarin.md#L998)|oshamu|crutch|accepted|
 |[L999](elarin.md#L999)|thukena|plaster cast|accepted|
 |[L1017](elarin.md#L1017)|ulashom|iron (appliance)|accepted|
-|[L1037](elarin.md#L1037)|kovasun|portion|accepted|
 |[L1038](elarin.md#L1038)|rumathon|leftovers|accepted|
 |[L1062](elarin.md#L1062)|kusheta|embarrassed|accepted|
 |[L1063](elarin.md#L1063)|motharun|jealous|accepted|
@@ -64,7 +62,6 @@
 |[L1074](elarin.md#L1074)|lonuki|careful|accepted|
 |[L1078](elarin.md#L1078)|nerokan|familiar|accepted|
 |[L1079](elarin.md#L1079)|shavuti|strange|accepted|
-|[L1080](elarin.md#L1080)|kimoran|clear (easy to understand)|accepted|
 |[L1081](elarin.md#L1081)|thulavi|unclear (speech)|accepted|
 |[L1082](elarin.md#L1082)|votamul|audible|accepted|
 |[L1085](elarin.md#L1085)|lothivan|hoarse|accepted|
@@ -83,7 +80,6 @@
 |[L1282](elarin.md#L1282)|mesulim|wring out|accepted|
 |[L1284](elarin.md#L1284)|lumitho|shake|accepted|
 |[L1285](elarin.md#L1285)|levirul|stack|accepted|
-|[L1288](elarin.md#L1288)|rivetal|stain|accepted|
 |[L1290](elarin.md#L1290)|motuvem|crumb|accepted|
 |[L1291](elarin.md#L1291)|movesi|grease|accepted|
 |[L1293](elarin.md#L1293)|rishole|rag|accepted|
@@ -104,7 +100,6 @@
 |[L1365](elarin.md#L1365)|tonika|loosen|accepted|
 |[L1370](elarin.md#L1370)|suriva|unplug|accepted|
 |[L1378](elarin.md#L1378)|loritun|bend|accepted|
-|[L1379](elarin.md#L1379)|litutha|tear (rip)|accepted|
 |[L1380](elarin.md#L1380)|tunile|crack (verb)|accepted|
 |[L1382](elarin.md#L1382)|lusatho|untie|accepted|
 |[L1383](elarin.md#L1383)|shathoku|wrap|accepted|
@@ -159,7 +154,6 @@
 |[L1575](elarin.md#L1575)|masovu|check in|accepted|
 |[L1576](elarin.md#L1576)|vatune|check out (hotel)|accepted|
 |[L1577](elarin.md#L1577)|sukemi|unpack|accepted|
-|[L1578](elarin.md#L1578)|maletun|guide (verb)|accepted|
 |[L1579](elarin.md#L1579)|sumeti|point (gesture)|accepted|
 |[L1582](elarin.md#L1582)|kilomun|wave (gesture)|accepted|
 |[L1583](elarin.md#L1583)|tithesum|nod|accepted|
@@ -252,7 +246,6 @@
 |[L2083](elarin.md#L2083)|soshemi|rephrase|accepted|
 |[L2088](elarin.md#L2088)|norilal|emphasize|accepted|
 |[L2089](elarin.md#L2089)|vushilen|omit|accepted|
-|[L2090](elarin.md#L2090)|shekithul|include|accepted|
 |[L2091](elarin.md#L2091)|toseshi|confuse (verb)|accepted|
 |[L2092](elarin.md#L2092)|metaso|continue|accepted|
 |[L2094](elarin.md#L2094)|misalu|resume|accepted|
@@ -591,7 +584,6 @@
 |[L3962](elarin.md#L3962)|tulir|afterword|accepted|
 |[L3963](elarin.md#L3963)|mokil|errata|accepted|
 |[L3964](elarin.md#L3964)|nuvir|proofread|accepted|
-|[L3966](elarin.md#L3966)|lolas|endpaper|accepted|
 |[L3967](elarin.md#L3967)|vovom|watermark (paper)|accepted|
 |[L3971](elarin.md#L3971)|sathis|blot (ink)|accepted|
 |[L3972](elarin.md#L3972)|kirol|scribe|accepted|
@@ -854,7 +846,6 @@
 |[L10745](elarin.md#L10745)|thurisi|landing on stairs|accepted|
 |[L10747](elarin.md#L10747)|ituro|riser|accepted|
 |[L10748](elarin.md#L10748)|vemumi|balustrade|accepted|
-|[L10749](elarin.md#L10749)|ikovo|pedestal|accepted|
 |[L10750](elarin.md#L10750)|tirike|cornice|accepted|
 |[L10751](elarin.md#L10751)|utimo|downspout|accepted|
 |[L10755](elarin.md#L10755)|thoravu|manhole|accepted|
@@ -910,7 +901,6 @@
 |[L10930](elarin.md#L10930)|thuvoso|core|accepted|
 |[L10931](elarin.md#L10931)|thunune|winding|accepted|
 |[L10983](elarin.md#L10983)|thulilu|clearance|accepted|
-|[L10986](elarin.md#L10986)|olate|crack|accepted|
 |[L10987](elarin.md#L10987)|etenu|corrosion|accepted|
 |[L10988](elarin.md#L10988)|ikuve|wear|accepted|
 |[L10995](elarin.md#L10995)|tumotu|fabrication|accepted|
@@ -1262,7 +1252,6 @@
 |[L15836](elarin.md#L15836)|remeni|contribution|proposed|
 |[L15837](elarin.md#L15837)|sakemu|bequest|proposed|
 |[L15841](elarin.md#L15841)|roliti|pantry (community food service)|proposed|
-|[L15846](elarin.md#L15846)|sikuni|interpretation (languages)|proposed|
 |[L15847](elarin.md#L15847)|romosi|festivity|proposed|
 |[L15850](elarin.md#L15850)|ruveki|observance (custom)|proposed|
 |[L15852](elarin.md#L15852)|nutavu|pageant|proposed|
@@ -1552,12 +1541,9 @@
 |[L22305](elarin.md#L22305)|rushasa|undo command|proposed|
 |[L22306](elarin.md#L22306)|solera|redo command|proposed|
 |[L22310](elarin.md#L22310)|ranuve|keyframe|proposed|
-|[L22315](elarin.md#L22315)|nakome|caption (video)|proposed|
 |[L22324](elarin.md#L22324)|soshuno|monaural|proposed|
 |[L22326](elarin.md#L22326)|rokashu|equalizer (audio)|proposed|
 |[L22327](elarin.md#L22327)|nilaso|mixer (audio)|proposed|
-|[L22328](elarin.md#L22328)|nushure|gain (audio)|proposed|
-|[L22331](elarin.md#L22331)|rothuli|distortion (audio)|proposed|
 |[L22335](elarin.md#L22335)|romoshu|home page|proposed|
 |[L22350](elarin.md#L22350)|netosu|session (network)|proposed|
 |[L22365](elarin.md#L22365)|ruseki|roaming (mobile service)|proposed|
@@ -1586,7 +1572,6 @@
 |[L22425](elarin.md#L22425)|neshika|docking station|proposed|
 |[L22426](elarin.md#L22426)|nulire|peripheral (computer)|proposed|
 |[L22428](elarin.md#L22428)|nuvimi|camcorder|proposed|
-|[L22429](elarin.md#L22429)|nasati|viewfinder|proposed|
 |[L22431](elarin.md#L22431)|nushere|aperture (camera)|proposed|
 |[L22434](elarin.md#L22434)|nothale|autofocus|proposed|
 |[L22436](elarin.md#L22436)|navemu|image stabilization|proposed|
@@ -1881,7 +1866,6 @@
 |[L30551](elarin.md#L30551)|lokori|outgoings|proposed|
 |[L30554](elarin.md#L30554)|kurama|overpayment|proposed|
 |[L30555](elarin.md#L30555)|lalola|underpayment|proposed|
-|[L30556](elarin.md#L30556)|kisatu|service charge|proposed|
 |[L30557](elarin.md#L30557)|kolevu|cover charge|proposed|
 |[L30558](elarin.md#L30558)|kosara|subtotal|proposed|
 |[L30559](elarin.md#L30559)|manini|markdown (price)|proposed|
@@ -1907,7 +1891,6 @@
 |[L30579](elarin.md#L30579)|misala|exchange rate|proposed|
 |[L30580](elarin.md#L30580)|kilavu|principal (loan)|proposed|
 |[L30581](elarin.md#L30581)|monona|lender|proposed|
-|[L30582](elarin.md#L30582)|lalumo|borrower|proposed|
 |[L30583](elarin.md#L30583)|livisa|debtor|proposed|
 |[L30584](elarin.md#L30584)|moteno|creditor|proposed|
 |[L30585](elarin.md#L30585)|kireko|co-signer|proposed|
@@ -2309,7 +2292,6 @@
 |[L31155](elarin.md#L31155)|ninali|conservator (art)|proposed|
 |[L31160](elarin.md#L31160)|nisiru|retrospective (exhibition)|proposed|
 |[L31161](elarin.md#L31161)|sikita|atelier|proposed|
-|[L31162](elarin.md#L31162)|solima|display case|proposed|
 |[L31163](elarin.md#L31163)|raraki|plinth|proposed|
 |[L31164](elarin.md#L31164)|noreko|mannequin|proposed|
 |[L31165](elarin.md#L31165)|sekovi|firing (pottery)|proposed|
@@ -2356,7 +2338,6 @@
 |[L31222](elarin.md#L31222)|namatu|composition (essay)|proposed|
 |[L31223](elarin.md#L31223)|soleta|memorization|proposed|
 |[L31224](elarin.md#L31224)|retuse|librarianship|proposed|
-|[L31226](elarin.md#L31226)|numome|cataloging|proposed|
 |[L31227](elarin.md#L31227)|serivu|indexing|proposed|
 |[L31228](elarin.md#L31228)|suteru|reference book|proposed|
 |[L31229](elarin.md#L31229)|sururo|humanities|proposed|

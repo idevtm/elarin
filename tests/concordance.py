@@ -30,12 +30,12 @@ def audit():
     for meaning,ids in shared.items():
         if len(ids)>1:
             assert f"- {meaning} — " in report,meaning
-    for name in ("explain","transfer"):
+    for name in ("explain","transfer","specialist"):
         for t in data(name):
             assert all(i in lex for i in t["terms"])
             assert all(i in records for i in t["lines"])
             assert len(t["options"])==3 and len(set(t["options"]))==3
-            if t["field"]=="Conversation":
+            if t["field"]=="Conversation" or "speakers" in t:
                 assert len(t["speakers"])==len(t["lines"]),t["id"]
     print(f"Checked {len(found)} ambiguous boundaries and {sum(len(v)>1 for v in shared.values())} shared senses")
 

@@ -26,3 +26,18 @@ Use the [unseen texts](../generated/transfer.md) before the [editorial models](.
 ### Test a word boundary
 
 Open *Elarin* in the dictionary. First follow *Ela* and *Rin*, then open **Other possible spelling splits**. The letters also divide into *e* and *larin*, but “and school” does not explain the name. Try *kavikivel*. Check how the listed pieces produce “training time” before trusting a familiar-looking word at the start. See the [complete spelling audit](../generated/coverage.md#competing-boundaries).
+
+## Field cases
+
+Choose **Field cases** for twelve short tasks. Before opening the [models](../generated/specialist-key.md), use the [blind packet](../generated/specialist.md) to work out who is speaking, where the information came from and what remains unknown.
+
+|Situation|Listen for|
+|---|---|
+|Archive|Shelf number versus box number, duplicate record versus original document|
+|Water and weather|Measurement site versus depth, observation date versus report date|
+|Passenger service|A platform change versus a time change, boarding versus transfer assistance|
+|Audio|Guest versus host track, a caption delay versus a sound problem|
+|Astronomy|Scheduled sessions versus nights, finder versus eyepiece|
+|Hospitality|Number of portions versus plates, bill total versus payments received|
+
+Select a specialist word in the dictionary to see the translation need. The [full register](../generated/specialties.md) connects each proposal to its specific use. The exercise models illustrate meaning. They are fictional examples, not operational instructions or claims about a particular service.

@@ -1,0 +1,296 @@
+[
+  {
+    "id": "Z01",
+    "field": "Archives",
+    "title": "One box, two numbers",
+    "prompt": "Which number changed?",
+    "model": "The shelf label needs the new shelf number. The box keeps its original number. Both locations belong in the relocation record.",
+    "options": [
+      "The shelf number",
+      "The box number",
+      "The catalog number"
+    ],
+    "correct": 0,
+    "clue": "Compare the subjects before vaira and ne vaira.",
+    "terms": [
+      "L40005",
+      "L40007",
+      "L40010"
+    ],
+    "lines": [
+      "D30606",
+      "D30607",
+      "D30608",
+      "D30609"
+    ]
+  },
+  {
+    "id": "Z02",
+    "field": "Archives",
+    "title": "Correcting a copy",
+    "prompt": "What was corrected?",
+    "model": "The librarian corrected a copy of the database record, leaving the original document unchanged. The passage gives no update about the master database.",
+    "options": [
+      "The original document",
+      "The manuscript binding",
+      "The duplicate record"
+    ],
+    "correct": 2,
+    "clue": "Find the object of meshatin and compare it with thuvota.",
+    "terms": [
+      "L40002",
+      "L40055",
+      "L1470"
+    ],
+    "lines": [
+      "D30610",
+      "D30611",
+      "D30612"
+    ]
+  },
+  {
+    "id": "Z03",
+    "field": "Hydrology",
+    "title": "Two observation sites",
+    "prompt": "Which measurement changed between sites?",
+    "model": "The sensor depth is two meters at both sites. The readings are ten upstream and eight downstream. The passage gives neither a temperature scale nor a cause.",
+    "options": [
+      "The date",
+      "The temperature",
+      "The sensor depth"
+    ],
+    "correct": 1,
+    "clue": "Compare the unit after the depth numbers with the words for temperature.",
+    "terms": [
+      "L40074",
+      "L11153",
+      "L40082"
+    ],
+    "lines": [
+      "D30613",
+      "D30614",
+      "D30615",
+      "D30616"
+    ]
+  },
+  {
+    "id": "Z04",
+    "field": "Weather",
+    "title": "When was it observed?",
+    "prompt": "Which date should a reader enter for the observation?",
+    "model": "Rainfall was measured yesterday. Today is the report date. Tomorrow is when the speakers plan to check the forecast.",
+    "options": [
+      "Tomorrow",
+      "Today",
+      "Yesterday"
+    ],
+    "correct": 2,
+    "clue": "The observation and the writing happened on different days.",
+    "terms": [
+      "L40112",
+      "L6825",
+      "L689"
+    ],
+    "lines": [
+      "D30617",
+      "D30618",
+      "D30619",
+      "D30620"
+    ]
+  },
+  {
+    "id": "Z05",
+    "field": "Passenger service",
+    "title": "Same departure, different platform",
+    "prompt": "What changed for passengers?",
+    "model": "The station announced a different boarding platform. The scheduled departure time stays the same.",
+    "options": [
+      "The departure platform",
+      "The station name",
+      "The time of departure"
+    ],
+    "correct": 0,
+    "clue": "Listen for the negation before the last verb.",
+    "terms": [
+      "L40122",
+      "L40126",
+      "L21469"
+    ],
+    "lines": [
+      "D30621",
+      "D30622",
+      "D30623"
+    ]
+  },
+  {
+    "id": "Z06",
+    "field": "Passenger service",
+    "title": "Changing trains",
+    "prompt": "Which help does the traveler request?",
+    "model": "The traveler asks for help with a transfer, distinct from assistance with boarding. A request has been made, but no meeting point is confirmed.",
+    "options": [
+      "Finding a new ticket",
+      "Boarding only",
+      "Changing services"
+    ],
+    "correct": 2,
+    "clue": "Separate the two questions. The first asks about boarding.",
+    "terms": [
+      "L40133",
+      "L40134",
+      "L40137"
+    ],
+    "lines": [
+      "D30624",
+      "D30625",
+      "D30626"
+    ],
+    "speakers": "ABB"
+  },
+  {
+    "id": "Z07",
+    "field": "Audio",
+    "title": "Two voices, two tracks",
+    "prompt": "Which recording needs attention?",
+    "model": "The host’s voice is clear. Only the guest’s track is named as the place where an echo is heard. The recording does not tell us what caused it.",
+    "options": [
+      "The host track",
+      "The guest track",
+      "Both tracks"
+    ],
+    "correct": 1,
+    "clue": "Listen for the location after en.",
+    "terms": [
+      "L40162",
+      "L40163",
+      "L22329"
+    ],
+    "lines": [
+      "D30627",
+      "D30628",
+      "D30629"
+    ]
+  },
+  {
+    "id": "Z08",
+    "field": "Audio",
+    "title": "After the speaker",
+    "prompt": "What is late?",
+    "model": "The speaker is audible now. The two-second delay belongs to the live captions. Turning up the volume would not change the stated timing.",
+    "options": [
+      "The departure",
+      "The sound",
+      "The captions"
+    ],
+    "correct": 2,
+    "clue": "What does the two-second count describe?",
+    "terms": [
+      "L40161",
+      "L40160",
+      "L40158"
+    ],
+    "lines": [
+      "D30630",
+      "D30631",
+      "D30632"
+    ]
+  },
+  {
+    "id": "Z09",
+    "field": "Astronomy",
+    "title": "An observing session",
+    "prompt": "What has the club postponed?",
+    "model": "Two sessions can take place during one night. The number of sessions alone does not tell us how many nights the club had planned.",
+    "options": [
+      "Two sessions",
+      "Two years",
+      "A telescope repair"
+    ],
+    "correct": 0,
+    "clue": "Count the scheduling units after tu.",
+    "terms": [
+      "L40164",
+      "L23865",
+      "L3908"
+    ],
+    "lines": [
+      "D30633",
+      "D30634",
+      "D30635"
+    ],
+    "speakers": "ABA"
+  },
+  {
+    "id": "Z10",
+    "field": "Astronomy",
+    "title": "Finding a star",
+    "prompt": "Where can the observer see the star?",
+    "model": "The star appears in the finder, but the observer cannot see it through the main eyepiece. This does not establish a fault in either instrument.",
+    "options": [
+      "In the eyepiece only",
+      "In the finder only",
+      "In both"
+    ],
+    "correct": 1,
+    "clue": "Follow the negation in the second clause.",
+    "terms": [
+      "L40166",
+      "L25079",
+      "L40165"
+    ],
+    "lines": [
+      "D30636",
+      "D30637",
+      "D30638"
+    ]
+  },
+  {
+    "id": "Z11",
+    "field": "Hospitality",
+    "title": "One dish, two plates",
+    "prompt": "What should the server bring?",
+    "model": "The guests request one shared portion and two plates. The number of plates alone does not establish how many people will eat.",
+    "options": [
+      "Two individual servings",
+      "One shared portion and one plate",
+      "One shared portion and two plates"
+    ],
+    "correct": 2,
+    "clue": "Listen for the contrast between ena and tu.",
+    "terms": [
+      "L40170",
+      "L40171",
+      "L227"
+    ],
+    "lines": [
+      "D30639",
+      "D30640",
+      "D30641"
+    ],
+    "speakers": "ABB"
+  },
+  {
+    "id": "Z12",
+    "field": "Hospitality",
+    "title": "A partial payment",
+    "prompt": "How many units are still due?",
+    "model": "The bill is thirty and the sum of payments so far is twenty. The difference is ten. The text does not say who will pay it.",
+    "options": [
+      "Ten",
+      "Twenty",
+      "Thirty"
+    ],
+    "correct": 0,
+    "clue": "Listen separately for nukito and rushelim.",
+    "terms": [
+      "L40172",
+      "L40173",
+      "L40168"
+    ],
+    "lines": [
+      "D30642",
+      "D30643",
+      "D30644"
+    ]
+  }
+]

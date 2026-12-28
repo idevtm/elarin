@@ -27,7 +27,7 @@ function workshop(){
  heading("Workshop");
  const groups=DATA.workshop;
  const pages=Object.keys(groups);
- const titles={explain:"Explain an idea",transfer:"Words in context"};
+ const titles={explain:"Explain an idea",transfer:"Words in context",specialist:"Field cases"};
  state.workshop??={};
  view.innerHTML='<div class="links" id="series"></div><div class="grid library"><div><p class="muted" id="done"></p><div class="list" id="workMenu"></div></div><article id="exercise" class="panel"></article></div>';
  const menu=$("#workMenu"),card=$("#exercise");
@@ -51,7 +51,7 @@ function workshop(){
        '<p>Listen or tap a word for help. Explain the passage aloud before you choose.</p>'+
        task.lines.map((id,i)=>{
          const r=records.get(id);
-         const role=task.field==="Conversation"?'<small>'+"AB"[i%2]+' · </small>':"";
+         const role=task.speakers?'<small>'+task.speakers[i]+' · </small>':"";
          return '<section><div class="line">'+role+r.text.split(/\s+/).map((token,j)=>'<button data-term="'+r.words[j]+'">'+safe(token)+'</button>').join(" ")+'</div>'+listen(id).replace('</div>','<button data-words="'+id+'">Word by word</button></div>')+'</section>';
        }).join("")+'<div id="definition" class="muted" role="status"></div><hr><h3>'+safe(task.prompt)+'</h3>'+
        '<div class="choices">'+task.options.map((x,i)=>'<button data-response="'+i+'">'+safe(x)+'</button>').join("")+'</div>'+
