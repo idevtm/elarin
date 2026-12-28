@@ -11,14 +11,18 @@ def pages(entries, corpus):
                "Status applies to the analysis. Only the owner can approve entries.", "", spelling, "",
                "|Form|Reading|Senses|ID|Status|", "|---|---|---|---|---|"]
     reverse = ["# English → Elarin · review edition", "", spelling, "", "|Sense|Form|Entry|", "|---|---|---|"]
+    groups = {}
     senses = []
     for row in ordered:
         if row["status"] == "retired":
             continue
         rid, form = row["id"], row["form"]
+        topic = row.get("topic", "Founding and core vocabulary")
+        groups.setdefault(topic, []).append(f'|[{form}](elarin.md#{rid})|{ipa(form)}|{" · ".join(row["senses"])}|')
         anchor = f'<a id="{rid}"></a>'
         forward.append(f'|{anchor}{form}|{ipa(form)}|{" · ".join(row["senses"])}|{rid}|{row["status"]}|')
         senses.extend((sense, form, rid) for sense in row["senses"])
+    senses.extend([("my (after the noun)", "na mi", "L044"), ("your (one listener, after the noun)", "na ti", "L044")])
     for sense, form, rid in sorted(senses, key=lambda x: (x[0].casefold(), x[1].casefold(), x[2])):
         reverse.append(f"|{sense}|{form}|[{rid}](elarin.md#{rid})|")
     examples = ["# Analyzed examples · review edition", "",
@@ -32,8 +36,11 @@ def pages(entries, corpus):
         rules = [f"[{g}](../docs/grammar.md#{g})" for g in row["rules"]]
         examples.extend([f'### {row["id"]} · {row["origin"]}', "", " ".join(links)+"  ",
                          " · ".join(row["gloss"])+"  ", row["english"], "", " ".join(rules), ""])
+    topics = ["# Vocabulary by topic", "", "Follow any form to its status and stable ID. Core words are grouped separately.", ""]
+    for topic, rows in sorted(groups.items()):
+        topics.extend([f"## {topic}", "", "|Word|Pronunciation|English|", "|---|---|---|", *rows, ""])
     return {f"generated/{name}.md": "\n".join(lines).rstrip()+"\n"
-            for name, lines in zip(("elarin", "english", "examples"), (forward, reverse, examples))}
+            for name, lines in zip(("elarin", "english", "examples", "topics"), (forward, reverse, examples, topics))}
 
 
 if __name__ == "__main__":

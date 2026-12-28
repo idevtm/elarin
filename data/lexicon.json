@@ -51,7 +51,8 @@
     "form": "Aer",
     "kind": "root",
     "senses": [
-      "Sky"
+      "Sky",
+      "sky (compound root)"
     ],
     "parts": []
   },
@@ -434,7 +435,7 @@
     "form": "Aera",
     "kind": "word",
     "senses": [
-      "sky"
+      "sky (standalone noun)"
     ],
     "parts": null
   },
@@ -1083,7 +1084,8 @@
     "form": "lu",
     "kind": "word",
     "senses": [
-      "future"
+      "future",
+      "will (future)"
     ],
     "parts": null
   },
@@ -1998,5 +2000,5092 @@
       "kilogram"
     ],
     "parts": null
+  },
+  {
+    "id": "L155",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ilan",
+    "kind": "word",
+    "senses": [
+      "person"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L156",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "savi",
+    "kind": "word",
+    "senses": [
+      "adult"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L157",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lini",
+    "kind": "word",
+    "senses": [
+      "baby"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L158",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nemi",
+    "kind": "word",
+    "senses": [
+      "parent"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L159",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lora",
+    "kind": "word",
+    "senses": [
+      "grandmother"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L160",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "toran",
+    "kind": "word",
+    "senses": [
+      "grandfather"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L161",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "seniar",
+    "kind": "word",
+    "senses": [
+      "grandparent"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L162",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "miri",
+    "kind": "word",
+    "senses": [
+      "daughter"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L163",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tari",
+    "kind": "word",
+    "senses": [
+      "son"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L164",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "keli",
+    "kind": "word",
+    "senses": [
+      "sister"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L165",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "naro",
+    "kind": "word",
+    "senses": [
+      "brother"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L166",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "saira",
+    "kind": "word",
+    "senses": [
+      "partner"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L167",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lavi",
+    "kind": "word",
+    "senses": [
+      "neighbor"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L168",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vaniar",
+    "kind": "word",
+    "senses": [
+      "guest"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L169",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tiren",
+    "kind": "word",
+    "senses": [
+      "host"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L170",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "maren",
+    "kind": "word",
+    "senses": [
+      "teacher"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L171",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "selin",
+    "kind": "word",
+    "senses": [
+      "student"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L172",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kiran",
+    "kind": "word",
+    "senses": [
+      "doctor"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L173",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lemi",
+    "kind": "word",
+    "senses": [
+      "nurse"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L174",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nari",
+    "kind": "word",
+    "senses": [
+      "stranger"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L175",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "romi",
+    "kind": "word",
+    "senses": [
+      "cousin"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L176",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sorin",
+    "kind": "word",
+    "senses": [
+      "group"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L177",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "talar",
+    "kind": "word",
+    "senses": [
+      "traveler"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L178",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "maliar",
+    "kind": "word",
+    "senses": [
+      "helper"
+    ],
+    "parts": null,
+    "topic": "People"
+  },
+  {
+    "id": "L179",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "karin",
+    "kind": "word",
+    "senses": [
+      "body"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L180",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "talaen",
+    "kind": "word",
+    "senses": [
+      "head"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L181",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mina",
+    "kind": "word",
+    "senses": [
+      "face"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L182",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sili",
+    "kind": "word",
+    "senses": [
+      "eye"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L183",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kora",
+    "kind": "word",
+    "senses": [
+      "ear"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L184",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nasi",
+    "kind": "word",
+    "senses": [
+      "nose"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L185",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lami",
+    "kind": "word",
+    "senses": [
+      "mouth"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L186",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tani",
+    "kind": "word",
+    "senses": [
+      "tooth"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L187",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nira",
+    "kind": "word",
+    "senses": [
+      "tongue"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L188",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sari",
+    "kind": "word",
+    "senses": [
+      "hair"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L189",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mati",
+    "kind": "word",
+    "senses": [
+      "hand"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L190",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lera",
+    "kind": "word",
+    "senses": [
+      "arm"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L191",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tami",
+    "kind": "word",
+    "senses": [
+      "leg"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L192",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tariun",
+    "kind": "word",
+    "senses": [
+      "foot"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L193",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "moraen",
+    "kind": "word",
+    "senses": [
+      "heart"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L194",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "viraen",
+    "kind": "word",
+    "senses": [
+      "breath"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L195",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sorinai",
+    "kind": "word",
+    "senses": [
+      "blood"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L196",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vesa",
+    "kind": "word",
+    "senses": [
+      "skin"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L197",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nimaen",
+    "kind": "word",
+    "senses": [
+      "back (body)"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L198",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mori",
+    "kind": "word",
+    "senses": [
+      "stomach"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L199",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "toraen",
+    "kind": "word",
+    "senses": [
+      "throat"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L200",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "suren",
+    "kind": "word",
+    "senses": [
+      "pain"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L201",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lema",
+    "kind": "word",
+    "senses": [
+      "medicine"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L202",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sama",
+    "kind": "word",
+    "senses": [
+      "sick"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L203",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lenae",
+    "kind": "word",
+    "senses": [
+      "healthy"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L204",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nirae",
+    "kind": "word",
+    "senses": [
+      "tired"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L205",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "maki",
+    "kind": "word",
+    "senses": [
+      "hurt"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L206",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sumi",
+    "kind": "word",
+    "senses": [
+      "rest"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L207",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sairaen",
+    "kind": "word",
+    "senses": [
+      "fever"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L208",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "shira",
+    "kind": "word",
+    "senses": [
+      "wash"
+    ],
+    "parts": null,
+    "topic": "Body and health"
+  },
+  {
+    "id": "L209",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "torin",
+    "kind": "word",
+    "senses": [
+      "room"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L210",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lenaer",
+    "kind": "word",
+    "senses": [
+      "door"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L211",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "liren",
+    "kind": "word",
+    "senses": [
+      "window"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L212",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "taren",
+    "kind": "word",
+    "senses": [
+      "wall"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L213",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mera",
+    "kind": "word",
+    "senses": [
+      "floor"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L214",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "serin",
+    "kind": "word",
+    "senses": [
+      "roof"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L215",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "telar",
+    "kind": "word",
+    "senses": [
+      "table"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L216",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "navi",
+    "kind": "word",
+    "senses": [
+      "chair"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L217",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sima",
+    "kind": "word",
+    "senses": [
+      "bed"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L218",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "milai",
+    "kind": "word",
+    "senses": [
+      "blanket"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L219",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rani",
+    "kind": "word",
+    "senses": [
+      "pillow"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L220",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "marenai",
+    "kind": "word",
+    "senses": [
+      "kitchen"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L221",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lurai",
+    "kind": "word",
+    "senses": [
+      "bathroom"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L222",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "norai",
+    "kind": "word",
+    "senses": [
+      "lamp"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L223",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "selar",
+    "kind": "word",
+    "senses": [
+      "key"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L224",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "turi",
+    "kind": "word",
+    "senses": [
+      "bag"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L225",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sorna",
+    "kind": "word",
+    "senses": [
+      "box"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L226",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lomi",
+    "kind": "word",
+    "senses": [
+      "cup",
+      "cupful"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L227",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "varael",
+    "kind": "word",
+    "senses": [
+      "plate"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L228",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tisi",
+    "kind": "word",
+    "senses": [
+      "spoon"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L229",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kiri",
+    "kind": "word",
+    "senses": [
+      "knife"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L230",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "laviur",
+    "kind": "word",
+    "senses": [
+      "fork"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L231",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "senaer",
+    "kind": "word",
+    "senses": [
+      "bowl"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L232",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "meri",
+    "kind": "word",
+    "senses": [
+      "towel"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L233",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ralin",
+    "kind": "word",
+    "senses": [
+      "soap"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L234",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mila",
+    "kind": "word",
+    "senses": [
+      "shirt"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L235",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "teliar",
+    "kind": "word",
+    "senses": [
+      "coat"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L236",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nisa",
+    "kind": "word",
+    "senses": [
+      "shoe"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L237",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lorai",
+    "kind": "word",
+    "senses": [
+      "hat"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L238",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "karo",
+    "kind": "word",
+    "senses": [
+      "clothing"
+    ],
+    "parts": null,
+    "topic": "Home"
+  },
+  {
+    "id": "L239",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "meni",
+    "kind": "word",
+    "senses": [
+      "food"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L240",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "norae",
+    "kind": "word",
+    "senses": [
+      "meal"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L241",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "arunal",
+    "kind": "word",
+    "senses": [
+      "breakfast"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L242",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lirun",
+    "kind": "word",
+    "senses": [
+      "lunch"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L243",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "savel",
+    "kind": "word",
+    "senses": [
+      "dinner"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L244",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lima",
+    "kind": "word",
+    "senses": [
+      "milk"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L245",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tavi",
+    "kind": "word",
+    "senses": [
+      "tea"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L246",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kavi",
+    "kind": "word",
+    "senses": [
+      "coffee"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L247",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "maliun",
+    "kind": "word",
+    "senses": [
+      "juice"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L248",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "marai",
+    "kind": "word",
+    "senses": [
+      "fruit"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L249",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lasi",
+    "kind": "word",
+    "senses": [
+      "vegetable"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L250",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "selun",
+    "kind": "word",
+    "senses": [
+      "rice"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L251",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tori",
+    "kind": "word",
+    "senses": [
+      "fish"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L252",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kara",
+    "kind": "word",
+    "senses": [
+      "meat"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L253",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lenaun",
+    "kind": "word",
+    "senses": [
+      "egg"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L254",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "silu",
+    "kind": "word",
+    "senses": [
+      "cheese"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L255",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "molu",
+    "kind": "word",
+    "senses": [
+      "salt"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L256",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "saiarun",
+    "kind": "word",
+    "senses": [
+      "sugar"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L257",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "miel",
+    "kind": "word",
+    "senses": [
+      "honey"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L258",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "narin",
+    "kind": "word",
+    "senses": [
+      "oil"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L259",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "saliar",
+    "kind": "word",
+    "senses": [
+      "potato"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L260",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "luki",
+    "kind": "word",
+    "senses": [
+      "onion"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L261",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "meli",
+    "kind": "word",
+    "senses": [
+      "tomato"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L262",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "saria",
+    "kind": "word",
+    "senses": [
+      "carrot"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L263",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tirai",
+    "kind": "word",
+    "senses": [
+      "bean"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L264",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "moru",
+    "kind": "word",
+    "senses": [
+      "nut"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L265",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "liri",
+    "kind": "word",
+    "senses": [
+      "cake"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L266",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sairen",
+    "kind": "word",
+    "senses": [
+      "sweet"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L267",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "malen",
+    "kind": "word",
+    "senses": [
+      "sour"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L268",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lume",
+    "kind": "word",
+    "senses": [
+      "hot"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L269",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "siraen",
+    "kind": "word",
+    "senses": [
+      "cold"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L270",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "milaen",
+    "kind": "word",
+    "senses": [
+      "hungry"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L271",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tarai",
+    "kind": "word",
+    "senses": [
+      "thirsty"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L272",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kuma",
+    "kind": "word",
+    "senses": [
+      "cook"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L273",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tina",
+    "kind": "word",
+    "senses": [
+      "cut"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L274",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "muna",
+    "kind": "word",
+    "senses": [
+      "taste"
+    ],
+    "parts": null,
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L275",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "valin",
+    "kind": "word",
+    "senses": [
+      "city"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L276",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lona",
+    "kind": "word",
+    "senses": [
+      "village"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L277",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "torel",
+    "kind": "word",
+    "senses": [
+      "country"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L278",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "siran",
+    "kind": "word",
+    "senses": [
+      "street"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L279",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nurin",
+    "kind": "word",
+    "senses": [
+      "bridge"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L280",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "relai",
+    "kind": "word",
+    "senses": [
+      "station"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L281",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "larin",
+    "kind": "word",
+    "senses": [
+      "school"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L282",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "miren",
+    "kind": "word",
+    "senses": [
+      "hospital"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L283",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "serai",
+    "kind": "word",
+    "senses": [
+      "shop"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L284",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "turan",
+    "kind": "word",
+    "senses": [
+      "hotel"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L285",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "selaiar",
+    "kind": "word",
+    "senses": [
+      "park"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L286",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "varin",
+    "kind": "word",
+    "senses": [
+      "airport"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L287",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tavin",
+    "kind": "word",
+    "senses": [
+      "train"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L288",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "noka",
+    "kind": "word",
+    "senses": [
+      "bus"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L289",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "veri",
+    "kind": "word",
+    "senses": [
+      "car"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L290",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "loki",
+    "kind": "word",
+    "senses": [
+      "bicycle"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L291",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nave",
+    "kind": "word",
+    "senses": [
+      "sea"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L292",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "liraen",
+    "kind": "word",
+    "senses": [
+      "river"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L293",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sanai",
+    "kind": "word",
+    "senses": [
+      "lake"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L294",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "isla",
+    "kind": "word",
+    "senses": [
+      "island"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L295",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "teraen",
+    "kind": "word",
+    "senses": [
+      "mountain"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L296",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "loraen",
+    "kind": "word",
+    "senses": [
+      "forest"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L297",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kalen",
+    "kind": "word",
+    "senses": [
+      "beach"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L298",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tenai",
+    "kind": "word",
+    "senses": [
+      "map"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L299",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lirenai",
+    "kind": "word",
+    "senses": [
+      "ticket"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L300",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vasi",
+    "kind": "word",
+    "senses": [
+      "north"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L301",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nesi",
+    "kind": "word",
+    "senses": [
+      "south"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L302",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sori",
+    "kind": "word",
+    "senses": [
+      "east"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L303",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "meriil",
+    "kind": "word",
+    "senses": [
+      "west"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L304",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "salen",
+    "kind": "word",
+    "senses": [
+      "near"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L305",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "talu",
+    "kind": "word",
+    "senses": [
+      "far"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L306",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "torael",
+    "kind": "word",
+    "senses": [
+      "straight ahead"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L307",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nai",
+    "kind": "word",
+    "senses": [
+      "here"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L308",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "toiur",
+    "kind": "word",
+    "senses": [
+      "there"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L309",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nalan",
+    "kind": "word",
+    "senses": [
+      "inside"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L310",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rala",
+    "kind": "word",
+    "senses": [
+      "outside"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L311",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "talael",
+    "kind": "word",
+    "senses": [
+      "above"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L312",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "soma",
+    "kind": "word",
+    "senses": [
+      "below"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L313",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "navel",
+    "kind": "word",
+    "senses": [
+      "between"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L314",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lorel",
+    "kind": "word",
+    "senses": [
+      "behind"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L315",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "serael",
+    "kind": "word",
+    "senses": [
+      "in front of"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L316",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kaviun",
+    "kind": "word",
+    "senses": [
+      "beside"
+    ],
+    "parts": null,
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L317",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "miraiar",
+    "kind": "word",
+    "senses": [
+      "sun"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L318",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "valai",
+    "kind": "word",
+    "senses": [
+      "cloud"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L319",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tiraen",
+    "kind": "word",
+    "senses": [
+      "rain"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L320",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sunal",
+    "kind": "word",
+    "senses": [
+      "snow"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L321",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "liriun",
+    "kind": "word",
+    "senses": [
+      "wind"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L322",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "miraun",
+    "kind": "word",
+    "senses": [
+      "storm"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L323",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "saraen",
+    "kind": "word",
+    "senses": [
+      "ice"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L324",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sair",
+    "kind": "word",
+    "senses": [
+      "fire"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L325",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "teren",
+    "kind": "word",
+    "senses": [
+      "soil"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L326",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "taluar",
+    "kind": "word",
+    "senses": [
+      "stone"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L327",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "milu",
+    "kind": "word",
+    "senses": [
+      "tree"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L328",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lonae",
+    "kind": "word",
+    "senses": [
+      "flower"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L329",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vesi",
+    "kind": "word",
+    "senses": [
+      "leaf"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L330",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "toraun",
+    "kind": "word",
+    "senses": [
+      "grass"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L331",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "luraiar",
+    "kind": "word",
+    "senses": [
+      "seed"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L332",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kalia",
+    "kind": "word",
+    "senses": [
+      "animal"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L333",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "miau",
+    "kind": "word",
+    "senses": [
+      "cat"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L334",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "naku",
+    "kind": "word",
+    "senses": [
+      "dog"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L335",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "seri",
+    "kind": "word",
+    "senses": [
+      "bird"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L336",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "toriar",
+    "kind": "word",
+    "senses": [
+      "horse"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L337",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lumin",
+    "kind": "word",
+    "senses": [
+      "insect"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L338",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "virai",
+    "kind": "word",
+    "senses": [
+      "air"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L339",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "surenai",
+    "kind": "word",
+    "senses": [
+      "weather"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L340",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lomir",
+    "kind": "word",
+    "senses": [
+      "shadow"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L341",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "solaiar",
+    "kind": "word",
+    "senses": [
+      "planet"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L342",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lunaiar",
+    "kind": "word",
+    "senses": [
+      "orbit"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L343",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "talen",
+    "kind": "word",
+    "senses": [
+      "outer space"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L344",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tarel",
+    "kind": "word",
+    "senses": [
+      "warm"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L345",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lirenal",
+    "kind": "word",
+    "senses": [
+      "cool"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L346",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "melaen",
+    "kind": "word",
+    "senses": [
+      "dry"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L347",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nalia",
+    "kind": "word",
+    "senses": [
+      "wet"
+    ],
+    "parts": null,
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L348",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sul",
+    "kind": "word",
+    "senses": [
+      "day"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L349",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tevan",
+    "kind": "word",
+    "senses": [
+      "week"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L350",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "larun",
+    "kind": "word",
+    "senses": [
+      "month"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L351",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "soran",
+    "kind": "word",
+    "senses": [
+      "year"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L352",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tirael",
+    "kind": "word",
+    "senses": [
+      "hour"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L353",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "saren",
+    "kind": "word",
+    "senses": [
+      "minute"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L354",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tilan",
+    "kind": "word",
+    "senses": [
+      "second (time)"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L355",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "velaiar",
+    "kind": "word",
+    "senses": [
+      "noon"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L356",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "luran",
+    "kind": "word",
+    "senses": [
+      "evening"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L357",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "selan",
+    "kind": "word",
+    "senses": [
+      "dawn"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L358",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "miranai",
+    "kind": "word",
+    "senses": [
+      "sunset"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L359",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "velir",
+    "kind": "word",
+    "senses": [
+      "date (calendar)"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L360",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tenar",
+    "kind": "word",
+    "senses": [
+      "clock"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L361",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mikal",
+    "kind": "word",
+    "senses": [
+      "early"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L362",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lorin",
+    "kind": "word",
+    "senses": [
+      "late"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L363",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sairal",
+    "kind": "word",
+    "senses": [
+      "soon"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L364",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vairaen",
+    "kind": "word",
+    "senses": [
+      "later"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L365",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "neni",
+    "kind": "word",
+    "senses": [
+      "never"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L366",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sial",
+    "kind": "word",
+    "senses": [
+      "always"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L367",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tirenai",
+    "kind": "word",
+    "senses": [
+      "often"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L368",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "velaen",
+    "kind": "word",
+    "senses": [
+      "sometimes"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L369",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kalaen",
+    "kind": "word",
+    "senses": [
+      "again"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L370",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nalen",
+    "kind": "word",
+    "senses": [
+      "already"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L371",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sirai",
+    "kind": "word",
+    "senses": [
+      "still (continuing)"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L372",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tela",
+    "kind": "word",
+    "senses": [
+      "before"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L373",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vona",
+    "kind": "word",
+    "senses": [
+      "after"
+    ],
+    "parts": null,
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L374",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kelar",
+    "kind": "word",
+    "senses": [
+      "job"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L375",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "soral",
+    "kind": "word",
+    "senses": [
+      "office"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L376",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tinal",
+    "kind": "word",
+    "senses": [
+      "meeting"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L377",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "relan",
+    "kind": "word",
+    "senses": [
+      "plan"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L378",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sunar",
+    "kind": "word",
+    "senses": [
+      "project"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L379",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lanel",
+    "kind": "word",
+    "senses": [
+      "lesson"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L380",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "toral",
+    "kind": "word",
+    "senses": [
+      "question"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L381",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sivan",
+    "kind": "word",
+    "senses": [
+      "answer (noun)"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L382",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rinai",
+    "kind": "word",
+    "senses": [
+      "word"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L383",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rinal",
+    "kind": "word",
+    "senses": [
+      "sentence"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L384",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "virel",
+    "kind": "word",
+    "senses": [
+      "sound"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L385",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "siral",
+    "kind": "word",
+    "senses": [
+      "paper"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L386",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "seli",
+    "kind": "word",
+    "senses": [
+      "pen"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L387",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tarin",
+    "kind": "word",
+    "senses": [
+      "page"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L388",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "talir",
+    "kind": "word",
+    "senses": [
+      "line"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L389",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lirael",
+    "kind": "word",
+    "senses": [
+      "story"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L390",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "noral",
+    "kind": "word",
+    "senses": [
+      "poem"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L391",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "meral",
+    "kind": "word",
+    "senses": [
+      "song"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L392",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "murel",
+    "kind": "word",
+    "senses": [
+      "music"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L393",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nirael",
+    "kind": "word",
+    "senses": [
+      "picture"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L394",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lanai",
+    "kind": "word",
+    "senses": [
+      "color"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L395",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "liriel",
+    "kind": "word",
+    "senses": [
+      "number"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L396",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "minal",
+    "kind": "word",
+    "senses": [
+      "money"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L397",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mara",
+    "kind": "word",
+    "senses": [
+      "price"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L398",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sunalai",
+    "kind": "word",
+    "senses": [
+      "coin"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L399",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "karel",
+    "kind": "word",
+    "senses": [
+      "card"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L400",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tinel",
+    "kind": "word",
+    "senses": [
+      "phone"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L401",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "renai",
+    "kind": "word",
+    "senses": [
+      "computer"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L402",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "niraun",
+    "kind": "word",
+    "senses": [
+      "screen"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L403",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "valen",
+    "kind": "word",
+    "senses": [
+      "message"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L404",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "terai",
+    "kind": "word",
+    "senses": [
+      "internet"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L405",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "livar",
+    "kind": "word",
+    "senses": [
+      "address"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L406",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "siram",
+    "kind": "word",
+    "senses": [
+      "email"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L407",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lavan",
+    "kind": "word",
+    "senses": [
+      "document"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L408",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lerai",
+    "kind": "word",
+    "senses": [
+      "list"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L409",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sirun",
+    "kind": "word",
+    "senses": [
+      "language lesson"
+    ],
+    "parts": null,
+    "topic": "Work and study"
+  },
+  {
+    "id": "L410",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "miral",
+    "kind": "word",
+    "senses": [
+      "happy"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L411",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "norel",
+    "kind": "word",
+    "senses": [
+      "sad"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L412",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "koral",
+    "kind": "word",
+    "senses": [
+      "angry"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L413",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nalai",
+    "kind": "word",
+    "senses": [
+      "afraid"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L414",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "miraen",
+    "kind": "word",
+    "senses": [
+      "calm"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L415",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "selaiun",
+    "kind": "word",
+    "senses": [
+      "excited"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L416",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nelai",
+    "kind": "word",
+    "senses": [
+      "worried"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L417",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "luren",
+    "kind": "word",
+    "senses": [
+      "lonely"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L418",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "teral",
+    "kind": "word",
+    "senses": [
+      "surprised"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L419",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mirae",
+    "kind": "word",
+    "senses": [
+      "proud"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L420",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "velun",
+    "kind": "word",
+    "senses": [
+      "bored"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L421",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sorinul",
+    "kind": "word",
+    "senses": [
+      "sorry"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L422",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kiren",
+    "kind": "word",
+    "senses": [
+      "kind"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L423",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "soranai",
+    "kind": "word",
+    "senses": [
+      "friendly"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L424",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "minalur",
+    "kind": "word",
+    "senses": [
+      "good"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L425",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "noralai",
+    "kind": "word",
+    "senses": [
+      "bad"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L426",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "luvi",
+    "kind": "word",
+    "senses": [
+      "new"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L427",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tanei",
+    "kind": "word",
+    "senses": [
+      "old"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L428",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nurai",
+    "kind": "word",
+    "senses": [
+      "young"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L429",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "savir",
+    "kind": "word",
+    "senses": [
+      "long"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L430",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "litarun",
+    "kind": "word",
+    "senses": [
+      "short"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L431",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kalar",
+    "kind": "word",
+    "senses": [
+      "tall"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L432",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sinal",
+    "kind": "word",
+    "senses": [
+      "low"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L433",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mavi",
+    "kind": "word",
+    "senses": [
+      "fast"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L434",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lenai",
+    "kind": "word",
+    "senses": [
+      "slow"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L435",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "telin",
+    "kind": "word",
+    "senses": [
+      "easy"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L436",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "soren",
+    "kind": "word",
+    "senses": [
+      "difficult"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L437",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "keliar",
+    "kind": "word",
+    "senses": [
+      "strong"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L438",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "saliun",
+    "kind": "word",
+    "senses": [
+      "weak"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L439",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "varel",
+    "kind": "word",
+    "senses": [
+      "heavy"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L440",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mirul",
+    "kind": "word",
+    "senses": [
+      "light (weight)"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L441",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "senaun",
+    "kind": "word",
+    "senses": [
+      "full"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L442",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nilun",
+    "kind": "word",
+    "senses": [
+      "empty"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L443",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lunal",
+    "kind": "word",
+    "senses": [
+      "clean"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L444",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sairun",
+    "kind": "word",
+    "senses": [
+      "dirty"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L445",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "soralai",
+    "kind": "word",
+    "senses": [
+      "safe"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L446",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kiranai",
+    "kind": "word",
+    "senses": [
+      "dangerous"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L447",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kavel",
+    "kind": "word",
+    "senses": [
+      "open (state)"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L448",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "navir",
+    "kind": "word",
+    "senses": [
+      "closed"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L449",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "turel",
+    "kind": "word",
+    "senses": [
+      "ready"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L450",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "merin",
+    "kind": "word",
+    "senses": [
+      "important"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L451",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "telai",
+    "kind": "word",
+    "senses": [
+      "true"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L452",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "norelai",
+    "kind": "word",
+    "senses": [
+      "false"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L453",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "terin",
+    "kind": "word",
+    "senses": [
+      "correct"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L454",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vurin",
+    "kind": "word",
+    "senses": [
+      "wrong"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L455",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rila",
+    "kind": "word",
+    "senses": [
+      "red"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L456",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "navia",
+    "kind": "word",
+    "senses": [
+      "blue"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L457",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "viren",
+    "kind": "word",
+    "senses": [
+      "green"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L458",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "selia",
+    "kind": "word",
+    "senses": [
+      "yellow"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L459",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "miria",
+    "kind": "word",
+    "senses": [
+      "white"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L460",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "noria",
+    "kind": "word",
+    "senses": [
+      "black"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L461",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sirael",
+    "kind": "word",
+    "senses": [
+      "quiet"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L462",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "toraur",
+    "kind": "word",
+    "senses": [
+      "loud"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L463",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "linal",
+    "kind": "word",
+    "senses": [
+      "expensive"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L464",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "minalai",
+    "kind": "word",
+    "senses": [
+      "cheap"
+    ],
+    "parts": null,
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L465",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lari",
+    "kind": "word",
+    "senses": [
+      "walk"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L466",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "suri",
+    "kind": "word",
+    "senses": [
+      "run"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L467",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "naliar",
+    "kind": "word",
+    "senses": [
+      "swim"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L468",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vare",
+    "kind": "word",
+    "senses": [
+      "fly"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L469",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "telia",
+    "kind": "word",
+    "senses": [
+      "drive"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L470",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sina",
+    "kind": "word",
+    "senses": [
+      "sit"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L471",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "melai",
+    "kind": "word",
+    "senses": [
+      "lie down"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L472",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tiria",
+    "kind": "word",
+    "senses": [
+      "rise"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L473",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kelia",
+    "kind": "word",
+    "senses": [
+      "enter"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L474",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "varelai",
+    "kind": "word",
+    "senses": [
+      "leave"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L475",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "salia",
+    "kind": "word",
+    "senses": [
+      "arrive"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L476",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "narae",
+    "kind": "word",
+    "senses": [
+      "wait"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L477",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "reni",
+    "kind": "word",
+    "senses": [
+      "meet"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L478",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lani",
+    "kind": "word",
+    "senses": [
+      "follow"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L479",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tariar",
+    "kind": "word",
+    "senses": [
+      "stop"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L480",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tavai",
+    "kind": "word",
+    "senses": [
+      "bring"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L481",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "suriar",
+    "kind": "word",
+    "senses": [
+      "send"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L482",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "liria",
+    "kind": "word",
+    "senses": [
+      "receive"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L483",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "laviar",
+    "kind": "word",
+    "senses": [
+      "carry by hand"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L484",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kava",
+    "kind": "word",
+    "senses": [
+      "open"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L485",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "navael",
+    "kind": "word",
+    "senses": [
+      "close (shut)"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L486",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "meliar",
+    "kind": "word",
+    "senses": [
+      "put"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L487",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tena",
+    "kind": "word",
+    "senses": [
+      "hold"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L488",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "renaer",
+    "kind": "word",
+    "senses": [
+      "find"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L489",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sorael",
+    "kind": "word",
+    "senses": [
+      "lose"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L490",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "savia",
+    "kind": "word",
+    "senses": [
+      "search for"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L491",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lunaer",
+    "kind": "word",
+    "senses": [
+      "help"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L492",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mevu",
+    "kind": "word",
+    "senses": [
+      "try"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L493",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "venael",
+    "kind": "word",
+    "senses": [
+      "need"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L494",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kesu",
+    "kind": "word",
+    "senses": [
+      "choose"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L495",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kirael",
+    "kind": "word",
+    "senses": [
+      "pay"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L496",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "maria",
+    "kind": "word",
+    "senses": [
+      "sell"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L497",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "leria",
+    "kind": "word",
+    "senses": [
+      "teach"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L498",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "senia",
+    "kind": "word",
+    "senses": [
+      "ask"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L499",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sivia",
+    "kind": "word",
+    "senses": [
+      "answer (verb)"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L500",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rinia",
+    "kind": "word",
+    "senses": [
+      "say"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L501",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "toria",
+    "kind": "word",
+    "senses": [
+      "tell"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L502",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "silaen",
+    "kind": "word",
+    "senses": [
+      "explain"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L503",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kiria",
+    "kind": "word",
+    "senses": [
+      "show"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L504",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "laviun",
+    "kind": "word",
+    "senses": [
+      "hear"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L505",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sorea",
+    "kind": "word",
+    "senses": [
+      "look at"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L506",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "elaen",
+    "kind": "word",
+    "senses": [
+      "think"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L507",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mesir",
+    "kind": "word",
+    "senses": [
+      "remember"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L508",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "noraiar",
+    "kind": "word",
+    "senses": [
+      "forget"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L509",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "toval",
+    "kind": "word",
+    "senses": [
+      "believe"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L510",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "velia",
+    "kind": "word",
+    "senses": [
+      "hope"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L511",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kiraun",
+    "kind": "word",
+    "senses": [
+      "feel"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L512",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "melaer",
+    "kind": "word",
+    "senses": [
+      "laugh"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L513",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "noraer",
+    "kind": "word",
+    "senses": [
+      "cry"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L514",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ralia",
+    "kind": "word",
+    "senses": [
+      "sing"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L515",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nalis",
+    "kind": "word",
+    "senses": [
+      "dance"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L516",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "soria",
+    "kind": "word",
+    "senses": [
+      "play"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L517",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "teliun",
+    "kind": "word",
+    "senses": [
+      "start"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L518",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "salis",
+    "kind": "word",
+    "senses": [
+      "finish"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L519",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tavael",
+    "kind": "word",
+    "senses": [
+      "use"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L520",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "savael",
+    "kind": "word",
+    "senses": [
+      "build"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L521",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "karia",
+    "kind": "word",
+    "senses": [
+      "break"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L522",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "savirun",
+    "kind": "word",
+    "senses": [
+      "repair"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L523",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "liraer",
+    "kind": "word",
+    "senses": [
+      "clean (verb)"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L524",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "muria",
+    "kind": "word",
+    "senses": [
+      "wake up"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L525",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "talia",
+    "kind": "word",
+    "senses": [
+      "sleep briefly"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L526",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "silia",
+    "kind": "word",
+    "senses": [
+      "write down"
+    ],
+    "parts": null,
+    "topic": "Actions"
+  },
+  {
+    "id": "L527",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ale",
+    "kind": "word",
+    "senses": [
+      "or"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L528",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "saiun",
+    "kind": "word",
+    "senses": [
+      "because"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L529",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tair",
+    "kind": "word",
+    "senses": [
+      "also"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L530",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nui",
+    "kind": "word",
+    "senses": [
+      "only"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L531",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "saiul",
+    "kind": "word",
+    "senses": [
+      "very"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L532",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "teliur",
+    "kind": "word",
+    "senses": [
+      "enough"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L533",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nalir",
+    "kind": "word",
+    "senses": [
+      "each"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L534",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "selair",
+    "kind": "word",
+    "senses": [
+      "all"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L535",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "naiur",
+    "kind": "word",
+    "senses": [
+      "someone"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L536",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "maliul",
+    "kind": "word",
+    "senses": [
+      "something"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L537",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tairen",
+    "kind": "word",
+    "senses": [
+      "another"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L538",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nuiar",
+    "kind": "word",
+    "senses": [
+      "same"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L539",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vorel",
+    "kind": "word",
+    "senses": [
+      "different"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L540",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "senai",
+    "kind": "word",
+    "senses": [
+      "which"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L541",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "melaur",
+    "kind": "word",
+    "senses": [
+      "how much"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L542",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lair",
+    "kind": "word",
+    "senses": [
+      "maybe"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L543",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "saven",
+    "kind": "word",
+    "senses": [
+      "certainly"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L544",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "saium",
+    "kind": "word",
+    "senses": [
+      "welcome"
+    ],
+    "parts": null,
+    "topic": "Connections"
+  },
+  {
+    "id": "L545",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tavinrelai",
+    "kind": "compound",
+    "senses": [
+      "train station"
+    ],
+    "parts": [
+      "L287",
+      "L280"
+    ],
+    "topic": "Travel and places"
   }
 ]

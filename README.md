@@ -42,3 +42,5 @@ Four fresh AI readers completed the [translation trials and blind readings](docs
 ## Building the working language
 
 **M5 · Grammar.** See [rules G01–G24](docs/grammar.md), the [source review](docs/open-questions.md) and [independent stress tests](docs/trials.md).
+
+**M6 · Vocabulary.** Browse [working entries by topic](generated/topics.md). The working set includes roots and particles. See each entry for its review status.

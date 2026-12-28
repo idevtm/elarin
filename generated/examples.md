@@ -763,3 +763,43 @@ Can you write?
 I won't be working.
 
 [G20](../docs/grammar.md#G20) [G15](../docs/grammar.md#G15)
+
+### D82 · new
+
+[Kiran](elarin.md#L172) [lu](elarin.md#L080) [lunaer](elarin.md#L491) [ama](elarin.md#L050) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+doctor · FUT · help · mother · GEN · 1SG  
+The doctor will help my mother.
+
+[G10](../docs/grammar.md#G10) [G15](../docs/grammar.md#G15)
+
+### D83 · new
+
+[Lai](elarin.md#L074) [tavai](elarin.md#L480) [tu](elarin.md#L076) [lomi](elarin.md#L226) [tavi.](elarin.md#L245)  
+please · bring · two · cup · tea  
+Please bring two cups of tea.
+
+[G13](../docs/grammar.md#G13) [G23](../docs/grammar.md#G23)
+
+### D84 · new
+
+[Ka](elarin.md#L040) [tavinrelai](elarin.md#L545) [es?](elarin.md#L030)  
+where · train.station · COP  
+Where is the train station?
+
+[G05](../docs/grammar.md#G05) [G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D85 · new
+
+[Mila](elarin.md#L234) [navia](elarin.md#L456) [es](elarin.md#L030) [melaur?](elarin.md#L541)  
+shirt · blue · COP · how.much  
+How much is the blue shirt?
+
+[G04](../docs/grammar.md#G04) [G14](../docs/grammar.md#G14) [G22](../docs/grammar.md#G22)
+
+### D86 · new
+
+[Mi](elarin.md#L023) [es](elarin.md#L030) [milaen](elarin.md#L270) [ma](elarin.md#L101) [marenai](elarin.md#L220) [es](elarin.md#L030) [navir.](elarin.md#L448)  
+1SG · COP · hungry · but · kitchen · COP · closed  
+I am hungry but the kitchen is closed.
+
+[G04](../docs/grammar.md#G04) [G16](../docs/grammar.md#G16)

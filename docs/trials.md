@@ -20,3 +20,20 @@ One reader worked from G01–G18, the quick guide and the Elarin index. Another 
 |Why can’t the children sleep?|Kai ri mira ne mai nima?|G22 fronts *kai* with no *li*.|
 
 The core reader also caught a missing exception for *Ke ti vara?* in G10. *Ke* replaces the manner word and precedes any time phrase.
+
+## M6 · Dictionary
+
+One reader used both indexes and the grammar. Their five first attempts were *Kiran lu lunaer ama na mi*, *Lai tavai tu lomi tavi*, *Ka tavinrelai es?*, *Mara na mila navia es mae?* and *Mi es milaen ma marenai es navir*. See D82–D86 for the target meanings. The price paraphrase was valid. G22 now also teaches the shorter D85. G23 covers container measures. The dictionary now lists the reader’s compound *tavinrelai*, plus lookup help for my, your and will.
+
+A separate reader used the Elarin index and grammar alone.
+
+|Unseen prompt|First reading|
+|---|---|
+|Mi ra navael lenaer.|I closed the door.|
+|Ri mira lu lari ta loraen.|The children will walk to the forest.|
+|Mi ne mai vena miraiar.|I can’t see the sun.|
+|Lai tava tu litar tira ta naku.|Please give the dog two liters of water.|
+|Kiran es en miren.|The doctor is at the hospital.|
+|Neli na mi es norel ma mi es miral.|My sibling is sad, but I’m happy.|
+
+All six matched. The reader flagged similar spellings. Before first publication, choose, island and try became *kesu*, *isla* and *mevu* to separate them from door and calm. Use *navael* for shut, *salen* for near, *talen* for outer space and *vaelora* for universe. Use *aer* in compounds and *aera* independently.

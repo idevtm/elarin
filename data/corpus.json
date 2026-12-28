@@ -2368,5 +2368,137 @@
       "G20",
       "G15"
     ]
+  },
+  {
+    "id": "D82",
+    "origin": "new",
+    "sources": [],
+    "text": "Kiran lu lunaer ama na mi.",
+    "english": "The doctor will help my mother.",
+    "status": "proposed",
+    "words": [
+      "L172",
+      "L080",
+      "L491",
+      "L050",
+      "L044",
+      "L023"
+    ],
+    "gloss": [
+      "doctor",
+      "FUT",
+      "help",
+      "mother",
+      "GEN",
+      "1SG"
+    ],
+    "rules": [
+      "G10",
+      "G15"
+    ]
+  },
+  {
+    "id": "D83",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai tavai tu lomi tavi.",
+    "english": "Please bring two cups of tea.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L480",
+      "L076",
+      "L226",
+      "L245"
+    ],
+    "gloss": [
+      "please",
+      "bring",
+      "two",
+      "cup",
+      "tea"
+    ],
+    "rules": [
+      "G13",
+      "G23"
+    ]
+  },
+  {
+    "id": "D84",
+    "origin": "new",
+    "sources": [],
+    "text": "Ka tavinrelai es?",
+    "english": "Where is the train station?",
+    "status": "proposed",
+    "words": [
+      "L040",
+      "L545",
+      "L030"
+    ],
+    "gloss": [
+      "where",
+      "train.station",
+      "COP"
+    ],
+    "rules": [
+      "G05",
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D85",
+    "origin": "new",
+    "sources": [],
+    "text": "Mila navia es melaur?",
+    "english": "How much is the blue shirt?",
+    "status": "proposed",
+    "words": [
+      "L234",
+      "L456",
+      "L030",
+      "L541"
+    ],
+    "gloss": [
+      "shirt",
+      "blue",
+      "COP",
+      "how.much"
+    ],
+    "rules": [
+      "G04",
+      "G14",
+      "G22"
+    ]
+  },
+  {
+    "id": "D86",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi es milaen ma marenai es navir.",
+    "english": "I am hungry but the kitchen is closed.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L030",
+      "L270",
+      "L101",
+      "L220",
+      "L030",
+      "L448"
+    ],
+    "gloss": [
+      "1SG",
+      "COP",
+      "hungry",
+      "but",
+      "kitchen",
+      "COP",
+      "closed"
+    ],
+    "rules": [
+      "G04",
+      "G16"
+    ]
   }
 ]
