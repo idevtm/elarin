@@ -1,0 +1,98 @@
+[
+  {
+    "rows": [
+      {
+        "id": "A",
+        "form": "A",
+        "kind": "root",
+        "parts": [],
+        "status": "proposed"
+      },
+      {
+        "id": "B",
+        "form": "B",
+        "kind": "compound",
+        "parts": [
+          "A",
+          "A"
+        ],
+        "status": "proposed"
+      }
+    ],
+    "error": null
+  },
+  {
+    "rows": [
+      {
+        "id": "B",
+        "form": "B",
+        "kind": "compound",
+        "parts": [
+          "A",
+          "A"
+        ],
+        "status": "proposed"
+      }
+    ],
+    "error": "missing component A"
+  },
+  {
+    "rows": [
+      {
+        "id": "A",
+        "form": "A",
+        "kind": "compound",
+        "parts": [
+          "B",
+          "B"
+        ],
+        "status": "proposed"
+      },
+      {
+        "id": "B",
+        "form": "B",
+        "kind": "compound",
+        "parts": [
+          "A",
+          "A"
+        ],
+        "status": "proposed"
+      }
+    ],
+    "error": "compound cycle"
+  },
+  {
+    "rows": [
+      {
+        "id": "A",
+        "form": "A",
+        "kind": "root",
+        "parts": [],
+        "status": "proposed"
+      },
+      {
+        "id": "A",
+        "form": "A",
+        "kind": "root",
+        "parts": [],
+        "status": "proposed"
+      }
+    ],
+    "error": "duplicate ID"
+  },
+  {
+    "rows": [
+      {
+        "id": "A",
+        "form": "A",
+        "kind": "compound",
+        "parts": [
+          "A",
+          "A"
+        ],
+        "status": "proposed"
+      }
+    ],
+    "error": "compound cycle"
+  }
+]

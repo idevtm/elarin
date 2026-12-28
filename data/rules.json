@@ -1,0 +1,80 @@
+[
+  {
+    "id": "G01",
+    "status": "proposed",
+    "description": "docs/grammar.md#G01",
+    "examples": [
+      "U09",
+      "D01",
+      "D02"
+    ]
+  },
+  {
+    "id": "G02",
+    "status": "proposed",
+    "description": "docs/grammar.md#G02",
+    "examples": [
+      "U09",
+      "D01",
+      "D02",
+      "D03",
+      "D05"
+    ]
+  },
+  {
+    "id": "G03",
+    "status": "proposed",
+    "description": "docs/grammar.md#G03",
+    "examples": [
+      "D03",
+      "D04",
+      "U12"
+    ]
+  },
+  {
+    "id": "G04",
+    "status": "proposed",
+    "description": "docs/grammar.md#G04",
+    "examples": [
+      "D04",
+      "U14"
+    ]
+  },
+  {
+    "id": "G05",
+    "status": "proposed",
+    "description": "docs/grammar.md#G05",
+    "examples": [
+      "U13"
+    ]
+  },
+  {
+    "id": "G06",
+    "status": "proposed",
+    "description": "docs/grammar.md#G06",
+    "examples": [
+      "D02"
+    ]
+  },
+  {
+    "id": "G07",
+    "status": "proposed",
+    "description": "docs/grammar.md#G07",
+    "examples": [
+      "D05",
+      "U15"
+    ]
+  },
+  {
+    "id": "G08",
+    "status": "proposed",
+    "description": "docs/grammar.md#G08",
+    "examples": [
+      "L013",
+      "L015",
+      "L016",
+      "L017",
+      "L019"
+    ]
+  }
+]

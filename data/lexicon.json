@@ -1,0 +1,492 @@
+[
+  {
+    "id": "L001",
+    "origin": "sketch",
+    "sources": [
+      "R01"
+    ],
+    "status": "proposed",
+    "form": "Sol",
+    "kind": "root",
+    "senses": [
+      "Star"
+    ],
+    "parts": []
+  },
+  {
+    "id": "L002",
+    "origin": "sketch",
+    "sources": [
+      "R02"
+    ],
+    "status": "proposed",
+    "form": "Lun",
+    "kind": "root",
+    "senses": [
+      "Moon"
+    ],
+    "parts": []
+  },
+  {
+    "id": "L003",
+    "origin": "sketch",
+    "sources": [
+      "R03"
+    ],
+    "status": "proposed",
+    "form": "Ter",
+    "kind": "root",
+    "senses": [
+      "Earth"
+    ],
+    "parts": []
+  },
+  {
+    "id": "L004",
+    "origin": "sketch",
+    "sources": [
+      "R04"
+    ],
+    "status": "proposed",
+    "form": "Aer",
+    "kind": "root",
+    "senses": [
+      "Sky"
+    ],
+    "parts": []
+  },
+  {
+    "id": "L005",
+    "origin": "sketch",
+    "sources": [
+      "R05"
+    ],
+    "status": "proposed",
+    "form": "Mir",
+    "kind": "root",
+    "senses": [
+      "Light"
+    ],
+    "parts": []
+  },
+  {
+    "id": "L006",
+    "origin": "sketch",
+    "sources": [
+      "R06"
+    ],
+    "status": "proposed",
+    "form": "Nor",
+    "kind": "root",
+    "senses": [
+      "Darkness"
+    ],
+    "parts": []
+  },
+  {
+    "id": "L007",
+    "origin": "sketch",
+    "sources": [
+      "R07"
+    ],
+    "status": "proposed",
+    "form": "Sen",
+    "kind": "root",
+    "senses": [
+      "Knowledge"
+    ],
+    "parts": []
+  },
+  {
+    "id": "L008",
+    "origin": "sketch",
+    "sources": [
+      "R08"
+    ],
+    "status": "proposed",
+    "form": "Vir",
+    "kind": "root",
+    "senses": [
+      "Life"
+    ],
+    "parts": []
+  },
+  {
+    "id": "L009",
+    "origin": "sketch",
+    "sources": [
+      "R09"
+    ],
+    "status": "proposed",
+    "form": "Vel",
+    "kind": "root",
+    "senses": [
+      "Time"
+    ],
+    "parts": []
+  },
+  {
+    "id": "L010",
+    "origin": "sketch",
+    "sources": [
+      "R10"
+    ],
+    "status": "proposed",
+    "form": "Tal",
+    "kind": "root",
+    "senses": [
+      "Movement"
+    ],
+    "parts": []
+  },
+  {
+    "id": "L011",
+    "origin": "sketch",
+    "sources": [
+      "R11"
+    ],
+    "status": "proposed",
+    "form": "Rin",
+    "kind": "root",
+    "senses": [
+      "Language"
+    ],
+    "parts": []
+  },
+  {
+    "id": "L012",
+    "origin": "sketch",
+    "sources": [
+      "R12"
+    ],
+    "status": "proposed",
+    "form": "Ela",
+    "kind": "root",
+    "senses": [
+      "Thought"
+    ],
+    "parts": []
+  },
+  {
+    "id": "L013",
+    "origin": "sketch",
+    "sources": [
+      "C01"
+    ],
+    "status": "proposed",
+    "form": "Solmir",
+    "kind": "compound",
+    "senses": [
+      "Starlight"
+    ],
+    "parts": [
+      "L001",
+      "L005"
+    ]
+  },
+  {
+    "id": "L014",
+    "origin": "sketch",
+    "sources": [
+      "C02"
+    ],
+    "status": "proposed",
+    "form": "Aertal",
+    "kind": "compound",
+    "senses": [
+      "Flight"
+    ],
+    "parts": [
+      "L004",
+      "L010"
+    ]
+  },
+  {
+    "id": "L015",
+    "origin": "sketch",
+    "sources": [
+      "C03"
+    ],
+    "status": "proposed",
+    "form": "Velsen",
+    "kind": "compound",
+    "senses": [
+      "History"
+    ],
+    "parts": [
+      "L009",
+      "L007"
+    ]
+  },
+  {
+    "id": "L016",
+    "origin": "sketch",
+    "sources": [
+      "C04"
+    ],
+    "status": "proposed",
+    "form": "Virsen",
+    "kind": "compound",
+    "senses": [
+      "Biology"
+    ],
+    "parts": [
+      "L008",
+      "L007"
+    ]
+  },
+  {
+    "id": "L017",
+    "origin": "sketch",
+    "sources": [
+      "C05"
+    ],
+    "status": "proposed",
+    "form": "Solsen",
+    "kind": "compound",
+    "senses": [
+      "Astronomy"
+    ],
+    "parts": [
+      "L001",
+      "L007"
+    ]
+  },
+  {
+    "id": "L018",
+    "origin": "sketch",
+    "sources": [
+      "C06"
+    ],
+    "status": "proposed",
+    "form": "Elatal",
+    "kind": "compound",
+    "senses": [
+      "Reasoning"
+    ],
+    "parts": [
+      "L012",
+      "L010"
+    ]
+  },
+  {
+    "id": "L019",
+    "origin": "sketch",
+    "sources": [
+      "C07"
+    ],
+    "status": "proposed",
+    "form": "Elarin",
+    "kind": "compound",
+    "senses": [
+      "Language of thought"
+    ],
+    "parts": [
+      "L012",
+      "L011"
+    ]
+  },
+  {
+    "id": "L020",
+    "origin": "sketch",
+    "sources": [
+      "C08"
+    ],
+    "status": "proposed",
+    "form": "Velmir",
+    "kind": "compound",
+    "senses": [
+      "A memory, literally *light of the past*"
+    ],
+    "parts": [
+      "L009",
+      "L005"
+    ]
+  },
+  {
+    "id": "L021",
+    "origin": "sketch",
+    "sources": [
+      "C09"
+    ],
+    "status": "proposed",
+    "form": "Norvir",
+    "kind": "compound",
+    "senses": [
+      "Life in darkness"
+    ],
+    "parts": [
+      "L006",
+      "L008"
+    ]
+  },
+  {
+    "id": "L022",
+    "origin": "sketch",
+    "sources": [
+      "C10"
+    ],
+    "status": "unresolved",
+    "form": "Soltala",
+    "kind": "word",
+    "senses": [
+      "Interstellar travel"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L023",
+    "origin": "sketch",
+    "sources": [
+      "E06",
+      "E09"
+    ],
+    "status": "proposed",
+    "form": "Mi",
+    "kind": "word",
+    "senses": [
+      "I"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L024",
+    "origin": "sketch",
+    "sources": [
+      "E07",
+      "E09"
+    ],
+    "status": "proposed",
+    "form": "Ti",
+    "kind": "word",
+    "senses": [
+      "you"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L025",
+    "origin": "sketch",
+    "sources": [
+      "E09"
+    ],
+    "status": "proposed",
+    "form": "lira",
+    "kind": "word",
+    "senses": [
+      "love"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L026",
+    "origin": "sketch",
+    "sources": [
+      "E08",
+      "E13"
+    ],
+    "status": "proposed",
+    "form": "Vi",
+    "kind": "word",
+    "senses": [
+      "we"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L027",
+    "origin": "sketch",
+    "sources": [
+      "E12"
+    ],
+    "status": "proposed",
+    "form": "ne",
+    "kind": "particle",
+    "senses": [
+      "NEG"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L028",
+    "origin": "sketch",
+    "sources": [
+      "E13"
+    ],
+    "status": "proposed",
+    "form": "tala",
+    "kind": "word",
+    "senses": [
+      "go"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L029",
+    "origin": "sketch",
+    "sources": [
+      "E14"
+    ],
+    "status": "proposed",
+    "form": "Aera",
+    "kind": "word",
+    "senses": [
+      "sky"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L030",
+    "origin": "sketch",
+    "sources": [
+      "E14"
+    ],
+    "status": "proposed",
+    "form": "es",
+    "kind": "word",
+    "senses": [
+      "COP"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L031",
+    "origin": "sketch",
+    "sources": [
+      "E15"
+    ],
+    "status": "proposed",
+    "form": "vela",
+    "kind": "word",
+    "senses": [
+      "want"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L032",
+    "origin": "sketch",
+    "sources": [
+      "E14"
+    ],
+    "status": "proposed",
+    "form": "venai",
+    "kind": "word",
+    "senses": [
+      "beautiful"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L033",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "Li",
+    "kind": "particle",
+    "senses": [
+      "Q"
+    ],
+    "parts": null
+  }
+]

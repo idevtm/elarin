@@ -1,0 +1,331 @@
+[
+  {
+    "id": "U01",
+    "origin": "sketch",
+    "sources": [
+      "E01"
+    ],
+    "status": "unresolved",
+    "text": "Selai",
+    "english": "Hello"
+  },
+  {
+    "id": "U02",
+    "origin": "sketch",
+    "sources": [
+      "E02"
+    ],
+    "status": "unresolved",
+    "text": "Vaelen",
+    "english": "Goodbye"
+  },
+  {
+    "id": "U03",
+    "origin": "sketch",
+    "sources": [
+      "E03"
+    ],
+    "status": "unresolved",
+    "text": "Merai",
+    "english": "Thank you"
+  },
+  {
+    "id": "U04",
+    "origin": "sketch",
+    "sources": [
+      "E04"
+    ],
+    "status": "unresolved",
+    "text": "Ai",
+    "english": "Yes"
+  },
+  {
+    "id": "U05",
+    "origin": "sketch",
+    "sources": [
+      "E05"
+    ],
+    "status": "unresolved",
+    "text": "Ne",
+    "english": "No"
+  },
+  {
+    "id": "U06",
+    "origin": "sketch",
+    "sources": [
+      "E06"
+    ],
+    "status": "unresolved",
+    "text": "Mi",
+    "english": "I"
+  },
+  {
+    "id": "U07",
+    "origin": "sketch",
+    "sources": [
+      "E07"
+    ],
+    "status": "unresolved",
+    "text": "Ti",
+    "english": "You"
+  },
+  {
+    "id": "U08",
+    "origin": "sketch",
+    "sources": [
+      "E08"
+    ],
+    "status": "unresolved",
+    "text": "Vi",
+    "english": "We"
+  },
+  {
+    "id": "U09",
+    "origin": "sketch",
+    "sources": [
+      "E09"
+    ],
+    "status": "proposed",
+    "text": "Mi lira ti",
+    "english": "I love you",
+    "words": [
+      "L023",
+      "L025",
+      "L024"
+    ],
+    "gloss": [
+      "1SG",
+      "love",
+      "2SG"
+    ],
+    "rules": [
+      "G01",
+      "G02"
+    ]
+  },
+  {
+    "id": "U10",
+    "origin": "sketch",
+    "sources": [
+      "E10"
+    ],
+    "status": "unresolved",
+    "text": "Ke ti vara?",
+    "english": "How are you?"
+  },
+  {
+    "id": "U11",
+    "origin": "sketch",
+    "sources": [
+      "E11"
+    ],
+    "status": "unresolved",
+    "text": "Ke ti nara?",
+    "english": "What is your name?"
+  },
+  {
+    "id": "U12",
+    "origin": "sketch",
+    "sources": [
+      "E12"
+    ],
+    "status": "unresolved",
+    "text": "Mi ne sena",
+    "english": "I don't understand"
+  },
+  {
+    "id": "U13",
+    "origin": "sketch",
+    "sources": [
+      "E13"
+    ],
+    "status": "unresolved",
+    "text": "Ka vi tala?",
+    "english": "Where are we going?"
+  },
+  {
+    "id": "U14",
+    "origin": "sketch",
+    "sources": [
+      "E14"
+    ],
+    "status": "unresolved",
+    "text": "Aera es venai",
+    "english": "The sky is beautiful"
+  },
+  {
+    "id": "U15",
+    "origin": "sketch",
+    "sources": [
+      "E15"
+    ],
+    "status": "unresolved",
+    "text": "Mi vela sena mora",
+    "english": "I want to know more"
+  },
+  {
+    "id": "U16",
+    "origin": "sketch",
+    "sources": [
+      "P01"
+    ],
+    "status": "unresolved",
+    "text": "Vaelora silen arunai.\nEn thira, en saura, en velai.\nNoren althéa miran eshal,\ntalorien ven asa lunara.\n\nAelin mora, kaelin sera.\nIvara na solem, ivara na teren.\nElunai, elunai,\nsa vira eternai.",
+    "english": "The universe breathes in silence.\nIn darkness, in light, in time.\nCountless stars illuminate the void,\ncarrying the memory of creation.\n\nEverything changes, everything remains.\nWe belong to the stars, we belong to the earth.\nTogether, together,\nbeyond eternity.",
+    "segments": [
+      "P01.1",
+      "P01.2",
+      "P01.3",
+      "P01.4",
+      "P01.5",
+      "P01.6",
+      "P01.7",
+      "P01.8"
+    ]
+  },
+  {
+    "id": "U17",
+    "origin": "sketch",
+    "sources": [
+      "T01"
+    ],
+    "status": "unresolved",
+    "text": "En aruna, mi sera alen tera. Aera vira silen, lunara miran elen, e solai thira ven noran. Mi sena ne ke vira asa, ma mi sena ke vi tala. Vi es elari, vi es mirai, vi es sauren en vaelora.",
+    "english": "In the morning, I stand upon the earth. The sky breathes quietly, the moon shines gently, and stars disappear into darkness. I do not know why life exists, but I know that we move forward. We are thinkers, we are lights, we are sparks in the universe.",
+    "segments": [
+      "T01.1",
+      "T01.2",
+      "T01.3",
+      "T01.4"
+    ]
+  },
+  {
+    "id": "D01",
+    "origin": "new",
+    "sources": [
+      "E09"
+    ],
+    "status": "proposed",
+    "text": "Ti lira mi.",
+    "english": "You love me.",
+    "words": [
+      "L024",
+      "L025",
+      "L023"
+    ],
+    "gloss": [
+      "2SG",
+      "love",
+      "1SG"
+    ],
+    "rules": [
+      "G01",
+      "G02"
+    ]
+  },
+  {
+    "id": "D02",
+    "origin": "new",
+    "sources": [
+      "E09"
+    ],
+    "status": "proposed",
+    "text": "Li ti lira mi?",
+    "english": "Do you love me?",
+    "words": [
+      "L033",
+      "L024",
+      "L025",
+      "L023"
+    ],
+    "gloss": [
+      "Q",
+      "2SG",
+      "love",
+      "1SG"
+    ],
+    "rules": [
+      "G01",
+      "G02",
+      "G06"
+    ]
+  },
+  {
+    "id": "D03",
+    "origin": "new",
+    "sources": [
+      "E08",
+      "E12",
+      "E13"
+    ],
+    "status": "proposed",
+    "text": "Vi ne tala.",
+    "english": "We are not going.",
+    "words": [
+      "L026",
+      "L027",
+      "L028"
+    ],
+    "gloss": [
+      "1PL",
+      "NEG",
+      "go"
+    ],
+    "rules": [
+      "G02",
+      "G03"
+    ]
+  },
+  {
+    "id": "D04",
+    "origin": "new",
+    "sources": [
+      "E12",
+      "E14"
+    ],
+    "status": "proposed",
+    "text": "Aera ne es venai.",
+    "english": "The sky is not beautiful.",
+    "words": [
+      "L029",
+      "L027",
+      "L030",
+      "L032"
+    ],
+    "gloss": [
+      "sky",
+      "NEG",
+      "COP",
+      "beautiful"
+    ],
+    "rules": [
+      "G03",
+      "G04"
+    ]
+  },
+  {
+    "id": "D05",
+    "origin": "new",
+    "sources": [
+      "E15",
+      "E13"
+    ],
+    "status": "proposed",
+    "text": "Mi vela tala.",
+    "english": "I want to go.",
+    "words": [
+      "L023",
+      "L031",
+      "L028"
+    ],
+    "gloss": [
+      "1SG",
+      "want",
+      "go"
+    ],
+    "rules": [
+      "G02",
+      "G07"
+    ]
+  }
+]
