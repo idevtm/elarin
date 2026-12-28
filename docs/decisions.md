@@ -15,3 +15,7 @@ The owner selected a hybrid alphabet with subtle celestial influences. Orbit rou
 ## 2026-12-28 · Private 1.0 approval
 
 The owner approved the reviewed M16 working edition for a private v1.0 release, excluding unresolved material. This supersedes the earlier provisional status of the reviewed rules. Accept the reviewed 5,000 core IDs, 10,000 compound IDs, G01–G36 and their analyzed examples through M16. Preserve the founding text and unresolved records in the source repository. The learner distribution omits L022, U11, U16 and U17, including the unresolved input in tutor practice. Reviewed adaptations remain separate from the historical texts. Approval does not extend to later additions. See the [migration guide](migration.md).
+
+## 2026-12-28 · Repository visibility
+
+The owner confirmed that the repository should remain public. The v1.0 tag and its download are unchanged and accessible through the public repository. Historical references to private distribution describe the original release decision. This visibility decision does not change the acceptance status of later vocabulary or grammar proposals.

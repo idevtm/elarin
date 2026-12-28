@@ -1,4 +1,4 @@
-"""Audit the development data against the immutable private distribution."""
+"""Audit the development data against the immutable v1.0 distribution."""
 from collections import Counter
 import json
 from pathlib import Path

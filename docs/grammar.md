@@ -2,7 +2,7 @@
 
 ## Basic clauses
 
-G01–G36 describe the private edition. Rules after G36 are proposals for review. A D prefix identifies a teaching example.
+G01–G36 describe the v1.0 edition. Rules after G36 are proposals for review. A D prefix identifies a teaching example.
 
 | ID | Rule | Evidence or motivation |
 |---|---|---|

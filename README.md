@@ -5,7 +5,7 @@ Its proposed name joins *ela* (thought) and *rin* (language).
 
 [First words · no typing](web/index.html#start) · [Eight lessons](docs/course.md) · [Conversation practice](generated/dialogue.md) · [Dictionary](generated/elarin.md)
 
-[Download Elarin 1.0](https://github.com/idevtm/elarin/releases/tag/v1.0.0) · Private learner edition
+[Download Elarin 1.0](https://github.com/idevtm/elarin/releases/tag/v1.0.0) · Learner edition
 
 The owner-approved edition includes **5,000 core words and 10,000 compounds**, 10,249 analyzed corpus records and 36 grammar rules. The development checkout adds 5,000 proposed core words and 20,178 proposed compounds. It also preserves one unresolved word and three unresolved archival records.
 
@@ -71,7 +71,7 @@ The [M9–M20 roadmap](docs/roadmap.md) targets **10,000 core words** and **30,0
 
 **M15 · Learning trials.** Start with [six short choices](web/index.html#start). After the course try [the two-round trial](web/index.html#trial). See the [protocol](docs/human-trials.md), [results](docs/trials.md) and [coverage report](generated/coverage.md).
 
-**M16 · Private v1.0.** Unpack the [learner ZIP](https://github.com/idevtm/elarin/releases/download/v1.0.0/Elarin-1.0.0.zip) and open **Open Elarin.html**. See [migration and coverage gaps](docs/migration.md), [owner decisions](docs/decisions.md) and [build notes](docs/releasing.md).
+**M16 · Elarin v1.0.** Unpack the [learner ZIP](https://github.com/idevtm/elarin/releases/download/v1.0.0/Elarin-1.0.0.zip) and open **Open Elarin.html**. See [migration and coverage gaps](docs/migration.md), [owner decisions](docs/decisions.md) and [build notes](docs/releasing.md).
 
 **M17 · Public life.** Practice [twelve situations](web/index.html#public) in education, public services, work and travel. Listen at either speed, answer by choosing a meaning and try a short reply. No microphone or typing is required. See the [printable packet](generated/public-life.md), [key](generated/public-key.md) and [facilitator notes](docs/public-life.md).
 
@@ -83,4 +83,4 @@ The [M9–M20 roadmap](docs/roadmap.md) targets **10,000 core words** and **30,0
 
 ## Review status
 
-The working dictionary has **40,179 entries** including one unresolved item. The 30,661 corpus records include both teaching and archival material. Of 44 numbered grammar rules, 36 are approved and eight proposed. The [review log](docs/trials.md) records remaining gaps. The private 1.0 download stays fixed at the M16 checkpoint.
+The working dictionary has **40,179 entries** including one unresolved item. The 30,661 corpus records include both teaching and archival material. Of 44 numbered grammar rules, 36 are approved and eight proposed. The [review log](docs/trials.md) records remaining gaps. The 1.0 download stays fixed at the M16 checkpoint.

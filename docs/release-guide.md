@@ -1,4 +1,4 @@
-# Elarin 1.0 · Private learner edition
+# Elarin 1.0 · Learner edition
 
 Extract the complete folder, then open **Open Elarin.html**. Start with one greeting. Nothing needs to be installed. Keep the web, audio and script directories together.
 

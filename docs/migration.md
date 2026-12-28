@@ -2,7 +2,7 @@
 
 ## What moves forward
 
-The private release includes 5,000 core words, 10,000 documented compounds, 36 grammar rules and linked teaching examples. All retain their earlier IDs. The [coverage report](../generated/coverage.md) counts direct example use separately from appearance inside a compound.
+The v1.0 release includes 5,000 core words, 10,000 documented compounds, 36 grammar rules and linked teaching examples. All retain their earlier IDs. The [coverage report](../generated/coverage.md) counts direct example use separately from appearance inside a compound.
 
 - Unpack into a new directory. Keep an older copy until you have checked your saved vocabulary.
 - On the same browser origin the studio reuses the `elarin.v1` storage key for cards and scores. Bookmarks and review cards use stable IDs. Browsers can isolate local files by path. Changing host, port, profile or file location can make old progress unavailable. Progress has no cloud copy.
