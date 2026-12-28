@@ -4,6 +4,7 @@ from pathlib import Path
 from speech import ipa
 from anthology import editions
 from coverage_report import review
+from public_life import public_pages
 
 
 def pages(entries, corpus):
@@ -51,7 +52,7 @@ def pages(entries, corpus):
     topics = ["# Vocabulary by topic", "", "Follow any form to its status and stable ID. Core words are grouped separately.", ""]
     for topic, rows in sorted(groups.items()):
         topics.extend([f"## {topic}", "", "|Word|Pronunciation|English|", "|---|---|---|", *rows, ""])
-    return {"generated/coverage.md":review(ordered,corpus)} | editions(records) | {f"generated/{name}.md": "\n".join(lines).rstrip()+"\n"
+    return {"generated/coverage.md":review(ordered,corpus)} | editions(records) | public_pages(records) | {f"generated/{name}.md": "\n".join(lines).rstrip()+"\n"
             for name, lines in zip(("elarin", "english", "examples", "topics", "dialogue"), (forward, reverse, examples, topics, dialogue))}
 
 

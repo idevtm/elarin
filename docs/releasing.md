@@ -2,7 +2,7 @@
 
 ## Building version 1.0
 
-Start from the reviewed M16 source revision recorded in the release notes. The learner tag contains the distribution tree. Use the source revision to rebuild it. Run these commands from its root with Python 3.12, Node.js, mpg123 available.
+Start from the [reviewed M16 source revision](https://github.com/idevtm/elarin/tree/46bf539d36da2f4d2009f3f2a6233ebef2545c2b) recorded in the release notes. The learner tag contains the distribution tree. Use the source revision to rebuild it. Run these commands from its root with Python 3.12, Node.js, mpg123 available.
 
 ```sh
 python3 tools/check.py

@@ -22,6 +22,8 @@ def pack_json(value):
 
 
 def approved():
+    if Path("data/public-life.json").exists():
+        raise ValueError("Rebuild v1.0 from the M16 authoring commit. See docs/releasing.md.")
     tables = {}
     for key in ["lexicon","corpus","rules"]:
         tables[key] = [row for row in json.loads(read(f"data/{key}.json")) if row["status"]=="accepted"]

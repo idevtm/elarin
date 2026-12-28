@@ -37,6 +37,8 @@ def check_quantities(corpus):
     }
     for rid, hour, minute in ((3227,7,9),(3228,7,9),(3229,9,7),(3230,9,7),(3231,6,0),(3232,6,4)):
         expected[f"D{rid}"] = (clock(time(hour,minute)), f"{hour:02}:{minute:02}")
+    for rid, hour, minute in ((10241,9,30),(10252,18,0),(10260,8,0),(10261,9,0),(10271,6,7),(10272,7,6)):
+        expected[f"D{rid}"] = (clock(time(hour,minute)).removesuffix(" saren nil"), f"{hour:02}:{minute:02}")
     for rid, (text, english) in expected.items():
         row = corpus[rid]
         if text not in row["text"].lower() or english not in row["english"]:

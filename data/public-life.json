@@ -1,0 +1,235 @@
+[
+  {
+    "id": "F01",
+    "topic": "Education",
+    "kind": "Instructions",
+    "title": "At the library",
+    "question": "What should you do before taking a book?",
+    "options": [
+      "Show a library card",
+      "Pay the teacher",
+      "Write your address"
+    ],
+    "correct": 0,
+    "clue": "The clause after tela names the later event.",
+    "lines": [
+      "D10236",
+      "D10237",
+      "D10238"
+    ]
+  },
+  {
+    "id": "F02",
+    "topic": "Education",
+    "kind": "Notice",
+    "title": "Exam update",
+    "question": "Where and when is the exam now?",
+    "options": [
+      "Classroom at 09:00",
+      "Library at 09:30",
+      "Meeting room at 09:30"
+    ],
+    "correct": 2,
+    "clue": "Track the closed room and distinguish the date from the location.",
+    "lines": [
+      "D10239",
+      "D10240",
+      "D10241"
+    ]
+  },
+  {
+    "id": "F03",
+    "topic": "Education",
+    "kind": "Interview",
+    "title": "After class",
+    "question": "Why does the student practice with a friend?",
+    "options": [
+      "The course is free",
+      "The friend speaks slowly",
+      "The teacher is absent"
+    ],
+    "correct": 1,
+    "clue": "Listen for the reason introduced by saiun.",
+    "lines": [
+      "D10242",
+      "D10243",
+      "D10244",
+      "D10245"
+    ]
+  },
+  {
+    "id": "F04",
+    "topic": "Civic life",
+    "kind": "Instructions",
+    "title": "Submitting a request",
+    "question": "Who receives the form?",
+    "options": [
+      "A passenger",
+      "The office employee",
+      "A teacher"
+    ],
+    "correct": 1,
+    "clue": "The recipient follows ta.",
+    "lines": [
+      "D10246",
+      "D10247",
+      "D10248"
+    ]
+  },
+  {
+    "id": "F05",
+    "topic": "Civic life",
+    "kind": "Notice",
+    "title": "Council meeting",
+    "question": "What changed?",
+    "options": [
+      "The time only",
+      "The place and time",
+      "The place only"
+    ],
+    "correct": 2,
+    "clue": "Look for ne before es and the statement about time.",
+    "lines": [
+      "D10249",
+      "D10250",
+      "D10251",
+      "D10252"
+    ]
+  },
+  {
+    "id": "F06",
+    "topic": "Civic life",
+    "kind": "Interview",
+    "title": "A volunteer speaks",
+    "question": "Who helps the children?",
+    "options": [
+      "A volunteer",
+      "A doctor",
+      "A bus driver"
+    ],
+    "correct": 0,
+    "clue": "The person speaking names their role before describing the work.",
+    "lines": [
+      "D10253",
+      "D10254",
+      "D10255",
+      "D10256"
+    ]
+  },
+  {
+    "id": "F07",
+    "topic": "Work",
+    "kind": "Instructions",
+    "title": "A new assignment",
+    "question": "What do you send if the printer is broken?",
+    "options": [
+      "An invoice",
+      "A key",
+      "An email"
+    ],
+    "correct": 2,
+    "clue": "The if-clause changes what the worker should send.",
+    "lines": [
+      "D10257",
+      "D10258",
+      "D10259"
+    ]
+  },
+  {
+    "id": "F08",
+    "topic": "Work",
+    "kind": "Notice",
+    "title": "Opening the office",
+    "question": "When can customers enter?",
+    "options": [
+      "08:00",
+      "09:00",
+      "10:00"
+    ],
+    "correct": 1,
+    "clue": "Keep the staff starting time separate from the customer time.",
+    "lines": [
+      "D10260",
+      "D10261",
+      "D10262"
+    ]
+  },
+  {
+    "id": "F09",
+    "topic": "Work",
+    "kind": "Interview",
+    "title": "Hiring a guide",
+    "question": "What can the candidate do?",
+    "options": [
+      "Drive and repair buses",
+      "Read maps and speak Elarin",
+      "Teach music and dance"
+    ],
+    "correct": 1,
+    "clue": "Both abilities share the same speaker. The clauses repeat mi.",
+    "lines": [
+      "D10263",
+      "D10264",
+      "D10265",
+      "D10266"
+    ]
+  },
+  {
+    "id": "F10",
+    "topic": "Travel",
+    "kind": "Instructions",
+    "title": "Crossing town",
+    "question": "Which way should you turn after crossing?",
+    "options": [
+      "Right",
+      "Left",
+      "Turn back"
+    ],
+    "correct": 0,
+    "clue": "Vona sets the timing. The last line names a landmark.",
+    "lines": [
+      "D10267",
+      "D10268",
+      "D10269"
+    ]
+  },
+  {
+    "id": "F11",
+    "topic": "Travel",
+    "kind": "Notice",
+    "title": "An airport connection",
+    "question": "When will the bus arrive?",
+    "options": [
+      "06:07",
+      "07:06",
+      "07:16"
+    ],
+    "correct": 1,
+    "clue": "Use nav for seven, sil for six. The departure and arrival use different verbs.",
+    "lines": [
+      "D10270",
+      "D10271",
+      "D10272"
+    ]
+  },
+  {
+    "id": "F12",
+    "topic": "Travel",
+    "kind": "Interview",
+    "title": "A missing bag",
+    "question": "Where did the traveler see the bag?",
+    "options": [
+      "In the taxi",
+      "At the library",
+      "On the train"
+    ],
+    "correct": 2,
+    "clue": "Separate the place where someone is searching from the place they last saw the item.",
+    "lines": [
+      "D10273",
+      "D10274",
+      "D10275",
+      "D10276"
+    ]
+  }
+]

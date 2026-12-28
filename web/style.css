@@ -72,3 +72,10 @@ header{margin-bottom:15px}.hero small{position:relative;z-index:1}
 #rubric input{accent-color:var(--ink);width:18px;height:18px;vertical-align:middle}
 .verbatim{white-space:pre-wrap}
 @media(max-height:700px){body:has(a[href="#lessons"]) .hero:has(+ #notice + #view #nextFirst){display:none}}
+#fieldCard{scroll-margin:12px}
+.fieldLine{margin-top:16px;line-height:1.55}
+.fieldText{font:21px/1.45 Georgia,serif}
+.fieldLine button{padding:7px 12px}
+#fieldFeedback{margin:12px 0}
+#fieldMenu b{font-weight:550}
+@media(min-width:761px) and (max-width:1180px){header .shell{justify-content:center;gap:0}nav{gap:14px;justify-content:center}}

@@ -24,6 +24,9 @@ def manifest():
         for turn in scene["turns"]:
             rid = turn.split()[1]
             lex[rid] = corpus[rid]
+    for scene in read("public-life"):
+        for rid in scene["lines"]:
+            lex[rid] = corpus[rid]
     lex.update(tea=story,separated=story)
     folder=Path("web/audio")
     if set(lex)!={p.stem for p in folder.glob("*.mp3")}:

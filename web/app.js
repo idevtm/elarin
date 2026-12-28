@@ -141,7 +141,7 @@ function render(){
  view.querySelector("audio")?.pause();
  stop();
  const name=location.hash.slice(1)||"dictionary";
- const pages={dictionary,grammar,lessons,quiz,review,listening,tutor,reader,start:firstSteps,trial:trialPage,script:scriptPage};
+ const pages={dictionary,grammar,lessons,quiz,review,listening,tutor,reader,public:publicLife,start:firstSteps,trial:trialPage,script:scriptPage};
  const route=Object.hasOwn(pages,name)?name:"dictionary";
  document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+route?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
  pages[route](words.has(name)?name:null);
