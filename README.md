@@ -7,9 +7,9 @@ Its proposed name joins *ela* (thought) and *rin* (language).
 
 [Download Elarin 1.0](https://github.com/idevtm/elarin/releases/tag/v1.0.0) · Private learner edition
 
-The owner-approved edition includes **5,000 core words and 10,000 compounds**, 10,249 analyzed corpus records and 36 grammar rules. The development checkout preserves one additional unresolved word and three unresolved archival records.
+The owner-approved edition includes **5,000 core words and 10,000 compounds**, 10,249 analyzed corpus records and 36 grammar rules. The development checkout adds 1,500 proposed core words and 5,000 proposed compounds. It also preserves one unresolved word and three unresolved archival records.
 
-[Open the local studio](web/index.html) · [Practice conversation](web/index.html#tutor) · [Read Three cups](web/index.html#reader)
+[Open the local studio](web/index.html) · [Public life](web/index.html#public) · [Practice conversation](web/index.html#tutor) · [Read Three cups](web/index.html#reader)
 
 **M1 · Speakable core.** Start with [the pronunciation guide and dialogue](docs/start.md). See the [three owner decisions](docs/decisions.md). The owner approved the reviewed M16 edition. Later additions require a separate decision.
 
@@ -61,7 +61,7 @@ The [M9–M20 roadmap](docs/roadmap.md) targets **10,000 core words** and **30,0
 
 **M10 · Language studio.** Open [web/index.html](web/index.html) from a local checkout. For stable browser storage run `python3 -m http.server 8765 --bind 127.0.0.1` at the repository root and visit [the local studio](http://127.0.0.1:8765/web/). All pages use local assets. Review schedules, quiz best score and self-marked lesson progress stay in browser storage. Clearing site data removes them. No accounts or external services are used.
 
-**M11 · Spoken Elarin.** Open [the listening room](web/index.html#listening) locally for a conversational recording, separated words, ten contrast drills and five role-play dialogues. All 1,251 entries have modeled audio and IPA. See [voice sources and limitations](docs/listening.md) and [test results](docs/trials.md#m11--listening).
+**M11 · Spoken Elarin.** Open [the listening room](web/index.html#listening) locally for a conversational recording, separated words, ten contrast drills and five role-play dialogues. At M11, all 1,251 entries had modeled audio and IPA. See [voice sources and limitations](docs/listening.md) and [test results](docs/trials.md#m11--listening).
 
 **M12 · Everyday fluency.** Practice [repairs, bookings and refunds](generated/dialogue.md) and try [comparison, relative clauses and time clauses](docs/grammar.md#G29). See the [blind trials](docs/trials.md#m12--everyday-fluency).
 
@@ -72,3 +72,7 @@ The [M9–M20 roadmap](docs/roadmap.md) targets **10,000 core words** and **30,0
 **M15 · Learning trials.** Start with [six short choices](web/index.html#start). After the course try [the two-round trial](web/index.html#trial). See the [protocol](docs/human-trials.md), [results](docs/trials.md) and [coverage report](generated/coverage.md).
 
 **M16 · Private v1.0.** Unpack the [learner ZIP](https://github.com/idevtm/elarin/releases/download/v1.0.0/Elarin-1.0.0.zip) and open **Open Elarin.html**. See [migration and coverage gaps](docs/migration.md), [owner decisions](docs/decisions.md) and [build notes](docs/releasing.md).
+
+**M17 · Public life.** Practice [twelve situations](web/index.html#public) in education, public services, work and travel. Listen at either speed, answer by choosing a meaning and try a short reply. No microphone or typing is required. See the [printable packet](generated/public-life.md), [key](generated/public-key.md) and [facilitator notes](docs/public-life.md).
+
+The working dictionary has **21,501 entries** including the unresolved item. The 15,305 corpus records include both teaching and archival material. The [review log](docs/trials.md) records remaining gaps. The private 1.0 download stays fixed at the M16 checkpoint.

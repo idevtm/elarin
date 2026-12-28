@@ -15,27 +15,106 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |abbreviated name|narareluvo|[L8169](elarin.md#L8169)|
 |abbreviation|reluvo|[L6398](elarin.md#L6398)|
 |abbreviation for a currency unit|liraunreluvo|[L8170](elarin.md#L8170)|
+|ability|koseno|[L15051](elarin.md#L15051)|
 |above|talael|[L311](elarin.md#L311)|
 |abrasive|onanu|[L10720](elarin.md#L10720)|
 |abroad|shamelon|[L2486](elarin.md#L2486)|
+|absence|mevike|[L15020](elarin.md#L15020)|
+|absence form|mevikevasinol|[L17574](elarin.md#L17574)|
+|absent|masamo|[L15163](elarin.md#L15163)|
+|abstain|nukoni|[L15964](elarin.md#L15964)|
+|abstention|rimoli|[L15553](elarin.md#L15553)|
 |abstract (summary)|renasha|[L6486](elarin.md#L6486)|
 |abstract length|renashateramu|[L8429](elarin.md#L8429)|
 |abstract submission deadline|renashalasirun|[L8428](elarin.md#L8428)|
+|abuse (mistreatment)|ruteku|[L15805](elarin.md#L15805)|
+|abuse hotline|rutekurikekun|[L19086](elarin.md#L19086)|
+|abuse investigation|rutekumeroki|[L19087](elarin.md#L19087)|
+|abuse prevention|rutekuleveso|[L19084](elarin.md#L19084)|
+|abuse report|rutekukinova|[L19083](elarin.md#L19083)|
+|abuse survivor|rutekurukera|[L19085](elarin.md#L19085)|
 |abutment|thevora|[L10761](elarin.md#L10761)|
+|academic|kilita|[L15154](elarin.md#L15154)|
+|academic achievement|kilitasirushin|[L18218](elarin.md#L18218)|
+|academic award|kilitarokusho|[L18139](elarin.md#L18139)|
+|academic calendar|kilitalotemi|[L17671](elarin.md#L17671)|
+|academic committee|kilitaturim|[L16907](elarin.md#L16907)|
+|academic conference|kilitamisiri|[L17114](elarin.md#L17114)|
+|academic council|kilitathakel|[L16925](elarin.md#L16925)|
+|academic department|kilitakirolo|[L16942](elarin.md#L16942)|
+|academic director|kilitalanera|[L16598](elarin.md#L16598)|
+|academic handbook|kilitasakiror|[L17474](elarin.md#L17474)|
+|academic integrity|kilitalimori|[L18219](elarin.md#L18219)|
+|academic misconduct|kilitamatene|[L18224](elarin.md#L18224)|
+|academic performance|kilitamotoni|[L18004](elarin.md#L18004)|
+|academic progress|kilitasoluson|[L17995](elarin.md#L17995)|
+|academic qualification|kilitalanasa|[L17968](elarin.md#L17968)|
+|academic record|kilitamotiven|[L17558](elarin.md#L17558)|
+|academic reference|kilitameseve|[L17806](elarin.md#L17806)|
+|academic seminar|kilitarusili|[L17126](elarin.md#L17126)|
+|academic standard|kilitamatera|[L17791](elarin.md#L17791)|
+|academic subject|kilitaratumo|[L18074](elarin.md#L18074)|
+|academic supervisor|kilitakimono|[L16877](elarin.md#L16877)|
+|academic support|kilitathivumem|[L18084](elarin.md#L18084)|
+|academic term|kilitasamomar|[L17905](elarin.md#L17905)|
+|academic transcript|kilitaethunol|[L17706](elarin.md#L17706)|
+|academic year|kilitasoran|[L17900](elarin.md#L17900)|
+|academy|lukonu|[L15126](elarin.md#L15126)|
+|academy graduate|lukonumevusu|[L16773](elarin.md#L16773)|
 |acceleration|thusave|[L10974](elarin.md#L10974)|
+|accelerator|vikuse|[L16229](elarin.md#L16229)|
+|accelerator cable|vikuserokima|[L20867](elarin.md#L20867)|
+|accelerator pedal|vikusethuniso|[L20866](elarin.md#L20866)|
 |accent (speech)|tilusho|[L866](elarin.md#L866)|
 |accept|shilemol|[L1711](elarin.md#L1711)|
+|acceptance|kuluvi|[L15412](elarin.md#L15412)|
+|acceptance letter|kuluvirima|[L17588](elarin.md#L17588)|
+|access (entry)|sitiku|[L15742](elarin.md#L15742)|
+|access (passenger)|tamuvu|[L16380](elarin.md#L16380)|
+|accessibility|lanero|[L15032](elarin.md#L15032)|
+|accessibility audit|laneromutime|[L19180](elarin.md#L19180)|
+|accessibility coordinator|lanerolokuvu|[L16591](elarin.md#L16591)|
+|accessibility guide|laneronukonu|[L19178](elarin.md#L19178)|
+|accessibility inspection|lanerotutiki|[L19908](elarin.md#L19908)|
+|accessibility map|lanerotenai|[L19181](elarin.md#L19181)|
+|accessibility policy|laneroshirotu|[L19179](elarin.md#L19179)|
+|accessibility ramp|laneroshithokul|[L19909](elarin.md#L19909)|
+|accessibility requirement|laneronilavel|[L19182](elarin.md#L19182)|
+|accessibility specialist|lanerolosolu|[L16653](elarin.md#L16653)|
+|accessible|vaneki|[L16215](elarin.md#L16215)|
+|accessible parking space|vanekithevino|[L20815](elarin.md#L20815)|
+|accessible room|vanekitorin|[L20811](elarin.md#L20811)|
+|accessible route|vanekitukano|[L20813](elarin.md#L20813)|
+|accessible seat|vanekilokesh|[L20812](elarin.md#L20812)|
+|accessible taxi|vanekikustel|[L20814](elarin.md#L20814)|
+|accessible toilet|vanekikushan|[L20810](elarin.md#L20810)|
 |accident|shiluthe|[L1560](elarin.md#L1560)|
+|accident report|shiluthekinova|[L17545](elarin.md#L17545)|
+|accommodation|teviro|[L16261](elarin.md#L16261)|
+|accommodation (adjustment)|maroni|[L15034](elarin.md#L15034)|
+|accommodation booking|tevirokoshem|[L21008](elarin.md#L21008)|
+|accommodation cost|tevirotenaru|[L21007](elarin.md#L21007)|
+|accommodation option|teviroshitaro|[L21009](elarin.md#L21009)|
 |accompaniment|shuvos|[L3426](elarin.md#L3426)|
 |accomplice|rurave|[L6626](elarin.md#L6626)|
 |accomplice role|ruraverokul|[L8837](elarin.md#L8837)|
+|accomplish|koleti|[L15485](elarin.md#L15485)|
 |accordion|sishos|[L3339](elarin.md#L3339)|
 |account|tashum|[L673](elarin.md#L673)|
 |account name|tashumnara|[L2994](elarin.md#L2994)|
 |account number|tashumliriel|[L1926](elarin.md#L1926)|
 |account password|tashumunavo|[L2993](elarin.md#L2993)|
+|accountability|lisilo|[L15341](elarin.md#L15341)|
+|accountant|meseku|[L15312](elarin.md#L15312)|
+|accounting|katuvu|[L15068](elarin.md#L15068)|
+|accounts assistant|katuvunathate|[L16844](elarin.md#L16844)|
+|accounts department|katuvukirolo|[L16955](elarin.md#L16955)|
+|accredit|manita|[L15205](elarin.md#L15205)|
+|accreditation|lokimo|[L15207](elarin.md#L15207)|
+|accuracy|lokoru|[L15045](elarin.md#L15045)|
 |ace (cards)|sotashol|[L6557](elarin.md#L6557)|
 |achievement|sirushin|[L6449](elarin.md#L6449)|
+|achievement award|sirushinrokusho|[L18140](elarin.md#L18140)|
 |achievement certificate|sirushinthumosham|[L8321](elarin.md#L8321)|
 |acid|masule|[L10011](elarin.md#L10011)|
 |acid rain|masuletiraen|[L11506](elarin.md#L11506)|
@@ -64,36 +143,92 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |acrylic varnish|ulinulethen|[L13862](elarin.md#L13862)|
 |act (drama)|shushis|[L3454](elarin.md#L3454)|
 |act (on stage)|tokusen|[L2178](elarin.md#L2178)|
+|acting masterclass|tokusenlukuvi|[L17215](elarin.md#L17215)|
+|action item|mutova|[L15499](elarin.md#L15499)|
 |active|lerikun|[L2319](elarin.md#L2319)|
+|activism|renaso|[L15713](elarin.md#L15713)|
+|activist|silove|[L15712](elarin.md#L15712)|
+|activist campaign|silovesatesu|[L18953](elarin.md#L18953)|
+|activist group|silovesorin|[L18951](elarin.md#L18951)|
+|activist meeting|silovetinal|[L18952](elarin.md#L18952)|
+|activist network|siloveetumo|[L18950](elarin.md#L18950)|
 |actor|ranimu|[L2215](elarin.md#L2215)|
 |actuator|thomavu|[L10824](elarin.md#L10824)|
+|adapt|mikusa|[L15488](elarin.md#L15488)|
+|adaptability|mutoni|[L15356](elarin.md#L15356)|
+|adaptation (building)|sarasi|[L15766](elarin.md#L15766)|
 |adaptation (story)|loran|[L3954](elarin.md#L3954)|
 |adapter|unuru|[L10834](elarin.md#L10834)|
 |add|ritusha|[L1698](elarin.md#L1698)|
 |addendum|rasheri|[L10663](elarin.md#L10663)|
 |addendum page|rasheritarin|[L13351](elarin.md#L13351)|
 |address|livar|[L405](elarin.md#L405)|
+|address change|livarvaira|[L18636](elarin.md#L18636)|
 |address label|livarthosashe|[L14910](elarin.md#L14910)|
+|address register|livarramaku|[L18637](elarin.md#L18637)|
+|address verification|livarremonu|[L18635](elarin.md#L18635)|
 |adjectival predicate|tothelamsirorol|[L8066](elarin.md#L8066)|
 |adjective|tothelam|[L2055](elarin.md#L2055)|
 |adjective suffix|tothelamronever|[L8082](elarin.md#L8082)|
+|adjoining|veseko|[L16267](elarin.md#L16267)|
+|adjoining cabin|vesekotukavu|[L21029](elarin.md#L21029)|
+|adjoining room|vesekotorin|[L21027](elarin.md#L21027)|
+|adjoining suite|vesekotakuso|[L21028](elarin.md#L21028)|
+|adjourn|silumo|[L15963](elarin.md#L15963)|
+|adjournment|sikasi|[L15547](elarin.md#L15547)|
 |adjustable|tekisa|[L10957](elarin.md#L10957)|
+|adjustable footrest|tekisakinare|[L20437](elarin.md#L20437)|
+|adjustable headrest|tekisavusalu|[L20429](elarin.md#L20429)|
 |adjustable wrench|tekisanutaso|[L14408](elarin.md#L14408)|
 |administrator|sesushe|[L6600](elarin.md#L6600)|
 |administrator account|sesushetashum|[L8760](elarin.md#L8760)|
 |admiration|shinom|[L3654](elarin.md#L3654)|
 |admire|shivosu|[L2066](elarin.md#L2066)|
+|admission (education)|molako|[L15014](elarin.md#L15014)|
+|admission (entry)|simiru|[L15882](elarin.md#L15882)|
+|admission criterion|molakolisaku|[L17799](elarin.md#L17799)|
+|admission decision|molakosekavim|[L18028](elarin.md#L18028)|
+|admission fee|simirulisheval|[L19547](elarin.md#L19547)|
+|admission form|molakovasinol|[L17571](elarin.md#L17571)|
+|admission letter|molakorima|[L17589](elarin.md#L17589)|
+|admission pass|suneku|[L15883](elarin.md#L15883)|
+|admission pass fee|sunekulisheval|[L19920](elarin.md#L19920)|
+|admission pass number|sunekuliriel|[L19919](elarin.md#L19919)|
+|admission policy|simirushirotu|[L19550](elarin.md#L19550)|
+|admission price|simirumara|[L19549](elarin.md#L19549)|
+|admission requirement|molakonilavel|[L17783](elarin.md#L17783)|
+|admission ticket|simirulirenai|[L19548](elarin.md#L19548)|
+|admission time|simiruvel|[L19551](elarin.md#L19551)|
+|admissions committee|molakoturim|[L16898](elarin.md#L16898)|
+|admissions department|molakokirolo|[L16949](elarin.md#L16949)|
+|admissions office|molakosoral|[L17023](elarin.md#L17023)|
 |admit|teshunon|[L2104](elarin.md#L2104)|
 |adopted child|kasithomira|[L7907](elarin.md#L7907)|
 |adoption|kasitho|[L6283](elarin.md#L6283)|
+|adoption agency|kasithonukuli|[L18623](elarin.md#L18623)|
+|adoption application|kasithoshunori|[L18625](elarin.md#L18625)|
 |adoption ceremony|kasithotileko|[L7950](elarin.md#L7950)|
+|adoption certificate|kasithothumosham|[L18626](elarin.md#L18626)|
+|adoption hearing|kasithonevere|[L18624](elarin.md#L18624)|
+|adoption order|kasithorikevu|[L19103](elarin.md#L19103)|
 |adoption record|kasithomotiven|[L13128](elarin.md#L13128)|
+|adoption service|kasithotilesha|[L19102](elarin.md#L19102)|
 |adoptive family|kasithosora|[L7922](elarin.md#L7922)|
 |adoptive father|kasithoata|[L7899](elarin.md#L7899)|
 |adoptive mother|kasithoama|[L7894](elarin.md#L7894)|
 |adoptive parent|kasithonemi|[L7903](elarin.md#L7903)|
 |adult|savi|[L156](elarin.md#L156)|
+|adult class|savirasose|[L17164](elarin.md#L17164)|
+|adult education|savimolova|[L18180](elarin.md#L18180)|
 |adulthood|thikatom|[L2236](elarin.md#L2236)|
+|advance (booking)|velore|[L16139](elarin.md#L16139)|
+|advance booking|velorekoshem|[L20525](elarin.md#L20525)|
+|advance discount|velorevaskul|[L20526](elarin.md#L20526)|
+|advance purchase|veloreveresi|[L20523](elarin.md#L20523)|
+|advance ticket|velorelirenai|[L20524](elarin.md#L20524)|
+|advanced|matomi|[L15152](elarin.md#L15152)|
+|advanced class|matomirasose|[L17166](elarin.md#L17166)|
+|advanced course|matomirisate|[L17313](elarin.md#L17313)|
 |adventure|revisha|[L2346](elarin.md#L2346)|
 |adventure fiction|revishakuramil|[L5020](elarin.md#L5020)|
 |adventure novel|revisharoshulil|[L5012](elarin.md#L5012)|
@@ -102,29 +237,66 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |adverb of place|kanetinen|[L8003](elarin.md#L8003)|
 |adverb of time|velnetinen|[L8002](elarin.md#L8002)|
 |adverbial modifier|shatithunilisa|[L8075](elarin.md#L8075)|
+|advertisement|runesi|[L15908](elarin.md#L15908)|
+|advertisement agency|runesinukuli|[L19783](elarin.md#L19783)|
+|advertisement campaign|runesisatesu|[L19782](elarin.md#L19782)|
+|advertisement message|runesivalen|[L19785](elarin.md#L19785)|
+|advertisement price|runesimara|[L19784](elarin.md#L19784)|
+|advertising budget|runesileravom|[L19786](elarin.md#L19786)|
+|advertising contract|runesiotaru|[L19788](elarin.md#L19788)|
+|advertising fee|runesilisheval|[L19787](elarin.md#L19787)|
+|advertising poster|runesisumoki|[L19789](elarin.md#L19789)|
+|advertising revenue|runesisukase|[L19790](elarin.md#L19790)|
 |advice|kilavum|[L2030](elarin.md#L2030)|
 |advice column|kilavumnemoko|[L8466](elarin.md#L8466)|
 |advise|thekura|[L905](elarin.md#L905)|
+|advisory (public message)|sumoti|[L15902](elarin.md#L15902)|
+|advisory (travel)|tonuvo|[L16077](elarin.md#L16077)|
+|advocacy|rokano|[L15833](elarin.md#L15833)|
+|advocate|rutere|[L15569](elarin.md#L15569)|
 |aesthetics|nothore|[L10395](elarin.md#L10395)|
 |aesthetics essay|nothoreniker|[L12512](elarin.md#L12512)|
 |aesthetics lecture|nothoreravevo|[L12514](elarin.md#L12514)|
 |aesthetics seminar|nothorerusili|[L12513](elarin.md#L12513)|
 |affection|nishin|[L3655](elarin.md#L3655)|
+|affidavit|soluku|[L15602](elarin.md#L15602)|
 |afford|rivuse|[L1436](elarin.md#L1436)|
+|affordable|remuli|[L15732](elarin.md#L15732)|
 |afraid|nalai|[L413](elarin.md#L413)|
 |after|vona|[L373](elarin.md#L373)|
 |afterglow|tivethe|[L6860](elarin.md#L6860)|
 |afternoon|loshami|[L1092](elarin.md#L1092)|
+|afternoon break|loshamikuramo|[L17418](elarin.md#L17418)|
 |afternoon downpour|loshamitathola|[L9495](elarin.md#L9495)|
+|afternoon session|loshamimateme|[L17192](elarin.md#L17192)|
 |afterword|tulir|[L3962](elarin.md#L3962)|
 |again|kalaen|[L369](elarin.md#L369)|
 |age|tekashu|[L2232](elarin.md#L2232)|
 |age stereotype|tekashusarolun|[L8827](elarin.md#L8827)|
+|agency|kiseka|[L15290](elarin.md#L15290)|
+|agency (public body)|nukuli|[L15580](elarin.md#L15580)|
+|agency decision|nukulisekavim|[L18470](elarin.md#L18470)|
+|agency office|nukulisoral|[L18469](elarin.md#L18469)|
+|agency website|nukuliaveshi|[L18471](elarin.md#L18471)|
+|agenda|lenero|[L15494](elarin.md#L15494)|
+|agenda change|lenerovaira|[L18523](elarin.md#L18523)|
+|agenda draft|leneronekin|[L18522](elarin.md#L18522)|
+|agenda item|lenerosoline|[L18521](elarin.md#L18521)|
 |agent (representative)|shatose|[L1505](elarin.md#L1505)|
 |aggregate|atire|[L10700](elarin.md#L10700)|
 |agree|minavo|[L899](elarin.md#L899)|
 |agreement|shosanu|[L1478](elarin.md#L1478)|
+|agritourism|tolaki|[L16312](elarin.md#L16312)|
+|agritourism farm|tolakikinuma|[L21180](elarin.md#L21180)|
+|aid (mobility)|tovire|[L16460](elarin.md#L16460)|
 |aid (relief)|theshuk|[L3880](elarin.md#L3880)|
+|aid agency|theshuknukuli|[L19030](elarin.md#L19030)|
+|aid application|theshukshunori|[L19032](elarin.md#L19032)|
+|aid center|theshuksareli|[L19034](elarin.md#L19034)|
+|aid distribution|theshuknaloke|[L19033](elarin.md#L19033)|
+|aid office|theshuksoral|[L19031](elarin.md#L19031)|
+|aid request|theshuksevamo|[L19035](elarin.md#L19035)|
+|aide|mukesu|[L15142](elarin.md#L15142)|
 |air|virai|[L338](elarin.md#L338)|
 |air brake|viraiotharan|[L14600](elarin.md#L14600)|
 |air chisel|virailular|[L14392](elarin.md#L14392)|
@@ -150,28 +322,89 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |air shipment|viraivunase|[L14900](elarin.md#L14900)|
 |air tank|viraiteviki|[L14143](elarin.md#L14143)|
 |air temperature|virairetami|[L11155](elarin.md#L11155)|
+|air traffic control|tisuvi|[L16034](elarin.md#L16034)|
+|air traffic control center|tisuvitusimu|[L20075](elarin.md#L20075)|
+|air traffic control system|tisuvivisoto|[L20076](elarin.md#L20076)|
+|air traffic control tower|tisuviteten|[L20074](elarin.md#L20074)|
 |air turbine|viraitakem|[L14622](elarin.md#L14622)|
 |air valve|viraisunalo|[L14039](elarin.md#L14039)|
 |air vent|viraitakuve|[L14212](elarin.md#L14212)|
 |air volume|virailuthera|[L11151](elarin.md#L11151)|
+|aircrew|vakiso|[L16024](elarin.md#L16024)|
+|aircrew member|vakisokenathum|[L20039](elarin.md#L20039)|
+|aircrew uniform|vakisotishavu|[L20038](elarin.md#L20038)|
+|airfare|tukosi|[L16010](elarin.md#L16010)|
+|airfare discount|tukosivaskul|[L19984](elarin.md#L19984)|
+|airfare increase|tukosivusini|[L19986](elarin.md#L19986)|
+|airfare refund|tukosilutevin|[L19985](elarin.md#L19985)|
+|airfield|vamoki|[L16003](elarin.md#L16003)|
+|airfield gate|vamokialkivo|[L19953](elarin.md#L19953)|
+|airfield hangar|vamokitoleno|[L19956](elarin.md#L19956)|
+|airfield map|vamokitenai|[L19954](elarin.md#L19954)|
+|airfield runway|vamokivumari|[L19955](elarin.md#L19955)|
+|airline|vumune|[L16002](elarin.md#L16002)|
+|airline app|vumunelitoku|[L19952](elarin.md#L19952)|
+|airline crew|vumunethenem|[L19951](elarin.md#L19951)|
+|airline office|vumunesoral|[L19947](elarin.md#L19947)|
+|airline passenger|vumunemishokun|[L19949](elarin.md#L19949)|
+|airline refund|vumunelutevin|[L19950](elarin.md#L19950)|
+|airline route|vumunetukano|[L19948](elarin.md#L19948)|
+|airline ticket|vumunelirenai|[L19946](elarin.md#L19946)|
+|airliner|vameki|[L16011](elarin.md#L16011)|
+|airliner cabin|vamekitukavu|[L19988](elarin.md#L19988)|
+|airliner crew|vamekithenem|[L19989](elarin.md#L19989)|
+|airliner seat|vamekilokesh|[L19987](elarin.md#L19987)|
 |airplane|kavuru|[L942](elarin.md#L942)|
 |airplane boarding|kavurutetoto|[L9706](elarin.md#L9706)|
+|airplane lavatory|kavurutusave|[L20455](elarin.md#L20455)|
 |airplane seat|kavurulokesh|[L2764](elarin.md#L2764)|
 |airport|varin|[L286](elarin.md#L286)|
+|airport atrium|varintokomu|[L21006](elarin.md#L21006)|
 |airport bus|varinnoka|[L1184](elarin.md#L1184)|
 |airport closure|varintemuto|[L9570](elarin.md#L9570)|
 |airport concourse|varinthomevu|[L9656](elarin.md#L9656)|
+|airport departure|varinkathivo|[L21433](elarin.md#L21433)|
 |airport drop-off|varinvethuro|[L9896](elarin.md#L9896)|
 |airport escalator|varinvinale|[L9662](elarin.md#L9662)|
+|airport exit|varinoshita|[L21430](elarin.md#L21430)|
 |airport gate|varinalkivo|[L1185](elarin.md#L1185)|
+|airport hotel|varinturan|[L21425](elarin.md#L21425)|
 |airport layover|varinvatuta|[L9702](elarin.md#L9702)|
+|airport lounge|varinvisari|[L21424](elarin.md#L21424)|
 |airport map|varintenai|[L1887](elarin.md#L1887)|
 |airport minibus|varinisasu|[L9641](elarin.md#L9641)|
+|airport moving walkway|varintesolo|[L20794](elarin.md#L20794)|
+|airport parking|varintokuvo|[L21434](elarin.md#L21434)|
 |airport parking lot|varinishanu|[L2766](elarin.md#L2766)|
+|airport pickup|varintalivu|[L20622](elarin.md#L20622)|
+|airport runway|varinvumari|[L21432](elarin.md#L21432)|
+|airport screening|varinvutoso|[L21429](elarin.md#L21429)|
+|airport security|varintosene|[L21428](elarin.md#L21428)|
 |airport shuttle|varinthokona|[L9636](elarin.md#L9636)|
+|airport staff|varintenamo|[L21431](elarin.md#L21431)|
+|airport surcharge|varintovalu|[L20540](elarin.md#L20540)|
 |airport taxi|varinkustel|[L2765](elarin.md#L2765)|
+|airport terminal|varinvesetu|[L21427](elarin.md#L21427)|
+|airport transfer|varinsemuno|[L21426](elarin.md#L21426)|
+|airport trolley|varintonuli|[L20422](elarin.md#L20422)|
 |airport visibility|varintenure|[L9464](elarin.md#L9464)|
+|airport walkway|varinvulasi|[L20789](elarin.md#L20789)|
+|airsickness|vamaro|[L16013](elarin.md#L16013)|
+|airsickness bag|vamaroturi|[L19993](elarin.md#L19993)|
+|airsickness tablet|vamarorumaki|[L19994](elarin.md#L19994)|
+|airside|tokalu|[L16018](elarin.md#L16018)|
+|airside bus|tokalunoka|[L20015](elarin.md#L20015)|
+|airside hotel|tokaluturan|[L20016](elarin.md#L20016)|
+|airside lounge|tokaluvisari|[L20017](elarin.md#L20017)|
+|airside shop|tokaluserai|[L20018](elarin.md#L20018)|
+|airspace|tanavo|[L16014](elarin.md#L16014)|
+|airspace closure|tanavotemuto|[L19995](elarin.md#L19995)|
+|airstrip|tasavu|[L16015](elarin.md#L16015)|
+|airtime|riloti|[L15952](elarin.md#L15952)|
 |aisle|kumalo|[L1391](elarin.md#L1391)|
+|aisle light|kumalomir|[L20426](elarin.md#L20426)|
+|aisle seat|kumalolokesh|[L20424](elarin.md#L20424)|
+|aisle width|kumalouvasa|[L20425](elarin.md#L20425)|
 |alarm|luthivol|[L1333](elarin.md#L1333)|
 |alarm bell|luthivolsisheko|[L5735](elarin.md#L5735)|
 |alarm circuit|luthivolvonan|[L14703](elarin.md#L14703)|
@@ -180,12 +413,26 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |album (photos)|nemose|[L10585](elarin.md#L10585)|
 |album cover|sekanomsenir|[L5087](elarin.md#L5087)|
 |alder|kusuka|[L10273](elarin.md#L10273)|
+|alderman|sutume|[L15980](elarin.md#L15980)|
+|alert|tamelu|[L16489](elarin.md#L16489)|
+|alert (warning)|nutamu|[L15903](elarin.md#L15903)|
+|alert broadcast|nutamunikoko|[L19608](elarin.md#L19608)|
+|alert message|nutamuvalen|[L19606](elarin.md#L19606)|
+|alert service|nutamutilesha|[L19607](elarin.md#L19607)|
 |algae|mivita|[L10083](elarin.md#L10083)|
 |algae growth|mivitamathula|[L11434](elarin.md#L11434)|
+|algebra|lemira|[L15058](elarin.md#L15058)|
+|algebra teacher|lemiramaren|[L16510](elarin.md#L16510)|
+|algebra worksheet|lemiraruresor|[L17492](elarin.md#L17492)|
 |alignment|vulaso|[L6697](elarin.md#L6697)|
 |alignment (text)|sukakur|[L6509](elarin.md#L6509)|
 |alkali|kothote|[L10012](elarin.md#L10012)|
 |all|selair|[L534](elarin.md#L534)|
+|all-inclusive|volose|[L16271](elarin.md#L16271)|
+|all-inclusive holiday|voloserushika|[L21040](elarin.md#L21040)|
+|all-inclusive package|volosevanari|[L21039](elarin.md#L21039)|
+|all-inclusive price|volosemara|[L21042](elarin.md#L21042)|
+|all-inclusive resort|volosevanaki|[L21041](elarin.md#L21041)|
 |allegory|muror|[L3941](elarin.md#L3941)|
 |allergy|oshenu|[L599](elarin.md#L599)|
 |allergy medicine|oshenulema|[L1158](elarin.md#L1158)|
@@ -196,7 +443,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |alligator|musuve|[L10186](elarin.md#L10186)|
 |alligator hatchling|musuvemarumo|[L11610](elarin.md#L11610)|
 |alliteration|ranal|[L3477](elarin.md#L3477)|
+|allocate|lariki|[L15459](elarin.md#L15459)|
+|allocation (resources)|nelavo|[L15640](elarin.md#L15640)|
 |allow|nolitu|[L1714](elarin.md#L1714)|
+|allowance|veture|[L16386](elarin.md#L16386)|
+|allowance (money)|keroma|[L15012](elarin.md#L15012)|
+|allowance (regular payment)|rusonu|[L15793](elarin.md#L15793)|
+|allowance amount|rusonusheramo|[L19052](elarin.md#L19052)|
+|allowance application|rusonushunori|[L19053](elarin.md#L19053)|
+|allowance payment|rusonurushelim|[L19051](elarin.md#L19051)|
 |alloy|kuvelo|[L10321](elarin.md#L10321)|
 |alloy steel|kuvelothoshal|[L13722](elarin.md#L13722)|
 |allusion|turon|[L3942](elarin.md#L3942)|
@@ -236,6 +491,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |altar|noshir|[L3612](elarin.md#L3612)|
 |altarpiece in three panels|noshirsonashir|[L8914](elarin.md#L8914)|
 |altitude|lutulo|[L10047](elarin.md#L10047)|
+|altitude limit|lutulotosimi|[L20008](elarin.md#L20008)|
+|altitude warning|lutulolemotha|[L20009](elarin.md#L20009)|
 |alto|sathel|[L3418](elarin.md#L3418)|
 |aluminum|mulise|[L10312](elarin.md#L10312)|
 |aluminum alloy|mulisekuvelo|[L12050](elarin.md#L12050)|
@@ -255,14 +512,26 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |aluminum strip|mulisevomeka|[L13750](elarin.md#L13750)|
 |aluminum tube|muliselikosi|[L12105](elarin.md#L12105)|
 |aluminum wire|mulisekevishu|[L12145](elarin.md#L12145)|
+|alumni association|rovaseotol|[L16961](elarin.md#L16961)|
+|alumni coordinator|rovaselokuvu|[L16874](elarin.md#L16874)|
+|alumni network|rovaseetumo|[L18171](elarin.md#L18171)|
+|alumni newsletter|rovasesesami|[L17632](elarin.md#L17632)|
 |alumni reunion|rovasetinal|[L8232](elarin.md#L8232)|
 |alumnus|rovase|[L6419](elarin.md#L6419)|
 |always|sial|[L366](elarin.md#L366)|
 |am|es|[L030](elarin.md#L030)|
 |amazing|nisholul|[L2286](elarin.md#L2286)|
 |ambassador|athen|[L3872](elarin.md#L3872)|
+|ambition|loketo|[L15355](elarin.md#L15355)|
 |ambulance|veruko|[L609](elarin.md#L609)|
 |ambulance siren|verukotuthevo|[L9563](elarin.md#L9563)|
+|amend|namala|[L15960](elarin.md#L15960)|
+|amendment|namita|[L15538](elarin.md#L15538)|
+|amendment debate|namitavese|[L18514](elarin.md#L18514)|
+|amendment proposal|namitamelete|[L18513](elarin.md#L18513)|
+|amendment text|namitasarimen|[L18511](elarin.md#L18511)|
+|amendment to a law|totimnamita|[L18508](elarin.md#L18508)|
+|amendment vote|namitatumer|[L18512](elarin.md#L18512)|
 |amount|sheramo|[L1415](elarin.md#L1415)|
 |amphibian|losamu|[L10184](elarin.md#L10184)|
 |amphibian species|losamumatoke|[L11370](elarin.md#L11370)|
@@ -285,11 +554,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |analog|thitotu|[L10943](elarin.md#L10943)|
 |analog circuit|thitotuvonan|[L14708](elarin.md#L14708)|
 |analog gauge|thitotuvumishu|[L14196](elarin.md#L14196)|
+|analysis|mavira|[L15080](elarin.md#L15080)|
+|analyst|karunu|[L15311](elarin.md#L15311)|
+|analyze|marilo|[L15180](elarin.md#L15180)|
 |ancestor|nashin|[L3620](elarin.md#L3620)|
 |ancestral home|nashinlar|[L5683](elarin.md#L5683)|
 |ancestral shrine|nashinrothal|[L5250](elarin.md#L5250)|
 |ancestral tale|nashinlirael|[L5682](elarin.md#L5682)|
 |anchor|thesas|[L3668](elarin.md#L3668)|
+|anchor (news)|nuveku|[L15921](elarin.md#L15921)|
 |anchor bolt|isalovivuku|[L14491](elarin.md#L14491)|
 |anchor chain|thesasmuvela|[L5361](elarin.md#L5361)|
 |anchor fastener|isalo|[L10808](elarin.md#L10808)|
@@ -299,6 +572,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |anchor winch|thesasvulose|[L9355](elarin.md#L9355)|
 |anchored belay|thesasonaso|[L9230](elarin.md#L9230)|
 |anchovy|mashite|[L6094](elarin.md#L6094)|
+|ancient|venako|[L16487](elarin.md#L16487)|
+|ancient pilgrimage site|venakovusamo|[L21314](elarin.md#L21314)|
 |and|e|[L100](elarin.md#L100)|
 |anecdote|shatel|[L3533](elarin.md#L3533)|
 |anemometer|thuruvo|[L6830](elarin.md#L6830)|
@@ -336,6 +611,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |ankle sock|nurakoshulin|[L7705](elarin.md#L7705)|
 |ankle sprain|nurakoretano|[L7757](elarin.md#L7757)|
 |ankle swelling|nurakomaruthon|[L7795](elarin.md#L7795)|
+|annex (building)|vuresi|[L16258](elarin.md#L16258)|
+|annex entrance|vuresivaroku|[L20991](elarin.md#L20991)|
+|annexation|soveke|[L15981](elarin.md#L15981)|
 |anniversary|tusare|[L2246](elarin.md#L2246)|
 |anniversary banquet|tusarenekis|[L7945](elarin.md#L7945)|
 |anniversary card|tusarekarel|[L7972](elarin.md#L7972)|
@@ -345,14 +623,27 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |anniversary gift|tusaresakithu|[L5327](elarin.md#L5327)|
 |anniversary party|tusaretuvola|[L7933](elarin.md#L7933)|
 |anniversary trip|tusarevotesal|[L13116](elarin.md#L13116)|
+|annotate|konilo|[L15177](elarin.md#L15177)|
 |annotation|sikothen|[L6492](elarin.md#L6492)|
+|announce|rutori|[L15978](elarin.md#L15978)|
 |announcement|rasusar|[L6565](elarin.md#L6565)|
 |announcement page|rasusartarin|[L8657](elarin.md#L8657)|
+|announcer|rumeto|[L15869](elarin.md#L15869)|
 |annoyed|lemokan|[L2274](elarin.md#L2274)|
+|annual|miluti|[L15442](elarin.md#L15442)|
+|annual bonus|milutikumusu|[L17936](elarin.md#L17936)|
+|annual conference|milutimisiri|[L17112](elarin.md#L17112)|
+|annual leave|milutikevini|[L18117](elarin.md#L18117)|
+|annual meeting|milutitinal|[L17234](elarin.md#L17234)|
+|annual membership|milutirelithon|[L20578](elarin.md#L20578)|
 |annual precipitation|sorantorini|[L9468](elarin.md#L9468)|
 |annual rainfall|sorantiraen|[L9622](elarin.md#L9622)|
 |annual report|sorankinova|[L1974](elarin.md#L1974)|
+|annual salary|milutiikano|[L17932](elarin.md#L17932)|
 |annual subscription|soranmashive|[L2891](elarin.md#L2891)|
+|annual symposium|milutikotere|[L17204](elarin.md#L17204)|
+|annual training|milutikaviki|[L17309](elarin.md#L17309)|
+|anonymity|siveta|[L15939](elarin.md#L15939)|
 |another|tairen|[L537](elarin.md#L537)|
 |answer (noun)|sivan|[L381](elarin.md#L381)|
 |answer (verb)|sivia|[L499](elarin.md#L499)|
@@ -375,6 +666,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |antenna wire|thonoskevishu|[L13731](elarin.md#L13731)|
 |anthem|shuren|[L3402](elarin.md#L3402)|
 |anthology|nutur|[L3553](elarin.md#L3553)|
+|anthropology|kotulu|[L15067](elarin.md#L15067)|
+|anthropology professor|kotulukovela|[L16529](elarin.md#L16529)|
 |antibiotic|neliron|[L1593](elarin.md#L1593)|
 |antibiotic ointment|nelironlithutho|[L7823](elarin.md#L7823)|
 |antihero|levim|[L3948](elarin.md#L3948)|
@@ -386,9 +679,23 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |antonym list|rutevulerai|[L8124](elarin.md#L8124)|
 |anvil|motel|[L3254](elarin.md#L3254)|
 |anxiety|sures|[L3648](elarin.md#L3648)|
+|aparthotel|toviki|[L16254](elarin.md#L16254)|
+|aparthotel booking|tovikikoshem|[L20974](elarin.md#L20974)|
+|aparthotel reception desk|tovikiemurin|[L20975](elarin.md#L20975)|
+|aparthotel room|tovikitorin|[L20973](elarin.md#L20973)|
 |apartment|vomira|[L1002](elarin.md#L1002)|
+|apartment balcony|vomirathikoru|[L19301](elarin.md#L19301)|
 |apartment concierge|vomiraviketha|[L9809](elarin.md#L9809)|
+|apartment entrance|vomiravaroku|[L19303](elarin.md#L19303)|
 |apartment key|vomiraselar|[L7623](elarin.md#L7623)|
+|apartment lease|vomiraneretu|[L19295](elarin.md#L19295)|
+|apartment listing|vomirasetere|[L19298](elarin.md#L19298)|
+|apartment manager|vomiravesaku|[L19296](elarin.md#L19296)|
+|apartment number|vomiraliriel|[L19300](elarin.md#L19300)|
+|apartment owner|vomirathunorem|[L19299](elarin.md#L19299)|
+|apartment plan|vomirarelan|[L19302](elarin.md#L19302)|
+|apartment rent|vomirarilutal|[L19294](elarin.md#L19294)|
+|apartment tenant|vomiraluvanim|[L19297](elarin.md#L19297)|
 |aphid|melavo|[L10216](elarin.md#L10216)|
 |apiary|terike|[L6998](elarin.md#L6998)|
 |apologize|lushemin|[L896](elarin.md#L896)|
@@ -404,6 +711,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |app subscription|litokumashive|[L2991](elarin.md#L2991)|
 |apparition|resolul|[L6650](elarin.md#L6650)|
 |apparition scene|resolultimevo|[L8911](elarin.md#L8911)|
+|appeal (challenge a decision)|sonosa|[L15969](elarin.md#L15969)|
+|appeal (formal request)|rovuki|[L15608](elarin.md#L15608)|
+|appeal deadline|rovukilasirun|[L18667](elarin.md#L18667)|
+|appeal decision|rovukisekavim|[L18669](elarin.md#L18669)|
+|appeal form|rovukivasinol|[L18666](elarin.md#L18666)|
+|appeal hearing|rovukinevere|[L18668](elarin.md#L18668)|
+|appeal letter|rovukirima|[L18670](elarin.md#L18670)|
 |appendix (book)|saras|[L3550](elarin.md#L3550)|
 |appetizer|milole|[L6307](elarin.md#L6307)|
 |appetizer platter|milolemimulo|[L7982](elarin.md#L7982)|
@@ -435,18 +749,45 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |apple tree|malumilu|[L842](elarin.md#L842)|
 |apple wine|maluvesumo|[L4647](elarin.md#L4647)|
 |applesauce|malulenoku|[L2590](elarin.md#L2590)|
+|applicant|mukumu|[L15318](elarin.md#L15318)|
+|applicant list|mukumulerai|[L17687](elarin.md#L17687)|
+|applicant screening|mukumumetivo|[L18203](elarin.md#L18203)|
 |application (request)|shunori|[L1462](elarin.md#L1462)|
 |application (software)|litoku|[L678](elarin.md#L678)|
+|application checklist|shunoriluvula|[L17515](elarin.md#L17515)|
 |application deadline|shunorilasirun|[L2814](elarin.md#L2814)|
+|application email|shunorisiram|[L17601](elarin.md#L17601)|
+|application essay|shunoriniker|[L17534](elarin.md#L17534)|
+|application fee|shunorilisheval|[L17927](elarin.md#L17927)|
+|application file|shunorivikusto|[L17833](elarin.md#L17833)|
+|application folder|shunorimasher|[L17839](elarin.md#L17839)|
 |application form|shunorivasinol|[L2813](elarin.md#L2813)|
+|application guideline|shunorilutila|[L17769](elarin.md#L17769)|
+|application number|shunoriliriel|[L17951](elarin.md#L17951)|
+|application procedure|shunorikilatu|[L17756](elarin.md#L17756)|
+|application receipt|shunorireshanu|[L18644](elarin.md#L18644)|
 |application reference number|shunorivusholem|[L2815](elarin.md#L2815)|
+|application rejection|shunorikeneme|[L18646](elarin.md#L18646)|
+|application review|shunorirakura|[L18645](elarin.md#L18645)|
+|application status|shunorirasemu|[L18643](elarin.md#L18643)|
 |appliqué|nothati|[L10534](elarin.md#L10534)|
 |appliqué patch|nothatinevor|[L12943](elarin.md#L12943)|
 |appliqué pattern|nothatisamiko|[L12942](elarin.md#L12942)|
 |apply (submit request)|ronuka|[L1459](elarin.md#L1459)|
+|appoint (to office)|rimile|[L15958](elarin.md#L15958)|
 |appointment|shalon|[L608](elarin.md#L608)|
+|appointment (position)|kevisi|[L15506](elarin.md#L15506)|
+|appointment (to office)|sevuki|[L15559](elarin.md#L15559)|
+|appraisal (property)|nusoti|[L15764](elarin.md#L15764)|
 |appreciate|koshesin|[L2068](elarin.md#L2068)|
 |apprentice|vuthol|[L3774](elarin.md#L3774)|
+|apprentice technician|vutholkisome|[L16669](elarin.md#L16669)|
+|apprentice training|vutholkaviki|[L17311](elarin.md#L17311)|
+|apprenticeship|mevola|[L15210](elarin.md#L15210)|
+|apprenticeship application|mevolashunori|[L17581](elarin.md#L17581)|
+|apprenticeship contract|mevolaotaru|[L17729](elarin.md#L17729)|
+|apprenticeship coordinator|mevolalokuvu|[L16875](elarin.md#L16875)|
+|apprenticeship mentor|mevolavoremum|[L16562](elarin.md#L16562)|
 |approach|thilera|[L1571](elarin.md#L1571)|
 |approve|vunishe|[L1716](elarin.md#L1716)|
 |approximate|nesushon|[L1746](elarin.md#L1746)|
@@ -458,14 +799,24 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |apricot pie|mothalshatulo|[L4624](elarin.md#L4624)|
 |apricot tree|mothalmilu|[L4044](elarin.md#L4044)|
 |apron|mashal|[L3277](elarin.md#L3277)|
+|apron (airfield)|tumoku|[L16025](elarin.md#L16025)|
+|apron access|tumokutamuvu|[L20041](elarin.md#L20041)|
+|apron bus|tumokunoka|[L20040](elarin.md#L20040)|
+|apron lighting|tumokuvinoti|[L20042](elarin.md#L20042)|
 |apron pocket|mashaluloma|[L7720](elarin.md#L7720)|
 |aptitude|sokinor|[L6446](elarin.md#L6446)|
 |aptitude test|sokinortharuni|[L8312](elarin.md#L8312)|
 |aquarium|rishosum|[L2491](elarin.md#L2491)|
 |aqueduct|ututa|[L6955](elarin.md#L6955)|
+|arbitration|sotimo|[L15609](elarin.md#L15609)|
+|arbitration hearing|sotimonevere|[L18679](elarin.md#L18679)|
 |arcade (covered walk)|thelun|[L3749](elarin.md#L3749)|
 |arch|voshor|[L3740](elarin.md#L3740)|
 |arch bridge|voshornurin|[L14282](elarin.md#L14282)|
+|archaeological|vemisi|[L16347](elarin.md#L16347)|
+|archaeological park|vemisiselaiar|[L21321](elarin.md#L21321)|
+|archaeological site|vemisisikoshe|[L21320](elarin.md#L21320)|
+|archaeological tour|vemisikathetu|[L21322](elarin.md#L21322)|
 |archaeologist|nosame|[L10388](elarin.md#L10388)|
 |archaeologist's bag|nosameturi|[L12366](elarin.md#L12366)|
 |archaeologist's diary|nosamesoses|[L12368](elarin.md#L12368)|
@@ -482,41 +833,76 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |archery club|thosirisunon|[L5930](elarin.md#L5930)|
 |archery competition|thosimeshola|[L12791](elarin.md#L12791)|
 |archetype|rurelo|[L6622](elarin.md#L6622)|
+|architect|mirave|[L15314](elarin.md#L15314)|
+|architecture|linoru|[L15073](elarin.md#L15073)|
+|architecture professor|linorukovela|[L16523](elarin.md#L16523)|
+|architecture student|linoruselin|[L16764](elarin.md#L16764)|
+|archival copy|renetothemason|[L19836](elarin.md#L19836)|
+|archival document|renetolavan|[L19835](elarin.md#L19835)|
+|archival footage|renetorasethi|[L19833](elarin.md#L19833)|
 |archival photo|renetokemoro|[L12529](elarin.md#L12529)|
+|archival recording|renetoverimu|[L19834](elarin.md#L19834)|
 |archive|reneto|[L10386](elarin.md#L10386)|
+|archive access|renetositiku|[L19832](elarin.md#L19832)|
 |archive box|renetosorna|[L12526](elarin.md#L12526)|
+|archive catalog|renetosotheto|[L19831](elarin.md#L19831)|
+|archive collection|renetoanima|[L19830](elarin.md#L19830)|
+|archive record|renetomotiven|[L19829](elarin.md#L19829)|
 |archive room|renetotorin|[L12527](elarin.md#L12527)|
 |archive shelf|renetosovika|[L12528](elarin.md#L12528)|
 |are|es|[L030](elarin.md#L030)|
+|area|tamevo|[L16388](elarin.md#L16388)|
 |arena|emol|[L3916](elarin.md#L3916)|
 |argue|kunomen|[L1731](elarin.md#L1731)|
 |aria|sevus|[L3407](elarin.md#L3407)|
+|arithmetic|metulo|[L15056](elarin.md#L15056)|
+|arithmetic workbook|metulosolonu|[L17452](elarin.md#L17452)|
+|arithmetic worksheet|metuloruresor|[L17490](elarin.md#L17490)|
 |arm|lera|[L190](elarin.md#L190)|
 |arm pain|lerasuren|[L7741](elarin.md#L7741)|
 |arm sling|leramaveshu|[L7834](elarin.md#L7834)|
 |armor|tashos|[L3828](elarin.md#L3828)|
 |armpit|liveti|[L6240](elarin.md#L6240)|
+|armrest|tevune|[L16115](elarin.md#L16115)|
+|armrest button|tevunesenure|[L20430](elarin.md#L20430)|
 |army|ulim|[L3819](elarin.md#L3819)|
 |army banner|ulimrukur|[L5711](elarin.md#L5711)|
 |army camp|ulimshikuva|[L5714](elarin.md#L5714)|
 |army commander|ulimvekaso|[L5713](elarin.md#L5713)|
 |army truck|ulimvokita|[L5715](elarin.md#L5715)|
 |arrange (in order)|rinethan|[L2125](elarin.md#L2125)|
+|arrangement|minure|[L15504](elarin.md#L15504)|
 |arrangement (music)|sesam|[L3399](elarin.md#L3399)|
+|arrears|nolanu|[L15649](elarin.md#L15649)|
 |arrival|rakuni|[L1552](elarin.md#L1552)|
+|arrival card|rakunikarel|[L21483](elarin.md#L21483)|
+|arrival date|rakunivelir|[L21481](elarin.md#L21481)|
+|arrival delay|rakunioshan|[L21485](elarin.md#L21485)|
+|arrival gate|rakunialkivo|[L21477](elarin.md#L21477)|
+|arrival hall|rakunivalike|[L21479](elarin.md#L21479)|
+|arrival notice|rakunimiseru|[L21484](elarin.md#L21484)|
+|arrival screen|rakuniniraun|[L21480](elarin.md#L21480)|
+|arrival terminal|rakunivesetu|[L21482](elarin.md#L21482)|
+|arrival time|rakunivel|[L21478](elarin.md#L21478)|
 |arrive|salia|[L475](elarin.md#L475)|
 |arrow|telel|[L3824](elarin.md#L3824)|
 |arrowhead|teleltalaen|[L5729](elarin.md#L5729)|
 |art|lushinal|[L2350](elarin.md#L2350)|
+|art academy|lushinallukonu|[L17005](elarin.md#L17005)|
 |art book|lushinalteli|[L5111](elarin.md#L5111)|
+|art class|lushinalrasose|[L17157](elarin.md#L17157)|
+|art college|lushinalmetume|[L16993](elarin.md#L16993)|
 |art contest|lushinalmeshola|[L13460](elarin.md#L13460)|
 |art course|lushinalrisate|[L13458](elarin.md#L13458)|
+|art education|lushinalmolova|[L18184](elarin.md#L18184)|
 |art exhibition|lushinalkulase|[L5203](elarin.md#L5203)|
 |art festival|lushinalsireshun|[L5213](elarin.md#L5213)|
 |art gallery|lushinalshavethim|[L5197](elarin.md#L5197)|
 |art glossary|lushinalsotul|[L5116](elarin.md#L5116)|
 |art history|lushinalvelsen|[L12521](elarin.md#L12521)|
+|art instructor|lushinalrusakun|[L16534](elarin.md#L16534)|
 |art lecture|lushinalravevo|[L8194](elarin.md#L8194)|
+|art lesson|lushinallanel|[L17347](elarin.md#L17347)|
 |art library|lushinalmuneko|[L13655](elarin.md#L13655)|
 |art magazine|lushinalthumashen|[L13716](elarin.md#L13716)|
 |art monograph|lushinalsevekir|[L8377](elarin.md#L8377)|
@@ -525,6 +911,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |art print|lushinalsivam|[L5190](elarin.md#L5190)|
 |art prize|lushinalnituthe|[L13461](elarin.md#L13461)|
 |art rock|lushinalramen|[L4785](elarin.md#L4785)|
+|art school|lushinallarin|[L16982](elarin.md#L16982)|
 |art song|lushinalmeral|[L4807](elarin.md#L4807)|
 |art studio|lushinalnulisu|[L13446](elarin.md#L13446)|
 |art teacher|lushinalmaren|[L13459](elarin.md#L13459)|
@@ -532,7 +919,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |artichoke|mikima|[L6009](elarin.md#L6009)|
 |article (grammar)|notisal|[L6346](elarin.md#L6346)|
 |article (publication)|novole|[L10675](elarin.md#L10675)|
+|article author|novolerothikam|[L19777](elarin.md#L19777)|
+|article draft|novolenekin|[L19776](elarin.md#L19776)|
 |article error|notisalvoltek|[L8015](elarin.md#L8015)|
+|article headline|novolesoresan|[L19775](elarin.md#L19775)|
+|article link|novolekurota|[L19778](elarin.md#L19778)|
 |article usage rule|notisalturetho|[L8014](elarin.md#L8014)|
 |artifact|seshosu|[L10349](elarin.md#L10349)|
 |artifact catalog|seshosusotheto|[L12376](elarin.md#L12376)|
@@ -564,22 +955,61 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |assemblage sculpture|nonenerushakel|[L8932](elarin.md#L8932)|
 |assembly|turako|[L10993](elarin.md#L10993)|
 |assembly (civic)|vove|[L3843](elarin.md#L3843)|
+|assembly (school)|kurane|[L15148](elarin.md#L15148)|
 |assembly bench|turakoshiroman|[L14484](elarin.md#L14484)|
+|assembly chairperson|vovethitam|[L18414](elarin.md#L18414)|
 |assembly chamber|vovetorin|[L5764](elarin.md#L5764)|
 |assembly conveyor|turakoetamu|[L14634](elarin.md#L14634)|
 |assembly delegate|voveveshun|[L5763](elarin.md#L5763)|
 |assembly diagram|turakothesimu|[L14919](elarin.md#L14919)|
+|assembly election|voveaser|[L18412](elarin.md#L18412)|
+|assembly hall|voverotuko|[L18409](elarin.md#L18409)|
 |assembly jig|turakothonuka|[L14472](elarin.md#L14472)|
 |assembly line|turakotalir|[L14851](elarin.md#L14851)|
+|assembly member|vovekenathum|[L18410](elarin.md#L18410)|
 |assembly procedure rule|voveturetho|[L5803](elarin.md#L5803)|
+|assembly session|vovesirolu|[L18413](elarin.md#L18413)|
 |assembly tool|turakosonutam|[L14481](elarin.md#L14481)|
+|assembly vote|vovetumer|[L18411](elarin.md#L18411)|
 |assertion|rovota|[L6602](elarin.md#L6602)|
+|assess|korase|[L15167](elarin.md#L15167)|
 |assessment|nuraka|[L6429](elarin.md#L6429)|
+|assessment (valuation)|sarati|[L15653](elarin.md#L15653)|
+|assessment checklist|nurakaluvula|[L17516](elarin.md#L17516)|
+|assessment coordinator|nurakalokuvu|[L16876](elarin.md#L16876)|
+|assessment criterion|nurakalisaku|[L17801](elarin.md#L17801)|
+|assessment form|nurakavasinol|[L17573](elarin.md#L17573)|
+|assessment guideline|nurakalutila|[L17767](elarin.md#L17767)|
+|assessment method|nurakakavela|[L18079](elarin.md#L18079)|
+|assessment panel|nurakamavane|[L16914](elarin.md#L16914)|
+|assessment policy|nurakashirotu|[L17742](elarin.md#L17742)|
+|assessment procedure|nurakakilatu|[L17761](elarin.md#L17761)|
+|assessment record|nurakamotiven|[L17567](elarin.md#L17567)|
+|assessment report|nurakakinova|[L17540](elarin.md#L17540)|
+|assessment rubric|nurakaneraku|[L17520](elarin.md#L17520)|
 |assessment rule|nurakaturetho|[L8261](elarin.md#L8261)|
+|assessment score|nurakalasuta|[L17914](elarin.md#L17914)|
+|assessment workshop|nurakaruvome|[L17147](elarin.md#L17147)|
+|assign|luvaru|[L15456](elarin.md#L15456)|
 |assignment|sekoru|[L6423](elarin.md#L6423)|
 |assignment deadline|sekorulasirun|[L8243](elarin.md#L8243)|
+|assistance|venamu|[L16411](elarin.md#L16411)|
 |assistant|nathate|[L10668](elarin.md#L10668)|
+|assistant manager|nathatevesaku|[L16617](elarin.md#L16617)|
+|assistant teacher|nathatemaren|[L16881](elarin.md#L16881)|
+|assisted|tenore|[L16365](elarin.md#L16365)|
+|assisted boarding|tenoretetoto|[L21388](elarin.md#L21388)|
+|assisted transfer|tenoresemuno|[L21390](elarin.md#L21390)|
+|assisted travel|tenoretasulo|[L21389](elarin.md#L21389)|
 |association|otol|[L3864](elarin.md#L3864)|
+|association board|otolresele|[L19010](elarin.md#L19010)|
+|association chairperson|otolthitam|[L19011](elarin.md#L19011)|
+|association election|otolaser|[L19013](elarin.md#L19013)|
+|association fee|otollisheval|[L19015](elarin.md#L19015)|
+|association meeting|otoltinal|[L19009](elarin.md#L19009)|
+|association member|otolkenathum|[L19008](elarin.md#L19008)|
+|association newsletter|otolsesami|[L19014](elarin.md#L19014)|
+|association rule|otolturetho|[L19012](elarin.md#L19012)|
 |assonance|raran|[L3478](elarin.md#L3478)|
 |asteroid|kolori|[L10032](elarin.md#L10032)|
 |asteroid belt|kolorisomaki|[L11096](elarin.md#L11096)|
@@ -587,17 +1017,34 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |asthma inhaler|kelothumolite|[L7829](elarin.md#L7829)|
 |asthma medicine|kelothulema|[L7814](elarin.md#L7814)|
 |Astronomy|Solsen|[L017](elarin.md#L017)|
+|asylum|sokevo|[L15600](elarin.md#L15600)|
+|asylum application|sokevoshunori|[L18614](elarin.md#L18614)|
+|asylum decision|sokevosekavim|[L18617](elarin.md#L18617)|
+|asylum hearing|sokevonevere|[L18615](elarin.md#L18615)|
+|asylum interview|sokevonuveve|[L18616](elarin.md#L18616)|
 |at|en|[L057](elarin.md#L057)|
 |athlete|kasemim|[L2223](elarin.md#L2223)|
 |atlas|themusha|[L6700](elarin.md#L6700)|
 |atlas (book)|rolivol|[L6462](elarin.md#L6462)|
 |atom|munile|[L10002](elarin.md#L10002)|
 |atrium|tokomu|[L10744](elarin.md#L10744)|
+|atrium roof|tokomuserin|[L21004](elarin.md#L21004)|
 |attach|shenima|[L1366](elarin.md#L1366)|
 |attachment (email)|rikinal|[L6592](elarin.md#L6592)|
 |attachment size|rikinalteramu|[L8737](elarin.md#L8737)|
 |attend|nokishal|[L2129](elarin.md#L2129)|
+|attendance|karamu|[L15019](elarin.md#L15019)|
+|attendance card|karamukarel|[L17842](elarin.md#L17842)|
+|attendance certificate|karamuthumosham|[L17714](elarin.md#L17714)|
+|attendance chart|karamusukivo|[L17869](elarin.md#L17869)|
+|attendance list|karamulerai|[L17685](elarin.md#L17685)|
+|attendance policy|karamushirotu|[L17741](elarin.md#L17741)|
+|attendance record|karamumotiven|[L17556](elarin.md#L17556)|
+|attendance report|karamukinova|[L17539](elarin.md#L17539)|
+|attendance rule|karamuturetho|[L17781](elarin.md#L17781)|
 |attendant|tirishe|[L6937](elarin.md#L6937)|
+|attendee|lukamo|[L15514](elarin.md#L15514)|
+|attention|lisaro|[L15037](elarin.md#L15037)|
 |attic|kulosin|[L1534](elarin.md#L1534)|
 |attic fan|kulosinlemothul|[L14230](elarin.md#L14230)|
 |attic insulation|kulosinlokome|[L13831](elarin.md#L13831)|
@@ -605,15 +1052,32 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |attic stairs|kulosinkeshun|[L13980](elarin.md#L13980)|
 |attic vent|kulosintakuve|[L14216](elarin.md#L14216)|
 |attic window|kulosinliren|[L7584](elarin.md#L7584)|
+|attraction (tourism)|tovini|[L16308](elarin.md#L16308)|
+|attraction map|tovinitenai|[L21166](elarin.md#L21166)|
+|attraction ticket|tovinilirenai|[L21165](elarin.md#L21165)|
 |aubergine|lathisho|[L1659](elarin.md#L1659)|
+|auction|rimovo|[L15856](elarin.md#L15856)|
+|auction bid|rimovonirota|[L19564](elarin.md#L19564)|
+|auction catalog|rimovosotheto|[L19563](elarin.md#L19563)|
+|auction house|rimovolar|[L19562](elarin.md#L19562)|
+|auction item|rimovosoline|[L19565](elarin.md#L19565)|
+|auction price|rimovomara|[L19566](elarin.md#L19566)|
+|auction winner|rimovoserove|[L19944](elarin.md#L19944)|
+|auctioneer|nemovi|[L15874](elarin.md#L15874)|
 |audible|votamul|[L1082](elarin.md#L1082)|
 |audience|tomelu|[L927](elarin.md#L927)|
 |audience applause|tomelunetam|[L4873](elarin.md#L4873)|
 |audience feedback|tomelunutota|[L8258](elarin.md#L8258)|
+|audience question|tomelutoral|[L19582](elarin.md#L19582)|
+|audience size|tomeluteramu|[L19815](elarin.md#L19815)|
+|audience survey|tomelureviror|[L19814](elarin.md#L19814)|
 |audio|ashlemi|[L876](elarin.md#L876)|
 |audio amplifier|ashleminashoto|[L14763](elarin.md#L14763)|
 |audio cable|ashlemirokima|[L2998](elarin.md#L2998)|
 |audio file|ashlemivikusto|[L1992](elarin.md#L1992)|
+|audio guide|tasele|[L16322](elarin.md#L16322)|
+|audio guide headset|taselevekoti|[L21214](elarin.md#L21214)|
+|audio guide rental|taselethulako|[L21213](elarin.md#L21213)|
 |audio lesson|ashlemilanel|[L2999](elarin.md#L2999)|
 |audio processor|ashlemithukunu|[L14793](elarin.md#L14793)|
 |audio transformer|ashlemitonire|[L14758](elarin.md#L14758)|
@@ -621,10 +1085,19 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |audiobook app|rumuvulitoku|[L8415](elarin.md#L8415)|
 |audiobook excerpt|rumuvuravilil|[L8414](elarin.md#L8414)|
 |audiobook narrator|rumuvunoker|[L8413](elarin.md#L8413)|
+|audit|mutime|[L15376](elarin.md#L15376)|
+|audit (verb)|lorisu|[L15463](elarin.md#L15463)|
+|audit committee|mutimeturim|[L18698](elarin.md#L18698)|
+|audit report|mutimekinova|[L17547](elarin.md#L17547)|
+|audit team|mutimethineru|[L16896](elarin.md#L16896)|
 |audition|nikus|[L3430](elarin.md#L3430)|
 |audition date|nikusvelir|[L13334](elarin.md#L13334)|
 |audition song|nikusmeral|[L13333](elarin.md#L13333)|
 |audition time|nikusvel|[L13335](elarin.md#L13335)|
+|auditor|kutili|[L15313](elarin.md#L15313)|
+|auditor appointment|kutilisevuki|[L18576](elarin.md#L18576)|
+|auditor office|kutilisoral|[L18575](elarin.md#L18575)|
+|auditor report|kutilikinova|[L18574](elarin.md#L18574)|
 |auditorium|sasiru|[L10641](elarin.md#L10641)|
 |auditorium door|sasirulenaer|[L13285](elarin.md#L13285)|
 |auditorium seat|sasirulokesh|[L13284](elarin.md#L13284)|
@@ -644,15 +1117,20 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |author's foreword|rothikamnikano|[L8436](elarin.md#L8436)|
 |author's name|rothikamnara|[L13437](elarin.md#L13437)|
 |author's signature|rothikamamuki|[L13675](elarin.md#L13675)|
+|authorization|sakisi|[L15615](elarin.md#L15615)|
+|authorize|karosa|[L15460](elarin.md#L15460)|
+|authorship|leneki|[L15092](elarin.md#L15092)|
 |autobiography|rekano|[L10387](elarin.md#L10387)|
 |autobiography chapter|rekanovatiron|[L12491](elarin.md#L12491)|
 |autobiography draft|rekanonekin|[L12492](elarin.md#L12492)|
 |autobiography excerpt|rekanoravilil|[L12490](elarin.md#L12490)|
 |automatic|vemaka|[L10944](elarin.md#L10944)|
+|automatic coupling|vemakaotuva|[L20381](elarin.md#L20381)|
 |automatic door|vemakalenaer|[L13998](elarin.md#L13998)|
 |automatic lathe|vemakarenir|[L14436](elarin.md#L14436)|
 |automatic switch|vemakavokuse|[L14683](elarin.md#L14683)|
 |automatic valve|vemakasunalo|[L14055](elarin.md#L14055)|
+|autonomy|saromu|[L15984](elarin.md#L15984)|
 |autoresponder|nakeron|[L6596](elarin.md#L6596)|
 |autoresponder message|nakeronvalen|[L8748](elarin.md#L8748)|
 |autoresponder reply|nakeronsoneshi|[L8749](elarin.md#L8749)|
@@ -667,8 +1145,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |autumn rain|votekatiraen|[L4213](elarin.md#L4213)|
 |autumn semester|votekanakonul|[L8208](elarin.md#L8208)|
 |autumn storm|votekamiraun|[L4235](elarin.md#L4235)|
+|autumn term|votekasamomar|[L17902](elarin.md#L17902)|
 |autumn wind|votekaliriun|[L4203](elarin.md#L4203)|
 |auxiliary verb|retevi|[L6350](elarin.md#L6350)|
+|availability|kurotu|[L15350](elarin.md#L15350)|
 |available|kuniva|[L733](elarin.md#L733)|
 |avalanche|mumo|[L3140](elarin.md#L3140)|
 |avalanche forecast|mumotelivu|[L9460](elarin.md#L9460)|
@@ -681,6 +1161,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |avatar design|rasirisukonil|[L8727](elarin.md#L8727)|
 |avatar picture|rasirinirael|[L8728](elarin.md#L8728)|
 |avenue|tithim|[L3746](elarin.md#L3746)|
+|average (mean)|kaluku|[L15251](elarin.md#L15251)|
+|average score|kalukulasuta|[L17918](elarin.md#L17918)|
+|aviation|tamuvi|[L16017](elarin.md#L16017)|
+|aviation history|tamuvivelsen|[L20013](elarin.md#L20013)|
+|aviation museum|tamuvikethan|[L20011](elarin.md#L20011)|
+|aviation safety|tamuviiseme|[L20014](elarin.md#L20014)|
+|aviation school|tamuvilarin|[L20012](elarin.md#L20012)|
 |avocado|konitam|[L1656](elarin.md#L1656)|
 |avocado dip|konitammushana|[L7192](elarin.md#L7192)|
 |avocado oil|konitamnarin|[L7282](elarin.md#L7282)|
@@ -691,6 +1178,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |avoid|kovasi|[L2148](elarin.md#L2148)|
 |awake|nolashil|[L1089](elarin.md#L1089)|
 |award|rokusho|[L10609](elarin.md#L10609)|
+|award ceremony|rokushotileko|[L17109](elarin.md#L17109)|
+|award dinner|rokushosavel|[L19514](elarin.md#L19514)|
+|award speech|rokushoreruti|[L19513](elarin.md#L19513)|
+|award winner|rokushoserove|[L19512](elarin.md#L19512)|
 |awe|ravol|[L3630](elarin.md#L3630)|
 |awed silence|ravolokelam|[L5310](elarin.md#L5310)|
 |awl|ruthuni|[L10524](elarin.md#L10524)|
@@ -739,12 +1230,20 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |backgammon dice|rosikathemokal|[L8575](elarin.md#L8575)|
 |backgammon match|rosikashivare|[L8576](elarin.md#L8576)|
 |backgammon strategy|rosikasanarul|[L8574](elarin.md#L8574)|
+|background (experience)|lutoli|[L15421](elarin.md#L15421)|
 |background (picture)|roruril|[L6680](elarin.md#L6680)|
 |background color|rorurillanai|[L8999](elarin.md#L8999)|
 |background detail|rorurillatesin|[L9000](elarin.md#L9000)|
 |background pattern|rorurilsamiko|[L9001](elarin.md#L9001)|
+|backlog|nasuro|[L15636](elarin.md#L15636)|
 |backpack|mavoshem|[L2493](elarin.md#L2493)|
 |backpack waist belt|mavoshemsomaki|[L5479](elarin.md#L5479)|
+|backpacker|vimeso|[L16314](elarin.md#L16314)|
+|backpacker hostel|vimesothikal|[L21184](elarin.md#L21184)|
+|backpacker trail|vimesovakone|[L21185](elarin.md#L21185)|
+|backpacking|voneku|[L16313](elarin.md#L16313)|
+|backpacking route|vonekutukano|[L21183](elarin.md#L21183)|
+|backpacking trip|vonekuvotesal|[L21182](elarin.md#L21182)|
 |backsplash|mirushi|[L6135](elarin.md#L6135)|
 |backstitch|rulinu|[L10527](elarin.md#L10527)|
 |backstory|saniso|[L6614](elarin.md#L6614)|
@@ -755,6 +1254,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bacon|kelola|[L6088](elarin.md#L6088)|
 |bacon sandwich|kelolasukira|[L7125](elarin.md#L7125)|
 |bad|noralai|[L425](elarin.md#L425)|
+|badge|mosaru|[L15240](elarin.md#L15240)|
 |badger|kirer|[L3153](elarin.md#L3153)|
 |badger den|kirermorome|[L11647](elarin.md#L11647)|
 |badger sett|kirermokal|[L4264](elarin.md#L4264)|
@@ -771,11 +1271,19 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bag zipper|turisholatu|[L7722](elarin.md#L7722)|
 |bagel|mivisa|[L6072](elarin.md#L6072)|
 |baggage|kovena|[L564](elarin.md#L564)|
+|baggage claim|tilari|[L16039](elarin.md#L16039)|
+|baggage claim area|tilaritamevo|[L20092](elarin.md#L20092)|
+|baggage claim exit|tilarioshita|[L20091](elarin.md#L20091)|
+|baggage claim hall|tilarivalike|[L20090](elarin.md#L20090)|
+|baggage claim tag|kovenatunali|[L20100](elarin.md#L20100)|
 |baggage counter|kovenashiveso|[L2769](elarin.md#L2769)|
 |baggage fee|kovenalisheval|[L2767](elarin.md#L2767)|
 |baggage insurance|kovenamuvesho|[L2770](elarin.md#L2770)|
+|baggage screening|kovenavutoso|[L20197](elarin.md#L20197)|
 |baggage size|kovenateramu|[L2768](elarin.md#L2768)|
+|baggage surcharge|kovenatovalu|[L20538](elarin.md#L20538)|
 |bagpipes|shemun|[L3351](elarin.md#L3351)|
+|bailiff|nurali|[L15788](elarin.md#L15788)|
 |bait|vutivo|[L6807](elarin.md#L6807)|
 |bake|luremi|[L715](elarin.md#L715)|
 |baker|thumore|[L1496](elarin.md#L1496)|
@@ -808,7 +1316,18 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |balloon race|sonutortheminum|[L8527](elarin.md#L8527)|
 |ballot|temen|[L3847](elarin.md#L3847)|
 |ballot box|temensorna|[L5772](elarin.md#L5772)|
+|ballot box key|temensornaselar|[L19873](elarin.md#L19873)|
+|ballot box seal|temensornarekisa|[L19872](elarin.md#L19872)|
+|ballot count|temennevatu|[L18824](elarin.md#L18824)|
+|ballot design|temensukonil|[L18821](elarin.md#L18821)|
+|ballot envelope|temensheriku|[L18818](elarin.md#L18818)|
+|ballot form|temenvasinol|[L18819](elarin.md#L18819)|
+|ballot initiative|temennutura|[L18823](elarin.md#L18823)|
+|ballot number|temenliriel|[L18820](elarin.md#L18820)|
 |ballot paper|temensiral|[L5773](elarin.md#L5773)|
+|ballot question|tementoral|[L18822](elarin.md#L18822)|
+|ballot recount|temennuvako|[L18825](elarin.md#L18825)|
+|ballot secrecy|temennorona|[L18826](elarin.md#L18826)|
 |balm|kuthove|[L6271](elarin.md#L6271)|
 |balustrade|vemumi|[L10748](elarin.md#L10748)|
 |bamboo|kenel|[L3047](elarin.md#L3047)|
@@ -824,6 +1343,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bamboo pole|kenellerin|[L4022](elarin.md#L4022)|
 |bamboo shoot|kenelmola|[L4075](elarin.md#L4075)|
 |bamboo skewer|kenelkiviti|[L7563](elarin.md#L7563)|
+|ban|tuluvo|[L16403](elarin.md#L16403)|
 |banana|thurino|[L660](elarin.md#L660)|
 |banana bread|thurinoran|[L1127](elarin.md#L1127)|
 |banana cake|thurinoliri|[L7314](elarin.md#L7314)|
@@ -834,6 +1354,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |banana smoothie|thurinomonivo|[L7429](elarin.md#L7429)|
 |band (music)|murelsorin|[L1854](elarin.md#L1854)|
 |bandage|kanuvo|[L604](elarin.md#L604)|
+|bandstand|somuvu|[L15887](elarin.md#L15887)|
 |bandwidth|imave|[L10894](elarin.md#L10894)|
 |banister|meneno|[L6170](elarin.md#L6170)|
 |banjo|sorar|[L3338](elarin.md#L3338)|
@@ -845,12 +1366,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |banknote|lukote|[L1412](elarin.md#L1412)|
 |banner|rukur|[L3624](elarin.md#L3624)|
 |banquet|nekis|[L3603](elarin.md#L3603)|
+|banquet dinner|nekissavel|[L19580](elarin.md#L19580)|
 |banquet guest|nekisvaniar|[L13141](elarin.md#L13141)|
+|banquet hall|nekisrotuko|[L19579](elarin.md#L19579)|
 |banquet invitation|nekiskaleshi|[L13142](elarin.md#L13142)|
 |banquet menu|nekissevikon|[L13140](elarin.md#L13140)|
 |banquet table|nekistelar|[L13139](elarin.md#L13139)|
 |bar (drinks)|thusholi|[L2489](elarin.md#L2489)|
 |bar stool|thusholilemutho|[L7663](elarin.md#L7663)|
+|barbecue (gathering)|nasuli|[L15860](elarin.md#L15860)|
 |barbell|nevuto|[L10464](elarin.md#L10464)|
 |barbell exercise|nevutokomavem|[L12716](elarin.md#L12716)|
 |barbell plate|nevutovarael|[L12715](elarin.md#L12715)|
@@ -859,6 +1383,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |barbershop|oroshaserai|[L9917](elarin.md#L9917)|
 |barcode|vethoshu|[L1397](elarin.md#L1397)|
 |barcode label|vethoshuthosashe|[L14907](elarin.md#L14907)|
+|barcode reader|vethoshuvorete|[L20599](elarin.md#L20599)|
+|barcode scanner|vethoshuvenire|[L20600](elarin.md#L20600)|
 |barge|tuthar|[L3685](elarin.md#L3685)|
 |baritone|nusul|[L3420](elarin.md#L3420)|
 |bark (dog)|livir|[L3320](elarin.md#L3320)|
@@ -881,6 +1407,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |barrel|leni|[L3286](elarin.md#L3286)|
 |barricade|tuthusi|[L6876](elarin.md#L6876)|
 |barrier|tovavi|[L10763](elarin.md#L10763)|
+|barrier (obstacle)|muniro|[L15264](elarin.md#L15264)|
 |basalt|kesati|[L10058](elarin.md#L10058)|
 |base (support)|nirotu|[L10467](elarin.md#L10467)|
 |baseball|menavu|[L2426](elarin.md#L2426)|
@@ -927,9 +1454,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bat roost|korolmelera|[L11653](elarin.md#L11653)|
 |bat wing|korolketar|[L11673](elarin.md#L11673)|
 |batch|thamoti|[L10866](elarin.md#L10866)|
+|bath|tonomi|[L16485](elarin.md#L16485)|
 |bath mat|luraithoshusa|[L2534](elarin.md#L2534)|
 |bath soap|shalurolralin|[L2628](elarin.md#L2628)|
 |bath towel|luraimeri|[L1106](elarin.md#L1106)|
+|bathhouse|temike|[L16345](elarin.md#L16345)|
+|bathhouse entrance|temikevaroku|[L21310](elarin.md#L21310)|
+|bathrobe|visamu|[L16290](elarin.md#L16290)|
+|bathrobe belt|visamusomaki|[L21102](elarin.md#L21102)|
 |bathroom|lurai|[L221](elarin.md#L221)|
 |bathroom cabinet|lurailavetu|[L2535](elarin.md#L2535)|
 |bathroom ceiling|luraiishen|[L13903](elarin.md#L13903)|
@@ -942,6 +1474,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bathroom mirror|luraiumeko|[L1772](elarin.md#L1772)|
 |bathroom shelf|luraisovika|[L7589](elarin.md#L7589)|
 |bathroom sink|luraishokal|[L1773](elarin.md#L1773)|
+|bathroom slipper|luraitelose|[L21106](elarin.md#L21106)|
 |bathroom tile|luraisholase|[L13797](elarin.md#L13797)|
 |bathroom vent|luraitakuve|[L14218](elarin.md#L14218)|
 |bathroom wall|luraitaren|[L13885](elarin.md#L13885)|
@@ -971,6 +1504,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |battle map|vothintenai|[L5707](elarin.md#L5707)|
 |battlefield|vothinsivalu|[L5706](elarin.md#L5706)|
 |bay (coast)|rashumil|[L2453](elarin.md#L2453)|
+|bazaar|ruvora|[L15855](elarin.md#L15855)|
 |be|es|[L030](elarin.md#L030)|
 |be able to|mai|[L136](elarin.md#L136)|
 |be born|shitural|[L2134](elarin.md#L2134)|
@@ -978,16 +1512,27 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |beach bag|kalenturi|[L1860](elarin.md#L1860)|
 |beach boardwalk|kalentinuro|[L9112](elarin.md#L9112)|
 |beach bonfire|kalenrevor|[L5277](elarin.md#L5277)|
+|beach bungalow|kalennemiru|[L20967](elarin.md#L20967)|
+|beach cabana|kalentukimu|[L21300](elarin.md#L21300)|
 |beach chair|kalennavi|[L2711](elarin.md#L2711)|
 |beach erosion|kalentaveto|[L9547](elarin.md#L9547)|
 |beach hotel|kalenturan|[L14997](elarin.md#L14997)|
 |beach lifeguard|kalenthimumo|[L9818](elarin.md#L9818)|
+|beach promenade|kalentothes|[L21240](elarin.md#L21240)|
+|beach resort|kalenvanaki|[L20953](elarin.md#L20953)|
 |beach sand|kalenlishanul|[L11246](elarin.md#L11246)|
 |beach sandal|kalenranikom|[L7709](elarin.md#L7709)|
+|beach sunbed|kalentukuvo|[L21294](elarin.md#L21294)|
 |beach surf|kalenolusho|[L9373](elarin.md#L9373)|
 |beach towel|kalenmeri|[L1859](elarin.md#L1859)|
 |beach umbrella|kalenshirova|[L2710](elarin.md#L2710)|
+|beach umbrella rental|kalenshirovathulako|[L21296](elarin.md#L21296)|
+|beach umbrella stand|kalenshirovavuteru|[L21297](elarin.md#L21297)|
 |beach undertow|kalenthirore|[L9378](elarin.md#L9378)|
+|beachfront|vukelu|[L16329](elarin.md#L16329)|
+|beachfront cafe|vukelulatiko|[L21248](elarin.md#L21248)|
+|beachfront resort|vukeluvanaki|[L21247](elarin.md#L21247)|
+|beachfront villa|vukelutoveru|[L21246](elarin.md#L21246)|
 |beacon|tiser|[L3693](elarin.md#L3693)|
 |beacon light|tisermir|[L5435](elarin.md#L5435)|
 |bead|lurol|[L3271](elarin.md#L3271)|
@@ -1046,6 +1591,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |beaver lodge|milolar|[L4284](elarin.md#L4284)|
 |because|saiun|[L528](elarin.md#L528)|
 |bed|sima|[L217](elarin.md#L217)|
+|bed and breakfast|vetine|[L16255](elarin.md#L16255)|
+|bed and breakfast owner|vetinethunorem|[L20976](elarin.md#L20976)|
+|bed and breakfast room|vetinetorin|[L20977](elarin.md#L20977)|
+|bed linen|simateroko|[L21111](elarin.md#L21111)|
+|bed mosquito net|simateseki|[L21148](elarin.md#L21148)|
 |bed pillow|simarani|[L2542](elarin.md#L2542)|
 |bedroll|veveva|[L6765](elarin.md#L6765)|
 |bedroom|nimatorin|[L789](elarin.md#L789)|
@@ -1101,6 +1651,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |beetroot salad|livesuvarushi|[L7106](elarin.md#L7106)|
 |before|tela|[L372](elarin.md#L372)|
 |beginner|vikatul|[L2048](elarin.md#L2048)|
+|beginner class|vikatulrasose|[L17165](elarin.md#L17165)|
 |behind|lorel|[L314](elarin.md#L314)|
 |belay (climbing)|onaso|[L6745](elarin.md#L6745)|
 |believe|toval|[L509](elarin.md#L509)|
@@ -1108,6 +1659,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bell pepper|lakime|[L1654](elarin.md#L1654)|
 |bell pepper hummus|lakimelevashu|[L7198](elarin.md#L7198)|
 |bell tower|sishekoteten|[L5533](elarin.md#L5533)|
+|bellhop|vemeso|[L16043](elarin.md#L16043)|
+|bellhop tip|vemesomaneru|[L20106](elarin.md#L20106)|
+|bellhop uniform|vemesotishavu|[L20105](elarin.md#L20105)|
 |belong|nali|[L120](elarin.md#L120)|
 |below|soma|[L312](elarin.md#L312)|
 |belt|somaki|[L1031](elarin.md#L1031)|
@@ -1124,6 +1678,18 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |benchmark|nukarur|[L6431](elarin.md#L6431)|
 |benchmark score|nukarursimenol|[L8267](elarin.md#L8267)|
 |bend|loritun|[L1378](elarin.md#L1378)|
+|beneficiary|nitomi|[L15820](elarin.md#L15820)|
+|benefit (assistance payment)|rimelo|[L15792](elarin.md#L15792)|
+|benefit (job)|meveko|[L15382](elarin.md#L15382)|
+|benefit appeal|rimelorovuki|[L19050](elarin.md#L19050)|
+|benefit application|rimeloshunori|[L19044](elarin.md#L19044)|
+|benefit claim|rimeloniliso|[L19043](elarin.md#L19043)|
+|benefit decision|rimelosekavim|[L19049](elarin.md#L19049)|
+|benefit eligibility|rimelosotasi|[L19047](elarin.md#L19047)|
+|benefit letter|rimelorima|[L19048](elarin.md#L19048)|
+|benefit payment|rimelorushelim|[L19045](elarin.md#L19045)|
+|benefit rate|rimelonikore|[L19046](elarin.md#L19046)|
+|bequest|sakemu|[L15837](elarin.md#L15837)|
 |bereavement|misanensoven|[L5290](elarin.md#L5290)|
 |berry|rushel|[L664](elarin.md#L664)|
 |berry basket|rushelmukelo|[L12027](elarin.md#L12027)|
@@ -1132,11 +1698,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |berry sauce|rushellenoku|[L4646](elarin.md#L4646)|
 |berry smoothie|rushelmonivo|[L7431](elarin.md#L7431)|
 |berry wine|rushelvesumo|[L4650](elarin.md#L4650)|
+|berth (mooring)|tinure|[L16467](elarin.md#L16467)|
 |beside|kaviun|[L316](elarin.md#L316)|
 |between|navel|[L313](elarin.md#L313)|
 |bevel|ateto|[L10798](elarin.md#L10798)|
 |bevel gear|atetovakim|[L14568](elarin.md#L14568)|
 |beyond|saiar|[L122](elarin.md#L122)|
+|bias (prejudice)|semika|[L15941](elarin.md#L15941)|
 |bibliography|rulal|[L3554](elarin.md#L3554)|
 |bicycle|loki|[L290](elarin.md#L290)|
 |bicycle bag|lokituri|[L2709](elarin.md#L2709)|
@@ -1145,6 +1713,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bicycle brake|lokiotharan|[L9221](elarin.md#L9221)|
 |bicycle bridge|lokinurin|[L1188](elarin.md#L1188)|
 |bicycle chain|lokimuvela|[L2789](elarin.md#L2789)|
+|bicycle chain lock|lokitakaru|[L20704](elarin.md#L20704)|
 |bicycle collision|lokiterotha|[L9746](elarin.md#L9746)|
 |bicycle crank|lokitheteke|[L9187](elarin.md#L9187)|
 |bicycle handlebar|lokivumosu|[L9172](elarin.md#L9172)|
@@ -1167,21 +1736,42 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bicycle rental|lokithulako|[L9826](elarin.md#L9826)|
 |bicycle rim|lokiashushu|[L9179](elarin.md#L9179)|
 |bicycle saddle|lokilelan|[L9225](elarin.md#L9225)|
+|bicycle saddlebag|lokilelanturi|[L20692](elarin.md#L20692)|
 |bicycle shop|lokiserai|[L1942](elarin.md#L1942)|
 |bicycle spoke|lokithuvenu|[L9175](elarin.md#L9175)|
 |bicycle sprocket|lokitenose|[L9184](elarin.md#L9184)|
 |bicycle storage|lokiekori|[L9837](elarin.md#L9837)|
+|bicycle taillight|lokitevuse|[L20872](elarin.md#L20872)|
 |bicycle taxi|lokikustel|[L9799](elarin.md#L9799)|
 |bicycle tire|lokishenoru|[L1895](elarin.md#L1895)|
 |bicycle trailer|lokithakasho|[L9208](elarin.md#L9208)|
 |bicycle underpass|lokitinishe|[L9123](elarin.md#L9123)|
 |bicycle wheel|lokikasheli|[L9217](elarin.md#L9217)|
+|bid (auction)|nirota|[L15875](elarin.md#L15875)|
+|bidder|satuvi|[L15656](elarin.md#L15656)|
 |bidet|manola|[L6335](elarin.md#L6335)|
 |bike lane|lokilurakon|[L2791](elarin.md#L2791)|
+|bike locker|tokusi|[L16182](elarin.md#L16182)|
+|bike locker key|tokusiselar|[L20685](elarin.md#L20685)|
+|bike locker number|tokusiliriel|[L20687](elarin.md#L20687)|
+|bike locker rental|tokusithulako|[L20686](elarin.md#L20686)|
 |bike path|lokivia|[L767](elarin.md#L767)|
+|bike pump|tekine|[L16183](elarin.md#L16183)|
+|bike pump hose|tekinenuthotal|[L20688](elarin.md#L20688)|
+|bike rack|velisi|[L16181](elarin.md#L16181)|
+|bike rack space|velisivotuso|[L20681](elarin.md#L20681)|
+|bike share|tevili|[L16159](elarin.md#L16159)|
+|bike share app|tevililitoku|[L20613](elarin.md#L20613)|
+|bike share fee|tevililisheval|[L20615](elarin.md#L20615)|
+|bike share pass|teviliunoko|[L20614](elarin.md#L20614)|
+|bike share station|tevilirelai|[L20612](elarin.md#L20612)|
 |bilge|theleko|[L6789](elarin.md#L6789)|
 |bilge pump|thelekorasushom|[L9420](elarin.md#L9420)|
+|bilingual|livera|[L15160](elarin.md#L15160)|
+|bilingual school|liveralarin|[L16985](elarin.md#L16985)|
+|bilingual teacher|liveramaren|[L16515](elarin.md#L16515)|
 |bill (payment)|nukito|[L698](elarin.md#L698)|
+|billboard|rakoso|[L15909](elarin.md#L15909)|
 |billiards|naramo|[L10406](elarin.md#L10406)|
 |billiards club|naramorisunon|[L12590](elarin.md#L12590)|
 |billiards room|naramotorin|[L12589](elarin.md#L12589)|
@@ -1189,6 +1779,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |billing address|nukitolivar|[L2900](elarin.md#L2900)|
 |bin|uvute|[L10872](elarin.md#L10872)|
 |bin (trash)|kelamu|[L1008](elarin.md#L1008)|
+|binder (stationery)|kerema|[L15233](elarin.md#L15233)|
 |binding (book)|shuler|[L3546](elarin.md#L3546)|
 |bingo|sorisal|[L6537](elarin.md#L6537)|
 |bingo card|sorisalkarel|[L8577](elarin.md#L8577)|
@@ -1198,6 +1789,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |binoculars|lanuthe|[L2495](elarin.md#L2495)|
 |biography|shivon|[L3530](elarin.md#L3530)|
 |Biology|Virsen|[L016](elarin.md#L016)|
+|biometrics|tekove|[L16060](elarin.md#L16060)|
+|biometrics appointment|tekoveshalon|[L20172](elarin.md#L20172)|
+|biometrics check|tekoveturisi|[L20174](elarin.md#L20174)|
+|biometrics collection|tekoveanima|[L20173](elarin.md#L20173)|
 |birch|loshun|[L3005](elarin.md#L3005)|
 |birch bark|loshunmoran|[L4010](elarin.md#L4010)|
 |birch firewood|loshunvisoka|[L9289](elarin.md#L9289)|
@@ -1231,10 +1826,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |birdsong|serimeral|[L1872](elarin.md#L1872)|
 |birth|terathin|[L2237](elarin.md#L2237)|
 |birth blessing|terathinnimun|[L5260](elarin.md#L5260)|
+|birth certificate|terathinthumosham|[L18591](elarin.md#L18591)|
 |birth family|terathinsora|[L7923](elarin.md#L7923)|
 |birth father|terathinata|[L7900](elarin.md#L7900)|
 |birth mother|terathinama|[L7895](elarin.md#L7895)|
 |birth parent|terathinnemi|[L7904](elarin.md#L7904)|
+|birth record|terathinmotiven|[L18592](elarin.md#L18592)|
+|birth register|terathinramaku|[L18590](elarin.md#L18590)|
 |birth story|terathinlirael|[L5010](elarin.md#L5010)|
 |birthday|litenu|[L2233](elarin.md#L2233)|
 |birthday balloon|litenusonutor|[L13571](elarin.md#L13571)|
@@ -1252,6 +1850,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |birthday song|litenumeral|[L13118](elarin.md#L13118)|
 |birthday toast|litenuselel|[L5330](elarin.md#L5330)|
 |birthday wish|litenumeravil|[L13119](elarin.md#L13119)|
+|birthplace|rosolo|[L15592](elarin.md#L15592)|
 |biscuit (sweet)|lathen|[L667](elarin.md#L667)|
 |bishop (chess)|nisunol|[L6543](elarin.md#L6543)|
 |bishop move|nisunolnorolol|[L8596](elarin.md#L8596)|
@@ -1262,6 +1861,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bitter|tuvamin|[L1684](elarin.md#L1684)|
 |bitumen|otaso|[L10699](elarin.md#L10699)|
 |bivouac|teshera|[L6759](elarin.md#L6759)|
+|bivouac bag|tesheraturi|[L21128](elarin.md#L21128)|
+|bivouac site|tesherasikoshe|[L21127](elarin.md#L21127)|
 |black|noria|[L460](elarin.md#L460)|
 |black ace|noriasotashol|[L8633](elarin.md#L8633)|
 |black bishop|norianisunol|[L8594](elarin.md#L8594)|
@@ -1274,6 +1875,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |blackberry pie|lusushatulo|[L4626](elarin.md#L4626)|
 |blackbird|kikute|[L10170](elarin.md#L10170)|
 |blackboard duster|suroto|[L6460](elarin.md#L6460)|
+|blackout (booking)|tamenu|[L16152](elarin.md#L16152)|
+|blackout date|tamenuvelir|[L20579](elarin.md#L20579)|
+|blackout period|tamenuvarelu|[L20580](elarin.md#L20580)|
 |blacksmith|kavanmavul|[L5582](elarin.md#L5582)|
 |blacksmith's apprentice|mavulvuthol|[L5606](elarin.md#L5606)|
 |bladder|konake|[L6256](elarin.md#L6256)|
@@ -1283,6 +1887,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |blanket|milai|[L218](elarin.md#L218)|
 |blanket of snow|sunalmilai|[L1871](elarin.md#L1871)|
 |bleach|tethasil|[L1297](elarin.md#L1297)|
+|bleachers|nomare|[L15886](elarin.md#L15886)|
 |blender|lororo|[L6144](elarin.md#L6144)|
 |blessing|nimun|[L3614](elarin.md#L3614)|
 |blight|kashoka|[L10253](elarin.md#L10253)|
@@ -1323,13 +1928,30 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |boar|lokin|[L3154](elarin.md#L3154)|
 |boar trail|lokinlanun|[L4255](elarin.md#L4255)|
 |board (flat panel)|rokiru|[L10446](elarin.md#L10446)|
+|board (governing body)|resele|[L15573](elarin.md#L15573)|
 |board (vehicle)|shonika|[L1562](elarin.md#L1562)|
+|board decision|reselesekavim|[L18418](elarin.md#L18418)|
 |board game|solunu|[L10469](elarin.md#L10469)|
 |board game box|solunusorna|[L12722](elarin.md#L12722)|
 |board game club|solunurisunon|[L12724](elarin.md#L12724)|
 |board game collection|solunusosheral|[L12725](elarin.md#L12725)|
 |board game rule|solunuturetho|[L12723](elarin.md#L12723)|
+|board meeting|reseletinal|[L18415](elarin.md#L18415)|
+|board member|reselekenathum|[L18416](elarin.md#L18416)|
+|board minutes|reseleresike|[L18419](elarin.md#L18419)|
+|board vacancy|reselekosinu|[L18420](elarin.md#L18420)|
+|board vote|reseletumer|[L18417](elarin.md#L18417)|
 |boarding (transport)|tetoto|[L6908](elarin.md#L6908)|
+|boarding area|tetototamevo|[L21489](elarin.md#L21489)|
+|boarding delay|tetotooshan|[L21490](elarin.md#L21490)|
+|boarding gate|tetotoalkivo|[L21487](elarin.md#L21487)|
+|boarding pass|taluso|[L16027](elarin.md#L16027)|
+|boarding pass barcode|talusovethoshu|[L20051](elarin.md#L20051)|
+|boarding procedure|tetotokilatu|[L21491](elarin.md#L21491)|
+|boarding queue|tetotonulasho|[L21488](elarin.md#L21488)|
+|boarding ramp|tetotoshithokul|[L21493](elarin.md#L21493)|
+|boarding time|tetotovel|[L21486](elarin.md#L21486)|
+|boarding zone|tetotokasoru|[L21492](elarin.md#L21492)|
 |boardwalk|tinuro|[L6711](elarin.md#L6711)|
 |boat|nava|[L065](elarin.md#L065)|
 |boat anchor|navathesas|[L9409](elarin.md#L9409)|
@@ -1374,6 +1996,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bolt|vivuku|[L10802](elarin.md#L10802)|
 |bolt cutter|vivukuolilu|[L14377](elarin.md#L14377)|
 |bolt torque|vivukutosavu|[L14927](elarin.md#L14927)|
+|bond (debt security)|rekosi|[L15659](elarin.md#L15659)|
 |bone|kisuna|[L593](elarin.md#L593)|
 |bone broth|kisunashasothe|[L7026](elarin.md#L7026)|
 |bone carving|kisunarithir|[L5194](elarin.md#L5194)|
@@ -1382,6 +2005,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bone structure|kisunakekato|[L11225](elarin.md#L11225)|
 |bonfire|revor|[L3628](elarin.md#L3628)|
 |bonnet|kovethu|[L6208](elarin.md#L6208)|
+|bonus|kumusu|[L15386](elarin.md#L15386)|
 |book|teli|[L093](elarin.md#L093)|
 |book (reserve)|shoven|[L703](elarin.md#L703)|
 |book award|telirokusho|[L13678](elarin.md#L13678)|
@@ -1398,6 +2022,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |book gutter|telisonitol|[L8498](elarin.md#L8498)|
 |book illustration|telisinim|[L13388](elarin.md#L13388)|
 |book illustrator|telinosol|[L5126](elarin.md#L5126)|
+|book list|telilerai|[L17688](elarin.md#L17688)|
 |book market|telimar|[L13681](elarin.md#L13681)|
 |book mock-up|telirotheni|[L13382](elarin.md#L13382)|
 |book publisher|telinovin|[L5129](elarin.md#L5129)|
@@ -1410,6 +2035,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bookbinding needle|sathinmaloshun|[L5974](elarin.md#L5974)|
 |bookbinding thread|sathinmukoten|[L5975](elarin.md#L5975)|
 |booking|koshem|[L570](elarin.md#L570)|
+|booking barcode|koshemvethoshu|[L20602](elarin.md#L20602)|
 |booking confirmation|koshemsumolo|[L8776](elarin.md#L8776)|
 |booklet|natumel|[L6476](elarin.md#L6476)|
 |booklet cover|natumelsenir|[L8400](elarin.md#L8400)|
@@ -1430,7 +2056,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bootmaker|thenukatokus|[L5600](elarin.md#L5600)|
 |border|veshal|[L561](elarin.md#L561)|
 |border checkpoint|veshalvesem|[L5503](elarin.md#L5503)|
+|border crossing|timolu|[L16080](elarin.md#L16080)|
+|border crossing fee|timolulisheval|[L20259](elarin.md#L20259)|
+|border crossing point|timolutasamu|[L20258](elarin.md#L20258)|
 |border fortress|veshaltharak|[L5678](elarin.md#L5678)|
+|border interpreter|veshallethuna|[L20228](elarin.md#L20228)|
 |border patrol|veshalokom|[L5717](elarin.md#L5717)|
 |bore|thetota|[L10796](elarin.md#L10796)|
 |bore depth|thetotakunolo|[L14945](elarin.md#L14945)|
@@ -1439,6 +2069,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |boredom|nunen|[L3650](elarin.md#L3650)|
 |borehole|tatuvo|[L6980](elarin.md#L6980)|
 |boring|lothakin|[L2284](elarin.md#L2284)|
+|borough|sonavu|[L15523](elarin.md#L15523)|
+|borough boundary|sonavusetane|[L18296](elarin.md#L18296)|
+|borough charter|sonavutetar|[L18298](elarin.md#L18298)|
+|borough council|sonavuthakel|[L18291](elarin.md#L18291)|
+|borough election|sonavuaser|[L18293](elarin.md#L18293)|
+|borough hall|sonavurotuko|[L18295](elarin.md#L18295)|
+|borough map|sonavutenai|[L18297](elarin.md#L18297)|
+|borough mayor|sonavuvunan|[L18292](elarin.md#L18292)|
+|borough newsletter|sonavusesami|[L18300](elarin.md#L18300)|
+|borough office|sonavusoral|[L18294](elarin.md#L18294)|
+|borough resident|sonavutithon|[L18299](elarin.md#L18299)|
 |borrow|kushei|[L708](elarin.md#L708)|
 |bottle|namiku|[L631](elarin.md#L631)|
 |bottle brush|namikuveshko|[L7524](elarin.md#L7524)|
@@ -1447,6 +2088,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |boulevard|tasim|[L3747](elarin.md#L3747)|
 |bounce (verb)|tasevim|[L2168](elarin.md#L2168)|
 |boundary (property)|tivika|[L6695](elarin.md#L6695)|
+|boundary (territorial)|setane|[L15560](elarin.md#L15560)|
+|boundary (zone)|tanavi|[L16423](elarin.md#L16423)|
 |boundary map|tivikatenai|[L9092](elarin.md#L9092)|
 |boundary marker|tivikaonir|[L9100](elarin.md#L9100)|
 |boundary survey|tivikathikeno|[L9041](elarin.md#L9041)|
@@ -1472,6 +2115,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |boxing mouthguard|tesinesave|[L12710](elarin.md#L12710)|
 |boxing ring|tesisekone|[L12789](elarin.md#L12789)|
 |boy|tamuso|[L2184](elarin.md#L2184)|
+|boycott|relora|[L15711](elarin.md#L15711)|
+|boycott campaign|relorasatesu|[L18954](elarin.md#L18954)|
+|boycott organizer|relorashikone|[L18955](elarin.md#L18955)|
 |boyfriend|thineshul|[L2197](elarin.md#L2197)|
 |bra|lithava|[L6199](elarin.md#L6199)|
 |bracelet|kuteni|[L6211](elarin.md#L6211)|
@@ -1479,8 +2125,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bracket|amito|[L10801](elarin.md#L10801)|
 |braid (trim)|romelo|[L10512](elarin.md#L10512)|
 |braid (verb)|kemum|[L3988](elarin.md#L3988)|
+|braille|ratuki|[L15843](elarin.md#L15843)|
+|braille book|ratukiteli|[L19171](elarin.md#L19171)|
+|braille label|ratukithosashe|[L19173](elarin.md#L19173)|
+|braille map|ratukitenai|[L19172](elarin.md#L19172)|
+|braille menu|ratukisevikon|[L19174](elarin.md#L19174)|
+|braille sign|ratukinekoto|[L19170](elarin.md#L19170)|
 |brain|arsumi|[L591](elarin.md#L591)|
 |brain surgery|arsumirunavin|[L7879](elarin.md#L7879)|
+|brainstorm|limena|[L15193](elarin.md#L15193)|
 |brake (vehicle)|otharan|[L949](elarin.md#L949)|
 |brake cable|otharanrokima|[L14646](elarin.md#L14646)|
 |brake controller|otharanosoto|[L14746](elarin.md#L14746)|
@@ -1494,6 +2147,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bran|kavuko|[L6069](elarin.md#L6069)|
 |bran muffin|kavukokusasho|[L7353](elarin.md#L7353)|
 |branch|liten|[L3060](elarin.md#L3060)|
+|branch (office)|larina|[L15291](elarin.md#L15291)|
+|branch director|larinalanera|[L16603](elarin.md#L16603)|
+|branch manager|larinavesaku|[L16611](elarin.md#L16611)|
+|branch office|larinasoral|[L17032](elarin.md#L17032)|
 |brand|shumikan|[L1393](elarin.md#L1393)|
 |brass|mokeli|[L10320](elarin.md#L10320)|
 |brass bolt|mokelivivuku|[L14493](elarin.md#L14493)|
@@ -1532,6 +2189,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |breadbasket|ranmukelo|[L4594](elarin.md#L4594)|
 |breadbox|ransorna|[L1781](elarin.md#L1781)|
 |break|karia|[L521](elarin.md#L521)|
+|break (rest)|kuramo|[L15393](elarin.md#L15393)|
+|break room|mavaku|[L15521](elarin.md#L15521)|
 |breakdown (vehicle)|tomona|[L6929](elarin.md#L6929)|
 |breakfast|arunal|[L241](elarin.md#L241)|
 |breakfast buffet|arunalmisike|[L7940](elarin.md#L7940)|
@@ -1581,20 +2240,35 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bridge plaque|nurinthirere|[L9069](elarin.md#L9069)|
 |bridge railing|nurinlomavo|[L13986](elarin.md#L13986)|
 |bridge roadworks|nurinvitheri|[L9739](elarin.md#L9739)|
+|bridge toll plaza|nurinvelasu|[L20747](elarin.md#L20747)|
 |bridge tournament|sulituritavu|[L8587](elarin.md#L8587)|
 |bridge troll|nurinrovure|[L8867](elarin.md#L8867)|
 |bridge truss|nurinukono|[L13924](elarin.md#L13924)|
 |bridge width|nurinuvasa|[L14956](elarin.md#L14956)|
 |bridleway|thekivo|[L6712](elarin.md#L6712)|
+|brief (document)|kelene|[L15507](elarin.md#L15507)|
+|brief (verb)|kitiso|[L15468](elarin.md#L15468)|
 |briefing|runerel|[L6563](elarin.md#L6563)|
 |briefing document|runerellavan|[L8651](elarin.md#L8651)|
 |bright|lumi|[L097](elarin.md#L097)|
 |brine|kosatu|[L10304](elarin.md#L10304)|
 |bring|tavai|[L480](elarin.md#L480)|
 |broadcast (noun)|nikoko|[L6564](elarin.md#L6564)|
+|broadcast (verb)|rekime|[L15977](elarin.md#L15977)|
+|broadcast channel|nikokonituse|[L19724](elarin.md#L19724)|
+|broadcast delay|nikokooshan|[L19728](elarin.md#L19728)|
+|broadcast interview|nikokonuveve|[L19727](elarin.md#L19727)|
+|broadcast journalist|nikokomosashil|[L19726](elarin.md#L19726)|
+|broadcast license|nikokomashitul|[L19720](elarin.md#L19720)|
+|broadcast recording|nikokoverimu|[L19725](elarin.md#L19725)|
 |broadcast schedule|nikokoviloku|[L13260](elarin.md#L13260)|
+|broadcast signal|nikokoshival|[L19721](elarin.md#L19721)|
+|broadcast station|nikokorelai|[L19722](elarin.md#L19722)|
 |broadcast studio|nikokorusulo|[L13707](elarin.md#L13707)|
 |broadcast time|nikokovel|[L8654](elarin.md#L8654)|
+|broadcast tower|nikokoteten|[L19723](elarin.md#L19723)|
+|broadcast transcript|nikokoethunol|[L19729](elarin.md#L19729)|
+|broadcaster|sitemo|[L15922](elarin.md#L15922)|
 |brocade|senave|[L10490](elarin.md#L10490)|
 |brocade curtain|senaveroniku|[L12836](elarin.md#L12836)|
 |brocade jacket|senavesetiko|[L12837](elarin.md#L12837)|
@@ -1603,6 +2277,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |broccoli salad|lothikumvarushi|[L7112](elarin.md#L7112)|
 |broccoli seedling|lothikummathan|[L12354](elarin.md#L12354)|
 |brochure|sosirun|[L6474](elarin.md#L6474)|
+|brochure rack|sosirunthushele|[L21217](elarin.md#L21217)|
 |broken|shurim|[L735](elarin.md#L735)|
 |bronze|lesel|[L3270](elarin.md#L3270)|
 |Bronze Age|leselvivos|[L5690](elarin.md#L5690)|
@@ -1643,25 +2318,52 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |buckwheat porridge|miselmiruli|[L7057](elarin.md#L7057)|
 |bud|leshol|[L3067](elarin.md#L3067)|
 |budget|leravom|[L1426](elarin.md#L1426)|
+|budget committee|leravomturim|[L18707](elarin.md#L18707)|
+|budget debate|leravomvese|[L18701](elarin.md#L18701)|
+|budget deficit|leravomrelome|[L18703](elarin.md#L18703)|
+|budget draft|leravomnekin|[L18700](elarin.md#L18700)|
+|budget hearing|leravomnevere|[L18699](elarin.md#L18699)|
+|budget lodging|leravomvomini|[L21013](elarin.md#L21013)|
+|budget plan|leravomrelan|[L18705](elarin.md#L18705)|
+|budget proposal|leravommelete|[L17650](elarin.md#L17650)|
+|budget review|leravomrakura|[L18706](elarin.md#L18706)|
+|budget surplus|leravomsamaru|[L18704](elarin.md#L18704)|
+|budget vote|leravomtumer|[L18702](elarin.md#L18702)|
 |buffalo|kakoti|[L10129](elarin.md#L10129)|
 |buffalo calf|kakotimival|[L11572](elarin.md#L11572)|
 |buffalo herd|kakotilamor|[L11621](elarin.md#L11621)|
 |buffalo horn|kakotiluso|[L11717](elarin.md#L11717)|
+|buffer stop|tavase|[L16108](elarin.md#L16108)|
 |buffet|misike|[L6306](elarin.md#L6306)|
 |buffet menu|misikesevikon|[L7994](elarin.md#L7994)|
 |buffet table|misiketelar|[L7960](elarin.md#L7960)|
 |build|savael|[L520](elarin.md#L520)|
 |building|tukovi|[L1531](elarin.md#L1531)|
+|building access|tukovisitiku|[L19326](elarin.md#L19326)|
 |building caretaker|tukovitokusha|[L9811](elarin.md#L9811)|
+|building code|tukovirikate|[L19320](elarin.md#L19320)|
+|building contractor|tukovilinamo|[L16827](elarin.md#L16827)|
+|building entrance|tukovivaroku|[L19325](elarin.md#L19325)|
 |building facade|tukovitameva|[L13972](elarin.md#L13972)|
 |building foundation|tukovithiveve|[L13937](elarin.md#L13937)|
 |building height|tukovitovata|[L14948](elarin.md#L14948)|
+|building inspection|tukovitutiki|[L19323](elarin.md#L19323)|
+|building inspector|tukovisilashun|[L19324](elarin.md#L19324)|
 |building maintenance|tukovithiloro|[L9848](elarin.md#L9848)|
 |building orientation|tukovithuthusho|[L9054](elarin.md#L9054)|
+|building owner|tukovithunorem|[L19327](elarin.md#L19327)|
+|building permit|tukovisanire|[L19321](elarin.md#L19321)|
+|building plan|tukovirelan|[L19322](elarin.md#L19322)|
 |building plot|tukovithusate|[L9049](elarin.md#L9049)|
+|building regulation|tukovinokaru|[L19329](elarin.md#L19329)|
+|building safety|tukoviiseme|[L19328](elarin.md#L19328)|
 |building stone|savaeltaluar|[L11252](elarin.md#L11252)|
 |bulb (lamp)|kilote|[L1325](elarin.md#L1325)|
 |bulb (plant)|kumun|[L3076](elarin.md#L3076)|
+|bulkhead|tavani|[L16120](elarin.md#L16120)|
+|bulkhead door|tavanilenaer|[L20452](elarin.md#L20452)|
+|bulkhead row|tavanivulumi|[L20451](elarin.md#L20451)|
+|bulkhead seat|tavanilokesh|[L20450](elarin.md#L20450)|
 |bull|mulun|[L3158](elarin.md#L3158)|
 |bull horn|mulunluso|[L11716](elarin.md#L11716)|
 |bulldozer|vutima|[L10853](elarin.md#L10853)|
@@ -1669,9 +2371,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bulleted list|suthokelerai|[L13358](elarin.md#L13358)|
 |bulletin|noruma|[L6567](elarin.md#L6567)|
 |bulletin page|norumatarin|[L8663](elarin.md#L8663)|
+|bullying|lerosi|[L15029](elarin.md#L15029)|
 |bumper (vehicle)|thuvasha|[L6933](elarin.md#L6933)|
 |bundle|atate|[L10869](elarin.md#L10869)|
+|bungalow|nemiru|[L15740](elarin.md#L15740)|
+|bungalow porch|nemirulithato|[L20966](elarin.md#L20966)|
 |bunk|muvose|[L6177](elarin.md#L6177)|
+|bunk bed|muvosesima|[L20406](elarin.md#L20406)|
+|bunk ladder|muvoserilame|[L20407](elarin.md#L20407)|
+|bunting|rutoko|[L15890](elarin.md#L15890)|
 |buoy|tomir|[L3688](elarin.md#L3688)|
 |buoy position|tomirtisoshe|[L9020](elarin.md#L9020)|
 |burger|mutini|[L6078](elarin.md#L6078)|
@@ -1686,18 +2394,25 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |burn (injury)|shumavi|[L986](elarin.md#L986)|
 |burn ointment|shumavilithutho|[L7822](elarin.md#L7822)|
 |burn scar|shumavishemiro|[L7805](elarin.md#L7805)|
+|burnout|kinule|[L15363](elarin.md#L15363)|
 |burrow|mokal|[L3230](elarin.md#L3230)|
+|bursary|luvema|[L15007](elarin.md#L15007)|
 |bus|noka|[L288](elarin.md#L288)|
+|bus bike rack|nokavelisi|[L20684](elarin.md#L20684)|
 |bus breakdown|nokatomona|[L9748](elarin.md#L9748)|
 |bus conductor|nokatasisi|[L9682](elarin.md#L9682)|
 |bus delay|nokaoshan|[L2783](elarin.md#L2783)|
 |bus depot|nokathunuko|[L9652](elarin.md#L9652)|
+|bus detour|nokanatothi|[L19924](elarin.md#L19924)|
 |bus dispatcher|nokathirula|[L9685](elarin.md#L9685)|
 |bus driver|nokarathelu|[L1879](elarin.md#L1879)|
 |bus fare|nokamara|[L1878](elarin.md#L1878)|
 |bus fare zone|nokathomutu|[L9665](elarin.md#L9665)|
+|bus farebox|nokataremi|[L20282](elarin.md#L20282)|
+|bus handrail|nokavoriko|[L20802](elarin.md#L20802)|
 |bus interchange|nokavukulo|[L9648](elarin.md#L9648)|
 |bus lane|nokalurakon|[L1880](elarin.md#L1880)|
+|bus lay-by|nokatakese|[L20740](elarin.md#L20740)|
 |bus network map|nokatenai|[L2784](elarin.md#L2784)|
 |bus number|nokaliriel|[L1191](elarin.md#L1191)|
 |bus operator|nokatoseri|[L9688](elarin.md#L9688)|
@@ -1713,9 +2428,24 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |bus timetable|nokaviloku|[L1178](elarin.md#L1178)|
 |bus transfer|nokasemuno|[L2782](elarin.md#L2782)|
 |bushing|urura|[L10814](elarin.md#L10814)|
+|business analyst|kavamakarunu|[L16861](elarin.md#L16861)|
+|business class|tosuve|[L16125](elarin.md#L16125)|
+|business class lounge|tosuvevisari|[L20469](elarin.md#L20469)|
+|business class seat|tosuvelokesh|[L20470](elarin.md#L20470)|
+|business class ticket|tosuvelirenai|[L20468](elarin.md#L20468)|
+|business class upgrade|tosuvevatuse|[L20467](elarin.md#L20467)|
+|business college|kavamametume|[L16991](elarin.md#L16991)|
+|business conference|kavamamisiri|[L17120](elarin.md#L17120)|
+|business internship|kavamalimasi|[L17394](elarin.md#L17394)|
+|business meeting|kavamatinal|[L17239](elarin.md#L17239)|
+|business presentation|kavamalenatu|[L17264](elarin.md#L17264)|
+|business school|kavamalarin|[L16980](elarin.md#L16980)|
+|business studies|litevo|[L15069](elarin.md#L15069)|
 |business trip|kelavotesal|[L2914](elarin.md#L2914)|
 |bust (sculpture)|rinolul|[L6654](elarin.md#L6654)|
 |busy|moshali|[L732](elarin.md#L732)|
+|busy crossroads|moshalituname|[L20774](elarin.md#L20774)|
+|busy junction|moshalitothum|[L20772](elarin.md#L20772)|
 |but|ma|[L101](elarin.md#L101)|
 |butcher|tharitol|[L1497](elarin.md#L1497)|
 |butcher shop|karaserai|[L1940](elarin.md#L1940)|
@@ -1741,9 +2471,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |buttonhole stitch|nilusokonil|[L12901](elarin.md#L12901)|
 |buy|kira|[L073](elarin.md#L073)|
 |buzzer|umumu|[L10925](elarin.md#L10925)|
+|by-election|saveme|[L15674](elarin.md#L15674)|
+|bylaw|selona|[L15535](elarin.md#L15535)|
+|bylaw amendment|selonanamita|[L18499](elarin.md#L18499)|
+|bylaw proposal|selonamelete|[L18500](elarin.md#L18500)|
+|bylaw review|selonarakura|[L18501](elarin.md#L18501)|
+|bylaw violation|selonanuravo|[L18502](elarin.md#L18502)|
 |byline|nurumor|[L6497](elarin.md#L6497)|
 |byline name|nurumornara|[L8461](elarin.md#L8461)|
 |bypass (road)|thishuko|[L6922](elarin.md#L6922)|
+|cabana|tukimu|[L16342](elarin.md#L16342)|
+|cabana rental|tukimuthulako|[L21298](elarin.md#L21298)|
 |cabaret|sesholu|[L10634](elarin.md#L10634)|
 |cabaret show|sesholunutisham|[L13272](elarin.md#L13272)|
 |cabaret singer|sesholusokeli|[L13271](elarin.md#L13271)|
@@ -1757,8 +2495,21 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cabbage soup|remusosenae|[L2600](elarin.md#L2600)|
 |cabbage stew|remusokonera|[L7019](elarin.md#L7019)|
 |cabin (hut)|lesiram|[L2497](elarin.md#L2497)|
+|cabin (passenger)|tukavu|[L16373](elarin.md#L16373)|
+|cabin porthole|tukavuteleno|[L20903](elarin.md#L20903)|
+|cabinet (government)|nukima|[L15574](elarin.md#L15574)|
+|cabinet appointment|nukimasevuki|[L18434](elarin.md#L18434)|
+|cabinet meeting|nukimatinal|[L18431](elarin.md#L18431)|
+|cabinet member|nukimakenathum|[L18432](elarin.md#L18432)|
+|cabinet secretary|nukimaomu|[L18433](elarin.md#L18433)|
 |cable|rokima|[L680](elarin.md#L680)|
 |cable adapter|rokimaunuru|[L14071](elarin.md#L14071)|
+|cable car|tenili|[L16099](elarin.md#L16099)|
+|cable car cabin|tenilitukavu|[L20351](elarin.md#L20351)|
+|cable car ride|tenililimuvan|[L20349](elarin.md#L20349)|
+|cable car route|tenilitukano|[L20350](elarin.md#L20350)|
+|cable car station|tenilirelai|[L20347](elarin.md#L20347)|
+|cable car ticket|tenililirenai|[L20348](elarin.md#L20348)|
 |cable clamp|rokimanemen|[L14088](elarin.md#L14088)|
 |cable conduit|rokimathuvuki|[L14257](elarin.md#L14257)|
 |cable connector|rokimathokosa|[L14651](elarin.md#L14651)|
@@ -1780,6 +2531,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cadence (music)|renor|[L3373](elarin.md#L3373)|
 |cafe|latiko|[L577](elarin.md#L577)|
 |cafe awning|latikolukavo|[L9266](elarin.md#L9266)|
+|cafeteria|lutuse|[L15120](elarin.md#L15120)|
 |café|latiko|[L577](elarin.md#L577)|
 |cake|liri|[L265](elarin.md#L265)|
 |cake batter|lirikosovi|[L7262](elarin.md#L7262)|
@@ -1791,6 +2543,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |calculator|sakisor|[L6459](elarin.md#L6459)|
 |calculator app|sakisorlitoku|[L8350](elarin.md#L8350)|
 |calculator battery|sakisortevuko|[L8351](elarin.md#L8351)|
+|calculus|linila|[L15060](elarin.md#L15060)|
+|calendar|lotemi|[L15518](elarin.md#L15518)|
+|calendar (events)|satano|[L15914](elarin.md#L15914)|
 |calf (animal)|mival|[L3159](elarin.md#L3159)|
 |calf (leg)|leluve|[L6245](elarin.md#L6245)|
 |calf cramp|leluvearusho|[L7754](elarin.md#L7754)|
@@ -1802,6 +2557,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |calico quilt|rethitumosur|[L12832](elarin.md#L12832)|
 |caliper|themasu|[L10771](elarin.md#L10771)|
 |call (phone)|lakumo|[L702](elarin.md#L702)|
+|call button|visomi|[L16122](elarin.md#L16122)|
+|call button light|visomimir|[L20457](elarin.md#L20457)|
 |callback (story)|naruvo|[L6621](elarin.md#L6621)|
 |callback joke|naruvonurimen|[L8821](elarin.md#L8821)|
 |callback line|naruvotalir|[L8823](elarin.md#L8823)|
@@ -1819,10 +2576,51 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |camera battery|nuvaretevuko|[L2001](elarin.md#L2001)|
 |camera lens|nuvarevotun|[L5878](elarin.md#L5878)|
 |camera strap|nuvareritin|[L13254](elarin.md#L13254)|
+|camera team|nuvarethineru|[L19755](elarin.md#L19755)|
 |camera tripod|nuvaresoturu|[L13224](elarin.md#L13224)|
+|camp stove|tanemi|[L16300](elarin.md#L16300)|
+|camp stove fuel|tanemivaloshin|[L21141](elarin.md#L21141)|
+|campaign (political)|satesu|[L15688](elarin.md#L15688)|
+|campaign badge|satesumosaru|[L18864](elarin.md#L18864)|
+|campaign budget|satesuleravom|[L18849](elarin.md#L18849)|
+|campaign bus|satesunoka|[L18856](elarin.md#L18856)|
+|campaign button|semero|[L15703](elarin.md#L15703)|
+|campaign donation|satesuvelisom|[L18847](elarin.md#L18847)|
+|campaign donor|satesurelake|[L18848](elarin.md#L18848)|
+|campaign event|satesulatushil|[L18855](elarin.md#L18855)|
+|campaign finance|sivaku|[L15705](elarin.md#L15705)|
+|campaign finance investigation|sivakumeroki|[L19880](elarin.md#L19880)|
+|campaign finance law|sivakutotim|[L19878](elarin.md#L19878)|
+|campaign finance report|sivakukinova|[L19879](elarin.md#L19879)|
+|campaign fund|satesuvusu|[L18846](elarin.md#L18846)|
+|campaign leaflet|satesunemuthin|[L18863](elarin.md#L18863)|
+|campaign limit|satesunukola|[L18851](elarin.md#L18851)|
+|campaign manager|satesuvesaku|[L18843](elarin.md#L18843)|
+|campaign meeting|satesutinal|[L18852](elarin.md#L18852)|
+|campaign office|satesusoral|[L18842](elarin.md#L18842)|
+|campaign poster|satesusumoki|[L18858](elarin.md#L18858)|
+|campaign rally|satesusuranu|[L18853](elarin.md#L18853)|
+|campaign sign|satesunekoto|[L18857](elarin.md#L18857)|
+|campaign slogan|satesuritoko|[L18859](elarin.md#L18859)|
+|campaign song|satesumeral|[L18860](elarin.md#L18860)|
+|campaign speech|satesureruti|[L18854](elarin.md#L18854)|
+|campaign spending|satesunivese|[L18850](elarin.md#L18850)|
+|campaign staff|satesuluseme|[L18844](elarin.md#L18844)|
+|campaign video|satesuathiko|[L18861](elarin.md#L18861)|
+|campaign volunteer|satesutanithe|[L18845](elarin.md#L18845)|
+|campaign website|satesuaveshi|[L18862](elarin.md#L18862)|
+|campervan|varini|[L16171](elarin.md#L16171)|
+|campervan bed|varinisima|[L20651](elarin.md#L20651)|
+|campervan park|variniselaiar|[L20650](elarin.md#L20650)|
+|campervan rental|varinithulako|[L20649](elarin.md#L20649)|
 |campfire|mokuti|[L2496](elarin.md#L2496)|
 |campfire song|mokutimeral|[L4804](elarin.md#L4804)|
 |campfire story|mokutilirael|[L5009](elarin.md#L5009)|
+|campground|vatome|[L16296](elarin.md#L16296)|
+|campground entrance|vatomevaroku|[L21122](elarin.md#L21122)|
+|campground fire pit|vatomethesheki|[L21133](elarin.md#L21133)|
+|campground map|vatometenai|[L21121](elarin.md#L21121)|
+|campground office|vatomesoral|[L21123](elarin.md#L21123)|
 |camping|lisuve|[L2438](elarin.md#L2438)|
 |camping axe|shikuvamanol|[L5469](elarin.md#L5469)|
 |camping bedroll|lisuveveveva|[L9279](elarin.md#L9279)|
@@ -1831,10 +2629,42 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |camping hammock|lisuveloshevu|[L9263](elarin.md#L9263)|
 |camping headlamp|lisuvevevuti|[L9299](elarin.md#L9299)|
 |camping knife|lisuvekiri|[L9315](elarin.md#L9315)|
+|camping sleeping mat|lisuvevulinu|[L21146](elarin.md#L21146)|
 |camping stove|lisuvelumevo|[L9314](elarin.md#L9314)|
 |camping trailer|lisuvethakasho|[L9212](elarin.md#L9212)|
 |campsite|shikuva|[L963](elarin.md#L963)|
 |campsite location|shikuvatisoshe|[L9019](elarin.md#L9019)|
+|campsite pitch|tunuve|[L16295](elarin.md#L16295)|
+|campsite pitch fee|tunuvelisheval|[L21120](elarin.md#L21120)|
+|campsite pitch number|tunuveliriel|[L21119](elarin.md#L21119)|
+|campus|lasevu|[L15119](elarin.md#L15119)|
+|campus address|lasevulivar|[L17954](elarin.md#L17954)|
+|campus auditorium|lasevusasiru|[L17061](elarin.md#L17061)|
+|campus building|lasevutukovi|[L17021](elarin.md#L17021)|
+|campus bulletin|lasevunoruma|[L17623](elarin.md#L17623)|
+|campus cafeteria|lasevulutuse|[L17066](elarin.md#L17066)|
+|campus card|lasevukarel|[L17843](elarin.md#L17843)|
+|campus clinic|lasevuolerun|[L17091](elarin.md#L17091)|
+|campus coordinator|lasevulokuvu|[L16588](elarin.md#L16588)|
+|campus dormitory|lasevumitena|[L17072](elarin.md#L17072)|
+|campus emergency|lasevusurenal|[L18249](elarin.md#L18249)|
+|campus entrance|lasevuvaroku|[L17077](elarin.md#L17077)|
+|campus event|lasevulatushil|[L17428](elarin.md#L17428)|
+|campus gate|lasevualkivo|[L17081](elarin.md#L17081)|
+|campus guard|lasevunutholi|[L16848](elarin.md#L16848)|
+|campus guide|lasevuinono|[L17482](elarin.md#L17482)|
+|campus gymnasium|lasevulimoki|[L17087](elarin.md#L17087)|
+|campus library|lasevumuneko|[L17034](elarin.md#L17034)|
+|campus map|lasevutenai|[L17849](elarin.md#L17849)|
+|campus newsletter|lasevusesami|[L17627](elarin.md#L17627)|
+|campus notice|lasevumiseru|[L17611](elarin.md#L17611)|
+|campus office|lasevusoral|[L17028](elarin.md#L17028)|
+|campus orientation|lasevuloraka|[L17290](elarin.md#L17290)|
+|campus recruiter|lasevulamutu|[L16713](elarin.md#L16713)|
+|campus recruitment|lasevukarela|[L18199](elarin.md#L18199)|
+|campus safety|lasevuiseme|[L18239](elarin.md#L18239)|
+|campus tour|lasevukathetu|[L17409](elarin.md#L17409)|
+|campus visit|lasevulareni|[L17402](elarin.md#L17402)|
 |camshaft|tukukavitovu|[L14578](elarin.md#L14578)|
 |can|mai|[L136](elarin.md#L136)|
 |can (container)|nemusi|[L1667](elarin.md#L1667)|
@@ -1846,9 +2676,34 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |canal tunnel|kilithunel|[L14286](elarin.md#L14286)|
 |canalside path|kilitelena|[L9108](elarin.md#L9108)|
 |cancel|rumekil|[L704](elarin.md#L704)|
+|canceled|teseru|[L16357](elarin.md#L16357)|
+|canceled booking|teserukoshem|[L21363](elarin.md#L21363)|
+|canceled flight|teseruaertal|[L21361](elarin.md#L21361)|
+|canceled tour|teserukathetu|[L21364](elarin.md#L21364)|
+|canceled train|teserutavin|[L21362](elarin.md#L21362)|
 |cancellation|ateme|[L6905](elarin.md#L6905)|
+|cancellation fee|atemelisheval|[L20542](elarin.md#L20542)|
+|cancellation notice|atememiseru|[L20543](elarin.md#L20543)|
+|cancellation policy|atemeshirotu|[L20544](elarin.md#L20544)|
+|candidacy|nulite|[L15679](elarin.md#L15679)|
 |candidate|unon|[L3848](elarin.md#L3848)|
+|candidate agent|unonshatose|[L18840](elarin.md#L18840)|
+|candidate biography|unonshivon|[L18838](elarin.md#L18838)|
+|candidate committee|unonturim|[L18839](elarin.md#L18839)|
+|candidate debate|unonvese|[L18831](elarin.md#L18831)|
+|candidate endorsement|unonneveso|[L18841](elarin.md#L18841)|
+|candidate forum|unonresevor|[L18832](elarin.md#L18832)|
+|candidate interview|unonnuveve|[L17247](elarin.md#L17247)|
 |candidate list|unonlerai|[L5776](elarin.md#L5776)|
+|candidate nomination|unonsatuma|[L18829](elarin.md#L18829)|
+|candidate number|unonliriel|[L17950](elarin.md#L17950)|
+|candidate photo|unonkemoro|[L18835](elarin.md#L18835)|
+|candidate pledge|unonronira|[L18837](elarin.md#L18837)|
+|candidate poster|unonsumoki|[L18836](elarin.md#L18836)|
+|candidate profile|unonsulashi|[L18830](elarin.md#L18830)|
+|candidate selection|unonkomose|[L18200](elarin.md#L18200)|
+|candidate speech|unonreruti|[L18834](elarin.md#L18834)|
+|candidate statement|unonruleki|[L18833](elarin.md#L18833)|
 |candle|shemuto|[L1354](elarin.md#L1354)|
 |candle centerpiece|shemutosaneso|[L13065](elarin.md#L13065)|
 |candle lantern|shemutokushal|[L5275](elarin.md#L5275)|
@@ -1874,7 +2729,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |canvas (cloth)|muvase|[L10332](elarin.md#L10332)|
 |canvas (fabric)|muvase|[L10332](elarin.md#L10332)|
 |canvas bag|sushamturi|[L7714](elarin.md#L7714)|
+|canvas duffel|sushamvutisi|[L20108](elarin.md#L20108)|
 |canvas roll|mutoshusakene|[L13505](elarin.md#L13505)|
+|canvasser|remiki|[L15694](elarin.md#L15694)|
+|canvassing|suvimi|[L15693](elarin.md#L15693)|
 |canyon|tuvik|[L3732](elarin.md#L3732)|
 |canyon entrance|tuvikvaroku|[L5526](elarin.md#L5526)|
 |canyon rapids|tuvikuthavo|[L9375](elarin.md#L9375)|
@@ -1883,16 +2741,21 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cap (headwear)|sethino|[L10429](elarin.md#L10429)|
 |capacitor|thelale|[L10905](elarin.md#L10905)|
 |capacity|thenuli|[L10889](elarin.md#L10889)|
+|capacity (work)|liniru|[L15343](elarin.md#L15343)|
 |cape (land)|kuror|[L3090](elarin.md#L3090)|
 |caper|mameshu|[L6041](elarin.md#L6041)|
 |capital (city)|tashelim|[L2484](elarin.md#L2484)|
+|capstone project|kotira|[L15101](elarin.md#L15101)|
 |captain (ship)|amam|[L3676](elarin.md#L3676)|
 |captain (team)|ronivu|[L10434](elarin.md#L10434)|
 |caption|kenem|[L3961](elarin.md#L3961)|
+|captioning|nutine|[L15845](elarin.md#L15845)|
+|captioning service|nutinetilesha|[L19910](elarin.md#L19910)|
 |car|veri|[L289](elarin.md#L289)|
 |car alarm|veriluthivol|[L2796](elarin.md#L2796)|
 |car antenna|verithonos|[L14827](elarin.md#L14827)|
 |car battery|veritevuko|[L2792](elarin.md#L2792)|
+|car bike rack|verivelisi|[L20683](elarin.md#L20683)|
 |car brake|veriotharan|[L14608](elarin.md#L14608)|
 |car breakdown|veritomona|[L9747](elarin.md#L9747)|
 |car bumper|verithuvasha|[L9756](elarin.md#L9756)|
@@ -1903,6 +2766,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |car engine|verimothikal|[L1898](elarin.md#L1898)|
 |car fuse|verishavune|[L14692](elarin.md#L14692)|
 |car headlight|verivinaru|[L9753](elarin.md#L9753)|
+|car ignition|veriulani|[L20862](elarin.md#L20862)|
 |car insurance|verimuvesho|[L2794](elarin.md#L2794)|
 |car jack|verithakemu|[L14307](elarin.md#L14307)|
 |car key|veriselar|[L766](elarin.md#L766)|
@@ -1913,10 +2777,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |car parking space|verithevino|[L9800](elarin.md#L9800)|
 |car radio|verivolesh|[L13715](elarin.md#L13715)|
 |car rental|verithulako|[L9827](elarin.md#L9827)|
+|car rental agreement|verivinore|[L20852](elarin.md#L20852)|
+|car spare tire|verivosiri|[L20708](elarin.md#L20708)|
+|car taillight|veritevuse|[L20871](elarin.md#L20871)|
 |car tire|verishenoru|[L2795](elarin.md#L2795)|
 |car tow|veritesethe|[L9750](elarin.md#L9750)|
 |car trailer|verithakasho|[L14862](elarin.md#L14862)|
 |car upholstery|verithasiro|[L9823](elarin.md#L9823)|
+|car wheel clamp|verivekoni|[L20847](elarin.md#L20847)|
 |carabiner|vasholi|[L6744](elarin.md#L6744)|
 |carafe|kurala|[L6333](elarin.md#L6333)|
 |caramel|letevu|[L6109](elarin.md#L6109)|
@@ -1928,6 +2796,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |caramel topping|letevukonuli|[L7259](elarin.md#L7259)|
 |caravan|thisil|[L3711](elarin.md#L3711)|
 |caravan leader|thisilvekaso|[L5456](elarin.md#L5456)|
+|caravan park|telivo|[L16298](elarin.md#L16298)|
+|caravan park entrance|telivovaroku|[L21132](elarin.md#L21132)|
+|caravan park map|telivotenai|[L21130](elarin.md#L21130)|
+|caravan park office|telivosoral|[L21131](elarin.md#L21131)|
 |caravan route|thisiltukano|[L5457](elarin.md#L5457)|
 |caravanserai|thisilvule|[L5458](elarin.md#L5458)|
 |caraway|muluti|[L10291](elarin.md#L10291)|
@@ -1948,10 +2820,41 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |card number|karelliriel|[L1934](elarin.md#L1934)|
 |card payment|karelrushelim|[L2893](elarin.md#L2893)|
 |card shuffle|karelrusisol|[L8634](elarin.md#L8634)|
+|card validator|kareltoriki|[L20280](elarin.md#L20280)|
 |cardamom|lethemi|[L6028](elarin.md#L6028)|
 |cardigan|lonuti|[L6194](elarin.md#L6194)|
+|care (assistance)|netile|[L15825](elarin.md#L15825)|
 |care about|laneri|[L1727](elarin.md#L1727)|
 |care for (look after)|tisonu|[L2139](elarin.md#L2139)|
+|care home|netilelar|[L19135](elarin.md#L19135)|
+|care plan|netilerelan|[L19137](elarin.md#L19137)|
+|care team|netilethineru|[L19138](elarin.md#L19138)|
+|care worker|netilenesome|[L19136](elarin.md#L19136)|
+|career|karatu|[L15282](elarin.md#L15282)|
+|career advice|karatukilavum|[L18177](elarin.md#L18177)|
+|career change|karatuvaira|[L18109](elarin.md#L18109)|
+|career club|karaturisunon|[L16941](elarin.md#L16941)|
+|career coach|karatunirelur|[L16548](elarin.md#L16548)|
+|career consultant|karatulesuva|[L16659](elarin.md#L16659)|
+|career counselor|karatulukivo|[L16592](elarin.md#L16592)|
+|career discussion|karatumakeni|[L17273](elarin.md#L17273)|
+|career fair|karatutivol|[L17100](elarin.md#L17100)|
+|career goal|karatunamirel|[L17980](elarin.md#L17980)|
+|career guide|karatuinono|[L17479](elarin.md#L17479)|
+|career mentor|karatuvoremum|[L16557](elarin.md#L16557)|
+|career office|karatusoral|[L17026](elarin.md#L17026)|
+|career opportunity|karatumalata|[L17960](elarin.md#L17960)|
+|career option|karatushitaro|[L17965](elarin.md#L17965)|
+|career path|karatuvia|[L18107](elarin.md#L18107)|
+|career plan|karaturelan|[L17654](elarin.md#L17654)|
+|career portfolio|karaturumoman|[L17829](elarin.md#L17829)|
+|career progress|karatusoluson|[L17996](elarin.md#L17996)|
+|career recommendation|karatumusera|[L17808](elarin.md#L17808)|
+|career seminar|karaturusili|[L17125](elarin.md#L17125)|
+|career strategy|karatusanarul|[L18082](elarin.md#L18082)|
+|career webinar|karatukuseli|[L17208](elarin.md#L17208)|
+|career website|karatuaveshi|[L17860](elarin.md#L17860)|
+|career workshop|karaturuvome|[L17136](elarin.md#L17136)|
 |careful|lonuki|[L1074](elarin.md#L1074)|
 |caregiver|thorashi|[L1500](elarin.md#L1500)|
 |caregiver group|thorashisorin|[L7954](elarin.md#L7954)|
@@ -1970,14 +2873,23 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cargo trailer|evorthakasho|[L9210](elarin.md#L9210)|
 |cargo tricycle|evorushura|[L9213](elarin.md#L9213)|
 |cargo warehouse|evorlusavem|[L5437](elarin.md#L5437)|
+|cargo wharf|evortisori|[L20890](elarin.md#L20890)|
 |carnation|kithere|[L10259](elarin.md#L10259)|
 |carnival|nothon|[L3604](elarin.md#L3604)|
+|carnival costume|nothonshetel|[L19469](elarin.md#L19469)|
+|carnival crowd|nothonnilatu|[L19473](elarin.md#L19473)|
+|carnival float|nothonrukuni|[L19470](elarin.md#L19470)|
 |carnival mask|nothonnelom|[L4897](elarin.md#L4897)|
+|carnival music|nothonmurel|[L19472](elarin.md#L19472)|
 |carnival parade|nothonrokun|[L5232](elarin.md#L5232)|
+|carnival ride|nothonlimuvan|[L19471](elarin.md#L19471)|
 |carol|rosem|[L3406](elarin.md#L3406)|
 |carousel|senashon|[L6528](elarin.md#L6528)|
+|carousel (baggage)|vekaru|[L16038](elarin.md#L16038)|
 |carousel horse|senashontoriar|[L8552](elarin.md#L8552)|
 |carousel music|senashonmurel|[L8553](elarin.md#L8553)|
+|carousel number|vekaruliriel|[L20088](elarin.md#L20088)|
+|carousel screen|vekaruniraun|[L20089](elarin.md#L20089)|
 |carousel ticket|senashonlirenai|[L8554](elarin.md#L8554)|
 |carp|kovan|[L3191](elarin.md#L3191)|
 |carp pond|kovanlethavum|[L11760](elarin.md#L11760)|
@@ -1987,8 +2899,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |carpool|thovume|[L6889](elarin.md#L6889)|
 |carpool lane|thovumelurakon|[L9788](elarin.md#L9788)|
 |carpool route|thovumetukano|[L9779](elarin.md#L9779)|
+|carport|tosile|[L16220](elarin.md#L16220)|
+|carport roof|tosileserin|[L20837](elarin.md#L20837)|
 |carriage (horse-drawn)|vulom|[L3738](elarin.md#L3738)|
+|carriage (rail)|taviro|[L16104](elarin.md#L16104)|
+|carriage door|tavirolenaer|[L20377](elarin.md#L20377)|
+|carriage number|taviroliriel|[L20376](elarin.md#L20376)|
 |carriage wheel|vulomkasheli|[L5514](elarin.md#L5514)|
+|carriage window|taviroliren|[L20378](elarin.md#L20378)|
 |carrot|saria|[L262](elarin.md#L262)|
 |carrot cake|sarialiri|[L1806](elarin.md#L1806)|
 |carrot juice|sariamaliun|[L772](elarin.md#L772)|
@@ -1999,6 +2917,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |carrot stew|sariakonera|[L7021](elarin.md#L7021)|
 |carry|talae|[L115](elarin.md#L115)|
 |carry by hand|laviar|[L483](elarin.md#L483)|
+|carry-on|vemonu|[L16035](elarin.md#L16035)|
+|carry-on allowance|vemonuveture|[L20081](elarin.md#L20081)|
+|carry-on bag|vemonuturi|[L20077](elarin.md#L20077)|
+|carry-on limit|vemonutosimi|[L20079](elarin.md#L20079)|
+|carry-on suitcase|vemonuurikel|[L20078](elarin.md#L20078)|
+|carry-on weight|vemonuvukire|[L20080](elarin.md#L20080)|
+|carshare|tosaki|[L16158](elarin.md#L16158)|
+|carshare app|tosakilitoku|[L20611](elarin.md#L20611)|
+|carshare service|tosakitilesha|[L20608](elarin.md#L20608)|
+|carshare station|tosakirelai|[L20610](elarin.md#L20610)|
+|carshare vehicle|tosakivekini|[L20609](elarin.md#L20609)|
 |cart (farm)|kimel|[L3245](elarin.md#L3245)|
 |cart (shopping)|tithuva|[L1390](elarin.md#L1390)|
 |cart (vehicle)|inil|[L3712](elarin.md#L3712)|
@@ -2015,7 +2944,16 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |carving tool|rithirsonutam|[L13003](elarin.md#L13003)|
 |case (container)|nishuse|[L10477](elarin.md#L10477)|
 |case (grammar)|risokol|[L6357](elarin.md#L6357)|
+|case (official matter)|renoto|[L15634](elarin.md#L15634)|
+|case file|renotovikusto|[L18690](elarin.md#L18690)|
+|case number|renotoliriel|[L18689](elarin.md#L18689)|
+|case record|renotomotiven|[L18692](elarin.md#L18692)|
+|case review|renotorakura|[L18691](elarin.md#L18691)|
+|case study|losulo|[L15098](elarin.md#L15098)|
 |case suffix|risokolronever|[L8049](elarin.md#L8049)|
+|caseworker|nisonu|[L15821](elarin.md#L15821)|
+|caseworker office|nisonusoral|[L19139](elarin.md#L19139)|
+|caseworker report|nisonukinova|[L19140](elarin.md#L19140)|
 |cash|thashoni|[L1411](elarin.md#L1411)|
 |cash payment|thashonirushelim|[L2894](elarin.md#L2894)|
 |cashew|losethi|[L6061](elarin.md#L6061)|
@@ -2058,6 +2996,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cat paw|miaumethun|[L4343](elarin.md#L4343)|
 |catalog|sotheto|[L10354](elarin.md#L10354)|
 |catamaran|amure|[L6779](elarin.md#L6779)|
+|catamaran ferry|amurenisula|[L20916](elarin.md#L20916)|
+|catamaran tour|amurekathetu|[L20917](elarin.md#L20917)|
+|catamaran trip|amurevotesal|[L20918](elarin.md#L20918)|
 |catch|ulumai|[L726](elarin.md#L726)|
 |catch (fish)|akivi|[L6814](elarin.md#L6814)|
 |caterer|nikute|[L10568](elarin.md#L10568)|
@@ -2079,6 +3020,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cattle paddock|kethumoerave|[L9978](elarin.md#L9978)|
 |cattle pen|kethumoimatu|[L9982](elarin.md#L9982)|
 |cattle trough|kethumoanivo|[L11809](elarin.md#L11809)|
+|caucus|savera|[L15686](elarin.md#L15686)|
 |cauliflower|memula|[L6007](elarin.md#L6007)|
 |cauliflower seedling|memulamathan|[L12355](elarin.md#L12355)|
 |cauliflower soup|memulasenae|[L7003](elarin.md#L7003)|
@@ -2112,6 +3054,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |ceiling vent|ishentakuve|[L14215](elarin.md#L14215)|
 |celebrate|kathotem|[L2119](elarin.md#L2119)|
 |celebration|shosakun|[L2248](elarin.md#L2248)|
+|celebration cake|shosakunliri|[L19498](elarin.md#L19498)|
+|celebration concert|shosakunvikole|[L19499](elarin.md#L19499)|
+|celebration dinner|shosakunsavel|[L19496](elarin.md#L19496)|
+|celebration speech|shosakunreruti|[L19497](elarin.md#L19497)|
 |celery|ramise|[L1658](elarin.md#L1658)|
 |celery juice|ramisemaliun|[L7427](elarin.md#L7427)|
 |celery salt|ramisemolu|[L7287](elarin.md#L7287)|
@@ -2135,7 +3081,28 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cemetery map|sonothetenai|[L12426](elarin.md#L12426)|
 |cemetery path|sonothevia|[L12425](elarin.md#L12425)|
 |cemetery wall|sonothetaren|[L12424](elarin.md#L12424)|
+|censorship|senime|[L15944](elarin.md#L15944)|
+|censorship debate|senimevese|[L19844](elarin.md#L19844)|
+|censorship law|senimetotim|[L19843](elarin.md#L19843)|
+|censorship policy|senimeshirotu|[L19845](elarin.md#L19845)|
+|censure (formal rebuke)|seriku|[L15995](elarin.md#L15995)|
+|census|sataki|[L15588](elarin.md#L15588)|
+|census data|satakivomar|[L18585](elarin.md#L18585)|
+|census day|satakisul|[L18580](elarin.md#L18580)|
+|census deadline|satakilasirun|[L19857](elarin.md#L19857)|
+|census district|satakimuleshol|[L19854](elarin.md#L19854)|
+|census form|satakivasinol|[L18579](elarin.md#L18579)|
+|census map|satakitenai|[L19855](elarin.md#L19855)|
+|census office|satakisoral|[L19856](elarin.md#L19856)|
+|census question|satakitoral|[L18582](elarin.md#L18582)|
+|census record|satakimotiven|[L18581](elarin.md#L18581)|
+|census report|satakikinova|[L18584](elarin.md#L18584)|
+|census worker|satakinesome|[L18583](elarin.md#L18583)|
+|center|tusimu|[L16383](elarin.md#L16383)|
+|center (facility)|sareli|[L15737](elarin.md#L15737)|
 |centerpiece|saneso|[L10567](elarin.md#L10567)|
+|central|tumisi|[L16454](elarin.md#L16454)|
+|central traffic island|tumisivasulu|[L20775](elarin.md#L20775)|
 |century|tamushil|[L1101](elarin.md#L1101)|
 |ceramic|notem|[L3589](elarin.md#L3589)|
 |ceramic bearing|notemtileka|[L14586](elarin.md#L14586)|
@@ -2149,21 +3116,48 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cereal (breakfast)|melothin|[L1637](elarin.md#L1637)|
 |cereal bowl|melothinsenaer|[L7496](elarin.md#L7496)|
 |ceremony|tileko|[L2249](elarin.md#L2249)|
+|ceremony date|tilekovelir|[L19501](elarin.md#L19501)|
+|ceremony guest|tilekovaniar|[L19506](elarin.md#L19506)|
+|ceremony invitation|tilekokaleshi|[L19505](elarin.md#L19505)|
+|ceremony opening|tilekoriveta|[L19503](elarin.md#L19503)|
+|ceremony program|tilekonimite|[L19502](elarin.md#L19502)|
+|ceremony rehearsal|tilekosoras|[L19507](elarin.md#L19507)|
+|ceremony speech|tilekoreruti|[L19504](elarin.md#L19504)|
+|ceremony venue|tilekosinatum|[L19500](elarin.md#L19500)|
 |certainly|saven|[L543](elarin.md#L543)|
 |certificate|thumosham|[L1465](elarin.md#L1465)|
+|certificate copy|thumoshamthemason|[L18659](elarin.md#L18659)|
+|certificate course|thumoshamrisate|[L17332](elarin.md#L17332)|
+|certificate fee|thumoshamlisheval|[L18660](elarin.md#L18660)|
+|certificate number|thumoshamliriel|[L18658](elarin.md#L18658)|
+|certificate renewal|thumoshamsoteve|[L18661](elarin.md#L18661)|
+|certification|kaveno|[L15208](elarin.md#L15208)|
+|certification exam|kavenotharuni|[L17356](elarin.md#L17356)|
+|certified|vukanu|[L16413](elarin.md#L16413)|
+|certified translator|vukanuseval|[L20225](elarin.md#L20225)|
+|certify|lutuki|[L15206](elarin.md#L15206)|
 |chaff|keshona|[L10242](elarin.md#L10242)|
 |chain|muvela|[L1351](elarin.md#L1351)|
 |chain clamp|muvelanemen|[L14090](elarin.md#L14090)|
 |chain conveyor|muvelaetamu|[L14631](elarin.md#L14631)|
 |chain hoist|muvelatolasu|[L14300](elarin.md#L14300)|
 |chain hook|muvelakesithal|[L14545](elarin.md#L14545)|
+|chain lock|takaru|[L16184](elarin.md#L16184)|
+|chain lock key|takaruselar|[L20703](elarin.md#L20703)|
 |chain mail|muvelatashos|[L5723](elarin.md#L5723)|
 |chain saw|muvelatathiru|[L14352](elarin.md#L14352)|
 |chain wrench|muvelanutaso|[L14410](elarin.md#L14410)|
 |chair|navi|[L216](elarin.md#L216)|
+|chair (meeting leader)|lakoli|[L15513](elarin.md#L15513)|
 |chair upholstery|navithasiro|[L9825](elarin.md#L9825)|
 |chairlift|navitheritha|[L9430](elarin.md#L9430)|
+|chairlift operator|navitherithatoseri|[L20356](elarin.md#L20356)|
+|chairlift seat|navitherithalokesh|[L20357](elarin.md#L20357)|
+|chairlift ticket|navitherithalirenai|[L20355](elarin.md#L20355)|
 |chairperson|thitam|[L3867](elarin.md#L3867)|
+|chalet|tenolu|[L16251](elarin.md#L16251)|
+|chalet balcony|tenoluthikoru|[L20959](elarin.md#L20959)|
+|chalet rental|tenoluthulako|[L20958](elarin.md#L20958)|
 |chalk|kiten|[L3114](elarin.md#L3114)|
 |chalk cliff|kitentesuva|[L4161](elarin.md#L4161)|
 |chalk drawing|kitenkethimum|[L5163](elarin.md#L5163)|
@@ -2171,21 +3165,30 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |chalkboard drawing|nanulukethimum|[L8328](elarin.md#L8328)|
 |chalkboard frame|nanulusokon|[L8329](elarin.md#L8329)|
 |chalkboard lesson|nanululanel|[L8330](elarin.md#L8330)|
+|challenge|luravi|[L15263](elarin.md#L15263)|
+|challenger|sukani|[L15680](elarin.md#L15680)|
 |chamber|nilire|[L10359](elarin.md#L10359)|
+|chambermaid|telimo|[L16281](elarin.md#L16281)|
+|chambermaid uniform|telimotishavu|[L21072](elarin.md#L21072)|
 |chamomile|kovase|[L10261](elarin.md#L10261)|
 |chamomile tea|kovasetavi|[L12323](elarin.md#L12323)|
 |champagne|kosheno|[L6126](elarin.md#L6126)|
 |champagne cocktail|koshenomethuli|[L7468](elarin.md#L7468)|
 |champagne glass|koshenorasotem|[L7548](elarin.md#L7548)|
 |champion|natuthen|[L2210](elarin.md#L2210)|
+|chancellor (university)|lekoro|[L15144](elarin.md#L15144)|
 |change|vaira|[L119](elarin.md#L119)|
+|change (itinerary)|vunosu|[L16494](elarin.md#L16494)|
 |change (money returned)|levanu|[L1413](elarin.md#L1413)|
 |change in saturation|nevuvivaira|[L8976](elarin.md#L8976)|
 |channel|thukutu|[L10895](elarin.md#L10895)|
 |channel (media)|nituse|[L6601](elarin.md#L6601)|
 |channel (waterway)|uvun|[L3698](elarin.md#L3698)|
+|channel audience|nitusetomelu|[L19813](elarin.md#L19813)|
+|channel logo|nituserevoki|[L19811](elarin.md#L19811)|
 |channel marker buoy|uvuntomir|[L5415](elarin.md#L5415)|
 |channel number|nituseliriel|[L8763](elarin.md#L8763)|
+|channel schedule|nituseviloku|[L19812](elarin.md#L19812)|
 |chant (noun)|ruthol|[L3404](elarin.md#L3404)|
 |chapel|semiso|[L10375](elarin.md#L10375)|
 |chapel altar|semisonoshir|[L12455](elarin.md#L12455)|
@@ -2213,33 +3216,71 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |charcoal sketch|sokunshenos|[L5158](elarin.md#L5158)|
 |chard|lerithe|[L6012](elarin.md#L6012)|
 |charge (battery)|litashen|[L1373](elarin.md#L1373)|
+|charge (fee)|tosome|[L16471](elarin.md#L16471)|
 |charger|tasoro|[L10933](elarin.md#L10933)|
 |charger adapter|tasorounuru|[L14076](elarin.md#L14076)|
 |charger cable|tasororokima|[L14640](elarin.md#L14640)|
 |charging station|litashenrelai|[L9774](elarin.md#L9774)|
+|charity (organization)|sovanu|[L15826](elarin.md#L15826)|
+|charity auction|sovanurimovo|[L18986](elarin.md#L18986)|
+|charity concert|sovanuvikole|[L18988](elarin.md#L18988)|
+|charity dinner|sovanusavel|[L18987](elarin.md#L18987)|
+|charity event|sovanulatushil|[L18985](elarin.md#L18985)|
+|charity office|sovanusoral|[L18991](elarin.md#L18991)|
+|charity raffle|sovanunimiso|[L18989](elarin.md#L18989)|
+|charity shop|sovanuserai|[L18990](elarin.md#L18990)|
+|charity worker|sovanunesome|[L18992](elarin.md#L18992)|
 |chart|sukivo|[L10445](elarin.md#L10445)|
 |charter|tetar|[L3863](elarin.md#L3863)|
+|charter (transport)|vineru|[L16022](elarin.md#L16022)|
+|charter airline|vineruvumune|[L20033](elarin.md#L20033)|
+|charter amendment|tetarnamita|[L18497](elarin.md#L18497)|
+|charter boat|vinerunava|[L20032](elarin.md#L20032)|
+|charter bus|vinerunoka|[L20031](elarin.md#L20031)|
+|charter committee|tetarturim|[L18498](elarin.md#L18498)|
+|charter fee|vinerulisheval|[L20034](elarin.md#L20034)|
+|charter flight|vineruaertal|[L20030](elarin.md#L20030)|
 |charter of rights|omortetar|[L5801](elarin.md#L5801)|
 |chassis|thukino|[L10874](elarin.md#L10874)|
 |chat|nosikul|[L891](elarin.md#L891)|
 |chat (online)|sarunel|[L6582](elarin.md#L6582)|
 |chat moderator|sarunelsukoni|[L8756](elarin.md#L8756)|
 |chat room|saruneltorin|[L8707](elarin.md#L8707)|
+|chauffeur|vimani|[L16165](elarin.md#L16165)|
+|chauffeur service|vimanitilesha|[L20632](elarin.md#L20632)|
+|chauffeur uniform|vimanitishavu|[L20633](elarin.md#L20633)|
 |cheap|minalai|[L464](elarin.md#L464)|
+|cheating (academic)|mikuta|[L15090](elarin.md#L15090)|
+|check (examination)|nomula|[L15657](elarin.md#L15657)|
+|check (inspection)|turisi|[L16406](elarin.md#L16406)|
 |check (verify)|rilokan|[L912](elarin.md#L912)|
 |check in|masovu|[L1575](elarin.md#L1575)|
 |check out (hotel)|vatune|[L1576](elarin.md#L1576)|
+|check-in|vileti|[L16026](elarin.md#L16026)|
+|check-in counter|viletishiveso|[L20045](elarin.md#L20045)|
+|check-in deadline|viletilasirun|[L20049](elarin.md#L20049)|
+|check-in kiosk|viletimashurol|[L20048](elarin.md#L20048)|
+|check-in queue|viletinulasho|[L20047](elarin.md#L20047)|
+|check-in time|viletivel|[L20046](elarin.md#L20046)|
+|checked (luggage)|tivemi|[L16036](elarin.md#L16036)|
+|checked bag|tivemituri|[L20082](elarin.md#L20082)|
+|checked baggage|tivemikovena|[L20083](elarin.md#L20083)|
+|checked suitcase|tivemiurikel|[L20084](elarin.md#L20084)|
 |checkers (game)|senoni|[L6535](elarin.md#L6535)|
 |checkers match|senonishivare|[L8571](elarin.md#L8571)|
 |checkers player|senonisameku|[L8572](elarin.md#L8572)|
 |checkers tournament|senoniritavu|[L8573](elarin.md#L8573)|
+|checklist|luvula|[L15229](elarin.md#L15229)|
 |checkmate|silotho|[L6546](elarin.md#L6546)|
 |checkmate pattern|silothosamiko|[L8603](elarin.md#L8603)|
 |checkmate puzzle|silothonutire|[L8604](elarin.md#L8604)|
 |checkmate warning|silotholemotha|[L8605](elarin.md#L8605)|
+|checkout (hotel)|vamasi|[L16286](elarin.md#L16286)|
 |checkout (place)|mutiva|[L1389](elarin.md#L1389)|
 |checkout counter|mutivashiveso|[L2898](elarin.md#L2898)|
+|checkout desk|vamasivasali|[L21091](elarin.md#L21091)|
 |checkout line|mutivanulasho|[L2861](elarin.md#L2861)|
+|checkout time|vamasivel|[L21090](elarin.md#L21090)|
 |checkpoint|vesem|[L3735](elarin.md#L3735)|
 |cheddar|letutha|[L6102](elarin.md#L6102)|
 |cheek|nusaku|[L975](elarin.md#L975)|
@@ -2327,6 +3368,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |chickpea flour|kathutimeluko|[L4610](elarin.md#L4610)|
 |chickpea salad|kathutivarushi|[L7117](elarin.md#L7117)|
 |chickpea stew|kathutikonera|[L7013](elarin.md#L7013)|
+|chief (head)|masivu|[L15299](elarin.md#L15299)|
+|chief examiner|masivunakoshar|[L16640](elarin.md#L16640)|
 |chiffon|nalake|[L10491](elarin.md#L10491)|
 |chiffon dress|nalakeomesh|[L12842](elarin.md#L12842)|
 |chiffon scarf|nalakevenathin|[L12840](elarin.md#L12840)|
@@ -2338,6 +3381,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |child portrait|mirasalothi|[L5154](elarin.md#L5154)|
 |child's toboggan|mirathatharu|[L9427](elarin.md#L9427)|
 |child's tricycle|miraushura|[L9214](elarin.md#L9214)|
+|childcare|novune|[L15812](elarin.md#L15812)|
+|childcare center|novunesareli|[L19093](elarin.md#L19093)|
+|childcare fee|novunelisheval|[L19094](elarin.md#L19094)|
+|childcare service|novunetilesha|[L19096](elarin.md#L19096)|
+|childcare subsidy|novuneroseva|[L19095](elarin.md#L19095)|
+|childcare voucher|novunesevota|[L19097](elarin.md#L19097)|
 |childhood|nilevol|[L2234](elarin.md#L2234)|
 |childhood friend|nilevolrena|[L7918](elarin.md#L7918)|
 |childhood memoir|nilevolrushol|[L5057](elarin.md#L5057)|
@@ -2443,6 +3492,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |circuit breaker|vutuke|[L10900](elarin.md#L10900)|
 |circuit diagram|vonanthesimu|[L14916](elarin.md#L14916)|
 |circuit switch|vonanvokuse|[L5864](elarin.md#L5864)|
+|circular (notice)|rikusu|[L15906](elarin.md#L15906)|
+|circulation (print)|surola|[L15947](elarin.md#L15947)|
 |circus|shevon|[L3446](elarin.md#L3446)|
 |circus act|shevonshushis|[L13311](elarin.md#L13311)|
 |circus ring|shevonsekone|[L13313](elarin.md#L13313)|
@@ -2452,36 +3503,63 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cistern|thoreva|[L6957](elarin.md#L6957)|
 |citation|runetu|[L6493](elarin.md#L6493)|
 |citation error|runetuvoltek|[L8449](elarin.md#L8449)|
+|cite|lemava|[L15176](elarin.md#L15176)|
 |citizen|ova|[L3839](elarin.md#L3839)|
+|citizen initiative|ovanutura|[L18541](elarin.md#L18541)|
 |citizens' group|ovasorin|[L5796](elarin.md#L5796)|
 |citizens' petition|ovavises|[L5800](elarin.md#L5800)|
+|citizenship|sonoto|[L15590](elarin.md#L15590)|
+|citizenship application|sonotoshunori|[L18598](elarin.md#L18598)|
+|citizenship ceremony|sonototileko|[L18601](elarin.md#L18601)|
+|citizenship certificate|sonotothumosham|[L18600](elarin.md#L18600)|
+|citizenship oath|sonotosokor|[L18602](elarin.md#L18602)|
+|citizenship status|sonotorasemu|[L18603](elarin.md#L18603)|
+|citizenship test|sonototharuni|[L18599](elarin.md#L18599)|
 |city|valin|[L275](elarin.md#L275)|
+|city archive|valinreneto|[L18347](elarin.md#L18347)|
 |city atlas|valinrolivol|[L8358](elarin.md#L8358)|
+|city boundary|valinsetane|[L18342](elarin.md#L18342)|
+|city budget|valinleravom|[L18345](elarin.md#L18345)|
 |city bus|valinnoka|[L9793](elarin.md#L9793)|
 |city bypass|valinthishuko|[L9727](elarin.md#L9727)|
+|city campus|valinlasevu|[L17017](elarin.md#L17017)|
 |city charter|valintetar|[L5698](elarin.md#L5698)|
+|city clerk|valinmathoshu|[L18341](elarin.md#L18341)|
 |city council|valinthakel|[L5755](elarin.md#L5755)|
 |city fare zone|valinthomutu|[L9667](elarin.md#L9667)|
 |city gate|valinalkivo|[L5566](elarin.md#L5566)|
+|city getaway|valinvenaso|[L21195](elarin.md#L21195)|
 |city guidebook|valininono|[L9257](elarin.md#L9257)|
+|city hall|valinrotuko|[L18340](elarin.md#L18340)|
 |city landfill|valintanino|[L9873](elarin.md#L9873)|
 |city landmark|valinthekutho|[L9003](elarin.md#L9003)|
 |city map|valintenai|[L768](elarin.md#L768)|
 |city market|valinmar|[L1227](elarin.md#L1227)|
 |city museum|valinkethan|[L5576](elarin.md#L5576)|
 |city office|valinsoral|[L1924](elarin.md#L1924)|
+|city ordinance|valinrosivo|[L18344](elarin.md#L18344)|
+|city outskirts|valintikel|[L21268](elarin.md#L21268)|
+|city panorama|valinvasunu|[L21230](elarin.md#L21230)|
 |city park|valinselaiar|[L1921](elarin.md#L1921)|
+|city plan|valinrelan|[L18343](elarin.md#L18343)|
 |city postmark|valintevethe|[L9889](elarin.md#L9889)|
 |city recycling center|valintitute|[L9881](elarin.md#L9881)|
 |city roadworks|valinvitheri|[L9737](elarin.md#L9737)|
 |city sewer|valintishoku|[L9855](elarin.md#L9855)|
 |city stopover|valinvumeme|[L9704](elarin.md#L9704)|
 |city street grid|valinthusuvi|[L9026](elarin.md#L9026)|
+|city tax|valinthorek|[L18346](elarin.md#L18346)|
 |city tour|valinkathetu|[L14998](elarin.md#L14998)|
 |city wall|valintaren|[L5565](elarin.md#L5565)|
 |city waterworks|valinthitheli|[L9871](elarin.md#L9871)|
+|civics|lotuve|[L15063](elarin.md#L15063)|
+|civics teacher|lotuvemaren|[L16504](elarin.md#L16504)|
+|civil service|nalama|[L15582](elarin.md#L15582)|
 |cladding|thitemu|[L10739](elarin.md#L10739)|
 |claim (assert)|masinen|[L2106](elarin.md#L2106)|
+|claim (insurance)|vituso|[L16415](elarin.md#L16415)|
+|claim (request for payment)|niliso|[L15807](elarin.md#L15807)|
+|claim tag|tunali|[L16041](elarin.md#L16041)|
 |clam|lunuku|[L10208](elarin.md#L10208)|
 |clam shell|lunukuthemirol|[L11729](elarin.md#L11729)|
 |clamp (tool)|nemen|[L3990](elarin.md#L3990)|
@@ -2492,8 +3570,26 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |clarinet mouthpiece|rushirshaval|[L4692](elarin.md#L4692)|
 |clarinet reed|rushirsamas|[L4687](elarin.md#L4687)|
 |clasp|kamatu|[L6181](elarin.md#L6181)|
+|class (learners)|kinama|[L15117](elarin.md#L15117)|
 |class (lesson)|rasose|[L10474](elarin.md#L10474)|
+|class assignment|rasosesekoru|[L17524](elarin.md#L17524)|
+|class attendance|rasosekaramu|[L18213](elarin.md#L18213)|
+|class debate|rasosemalove|[L17279](elarin.md#L17279)|
+|class discussion|rasosemakeni|[L17270](elarin.md#L17270)|
+|class group|rasosesorin|[L16934](elarin.md#L16934)|
+|class handout|rasosekatovu|[L17494](elarin.md#L17494)|
+|class list|rasoselerai|[L17684](elarin.md#L17684)|
+|class page|rasosetarin|[L17863](elarin.md#L17863)|
+|class participation|rasosekotiva|[L18209](elarin.md#L18209)|
+|class presentation|rasoselenatu|[L17263](elarin.md#L17263)|
+|class project|rasosesunar|[L18061](elarin.md#L18061)|
+|class quiz|rasosenutevul|[L17377](elarin.md#L17377)|
+|class representative|rasosekaromo|[L16687](elarin.md#L16687)|
 |class roster|selinlerai|[L2937](elarin.md#L2937)|
+|class schedule|rasoseviloku|[L17658](elarin.md#L17658)|
+|class teacher|rasosemaren|[L16514](elarin.md#L16514)|
+|class time|rasosevel|[L17885](elarin.md#L17885)|
+|classify|limuru|[L15182](elarin.md#L15182)|
 |classmate|vimoshe|[L2201](elarin.md#L2201)|
 |classroom|laneltorin|[L1197](elarin.md#L1197)|
 |clause|rikitil|[L6364](elarin.md#L6364)|
@@ -2527,11 +3623,21 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |clay wall|kumotaren|[L4176](elarin.md#L4176)|
 |clean|lunal|[L443](elarin.md#L443)|
 |clean (verb)|liraer|[L523](elarin.md#L523)|
+|clean linen|lunalteroko|[L21112](elarin.md#L21112)|
+|clean pillowcase|lunalthimukan|[L21108](elarin.md#L21108)|
 |cleaner (person)|thoshaki|[L1492](elarin.md#L1492)|
 |cleaning service|liraertilesha|[L9911](elarin.md#L9911)|
 |cleaning solvent|liraerkushini|[L13873](elarin.md#L13873)|
+|cleanup|sekuna|[L15779](elarin.md#L15779)|
+|cleanup day|sekunasul|[L19933](elarin.md#L19933)|
+|cleanup team|sekunathineru|[L19935](elarin.md#L19935)|
+|cleanup volunteer|sekunatanithe|[L19934](elarin.md#L19934)|
 |clear (easy to understand)|kimoran|[L1080](elarin.md#L1080)|
 |clearance|thulilu|[L10983](elarin.md#L10983)|
+|clearance (aviation)|vunamo|[L16495](elarin.md#L16495)|
+|clearance (border)|vetale|[L16062](elarin.md#L16062)|
+|clearance certificate|vetalethumosham|[L20190](elarin.md#L20190)|
+|clearance process|vetalevomoke|[L20191](elarin.md#L20191)|
 |clearing (forest)|miril|[L3083](elarin.md#L3083)|
 |cleat (boat)|thonisi|[L6793](elarin.md#L6793)|
 |cleaver|karosho|[L6151](elarin.md#L6151)|
@@ -2545,7 +3651,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cliff rockfall|tesuvatokemi|[L9542](elarin.md#L9542)|
 |cliff wall|tesuvataren|[L11282](elarin.md#L11282)|
 |cliffhanger|rishun|[L3946](elarin.md#L3946)|
+|clifftop|vuluki|[L16332](elarin.md#L16332)|
+|clifftop hotel|vulukituran|[L21254](elarin.md#L21254)|
 |clifftop path|tesuvatelena|[L9106](elarin.md#L9106)|
+|clifftop view|vulukisolumin|[L21255](elarin.md#L21255)|
 |climate|thuthule|[L6832](elarin.md#L6832)|
 |climate map|thuthuletenai|[L11108](elarin.md#L11108)|
 |climate zone|thuthulekasoru|[L11324](elarin.md#L11324)|
@@ -2567,6 +3676,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |clipboard list|seserilerai|[L8356](elarin.md#L8356)|
 |cloak|letor|[L3278](elarin.md#L3278)|
 |clock|tenar|[L360](elarin.md#L360)|
+|clock in|losuvi|[L15491](elarin.md#L15491)|
+|clock out|kovure|[L15492](elarin.md#L15492)|
 |clock tower|tenarteten|[L5534](elarin.md#L5534)|
 |clog (verb)|vutime|[L1376](elarin.md#L1376)|
 |cloister|noneru|[L10374](elarin.md#L10374)|
@@ -2582,6 +3693,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |closing couplet|salisnushal|[L4971](elarin.md#L4971)|
 |closing note|salisreshomi|[L4726](elarin.md#L4726)|
 |closure (access)|temuto|[L6877](elarin.md#L6877)|
+|closure announcement|temutorasusar|[L19611](elarin.md#L19611)|
+|closure date|temutovelir|[L19610](elarin.md#L19610)|
+|closure notice|temutosuvalu|[L19609](elarin.md#L19609)|
+|closure schedule|temutoviloku|[L19613](elarin.md#L19613)|
+|closure sign|temutonekoto|[L19612](elarin.md#L19612)|
 |cloth|venuta|[L637](elarin.md#L637)|
 |cloth bag|venutaturi|[L7717](elarin.md#L7717)|
 |cloth doll|venutasirakul|[L8508](elarin.md#L8508)|
@@ -2620,6 +3736,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |club treasurer|risunonurir|[L5824](elarin.md#L5824)|
 |clue|kimelu|[L2010](elarin.md#L2010)|
 |clutch|thisiki|[L10816](elarin.md#L10816)|
+|clutch cable|thisikirokima|[L20865](elarin.md#L20865)|
+|clutch pedal|thisikithuniso|[L20864](elarin.md#L20864)|
 |coach (bus)|tisuna|[L6887](elarin.md#L6887)|
 |coach (sports)|ravushin|[L2211](elarin.md#L2211)|
 |coach (teacher)|nirelur|[L6412](elarin.md#L6412)|
@@ -2629,6 +3747,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |coach station|tisunarelai|[L9773](elarin.md#L9773)|
 |coach stop|tisunatariar|[L9770](elarin.md#L9770)|
 |coach ticket|tisunalirenai|[L9764](elarin.md#L9764)|
+|coaching|lanili|[L15213](elarin.md#L15213)|
+|coaching session|lanilimateme|[L17182](elarin.md#L17182)|
 |coachman|vulomrathelu|[L5515](elarin.md#L5515)|
 |coal|moni|[L3119](elarin.md#L3119)|
 |coal barge|monituthar|[L5372](elarin.md#L5372)|
@@ -2637,9 +3757,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |coal mine|monivokur|[L5625](elarin.md#L5625)|
 |coal miner|monithuthan|[L5629](elarin.md#L5629)|
 |coal tar|monikosete|[L12215](elarin.md#L12215)|
+|coalition|rosuvi|[L15683](elarin.md#L15683)|
+|coalition agreement|rosuvishosanu|[L18881](elarin.md#L18881)|
+|coalition government|rosuvithumom|[L18879](elarin.md#L18879)|
+|coalition leader|rosuvivekaso|[L18882](elarin.md#L18882)|
+|coalition partner|rosuvisaira|[L18880](elarin.md#L18880)|
 |coast|vosikam|[L2452](elarin.md#L2452)|
 |coastal atlas|vosikamthemusha|[L9058](elarin.md#L9058)|
 |coastal climate|vosikamthuthule|[L9477](elarin.md#L9477)|
+|coastal cycleway|vosikamvaronu|[L20680](elarin.md#L20680)|
 |coastal dune|vosikammiro|[L5497](elarin.md#L5497)|
 |coastal erosion|vosikamtaveto|[L9544](elarin.md#L9544)|
 |coastal evacuation|vosikamoluvi|[L9557](elarin.md#L9557)|
@@ -2658,6 +3784,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |coastal plain|vosikamkethel|[L11304](elarin.md#L11304)|
 |coastal sediment|vosikamlekisa|[L11234](elarin.md#L11234)|
 |coastal stage|vosikamvokenu|[L9078](elarin.md#L9078)|
+|coastal suburb|vosikamtaron|[L21272](elarin.md#L21272)|
 |coastal survey|vosikamthikeno|[L9040](elarin.md#L9040)|
 |coastal trail|vosikamvia|[L4121](elarin.md#L4121)|
 |coastal wetland|vosikamkukivo|[L11322](elarin.md#L11322)|
@@ -2677,6 +3804,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cobra|kishane|[L10190](elarin.md#L10190)|
 |cobra venom|kishanemethase|[L11731](elarin.md#L11731)|
 |cobweb|melarmekur|[L4364](elarin.md#L4364)|
+|cockpit|vumuli|[L16012](elarin.md#L16012)|
+|cockpit display|vumuliveloni|[L19992](elarin.md#L19992)|
+|cockpit door|vumulilenaer|[L19990](elarin.md#L19990)|
+|cockpit window|vumuliliren|[L19991](elarin.md#L19991)|
 |cocktail|methuli|[L6125](elarin.md#L6125)|
 |cocktail glass|methulirasotem|[L7547](elarin.md#L7547)|
 |cocoa|mimate|[L6110](elarin.md#L6110)|
@@ -2705,8 +3836,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cocoon|koreku|[L10219](elarin.md#L10219)|
 |cod|mireka|[L6092](elarin.md#L6092)|
 |cod fillet|mirekalemusha|[L7168](elarin.md#L7168)|
+|code|tesule|[L16390](elarin.md#L16390)|
+|code (body of rules)|rikate|[L15568](elarin.md#L15568)|
 |coffee|kavi|[L246](elarin.md#L246)|
 |coffee bean|kavimoru|[L2556](elarin.md#L2556)|
+|coffee break|kavikuramo|[L17415](elarin.md#L17415)|
 |coffee cake|kaviliri|[L7316](elarin.md#L7316)|
 |coffee creamer|kavikenuro|[L7297](elarin.md#L7297)|
 |coffee cup|kavilomi|[L781](elarin.md#L781)|
@@ -2734,6 +3868,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cognate|nisumon|[L6385](elarin.md#L6385)|
 |cognate list|nisumonlerai|[L8131](elarin.md#L8131)|
 |cognate set|nisumonmuthove|[L8132](elarin.md#L8132)|
+|cohort|komovi|[L15018](elarin.md#L15018)|
 |coil|thovono|[L10929](elarin.md#L10929)|
 |coil spring|thovonovomuki|[L14556](elarin.md#L14556)|
 |coin|sunalai|[L398](elarin.md#L398)|
@@ -2746,6 +3881,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cold medicine|rashutenlema|[L7812](elarin.md#L7812)|
 |cold snap|vatiku|[L6854](elarin.md#L6854)|
 |cold storage|siraenmaruve|[L11905](elarin.md#L11905)|
+|collaborate|mevumi|[L15194](elarin.md#L15194)|
+|collaboration|motila|[L15042](elarin.md#L15042)|
+|collaborator|matuno|[L15511](elarin.md#L15511)|
 |collage|shevir|[L3581](elarin.md#L3581)|
 |collar (clothing)|lekutam|[L1628](elarin.md#L1628)|
 |colleague|thivolem|[L936](elarin.md#L936)|
@@ -2754,7 +3892,42 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |collection (pickup)|anima|[L6970](elarin.md#L6970)|
 |collection of quotations|lethessosheral|[L5965](elarin.md#L5965)|
 |collective grief|nevuthasoven|[L5289](elarin.md#L5289)|
+|college|metume|[L15125](elarin.md#L15125)|
+|college admission|metumemolako|[L18128](elarin.md#L18128)|
+|college application|metumeshunori|[L17579](elarin.md#L17579)|
+|college auditorium|metumesasiru|[L17063](elarin.md#L17063)|
+|college cafeteria|metumelutuse|[L17065](elarin.md#L17065)|
+|college campus|metumelasevu|[L17015](elarin.md#L17015)|
+|college counselor|metumelukivo|[L16594](elarin.md#L16594)|
+|college course|metumerisate|[L17334](elarin.md#L17334)|
+|college curriculum|metumeravile|[L17440](elarin.md#L17440)|
+|college dean|metumekevosi|[L16632](elarin.md#L16632)|
+|college degree|metumemevisu|[L18135](elarin.md#L18135)|
+|college diploma|metumelenuri|[L17722](elarin.md#L17722)|
+|college dormitory|metumemitena|[L17071](elarin.md#L17071)|
+|college essay|metumeniker|[L17533](elarin.md#L17533)|
+|college exam|metumetharuni|[L17354](elarin.md#L17354)|
+|college fair|metumetivol|[L17103](elarin.md#L17103)|
+|college graduate|metumemevusu|[L16769](elarin.md#L16769)|
+|college graduation|metumenuromu|[L17385](elarin.md#L17385)|
+|college gymnasium|metumelimoki|[L17089](elarin.md#L17089)|
+|college handbook|metumesakiror|[L17464](elarin.md#L17464)|
+|college interview|metumenuveve|[L17249](elarin.md#L17249)|
+|college lecture|metumeravevo|[L17172](elarin.md#L17172)|
+|college librarian|metumeletisa|[L16634](elarin.md#L16634)|
+|college library|metumemuneko|[L17036](elarin.md#L17036)|
+|college map|metumetenai|[L17851](elarin.md#L17851)|
+|college orientation|metumeloraka|[L17291](elarin.md#L17291)|
+|college student|metumeselin|[L16755](elarin.md#L16755)|
+|college tour|metumekathetu|[L17408](elarin.md#L17408)|
+|college transcript|metumeethunol|[L17709](elarin.md#L17709)|
+|college tutor|metumeshikutem|[L16543](elarin.md#L16543)|
+|college tutorial|metumeruvuvun|[L17202](elarin.md#L17202)|
+|college visit|metumelareni|[L17403](elarin.md#L17403)|
+|college website|metumeaveshi|[L17854](elarin.md#L17854)|
+|college year|metumesoran|[L17901](elarin.md#L17901)|
 |collision|terotha|[L6928](elarin.md#L6928)|
+|colloquium|miteva|[L15220](elarin.md#L15220)|
 |colon (punctuation)|nenatul|[L6378](elarin.md#L6378)|
 |colon usage rule|nenatulturetho|[L8110](elarin.md#L8110)|
 |colonnade|vurar|[L3752](elarin.md#L3752)|
@@ -2778,9 +3951,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |color swatch|lanairiniso|[L13377](elarin.md#L13377)|
 |colored pencil|lanaisholas|[L5080](elarin.md#L5080)|
 |column (architecture)|tovur|[L3741](elarin.md#L3741)|
+|column (newspaper)|rotuvo|[L15918](elarin.md#L15918)|
 |column (print)|nemoko|[L6499](elarin.md#L6499)|
 |column footing|tovurthasenu|[L13934](elarin.md#L13934)|
 |column formwork|tovurvitonu|[L14330](elarin.md#L14330)|
+|columnist|rinevi|[L15919](elarin.md#L15919)|
 |comb|raveni|[L617](elarin.md#L617)|
 |comedy|silukon|[L2376](elarin.md#L2376)|
 |comedy show|silukonnutisham|[L4881](elarin.md#L4881)|
@@ -2801,39 +3976,109 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |comic writer|rinosamrothikam|[L13431](elarin.md#L13431)|
 |comma|natikal|[L6377](elarin.md#L6377)|
 |comma error|natikalvoltek|[L8108](elarin.md#L8108)|
+|commemoration|remene|[L15849](elarin.md#L15849)|
+|commemoration ceremony|remenetileko|[L19482](elarin.md#L19482)|
+|commemoration day|remenesul|[L19484](elarin.md#L19484)|
+|commemoration speech|remenereruti|[L19483](elarin.md#L19483)|
 |comment (noun)|nirola|[L6586](elarin.md#L6586)|
+|comment author|nirolarothikam|[L19824](elarin.md#L19824)|
 |comment page|nirolatarin|[L8719](elarin.md#L8719)|
+|comment policy|nirolashirotu|[L19823](elarin.md#L19823)|
 |comment thread|nirolaresava|[L8718](elarin.md#L8718)|
+|commentary|rikusa|[L15945](elarin.md#L15945)|
 |commentator|rumesu|[L10593](elarin.md#L10593)|
 |commentator's voice|rumesureshiku|[L13157](elarin.md#L13157)|
 |commercial (advertisement)|sathero|[L10605](elarin.md#L10605)|
 |commercial script|satheroshanar|[L13189](elarin.md#L13189)|
+|commission (earnings)|kosalu|[L15387](elarin.md#L15387)|
+|commission (public body)|sanaso|[L15572](elarin.md#L15572)|
+|commission chairperson|sanasothitam|[L18426](elarin.md#L18426)|
+|commission hearing|sanasonevere|[L18428](elarin.md#L18428)|
+|commission meeting|sanasotinal|[L18430](elarin.md#L18430)|
+|commission member|sanasokenathum|[L18429](elarin.md#L18429)|
+|commission report|sanasokinova|[L18427](elarin.md#L18427)|
+|commissioner|sunosu|[L15564](elarin.md#L15564)|
+|commitment|mikimo|[L15351](elarin.md#L15351)|
 |committee|turim|[L3866](elarin.md#L3866)|
+|committee agenda|turimlenero|[L18424](elarin.md#L18424)|
+|committee chair|turimlakoli|[L16703](elarin.md#L16703)|
 |committee chairperson|turimthitam|[L5811](elarin.md#L5811)|
+|committee decision|turimsekavim|[L18423](elarin.md#L18423)|
+|committee hearing|turimnevere|[L18421](elarin.md#L18421)|
 |committee meeting|turimtinal|[L5813](elarin.md#L5813)|
 |committee member|turimkenathum|[L5810](elarin.md#L5810)|
+|committee minutes|turimlitiso|[L17645](elarin.md#L17645)|
 |committee report|turimkinova|[L5814](elarin.md#L5814)|
+|committee room|turimtorin|[L18425](elarin.md#L18425)|
 |committee secretary|turimomu|[L5812](elarin.md#L5812)|
+|committee vote|turimtumer|[L18422](elarin.md#L18422)|
 |common|larimom|[L2324](elarin.md#L2324)|
 |common vocabulary|larimomriluno|[L8163](elarin.md#L8163)|
 |community|nevutha|[L2253](elarin.md#L2253)|
+|community advocate|nevutharutere|[L18371](elarin.md#L18371)|
 |community association|nevuthaotol|[L5805](elarin.md#L5805)|
+|community center|nevuthasareli|[L18367](elarin.md#L18367)|
 |community choir|nevuthakashuvim|[L4859](elarin.md#L4859)|
+|community clinic|nevuthaolerun|[L18378](elarin.md#L18378)|
+|community college|nevuthametume|[L16989](elarin.md#L16989)|
+|community council|nevuthathakel|[L18363](elarin.md#L18363)|
+|community event|nevuthalatushil|[L18374](elarin.md#L18374)|
+|community festival|nevuthasireshun|[L18369](elarin.md#L18369)|
 |community forum|nevutharesevor|[L8712](elarin.md#L8712)|
 |community fund|nevuthavusu|[L5808](elarin.md#L5808)|
 |community garden|nevuthasenuva|[L5806](elarin.md#L5806)|
 |community grant|nevuthathikir|[L5833](elarin.md#L5833)|
+|community group|nevuthasorin|[L18376](elarin.md#L18376)|
+|community hall|nevutharotuko|[L18362](elarin.md#L18362)|
 |community kitchen|nevuthamarenai|[L5807](elarin.md#L5807)|
+|community leader|nevuthavekaso|[L18370](elarin.md#L18370)|
+|community liaison|nevuthasovumo|[L18372](elarin.md#L18372)|
+|community library|nevuthamuneko|[L18366](elarin.md#L18366)|
+|community meeting|nevuthatinal|[L18364](elarin.md#L18364)|
+|community network|nevuthaetumo|[L18373](elarin.md#L18373)|
 |community noticeboard|nevuthathuruko|[L9904](elarin.md#L9904)|
+|community organizer|nevuthashikone|[L18379](elarin.md#L18379)|
 |community pride|nevutharasas|[L5294](elarin.md#L5294)|
+|community project|nevuthasunar|[L18365](elarin.md#L18365)|
+|community radio|nevuthavolesh|[L18368](elarin.md#L18368)|
+|community school|nevuthalarin|[L16986](elarin.md#L16986)|
+|community survey|nevuthareviror|[L18375](elarin.md#L18375)|
+|community volunteer|nevuthatanithe|[L16745](elarin.md#L16745)|
+|community workshop|nevuthathetira|[L18377](elarin.md#L18377)|
 |commute|nolisel|[L1564](elarin.md#L1564)|
+|commute cost|noliseltenaru|[L20267](elarin.md#L20267)|
+|commute distance|noliselkasothu|[L20266](elarin.md#L20266)|
+|commute time|noliselvel|[L20265](elarin.md#L20265)|
 |commuter|emimo|[L6890](elarin.md#L6890)|
 |commuter bus|emimonoka|[L9796](elarin.md#L9796)|
 |commuter route|emimotukano|[L9778](elarin.md#L9778)|
 |commuter train|emimotavin|[L9791](elarin.md#L9791)|
+|company (business)|kavama|[L15287](elarin.md#L15287)|
+|company account|kavamatashum|[L18175](elarin.md#L18175)|
+|company accountant|kavamameseku|[L16837](elarin.md#L16837)|
+|company address|kavamalivar|[L17953](elarin.md#L17953)|
+|company announcement|kavamarasusar|[L17619](elarin.md#L17619)|
+|company building|kavamatukovi|[L17022](elarin.md#L17022)|
+|company cafeteria|kavamalutuse|[L17068](elarin.md#L17068)|
+|company calendar|kavamalotemi|[L17673](elarin.md#L17673)|
+|company director|kavamalanera|[L16601](elarin.md#L16601)|
+|company email|kavamasiram|[L17598](elarin.md#L17598)|
+|company event|kavamalatushil|[L17433](elarin.md#L17433)|
+|company handbook|kavamasakiror|[L17472](elarin.md#L17472)|
+|company library|kavamamuneko|[L17041](elarin.md#L17041)|
+|company memo|kavamaramushin|[L17606](elarin.md#L17606)|
+|company newsletter|kavamasesami|[L17631](elarin.md#L17631)|
+|company pension|kavamalemove|[L18251](elarin.md#L18251)|
+|company representative|kavamakaromo|[L16691](elarin.md#L16691)|
+|company rule|kavamaturetho|[L17779](elarin.md#L17779)|
+|company secretary|kavamaomu|[L16681](elarin.md#L16681)|
+|company visit|kavamalareni|[L17404](elarin.md#L17404)|
+|company website|kavamaaveshi|[L17857](elarin.md#L17857)|
 |compare|emeshi|[L907](elarin.md#L907)|
 |comparison standard|kei|[L1255](elarin.md#L1255)|
 |compartment|vinimo|[L6912](elarin.md#L6912)|
+|compartment door|vinimolenaer|[L20401](elarin.md#L20401)|
+|compartment number|vinimoliriel|[L20402](elarin.md#L20402)|
 |compass|sorevi|[L2494](elarin.md#L2494)|
 |compass (drawing)|ranase|[L6457](elarin.md#L6457)|
 |compass bearing|sorevitukata|[L9009](elarin.md#L9009)|
@@ -2843,24 +4088,51 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |compass pencil|ranasesholas|[L8344](elarin.md#L8344)|
 |compass pointer|sorevithokishe|[L9065](elarin.md#L9065)|
 |compassion|niles|[L3657](elarin.md#L3657)|
+|compensate|kinoru|[L15477](elarin.md#L15477)|
+|compensation|mitine|[L15381](elarin.md#L15381)|
+|compensation (redress)|rokale|[L15611](elarin.md#L15611)|
 |compete|sholumal|[L2162](elarin.md#L2162)|
+|competence|koseka|[L15052](elarin.md#L15052)|
 |competition|meshola|[L2406](elarin.md#L2406)|
+|competitive|kavusa|[L15437](elarin.md#L15437)|
 |complain|sunokin|[L906](elarin.md#L906)|
 |complaint|lunavo|[L1479](elarin.md#L1479)|
+|complaint deadline|lunavolasirun|[L19828](elarin.md#L19828)|
 |complaint form|lunavovasinol|[L2816](elarin.md#L2816)|
+|complaint hotline|lunavorikekun|[L18671](elarin.md#L18671)|
+|complaint investigation|lunavomeroki|[L18673](elarin.md#L18673)|
+|complaint letter|lunavorima|[L17596](elarin.md#L17596)|
+|complaint number|lunavoliriel|[L19827](elarin.md#L19827)|
+|complaint procedure|lunavokilatu|[L17763](elarin.md#L17763)|
+|complaint record|lunavomotiven|[L18672](elarin.md#L18672)|
 |complaints desk|lunavoshiveso|[L2817](elarin.md#L2817)|
 |complement (grammar)|rorothel|[L6365](elarin.md#L6365)|
 |complete (whole)|tusika|[L1747](elarin.md#L1747)|
 |completed action|tei|[L135](elarin.md#L135)|
+|completion|moveki|[L15272](elarin.md#L15272)|
+|completion certificate|movekithumosham|[L17713](elarin.md#L17713)|
+|completion date|movekivelir|[L17882](elarin.md#L17882)|
 |completive aspect|teirurutul|[L8042](elarin.md#L8042)|
+|compliance|nirusi|[L15627](elarin.md#L15627)|
 |complicated|marulom|[L2334](elarin.md#L2334)|
 |compliment|shokemin|[L2025](elarin.md#L2025)|
+|complimentary|vomote|[L16141](elarin.md#L16141)|
+|complimentary breakfast|vomotearunal|[L20531](elarin.md#L20531)|
+|complimentary meal|vomotenorae|[L20532](elarin.md#L20532)|
+|complimentary shuttle|vomotethokona|[L20533](elarin.md#L20533)|
+|complimentary ticket|vomotelirenai|[L20534](elarin.md#L20534)|
+|complimentary toiletries|vomotetavame|[L21101](elarin.md#L21101)|
+|comply|karave|[L15483](elarin.md#L15483)|
 |compose (music)|rimusa|[L2176](elarin.md#L2176)|
 |composer|vanetum|[L2219](elarin.md#L2219)|
 |composition (art)|saliver|[L6674](elarin.md#L6674)|
 |composition rule|saliverturetho|[L8983](elarin.md#L8983)|
 |compost|meman|[L3297](elarin.md#L3297)|
 |compost bin|memankelamu|[L4541](elarin.md#L4541)|
+|composting|nosavo|[L15778](elarin.md#L15778)|
+|composting bin|nosavouvute|[L19407](elarin.md#L19407)|
+|composting project|nosavosunar|[L19408](elarin.md#L19408)|
+|composting site|nosavosikoshe|[L19406](elarin.md#L19406)|
 |compound (chemistry)|ketuso|[L10007](elarin.md#L10007)|
 |comprehension|sevoku|[L6442](elarin.md#L6442)|
 |comprehension question|sevokutoral|[L8300](elarin.md#L8300)|
@@ -2869,6 +4141,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |compression spring|thiteluvomuki|[L14558](elarin.md#L14558)|
 |compressor|tinolu|[L10822](elarin.md#L10822)|
 |compressor hose|tinolunuthotal|[L14031](elarin.md#L14031)|
+|comptroller|somitu|[L15987](elarin.md#L15987)|
+|compulsory|keleti|[L15151](elarin.md#L15151)|
+|compulsory course|keletirisate|[L17337](elarin.md#L17337)|
 |computer|renai|[L401](elarin.md#L401)|
 |computer animation|renainolasi|[L13215](elarin.md#L13215)|
 |computer bag|renaituri|[L829](elarin.md#L829)|
@@ -2876,9 +4151,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |computer cable|renairokima|[L2953](elarin.md#L2953)|
 |computer charger|renaitasoro|[L14813](elarin.md#L14813)|
 |computer chip|renaivotum|[L5868](elarin.md#L5868)|
+|computer class|renairasose|[L17162](elarin.md#L17162)|
+|computer course|renairisate|[L17329](elarin.md#L17329)|
 |computer display|renaiveloni|[L14802](elarin.md#L14802)|
+|computer instructor|renairusakun|[L16536](elarin.md#L16536)|
 |computer keyboard|renaivethan|[L5884](elarin.md#L5884)|
 |computer lab|renaitorin|[L2956](elarin.md#L2956)|
+|computer laboratory|renaikanusa|[L17042](elarin.md#L17042)|
 |computer lesson|renailanel|[L2955](elarin.md#L2955)|
 |computer literacy|renainotakan|[L8154](elarin.md#L8154)|
 |computer network|renaietumo|[L2952](elarin.md#L2952)|
@@ -2886,20 +4165,30 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |computer processor|renaithukunu|[L14791](elarin.md#L14791)|
 |computer screen|renainiraun|[L828](elarin.md#L828)|
 |computer simulation|renaisorutin|[L8284](elarin.md#L8284)|
+|computer skill|renaimotoli|[L17978](elarin.md#L17978)|
 |computer speaker|renaitavoki|[L2954](elarin.md#L2954)|
 |computer store|renaiserai|[L2957](elarin.md#L2957)|
+|computer teacher|renaimaren|[L16882](elarin.md#L16882)|
+|computer technician|renaikisome|[L16665](elarin.md#L16665)|
+|computer training|renaikaviki|[L17305](elarin.md#L17305)|
+|computer tutorial|renairuvuvun|[L17200](elarin.md#L17200)|
 |computer typesetting|renaisivisar|[L8477](elarin.md#L8477)|
+|computing|losure|[L15074](elarin.md#L15074)|
 |concentrate|shuvosen|[L2080](elarin.md#L2080)|
 |concentration (attention)|rolover|[L6445](elarin.md#L6445)|
 |concentration (chemistry)|movite|[L10048](elarin.md#L10048)|
 |concentration exercise|roloverkomavem|[L8307](elarin.md#L8307)|
 |concentration game|roloverkivamu|[L8308](elarin.md#L8308)|
 |concentration problem|roloverkoshasem|[L8309](elarin.md#L8309)|
+|concept|likema|[L15086](elarin.md#L15086)|
 |concern (noun)|muteshon|[L2040](elarin.md#L2040)|
 |concert|vikole|[L2382](elarin.md#L2382)|
+|concert admission|vikolesimiru|[L19521](elarin.md#L19521)|
 |concert broadcast|vikolenikoko|[L13611](elarin.md#L13611)|
+|concert crowd|vikolenilatu|[L19522](elarin.md#L19522)|
 |concert date|vikolevelir|[L13609](elarin.md#L13609)|
 |concert debut|vikolesises|[L4872](elarin.md#L4872)|
+|concert hall|vikolerotuko|[L19519](elarin.md#L19519)|
 |concert photo|vikolekemoro|[L13610](elarin.md#L13610)|
 |concert poster|vikolesumoki|[L13412](elarin.md#L13412)|
 |concert program|vikolenimite|[L13323](elarin.md#L13323)|
@@ -2910,9 +4199,16 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |concert stage|vikoleloshate|[L4889](elarin.md#L4889)|
 |concert ticket|vikolelirenai|[L13322](elarin.md#L13322)|
 |concert tour|vikolerethumi|[L13300](elarin.md#L13300)|
+|concert venue|vikolesinatum|[L19520](elarin.md#L19520)|
 |concerto|rashas|[L3386](elarin.md#L3386)|
+|concession (fare)|talasi|[L16088](elarin.md#L16088)|
+|concession ticket|talasilirenai|[L20295](elarin.md#L20295)|
 |concierge|viketha|[L6935](elarin.md#L6935)|
+|concierge desk|vikethavasali|[L21066](elarin.md#L21066)|
+|concierge service|vikethatilesha|[L21067](elarin.md#L21067)|
 |concourse|thomevu|[L6894](elarin.md#L6894)|
+|concourse exit|thomevuoshita|[L20044](elarin.md#L20044)|
+|concourse map|thomevutenai|[L20043](elarin.md#L20043)|
 |concrete|kethamil|[L1358](elarin.md#L1358)|
 |concrete barrier|kethamiltovavi|[L14276](elarin.md#L14276)|
 |concrete beam|kethamilleremu|[L12119](elarin.md#L12119)|
@@ -2940,6 +4236,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |concrete saw|kethamiltathiru|[L14357](elarin.md#L14357)|
 |concrete sealant|kethamiltamuri|[L13855](elarin.md#L13855)|
 |concrete slab|kethamilmemoto|[L12093](elarin.md#L12093)|
+|concrete speed bump|kethamiltekimo|[L20759](elarin.md#L20759)|
 |concrete stairs|kethamilkeshun|[L13978](elarin.md#L13978)|
 |concrete tank|kethamilteviki|[L14148](elarin.md#L14148)|
 |concrete tile|kethamilsholase|[L13791](elarin.md#L13791)|
@@ -2951,41 +4248,107 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |conditional clause|thomunirikitil|[L8069](elarin.md#L8069)|
 |conditional conjunction|thomuniretushi|[L8009](elarin.md#L8009)|
 |conditional mood|thomunisikasan|[L8045](elarin.md#L8045)|
+|condominium|nurili|[L15738](elarin.md#L15738)|
+|condominium association|nuriliotol|[L19306](elarin.md#L19306)|
+|condominium board|nuriliresele|[L19305](elarin.md#L19305)|
+|condominium fee|nurililisheval|[L19304](elarin.md#L19304)|
+|condominium owner|nurilithunorem|[L19308](elarin.md#L19308)|
+|condominium unit|nurilirukaru|[L19307](elarin.md#L19307)|
+|conduct|livari|[L15027](elarin.md#L15027)|
 |conductor|okoma|[L10903](elarin.md#L10903)|
 |conductor (music)|rorom|[L3415](elarin.md#L3415)|
 |conductor (transit)|tasisi|[L6900](elarin.md#L6900)|
 |conduit|thuvuki|[L10757](elarin.md#L10757)|
 |cone (conifer)|motha|[L3074](elarin.md#L3074)|
+|conference|misiri|[L15218](elarin.md#L15218)|
+|conference agenda|misirilenero|[L17639](elarin.md#L17639)|
+|conference badge|misirimosaru|[L17848](elarin.md#L17848)|
+|conference chair|misirilakoli|[L16705](elarin.md#L16705)|
+|conference delegate|misiriveshun|[L16869](elarin.md#L16869)|
+|conference interpreter|misirilethuna|[L16806](elarin.md#L16806)|
+|conference invitation|misirikaleshi|[L17635](elarin.md#L17635)|
+|conference organizer|misirishikone|[L16796](elarin.md#L16796)|
+|conference participant|misirirolashum|[L16794](elarin.md#L16794)|
+|conference poster|misirisumoki|[L17868](elarin.md#L17868)|
+|conference presentation|misirilenatu|[L17267](elarin.md#L17267)|
+|conference presenter|misiriroveri|[L16785](elarin.md#L16785)|
+|conference registration|misirimonomo|[L18124](elarin.md#L18124)|
+|conference room|misiritorin|[L17052](elarin.md#L17052)|
+|conference speaker|misirimorashan|[L16782](elarin.md#L16782)|
+|conference table|misiritelar|[L18164](elarin.md#L18164)|
 |confetti|soshoru|[L10562](elarin.md#L10562)|
 |confetti bag|soshoruturi|[L13056](elarin.md#L13056)|
 |confidence|konuki|[L6304](elarin.md#L6304)|
 |confident|valothil|[L1068](elarin.md#L1068)|
+|confidential|kateku|[L15434](elarin.md#L15434)|
+|confidentiality|kesoka|[L15370](elarin.md#L15370)|
+|confidentiality agreement|kesokashosanu|[L17738](elarin.md#L17738)|
+|confidentiality policy|kesokashirotu|[L17751](elarin.md#L17751)|
+|confidentiality rule|kesokaturetho|[L18683](elarin.md#L18683)|
 |confirm|vetusi|[L705](elarin.md#L705)|
 |confirmation|sumolo|[L6606](elarin.md#L6606)|
 |confirmation (religious rite)|ratishe|[L10570](elarin.md#L10570)|
 |confirmation ceremony|ratishetileko|[L13069](elarin.md#L13069)|
 |confirmation email|sumolosiram|[L8778](elarin.md#L8778)|
 |confirmation gift|ratishesakithu|[L13070](elarin.md#L13070)|
+|conflict (disagreement)|kolomi|[L15367](elarin.md#L15367)|
 |conflict (story)|rosher|[L3515](elarin.md#L3515)|
 |confuse (verb)|toseshi|[L2091](elarin.md#L2091)|
 |confused|kelumi|[L748](elarin.md#L748)|
 |congestion (traffic)|thushoso|[L6927](elarin.md#L6927)|
 |congratulate|letusam|[L2120](elarin.md#L2120)|
+|congress (gathering)|rakavu|[L15863](elarin.md#L15863)|
+|conjugate|molunu|[L15192](elarin.md#L15192)|
 |conjunction|retushi|[L6344](elarin.md#L6344)|
 |connect|sashote|[L1368](elarin.md#L1368)|
+|connecting|takume|[L16133](elarin.md#L16133)|
+|connecting bus|takumenoka|[L20499](elarin.md#L20499)|
+|connecting flight|takumeaertal|[L20497](elarin.md#L20497)|
+|connecting service|takumetilesha|[L20500](elarin.md#L20500)|
+|connecting train|takumetavin|[L20498](elarin.md#L20498)|
+|connection|tisulo|[L16490](elarin.md#L16490)|
 |connector|thokosa|[L10897](elarin.md#L10897)|
+|consensus|sukale|[L15552](elarin.md#L15552)|
+|consent|remole|[L15630](elarin.md#L15630)|
+|consent form|remolevasinol|[L18663](elarin.md#L18663)|
+|consent letter|remolerima|[L18664](elarin.md#L18664)|
+|consent requirement|remolenilavel|[L18665](elarin.md#L18665)|
 |conservation|kevoka|[L10097](elarin.md#L10097)|
 |conservation zone|kevokakasoru|[L11327](elarin.md#L11327)|
+|conservatory (school)|letasa|[L15129](elarin.md#L15129)|
 |consider|vatheso|[L2079](elarin.md#L2079)|
 |consonant|orivan|[L864](elarin.md#L864)|
 |consonant digraph|orivanrokeshon|[L8095](elarin.md#L8095)|
 |consonant phoneme|orivansoravan|[L8090](elarin.md#L8090)|
+|constable|siriso|[L15787](elarin.md#L15787)|
 |constipation|kilothen|[L1601](elarin.md#L1601)|
+|constituency|roseti|[L15528](elarin.md#L15528)|
+|constituent|samisu|[L15584](elarin.md#L15584)|
+|consul|timeki|[L16052](elarin.md#L16052)|
+|consular|vamisu|[L16069](elarin.md#L16069)|
+|consular assistance|vamisuvenamu|[L20218](elarin.md#L20218)|
+|consular fee|vamisulisheval|[L20219](elarin.md#L20219)|
+|consular officer|vamisutuvuno|[L20217](elarin.md#L20217)|
+|consular service|vamisutilesha|[L20216](elarin.md#L20216)|
+|consulate|venoki|[L16051](elarin.md#L16051)|
+|consulate address|venokilivar|[L20139](elarin.md#L20139)|
+|consulate appointment|venokishalon|[L20136](elarin.md#L20136)|
+|consulate entrance|venokivaroku|[L20138](elarin.md#L20138)|
+|consulate office|venokisoral|[L20137](elarin.md#L20137)|
+|consult|movuki|[L15471](elarin.md#L15471)|
+|consultant|lesuva|[L15304](elarin.md#L15304)|
+|consultation|korolo|[L15227](elarin.md#L15227)|
+|consultation (public process)|ritasu|[L15550](elarin.md#L15550)|
+|consultation deadline|ritasulasirun|[L18534](elarin.md#L18534)|
+|consultation document|ritasulavan|[L18533](elarin.md#L18533)|
+|consultation meeting|ritasutinal|[L18531](elarin.md#L18531)|
+|consultation period|ritasunumoku|[L18532](elarin.md#L18532)|
 |container|oketha|[L1024](elarin.md#L1024)|
 |contamination|kothonu|[L10100](elarin.md#L10100)|
 |contentment|mikumu|[L6300](elarin.md#L6300)|
 |contestant|nashite|[L10622](elarin.md#L10622)|
 |context|vorusham|[L2061](elarin.md#L2061)|
+|contingency|rovoki|[L15899](elarin.md#L15899)|
 |continue|metaso|[L2092](elarin.md#L2092)|
 |contour|rukethol|[L6677](elarin.md#L6677)|
 |contour (map)|tatetha|[L6691](elarin.md#L6691)|
@@ -2993,13 +4356,28 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |contour line|ruketholtalir|[L8990](elarin.md#L8990)|
 |contour map|tatethatenai|[L9089](elarin.md#L9089)|
 |contract|otaru|[L695](elarin.md#L695)|
+|contract cleaner|otaruthoshaki|[L16854](elarin.md#L16854)|
 |contract date|otaruvelir|[L1976](elarin.md#L1976)|
+|contract dispute|otaruronomi|[L18735](elarin.md#L18735)|
+|contract employee|otarusavokun|[L16724](elarin.md#L16724)|
+|contract negotiation|otarumivume|[L18236](elarin.md#L18236)|
+|contract renewal|otarusoteve|[L18734](elarin.md#L18734)|
+|contractor|linamo|[L15305](elarin.md#L15305)|
 |contrast (art)|sikomel|[L6673](elarin.md#L6673)|
 |contrast sketch|sikomelshenos|[L8980](elarin.md#L8980)|
+|contribution|remeni|[L15836](elarin.md#L15836)|
+|control|vulore|[L16400](elarin.md#L16400)|
 |controller|osoto|[L10912](elarin.md#L10912)|
+|convention (political)|naruke|[L15687](elarin.md#L15687)|
 |conversation|tukivel|[L2002](elarin.md#L2002)|
 |conversation partner|suthashel|[L2047](elarin.md#L2047)|
+|conversion (currency)|tonulo|[L16072](elarin.md#L16072)|
+|conversion fee|tonulolisheval|[L20234](elarin.md#L20234)|
+|conversion rate|tonulovarile|[L20233](elarin.md#L20233)|
+|conversion table|tonulotelar|[L20235](elarin.md#L20235)|
 |converter|thesuli|[L10917](elarin.md#L10917)|
+|convertible (car)|telune|[L16169](elarin.md#L16169)|
+|convertible roof|teluneserin|[L20644](elarin.md#L20644)|
 |conveyor|etamu|[L10860](elarin.md#L10860)|
 |conveyor belt|etamusomaki|[L14589](elarin.md#L14589)|
 |conveyor chain|etamumuvela|[L14555](elarin.md#L14555)|
@@ -3009,12 +4387,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cookie dough|lathenkatemu|[L7265](elarin.md#L7265)|
 |cookie jar|lathenrukeno|[L7540](elarin.md#L7540)|
 |cooking fire|marenaisair|[L4579](elarin.md#L4579)|
+|cookout|sukisu|[L15861](elarin.md#L15861)|
 |cool|lirenal|[L345](elarin.md#L345)|
 |cool (verb)|rithushen|[L1691](elarin.md#L1691)|
 |coolant|thalavi|[L10719](elarin.md#L10719)|
 |coolant pump|thalavirasushom|[L14169](elarin.md#L14169)|
 |coolant tank|thalaviteviki|[L14144](elarin.md#L14144)|
 |cooler (box)|thikasi|[L6768](elarin.md#L6768)|
+|cooler bag|thikasituri|[L21143](elarin.md#L21143)|
 |cooling|thenere|[L10848](elarin.md#L10848)|
 |cooling coil|thenerethovono|[L14774](elarin.md#L14774)|
 |cooling duct|theneretoneto|[L14208](elarin.md#L14208)|
@@ -3024,8 +4404,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |coop|mavo|[L3240](elarin.md#L3240)|
 |cooper|thetes|[L3773](elarin.md#L3773)|
 |cooper's hammer|thetesshitonel|[L5602](elarin.md#L5602)|
+|cooperation|linari|[L15043](elarin.md#L15043)|
 |cooperative (organization)|vukik|[L3886](elarin.md#L3886)|
+|cooperative board|vukikresele|[L19017](elarin.md#L19017)|
+|cooperative fund|vukikvusu|[L19019](elarin.md#L19019)|
+|cooperative housing|vukikrisevi|[L19020](elarin.md#L19020)|
+|cooperative meeting|vukiktinal|[L19018](elarin.md#L19018)|
+|cooperative member|vukikkenathum|[L19016](elarin.md#L19016)|
 |coordinate|totiku|[L6687](elarin.md#L6687)|
+|coordinator|lokuvu|[L15303](elarin.md#L15303)|
 |copper|kakal|[L3269](elarin.md#L3269)|
 |copper alloy|kakalkuvelo|[L12047](elarin.md#L12047)|
 |copper cable|kakalrokima|[L14650](elarin.md#L14650)|
@@ -3105,15 +4492,21 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |corner kick|reraku|[L10448](elarin.md#L10448)|
 |cornfield|sakurosivalu|[L4105](elarin.md#L4105)|
 |cornice|tirike|[L10750](elarin.md#L10750)|
+|corporation|lanale|[L15288](elarin.md#L15288)|
 |correct|terin|[L453](elarin.md#L453)|
 |correct (verb)|meshatin|[L2082](elarin.md#L2082)|
 |correction|sethoril|[L2008](elarin.md#L2008)|
+|correction letter|sethorilrima|[L19838](elarin.md#L19838)|
+|correction notice|sethorilsuvalu|[L19837](elarin.md#L19837)|
+|correction policy|sethorilshirotu|[L19840](elarin.md#L19840)|
+|correction request|sethorilsevamo|[L19839](elarin.md#L19839)|
 |correspondence|selalon|[L6572](elarin.md#L6572)|
 |correspondence folder|selalonmasher|[L8678](elarin.md#L8678)|
 |correspondent|ruthimu|[L10591](elarin.md#L10591)|
 |corridor|vesholim|[L1533](elarin.md#L1533)|
 |corrosion|etenu|[L10987](elarin.md#L10987)|
 |corsage|somivi|[L10559](elarin.md#L10559)|
+|cost (noun)|tenaru|[L16416](elarin.md#L16416)|
 |cost (verb)|turisha|[L1437](elarin.md#L1437)|
 |costume|shetel|[L3458](elarin.md#L3458)|
 |costume assistant|shetelnathate|[L13542](elarin.md#L13542)|
@@ -3129,9 +4522,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |costume shop|shetelserai|[L13339](elarin.md#L13339)|
 |costume sketch|shetelshenos|[L5160](elarin.md#L5160)|
 |cot|kekasha|[L6178](elarin.md#L6178)|
+|cottage|tonesi|[L16253](elarin.md#L16253)|
+|cottage rental|tonesithulako|[L20969](elarin.md#L20969)|
 |cotton|lavol|[L3050](elarin.md#L3050)|
 |cotton apron|lavolmashal|[L4428](elarin.md#L4428)|
 |cotton bale|lavollomake|[L11912](elarin.md#L11912)|
+|cotton bathrobe|lavolvisamu|[L21104](elarin.md#L21104)|
 |cotton blouse|lavolmuthusha|[L7687](elarin.md#L7687)|
 |cotton canvas|lavolsusham|[L12200](elarin.md#L12200)|
 |cotton cloth|lavolvenuta|[L4408](elarin.md#L4408)|
@@ -3159,6 +4555,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cotton towel|lavolmeri|[L4581](elarin.md#L4581)|
 |cotton yarn|lavolkeke|[L4395](elarin.md#L4395)|
 |couch|thuralo|[L622](elarin.md#L622)|
+|couchette|veralu|[L16110](elarin.md#L16110)|
+|couchette carriage|veralutaviro|[L20410](elarin.md#L20410)|
+|couchette reservation|veralukoshem|[L20412](elarin.md#L20412)|
+|couchette ticket|veralulirenai|[L20411](elarin.md#L20411)|
 |cougar|lathema|[L10136](elarin.md#L10136)|
 |cougar cub|lathemakituva|[L11560](elarin.md#L11560)|
 |cough (noun)|shunai|[L595](elarin.md#L595)|
@@ -3166,52 +4566,151 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cough lozenge|shunailikotu|[L7828](elarin.md#L7828)|
 |cough medicine|shunailema|[L1156](elarin.md#L1156)|
 |council|thakel|[L3842](elarin.md#L3842)|
+|council agenda|thakellenero|[L18394](elarin.md#L18394)|
+|council budget|thakelleravom|[L18398](elarin.md#L18398)|
 |council candidate|thakelunon|[L5777](elarin.md#L5777)|
 |council chairperson|thakelthitam|[L5759](elarin.md#L5759)|
+|council chamber|thakelnilire|[L18389](elarin.md#L18389)|
+|council clerk|thakelmathoshu|[L18403](elarin.md#L18403)|
+|council committee|thakelturim|[L18390](elarin.md#L18390)|
+|council debate|thakelvese|[L18400](elarin.md#L18400)|
 |council decision|thakelsekavim|[L5761](elarin.md#L5761)|
+|council election|thakelaser|[L18391](elarin.md#L18391)|
+|council hearing|thakelnevere|[L18399](elarin.md#L18399)|
+|council leader|thakelvekaso|[L18402](elarin.md#L18402)|
 |council meeting|thakeltinal|[L5760](elarin.md#L5760)|
 |council member|thakelkenathum|[L5758](elarin.md#L5758)|
+|council minutes|thakelresike|[L18395](elarin.md#L18395)|
+|council notice|thakelsuvalu|[L18406](elarin.md#L18406)|
 |council of elders|thusulthakel|[L5822](elarin.md#L5822)|
 |council office|thakelsoral|[L5757](elarin.md#L5757)|
+|council procedure|thakelkilatu|[L18408](elarin.md#L18408)|
+|council proposal|thakelmelete|[L18407](elarin.md#L18407)|
+|council report|thakelkinova|[L18405](elarin.md#L18405)|
+|council resolution|thakelsivero|[L18397](elarin.md#L18397)|
+|council seat|thakelnokuta|[L18392](elarin.md#L18392)|
+|council session|thakelsirolu|[L18401](elarin.md#L18401)|
+|council vacancy|thakelkosinu|[L18393](elarin.md#L18393)|
+|council vote|thakeltumer|[L18396](elarin.md#L18396)|
+|council website|thakelaveshi|[L18404](elarin.md#L18404)|
+|councilor|salure|[L15562](elarin.md#L15562)|
+|counseling|likivo|[L15031](elarin.md#L15031)|
+|counseling center|likivosareli|[L19126](elarin.md#L19126)|
+|counseling hotline|likivorikekun|[L19128](elarin.md#L19128)|
+|counseling service|likivotilesha|[L19127](elarin.md#L19127)|
+|counseling session|likivomateme|[L17190](elarin.md#L17190)|
+|counselor|lukivo|[L15138](elarin.md#L15138)|
 |count|tamivo|[L913](elarin.md#L913)|
+|count (enumeration)|nevatu|[L15672](elarin.md#L15672)|
 |counter (service desk)|shiveso|[L1387](elarin.md#L1387)|
+|counteroffer|lovola|[L15414](elarin.md#L15414)|
 |counterpoint|seken|[L3372](elarin.md#L3372)|
 |countertop|melishu|[L6134](elarin.md#L6134)|
 |counting rhyme|tamivoniser|[L4937](elarin.md#L4937)|
 |country|torel|[L277](elarin.md#L277)|
+|country cottage|toreltonesi|[L20970](elarin.md#L20970)|
 |countryside|muroki|[L2443](elarin.md#L2443)|
+|county|nemeve|[L15524](elarin.md#L15524)|
+|county budget|nemeveleravom|[L18277](elarin.md#L18277)|
+|county clerk|nemevemathoshu|[L18274](elarin.md#L18274)|
+|county commissioner|nemevesunosu|[L18284](elarin.md#L18284)|
+|county council|nemevethakel|[L18272](elarin.md#L18272)|
+|county court|nemeverakilu|[L18288](elarin.md#L18288)|
+|county courthouse|nemevevinotu|[L18275](elarin.md#L18275)|
+|county election|nemeveaser|[L18285](elarin.md#L18285)|
+|county fair|nemevesomon|[L18281](elarin.md#L18281)|
+|county government|nemevethumom|[L18289](elarin.md#L18289)|
+|county hospital|nemevemiren|[L18279](elarin.md#L18279)|
+|county library|nemevemuneko|[L18282](elarin.md#L18282)|
+|county map|nemevetenai|[L18276](elarin.md#L18276)|
+|county office|nemevesoral|[L18273](elarin.md#L18273)|
+|county park|nemeveselaiar|[L18283](elarin.md#L18283)|
+|county register|nemeveramaku|[L18286](elarin.md#L18286)|
+|county road|nemevevia|[L18290](elarin.md#L18290)|
+|county shelter|nemevelareso|[L18280](elarin.md#L18280)|
+|county surveyor|nemevenivanu|[L18287](elarin.md#L18287)|
+|county tax|nemevethorek|[L18278](elarin.md#L18278)|
 |couple (partners)|semova|[L2199](elarin.md#L2199)|
 |couplet|nushal|[L3471](elarin.md#L3471)|
 |coupling|otuva|[L10815](elarin.md#L10815)|
+|coupling pin|otuvathulelo|[L20380](elarin.md#L20380)|
 |coupon|kinevum|[L1432](elarin.md#L1432)|
+|coupon book|kinevumteli|[L20560](elarin.md#L20560)|
+|coupon code|kinevumtesule|[L20561](elarin.md#L20561)|
 |courgette|vokemi|[L1660](elarin.md#L1660)|
 |courier|navethum|[L1488](elarin.md#L1488)|
 |courier service|navethumtilesha|[L9905](elarin.md#L9905)|
 |course (navigation)|umane|[L6685](elarin.md#L6685)|
 |course (study)|risate|[L6408](elarin.md#L6408)|
+|course announcement|risaterasusar|[L17616](elarin.md#L17616)|
+|course assessment|risatenuraka|[L17368](elarin.md#L17368)|
+|course assignment|risatesekoru|[L17525](elarin.md#L17525)|
+|course coordinator|risatelokuvu|[L16584](elarin.md#L16584)|
+|course deadline|risatelasirun|[L17874](elarin.md#L17874)|
+|course designer|risatenaroki|[L16856](elarin.md#L16856)|
+|course developer|risatemukine|[L16865](elarin.md#L16865)|
+|course enrollment|risatelivoru|[L18127](elarin.md#L18127)|
 |course evaluation|risatenunoshul|[L8262](elarin.md#L8262)|
+|course facilitator|risatemutivu|[L16805](elarin.md#L16805)|
 |course fee|risatelisheval|[L8201](elarin.md#L8201)|
+|course feedback|risatenutota|[L18016](elarin.md#L18016)|
 |course for beginners|vikatulrisate|[L8200](elarin.md#L8200)|
+|course grade|risateushiko|[L17919](elarin.md#L17919)|
+|course guide|risateinono|[L17476](elarin.md#L17476)|
+|course handbook|risatesakiror|[L17466](elarin.md#L17466)|
+|course handout|risatekatovu|[L17501](elarin.md#L17501)|
+|course leader|risatevekaso|[L16700](elarin.md#L16700)|
+|course list|risatelerai|[L17689](elarin.md#L17689)|
+|course material|risatekurumu|[L18154](elarin.md#L18154)|
 |course objective|risatenamirel|[L8323](elarin.md#L8323)|
 |course of a river|liraenumane|[L9015](elarin.md#L9015)|
+|course option|risateshitaro|[L17964](elarin.md#L17964)|
+|course page|risatetarin|[L17862](elarin.md#L17862)|
+|course participant|risaterolashum|[L16789](elarin.md#L16789)|
+|course plan|risaterelan|[L17651](elarin.md#L17651)|
+|course proposal|risatemelete|[L17649](elarin.md#L17649)|
+|course registration|risatemonomo|[L18122](elarin.md#L18122)|
+|course requirement|risatenilavel|[L17782](elarin.md#L17782)|
+|course schedule|risateviloku|[L17659](elarin.md#L17659)|
+|course selection|risatekomose|[L18201](elarin.md#L18201)|
+|course summary|risatemukoma|[L17811](elarin.md#L17811)|
 |course syllabus|risatesureva|[L8184](elarin.md#L8184)|
+|course website|risateaveshi|[L17858](elarin.md#L17858)|
+|course workload|risatekotoli|[L17994](elarin.md#L17994)|
+|coursework|lekota|[L15100](elarin.md#L15100)|
+|court (judicial body)|rakilu|[L15563](elarin.md#L15563)|
 |court (sports)|ithol|[L3917](elarin.md#L3917)|
+|court appeal|rakilurovuki|[L18483](elarin.md#L18483)|
+|court case|rakilurenoto|[L18479](elarin.md#L18479)|
 |court clerk|vinotumathoshu|[L2837](elarin.md#L2837)|
+|court date|rakiluvelir|[L18484](elarin.md#L18484)|
+|court decision|rakilusekavim|[L18481](elarin.md#L18481)|
+|court document|rakilulavan|[L18480](elarin.md#L18480)|
+|court fee|rakilulisheval|[L18482](elarin.md#L18482)|
+|court hearing|rakilunevere|[L18477](elarin.md#L18477)|
 |court interpreter|vinotulethuna|[L2838](elarin.md#L2838)|
+|court order|rakilurikevu|[L18478](elarin.md#L18478)|
 |court record|vinotumotiven|[L5795](elarin.md#L5795)|
 |courthouse|vinotu|[L1520](elarin.md#L1520)|
 |courtyard|thunim|[L3744](elarin.md#L3744)|
+|courtyard entrance|thunimvaroku|[L20995](elarin.md#L20995)|
+|courtyard garden|thunimsenuva|[L20994](elarin.md#L20994)|
 |couscous|luveku|[L6066](elarin.md#L6066)|
 |couscous salad|luvekuvarushi|[L7119](elarin.md#L7119)|
 |cousin|romi|[L175](elarin.md#L175)|
 |cousin's child|romimira|[L2660](elarin.md#L2660)|
 |cove|luva|[L3088](elarin.md#L3088)|
 |cover (book)|senir|[L3547](elarin.md#L3547)|
+|cover (protective)|tirevu|[L16432](elarin.md#L16432)|
 |cover blurb|senirsuvemel|[L8433](elarin.md#L8433)|
 |cover design|senirsukonil|[L13398](elarin.md#L13398)|
 |cover illustration|senirsinim|[L13397](elarin.md#L13397)|
+|cover letter|merumo|[L15419](elarin.md#L15419)|
 |cover page|senirtarin|[L5091](elarin.md#L5091)|
 |cover photo|senirkemoro|[L13399](elarin.md#L13399)|
+|coverage (news)|raleti|[L15930](elarin.md#L15930)|
+|covered|voriku|[L16456](elarin.md#L16456)|
+|covered walkway|vorikuvulasi|[L20788](elarin.md#L20788)|
 |cow|kethumo|[L2477](elarin.md#L2477)|
 |cow barn|kethumoloman|[L4299](elarin.md#L4299)|
 |cow dung|kethumokevine|[L11744](elarin.md#L11744)|
@@ -3275,6 +4774,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |creation|esara|[L116](elarin.md#L116)|
 |creation myth|esarashuson|[L5034](elarin.md#L5034)|
 |creative|tukolem|[L2302](elarin.md#L2302)|
+|creativity|mulini|[L15044](elarin.md#L15044)|
+|credential|korave|[L15420](elarin.md#L15420)|
+|credibility|rasola|[L15940](elarin.md#L15940)|
+|credit (academic)|kasema|[L15104](elarin.md#L15104)|
+|credit (reward)|vemini|[L16438](elarin.md#L16438)|
 |crepe (fabric)|rinovo|[L10486](elarin.md#L10486)|
 |crepe blouse|rinovomuthusha|[L12825](elarin.md#L12825)|
 |crepe dress|rinovoomesh|[L12824](elarin.md#L12824)|
@@ -3283,6 +4787,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |crew|thenem|[L3677](elarin.md#L3677)|
 |crew member|thenemkenathum|[L5377](elarin.md#L5377)|
 |crib|linisima|[L797](elarin.md#L797)|
+|crib sheet|linisimavilivu|[L21115](elarin.md#L21115)|
 |cribbage|rimunu|[L10472](elarin.md#L10472)|
 |cribbage board|rimunurokiru|[L12732](elarin.md#L12732)|
 |cribbage game|rimunukivamu|[L12733](elarin.md#L12733)|
@@ -3295,6 +4800,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cricket song|lumurmeral|[L4332](elarin.md#L4332)|
 |cricket team|ralelithineru|[L12563](elarin.md#L12563)|
 |cricket umpire|ralelirelutho|[L12565](elarin.md#L12565)|
+|criterion|lisaku|[L15254](elarin.md#L15254)|
 |criticize|tinesom|[L2110](elarin.md#L2110)|
 |crochet|rivero|[L10528](elarin.md#L10528)|
 |crochet (verb)|nither|[L3983](elarin.md#L3983)|
@@ -3326,6 +4832,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cross-stitch kit|relokonukamo|[L12939](elarin.md#L12939)|
 |cross-stitch pattern|relokosamiko|[L12938](elarin.md#L12938)|
 |cross-stitch thread|relokomukoten|[L12941](elarin.md#L12941)|
+|crossing|vemore|[L16455](elarin.md#L16455)|
+|crossroads|tuname|[L16203](elarin.md#L16203)|
 |crosswalk|thuraka|[L956](elarin.md#L956)|
 |crossword|rithini|[L10470](elarin.md#L10470)|
 |crossword answer|rithinisivan|[L12727](elarin.md#L12727)|
@@ -3337,10 +4845,18 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |crow nest|mikenlimun|[L11637](elarin.md#L11637)|
 |crow roost|mikenmelera|[L11654](elarin.md#L11654)|
 |crowbar|vulona|[L10770](elarin.md#L10770)|
+|crowd|nilatu|[L15881](elarin.md#L15881)|
+|crowd barrier|nilatutovavi|[L19584](elarin.md#L19584)|
+|crowd safety|nilatuiseme|[L19585](elarin.md#L19585)|
+|crowd size|nilatuteramu|[L19583](elarin.md#L19583)|
 |crowded|ukemi|[L737](elarin.md#L737)|
 |crown (royal)|thathel|[L3800](elarin.md#L3800)|
 |crown prince|thathelvatok|[L5658](elarin.md#L5658)|
 |crown princess|thathelthothik|[L5659](elarin.md#L5659)|
+|cruise|tukuro|[L16239](elarin.md#L16239)|
+|cruise ship|tukurotetik|[L20908](elarin.md#L20908)|
+|cruise terminal|tukurovesetu|[L20910](elarin.md#L20910)|
+|cruise ticket|tukurolirenai|[L20909](elarin.md#L20909)|
 |crumb|motuvem|[L1290](elarin.md#L1290)|
 |crust|lemuva|[L6311](elarin.md#L6311)|
 |crutch|oshamu|[L998](elarin.md#L998)|
@@ -3348,6 +4864,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |crystal|muthora|[L10025](elarin.md#L10025)|
 |crystal structure|muthorakekato|[L11221](elarin.md#L11221)|
 |cub|kituva|[L10180](elarin.md#L10180)|
+|cubicle|losiri|[L15519](elarin.md#L15519)|
 |cucumber|vontika|[L654](elarin.md#L654)|
 |cucumber greenhouse|vontikalamevi|[L11825](elarin.md#L11825)|
 |cucumber juice|vontikamaliun|[L7428](elarin.md#L7428)|
@@ -3371,6 +4888,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cupful|lomi|[L226](elarin.md#L226)|
 |curb (street)|vethilom|[L1545](elarin.md#L1545)|
 |curd|limale|[L6100](elarin.md#L6100)|
+|curfew|sutoru|[L15784](elarin.md#L15784)|
+|curfew notice|sutorusuvalu|[L19450](elarin.md#L19450)|
+|curfew order|sutorurikevu|[L19448](elarin.md#L19448)|
+|curfew time|sutoruvel|[L19449](elarin.md#L19449)|
+|curiosity|lonola|[L15039](elarin.md#L15039)|
 |curious|amethi|[L746](elarin.md#L746)|
 |curling (sport)|nuvile|[L10404](elarin.md#L10404)|
 |curling match|nuvileshivare|[L12585](elarin.md#L12585)|
@@ -3381,6 +4903,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |currant bread|leshalran|[L4620](elarin.md#L4620)|
 |currant bush|leshalkanen|[L4052](elarin.md#L4052)|
 |currant jelly|leshalsukavil|[L4040](elarin.md#L4040)|
+|currency exchange|toseki|[L16071](elarin.md#L16071)|
+|currency exchange counter|tosekishiveso|[L20232](elarin.md#L20232)|
+|currency exchange fee|tosekilisheval|[L20231](elarin.md#L20231)|
+|currency exchange office|tosekisoral|[L20229](elarin.md#L20229)|
+|currency exchange rate|tosekivarile|[L20230](elarin.md#L20230)|
 |current (water)|lunar|[L3098](elarin.md#L3098)|
 |current in a circuit|ekosu|[L10885](elarin.md#L10885)|
 |current meter|ekosutikuto|[L14181](elarin.md#L14181)|
@@ -3389,7 +4916,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |current sensor|ekosutevim|[L14720](elarin.md#L14720)|
 |current transformer|ekosutonire|[L14757](elarin.md#L14757)|
 |curriculum|ravile|[L6402](elarin.md#L6402)|
+|curriculum committee|ravileturim|[L16901](elarin.md#L16901)|
 |curriculum design|ravilesukonil|[L8183](elarin.md#L8183)|
+|curriculum designer|ravilenaroki|[L16857](elarin.md#L16857)|
+|curriculum developer|ravilemukine|[L16864](elarin.md#L16864)|
 |curry|musheko|[L6081](elarin.md#L6081)|
 |curry paste|mushekokathiri|[L12247](elarin.md#L12247)|
 |curry powder|mushekokisuve|[L12240](elarin.md#L12240)|
@@ -3410,15 +4940,23 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |customer account|narokuntashum|[L1947](elarin.md#L1947)|
 |customer complaint|narokunlunavo|[L2868](elarin.md#L2868)|
 |customer database|narokunokes|[L5892](elarin.md#L5892)|
+|customer feedback|narokunnutota|[L18022](elarin.md#L18022)|
 |customer list|narokunlerai|[L1948](elarin.md#L1948)|
 |customer number|narokunliriel|[L2869](elarin.md#L2869)|
 |customer service|narokuntilesha|[L2867](elarin.md#L2867)|
 |customs (border)|osi|[L3703](elarin.md#L3703)|
+|customs clearance|osivetale|[L20192](elarin.md#L20192)|
+|customs declaration|ositoveki|[L20129](elarin.md#L20129)|
 |customs declaration form|osivasinol|[L5441](elarin.md#L5441)|
 |customs desk|osishiveso|[L5438](elarin.md#L5438)|
 |customs duty|osithorek|[L5442](elarin.md#L5442)|
+|customs gate|osialkivo|[L20128](elarin.md#L20128)|
+|customs inspection|ositutiki|[L20127](elarin.md#L20127)|
 |customs inspector|osisilashun|[L5440](elarin.md#L5440)|
 |customs office|osisoral|[L5439](elarin.md#L5439)|
+|customs officer|osituvuno|[L20126](elarin.md#L20126)|
+|customs queue|osinulasho|[L20131](elarin.md#L20131)|
+|customs stamp|ositavime|[L20130](elarin.md#L20130)|
 |customs warehouse|osilusavem|[L14889](elarin.md#L14889)|
 |cut|tina|[L273](elarin.md#L273)|
 |cut (injury)|ruvatho|[L1606](elarin.md#L1606)|
@@ -3431,6 +4969,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cutting torch|tinavenona|[L14444](elarin.md#L14444)|
 |cycle|kukuso|[L10093](elarin.md#L10093)|
 |cycle (ride a bicycle)|vatuso|[L2158](elarin.md#L2158)|
+|cycleway|varonu|[L16180](elarin.md#L16180)|
+|cycleway entrance|varonuvaroku|[L20678](elarin.md#L20678)|
+|cycleway map|varonutenai|[L20679](elarin.md#L20679)|
 |cycling|lunathol|[L2436](elarin.md#L2436)|
 |cycling club|lokisorin|[L2708](elarin.md#L2708)|
 |cycling poncho|lunathollosiru|[L9304](elarin.md#L9304)|
@@ -3441,20 +4982,30 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |cypress|ketor|[L3008](elarin.md#L3008)|
 |daffodil|kutase|[L10258](elarin.md#L10258)|
 |daffodil bulb|kutasekumun|[L11962](elarin.md#L11962)|
+|daily|lekuni|[L15445](elarin.md#L15445)|
+|daily (travel)|vumusi|[L16422](elarin.md#L16422)|
+|daily briefing|lekunirunerel|[L17257](elarin.md#L17257)|
+|daily fare cap|vumusivaleko|[L20292](elarin.md#L20292)|
 |daily forecast|sultelivu|[L9458](elarin.md#L9458)|
+|daily schedule|lekuniviloku|[L17668](elarin.md#L17668)|
+|daily wage|lekunikamesu|[L17934](elarin.md#L17934)|
 |dairy barn|limaloman|[L11807](elarin.md#L11807)|
 |dairy farm|limakinuma|[L11773](elarin.md#L11773)|
 |dairy farmer|limakenol|[L11792](elarin.md#L11792)|
 |daisy|leno|[L3029](elarin.md#L3029)|
 |dam|tolir|[L3695](elarin.md#L3695)|
+|damage|vuromo|[L16465](elarin.md#L16465)|
+|damage deductible|vuromovelune|[L20855](elarin.md#L20855)|
 |damaged|kimutha|[L1749](elarin.md#L1749)|
 |damask|noshithi|[L10497](elarin.md#L10497)|
 |damask curtain|noshithironiku|[L12857](elarin.md#L12857)|
 |damask napkin|noshithirekuvan|[L12859](elarin.md#L12859)|
 |damask tablecloth|noshithitelarvenuta|[L12858](elarin.md#L12858)|
 |damper|vilesa|[L10841](elarin.md#L10841)|
+|dampness|noluma|[L15767](elarin.md#L15767)|
 |dance|nalis|[L515](elarin.md#L515)|
 |dance (noun)|sethoshul|[L2401](elarin.md#L2401)|
+|dance academy|nalislukonu|[L17007](elarin.md#L17007)|
 |dance beat|nalisunetha|[L4746](elarin.md#L4746)|
 |dance class|sethoshulrasose|[L13629](elarin.md#L13629)|
 |dance contest|sethoshulmeshola|[L13628](elarin.md#L13628)|
@@ -3497,7 +5048,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |darts (game)|rerusho|[L10408](elarin.md#L10408)|
 |darts team|rerushothineru|[L12595](elarin.md#L12595)|
 |darts tournament|rerushoritavu|[L12594](elarin.md#L12594)|
+|dashboard|vunimu|[L16227](elarin.md#L16227)|
+|dashboard camera|vunimunuvare|[L20860](elarin.md#L20860)|
+|dashboard display|vunimuveloni|[L20859](elarin.md#L20859)|
+|dashboard light|vunimumir|[L20858](elarin.md#L20858)|
 |data (digital)|vomar|[L3914](elarin.md#L3914)|
+|data analyst|vomarkarunu|[L16863](elarin.md#L16863)|
 |data cable|vomarrokima|[L5890](elarin.md#L5890)|
 |data file|vomarvikusto|[L5889](elarin.md#L5889)|
 |database|okes|[L3915](elarin.md#L3915)|
@@ -3515,22 +5071,47 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |day|sul|[L348](elarin.md#L348)|
 |day hike|sulvorevo|[L9147](elarin.md#L9147)|
 |day pass|sulunoko|[L9672](elarin.md#L9672)|
+|day shift|sullasevo|[L17424](elarin.md#L17424)|
+|day trip|tamusi|[L16316](elarin.md#L16316)|
+|day trip price|tamusimara|[L21190](elarin.md#L21190)|
+|day trip ticket|tamusilirenai|[L21189](elarin.md#L21189)|
 |day's catch|sulakivi|[L9396](elarin.md#L9396)|
+|day-use|voseto|[L16278](elarin.md#L16278)|
+|day-use pass|vosetounoko|[L21060](elarin.md#L21060)|
+|day-use rate|vosetovarile|[L21059](elarin.md#L21059)|
+|day-use room|vosetotorin|[L21058](elarin.md#L21058)|
+|daycare|rotelo|[L15813](elarin.md#L15813)|
 |daycare center|nisale|[L1525](elarin.md#L1525)|
+|daycare fee|rotelolisheval|[L19098](elarin.md#L19098)|
+|daycare waiting list|rotelovathusho|[L19099](elarin.md#L19099)|
+|daypack|vaseto|[L16045](elarin.md#L16045)|
+|daypack pocket|vasetouloma|[L20111](elarin.md#L20111)|
+|daypack strap|vasetoritin|[L20110](elarin.md#L20110)|
 |daytime heat|sulamotu|[L9522](elarin.md#L9522)|
 |dead end (road)|vushata|[L6709](elarin.md#L6709)|
 |dead-end street|siranvushata|[L9087](elarin.md#L9087)|
 |deadline|lasirun|[L1472](elarin.md#L1472)|
 |deaf|thosai|[L611](elarin.md#L611)|
+|deal|vimoko|[L16478](elarin.md#L16478)|
+|dean|kevosi|[L15130](elarin.md#L15130)|
 |death|misanen|[L2238](elarin.md#L2238)|
+|death certificate|misanenthumosham|[L18594](elarin.md#L18594)|
+|death record|misanenmotiven|[L18595](elarin.md#L18595)|
+|death register|misanenramaku|[L18593](elarin.md#L18593)|
 |death scene|misanentimevo|[L4926](elarin.md#L4926)|
 |death theme|misanennonem|[L5338](elarin.md#L5338)|
 |debate (event)|vese|[L3883](elarin.md#L3883)|
+|debate (noun)|malove|[L15226](elarin.md#L15226)|
 |debate club|veserisunon|[L5846](elarin.md#L5846)|
+|debate coach|malovenirelur|[L16553](elarin.md#L16553)|
 |debate moderator|vesesukoni|[L8755](elarin.md#L8755)|
 |debate on peace|thothalvese|[L5745](elarin.md#L5745)|
 |debate rebuttal|vesesusete|[L8772](elarin.md#L8772)|
+|debate recording|veseverimu|[L18535](elarin.md#L18535)|
+|debate schedule|veseviloku|[L18537](elarin.md#L18537)|
 |debate topic|veserumival|[L5848](elarin.md#L5848)|
+|debate transcript|veseethunol|[L18536](elarin.md#L18536)|
+|debriefing|kavemu|[L15508](elarin.md#L15508)|
 |debris|takama|[L6963](elarin.md#L6963)|
 |debris removal|takamateshama|[L9842](elarin.md#L9842)|
 |debt|rumove|[L1423](elarin.md#L1423)|
@@ -3546,9 +5127,21 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |deck hatch|tirimlenaer|[L5394](elarin.md#L5394)|
 |deck lamp|tirimnorai|[L5393](elarin.md#L5393)|
 |deck size|remosharteramu|[L8624](elarin.md#L8624)|
+|declaration (customs)|toveki|[L16053](elarin.md#L16053)|
+|declaration (formal statement)|raluka|[L15603](elarin.md#L15603)|
+|declaration form|tovekivasinol|[L20142](elarin.md#L20142)|
+|declaration number|tovekiliriel|[L20143](elarin.md#L20143)|
 |decoder|ilomo|[L10919](elarin.md#L10919)|
+|decree|rusake|[L15537](elarin.md#L15537)|
 |dedication (book)|resim|[L3569](elarin.md#L3569)|
+|dedication (ceremony)|nivari|[L15866](elarin.md#L15866)|
 |dedication page|resimtarin|[L5093](elarin.md#L5093)|
+|deductible (insurance)|velune|[L16226](elarin.md#L16226)|
+|deductible amount|velunesheramo|[L20853](elarin.md#L20853)|
+|deduction (amount)|simulu|[L15651](elarin.md#L15651)|
+|deed (property document)|sivoso|[L15756](elarin.md#L15756)|
+|deed copy|sivosothemason|[L19286](elarin.md#L19286)|
+|deed register|sivosoramaku|[L19287](elarin.md#L19287)|
 |deep|orumi|[L759](elarin.md#L759)|
 |deer|kakir|[L3144](elarin.md#L3144)|
 |deer antler|kakirmashur|[L4269](elarin.md#L4269)|
@@ -3561,14 +5154,26 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |deer trail|kakirlanun|[L4254](elarin.md#L4254)|
 |defeat (noun)|moneshum|[L2413](elarin.md#L2413)|
 |defensive wall for a free kick|ruvolitaren|[L12685](elarin.md#L12685)|
+|deferral|lonuto|[L15273](elarin.md#L15273)|
+|deficit|relome|[L15645](elarin.md#L15645)|
 |define|thoshulal|[L2086](elarin.md#L2086)|
 |definition|tulatho|[L2006](elarin.md#L2006)|
+|degree (academic)|mevisu|[L15110](elarin.md#L15110)|
+|degree course|mevisurisate|[L17333](elarin.md#L17333)|
+|degree requirement|mevisunilavel|[L17785](elarin.md#L17785)|
 |dehumidifier|lolano|[L6338](elarin.md#L6338)|
 |deity|nisheri|[L10381](elarin.md#L10381)|
 |deity statue|nisherikinetam|[L12473](elarin.md#L12473)|
 |delay|oshan|[L568](elarin.md#L568)|
+|delayed|torulo|[L16356](elarin.md#L16356)|
+|delayed arrival|torulorakuni|[L21360](elarin.md#L21360)|
+|delayed departure|torulokathivo|[L21359](elarin.md#L21359)|
+|delayed flight|toruloaertal|[L21357](elarin.md#L21357)|
+|delayed train|torulotavin|[L21358](elarin.md#L21358)|
 |delegate|veshun|[L3844](elarin.md#L3844)|
+|delegation|noruno|[L15879](elarin.md#L15879)|
 |delete|arkuni|[L921](elarin.md#L921)|
+|deliberation|satome|[L15551](elarin.md#L15551)|
 |delight|savis|[L3660](elarin.md#L3660)|
 |delighted|kesothi|[L2269](elarin.md#L2269)|
 |deliver|thinale|[L1451](elarin.md#L1451)|
@@ -3584,9 +5189,18 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |delivery truck|nokalinvokita|[L14856](elarin.md#L14856)|
 |delivery van|nokalinserathul|[L2880](elarin.md#L2880)|
 |delta (river)|loshal|[L3094](elarin.md#L3094)|
+|demolition|setaka|[L15760](elarin.md#L15760)|
+|demolition notice|setakasuvalu|[L19336](elarin.md#L19336)|
+|demolition order|setakarikevu|[L19337](elarin.md#L19337)|
+|demolition permit|setakasanire|[L19335](elarin.md#L19335)|
+|demolition plan|setakarelan|[L19339](elarin.md#L19339)|
+|demolition site|setakasikoshe|[L19338](elarin.md#L19338)|
+|demolition waste|setakamevuru|[L19340](elarin.md#L19340)|
 |demonstrate|likavom|[L2085](elarin.md#L2085)|
 |demonstration|satilal|[L6436](elarin.md#L6436)|
+|demonstration lesson|satilallanel|[L17349](elarin.md#L17349)|
 |demonstration video|satilalathiko|[L8282](elarin.md#L8282)|
+|demotion|lomava|[L15400](elarin.md#L15400)|
 |den (animal)|morome|[L10233](elarin.md#L10233)|
 |denial|runeme|[L6610](elarin.md#L6610)|
 |denim|litore|[L6186](elarin.md#L6186)|
@@ -3603,7 +5217,34 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |denture box|lakumasorna|[L7862](elarin.md#L7862)|
 |deny|shithomu|[L2105](elarin.md#L2105)|
 |deodorant|shutisan|[L1615](elarin.md#L1615)|
+|department|kirolo|[L15124](elarin.md#L15124)|
+|department (administrative)|somelu|[L15579](elarin.md#L15579)|
+|department assistant|kirolonathate|[L16573](elarin.md#L16573)|
+|department budget|kirololeravom|[L17943](elarin.md#L17943)|
+|department chair|kirololakoli|[L16702](elarin.md#L16702)|
+|department director|kirololanera|[L16602](elarin.md#L16602)|
+|department library|kirolomuneko|[L17037](elarin.md#L17037)|
+|department manager|kirolovesaku|[L16610](elarin.md#L16610)|
+|department meeting|kirolotinal|[L17224](elarin.md#L17224)|
+|department newsletter|kirolosesami|[L17630](elarin.md#L17630)|
+|department office|kirolosoral|[L17024](elarin.md#L17024)|
+|department secretary|kiroloomu|[L16680](elarin.md#L16680)|
+|department website|kiroloaveshi|[L17856](elarin.md#L17856)|
 |departure|kathivo|[L959](elarin.md#L959)|
+|departure card|kathivokarel|[L21476](elarin.md#L21476)|
+|departure date|kathivovelir|[L21474](elarin.md#L21474)|
+|departure delay|kathivooshan|[L21470](elarin.md#L21470)|
+|departure gate|kathivoalkivo|[L21468](elarin.md#L21468)|
+|departure hall|kathivovalike|[L21471](elarin.md#L21471)|
+|departure lounge|kathivovisari|[L21473](elarin.md#L21473)|
+|departure point|kathivotasamu|[L21472](elarin.md#L21472)|
+|departure terminal|kathivovesetu|[L21475](elarin.md#L21475)|
+|departure time|kathivovel|[L21469](elarin.md#L21469)|
+|dependent (person)|nimili|[L15596](elarin.md#L15596)|
+|deportation|valimu|[L16059](elarin.md#L16059)|
+|deportation flight|valimuaertal|[L20171](elarin.md#L20171)|
+|deportation notice|valimumiseru|[L20170](elarin.md#L20170)|
+|deportation order|valimuvuluro|[L20169](elarin.md#L20169)|
 |deposit (geology)|lemete|[L10050](elarin.md#L10050)|
 |deposit (money)|thisute|[L1443](elarin.md#L1443)|
 |deposit (security)|nasoshi|[L1418](elarin.md#L1418)|
@@ -3611,6 +5252,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |depot siding|thunukoiraso|[L9715](elarin.md#L9715)|
 |depth|kunolo|[L10046](elarin.md#L10046)|
 |depth gauge|kunolovumishu|[L14190](elarin.md#L14190)|
+|deputy|katole|[L15300](elarin.md#L15300)|
+|deputy consul|katoletimeki|[L20141](elarin.md#L20141)|
 |descendant|suthos|[L3621](elarin.md#L3621)|
 |descent|aloli|[L6725](elarin.md#L6725)|
 |descent into the valley|lekasomaloli|[L9163](elarin.md#L9163)|
@@ -3634,13 +5277,19 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |design award|sukonilrokusho|[L13690](elarin.md#L13690)|
 |design contest|sukonilmeshola|[L13419](elarin.md#L13419)|
 |design course|sukonilrisate|[L13418](elarin.md#L13418)|
+|design engineer|sukonilletomo|[L16672](elarin.md#L16672)|
 |design exhibition|sukonilkulase|[L5205](elarin.md#L5205)|
+|design institute|sukonillutere|[L17012](elarin.md#L17012)|
 |design portfolio|sukonilrumoman|[L8255](elarin.md#L8255)|
+|design project|sukonilsunar|[L18066](elarin.md#L18066)|
 |design school|sukonillarin|[L13415](elarin.md#L13415)|
 |design student|sukonilselin|[L13416](elarin.md#L13416)|
 |design studio|sukonilnulisu|[L13691](elarin.md#L13691)|
 |design teacher|sukonilmaren|[L13417](elarin.md#L13417)|
+|design team|sukonilthineru|[L16891](elarin.md#L16891)|
+|design workshop|sukonilruvome|[L17149](elarin.md#L17149)|
 |designer|naroki|[L2221](elarin.md#L2221)|
+|desk|vasali|[L16394](elarin.md#L16394)|
 |desk drawer|siratelarkunemo|[L7593](elarin.md#L7593)|
 |despair|shelam|[L3635](elarin.md#L3635)|
 |dessert|tarukim|[L1033](elarin.md#L1033)|
@@ -3659,10 +5308,18 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |detective story|kashallirael|[L13651](elarin.md#L13651)|
 |detective's sidekick|kashalsesolu|[L8835](elarin.md#L8835)|
 |detector|laviru|[L10027](elarin.md#L10027)|
+|detention (school)|lovine|[L15023](elarin.md#L15023)|
 |detergent|sivarul|[L1014](elarin.md#L1014)|
 |determiner|nusuthur|[L6348](elarin.md#L6348)|
 |detour|natothi|[L1546](elarin.md#L1546)|
+|detour map|natothitenai|[L19617](elarin.md#L19617)|
+|detour notice|natothisuvalu|[L19616](elarin.md#L19616)|
+|detour route|natothitukano|[L19615](elarin.md#L19615)|
+|detour sign|natothinekoto|[L19614](elarin.md#L19614)|
 |detour signpost|natothivituku|[L9062](elarin.md#L9062)|
+|develop|lirusi|[L15487](elarin.md#L15487)|
+|developer (software)|mukine|[L15316](elarin.md#L15316)|
+|devolution (political)|salati|[L15990](elarin.md#L15990)|
 |dew|lemo|[L3121](elarin.md#L3121)|
 |dewdrop|lemosashiron|[L4245](elarin.md#L4245)|
 |diacritic|rarashi|[L6374](elarin.md#L6374)|
@@ -3687,6 +5344,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |diary novel|sosesroshulil|[L5019](elarin.md#L5019)|
 |dice (game)|themokal|[L2431](elarin.md#L2431)|
 |dice cup|themokallomi|[L12744](elarin.md#L12744)|
+|dictate|maluke|[L15191](elarin.md#L15191)|
 |dictation|sirosha|[L6432](elarin.md#L6432)|
 |dictation test|siroshatharuni|[L8270](elarin.md#L8270)|
 |dictionary|rinaiteli|[L822](elarin.md#L822)|
@@ -3701,23 +5359,38 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |diesel engine|tununumothikal|[L14615](elarin.md#L14615)|
 |diesel forklift|tununututito|[L14867](elarin.md#L14867)|
 |diesel generator|tununuosos|[L14623](elarin.md#L14623)|
+|diesel locomotive|tununuthalethi|[L20374](elarin.md#L20374)|
 |diesel pump|tununurasushom|[L14158](elarin.md#L14158)|
 |diesel tank|tununuteviki|[L14141](elarin.md#L14141)|
 |diesel truck|tununuvokita|[L14853](elarin.md#L14853)|
 |different|vorel|[L539](elarin.md#L539)|
 |difficult|soren|[L436](elarin.md#L436)|
+|difficulty|masara|[L15260](elarin.md#L15260)|
 |dig|minuve|[L1707](elarin.md#L1707)|
 |digital|ramuthi|[L10442](elarin.md#L10442)|
 |digital amplifier|ramuthinashoto|[L14764](elarin.md#L14764)|
+|digital archive|ramuthireneto|[L19795](elarin.md#L19795)|
+|digital boarding pass|ramuthitaluso|[L20052](elarin.md#L20052)|
 |digital chess clock|ramuthinumesi|[L12721](elarin.md#L12721)|
 |digital circuit|ramuthivonan|[L14709](elarin.md#L14709)|
 |digital controller|ramuthiosoto|[L14748](elarin.md#L14748)|
+|digital copy|ramuthithemason|[L19796](elarin.md#L19796)|
 |digital display|ramuthiveloni|[L14795](elarin.md#L14795)|
+|digital edition|ramuthinesis|[L19799](elarin.md#L19799)|
 |digital gauge|ramuthivumishu|[L14195](elarin.md#L14195)|
+|digital inoculation card|ramuthitukamu|[L20257](elarin.md#L20257)|
+|digital library|ramuthimuneko|[L17040](elarin.md#L17040)|
+|digital newsletter|ramuthisesami|[L19800](elarin.md#L19800)|
+|digital odometer|ramuthitotushe|[L20857](elarin.md#L20857)|
+|digital parking meter|ramuthiishanuthomeva|[L20833](elarin.md#L20833)|
+|digital record|ramuthimotiven|[L19798](elarin.md#L19798)|
 |digital scoreboard|ramuthisaroshu|[L12703](elarin.md#L12703)|
 |digital sensor|ramuthitevim|[L14724](elarin.md#L14724)|
+|digital signature|ramuthiamuki|[L19797](elarin.md#L19797)|
 |digital stopwatch|ramuthirithethi|[L12719](elarin.md#L12719)|
 |digital table of contents|ramuthisemishi|[L13704](elarin.md#L13704)|
+|digital taximeter|ramuthivelomi|[L20629](elarin.md#L20629)|
+|dignitary|rinesa|[L15878](elarin.md#L15878)|
 |digraph|rokeshon|[L6373](elarin.md#L6373)|
 |digraph spelling|rokeshoneshavon|[L8097](elarin.md#L8097)|
 |digression|noluvil|[L6619](elarin.md#L6619)|
@@ -3725,6 +5398,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |dill sauce|mutulenoku|[L4089](elarin.md#L4089)|
 |dill seed|mutuluraiar|[L4070](elarin.md#L4070)|
 |dinghy|thosule|[L6777](elarin.md#L6777)|
+|dining car|tesenu|[L16111](elarin.md#L16111)|
+|dining car menu|tesenusevikon|[L20413](elarin.md#L20413)|
+|dining car staff|tesenutenamo|[L20415](elarin.md#L20415)|
+|dining car table|tesenutelar|[L20414](elarin.md#L20414)|
 |dining chair|melanavi|[L7661](elarin.md#L7661)|
 |dining room|melatorin|[L1762](elarin.md#L1762)|
 |dining table|melatelar|[L1763](elarin.md#L1763)|
@@ -3743,47 +5420,105 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |diphthong|ruketer|[L6372](elarin.md#L6372)|
 |diphthong drill|ruketerrisikur|[L8093](elarin.md#L8093)|
 |diphthong symbol|ruketerremal|[L8092](elarin.md#L8092)|
+|diploma|lenuri|[L15111](elarin.md#L15111)|
 |diptych|noleti|[L6652](elarin.md#L6652)|
 |diptych frame|noletisokon|[L8916](elarin.md#L8916)|
 |diptych panel|noletinirael|[L8917](elarin.md#L8917)|
+|direct (travel)|vikene|[L16135](elarin.md#L16135)|
+|direct bus|vikenenoka|[L20507](elarin.md#L20507)|
+|direct flight|vikeneaertal|[L20504](elarin.md#L20504)|
+|direct route|vikenetukano|[L20505](elarin.md#L20505)|
+|direct train|vikenetavin|[L20506](elarin.md#L20506)|
 |direction|luvitan|[L1550](elarin.md#L1550)|
 |direction indicator|luvitanthotaro|[L14810](elarin.md#L14810)|
+|directive|mateku|[L15500](elarin.md#L15500)|
 |director (film)|sikeshom|[L2218](elarin.md#L2218)|
+|director (organization)|lanera|[L15298](elarin.md#L15298)|
+|directory (listings)|sorovu|[L15912](elarin.md#L15912)|
 |dirge|rasim|[L3401](elarin.md#L3401)|
 |dirt|tirothum|[L1287](elarin.md#L1287)|
 |dirt road|tirothumvia|[L4129](elarin.md#L4129)|
 |dirty|sairun|[L444](elarin.md#L444)|
+|disability|lerisu|[L15035](elarin.md#L15035)|
+|disability advocate|lerisurutere|[L19072](elarin.md#L19072)|
+|disability benefit|lerisurimelo|[L19068](elarin.md#L19068)|
+|disability group|lerisusorin|[L19071](elarin.md#L19071)|
+|disability pension|lerisulemove|[L19069](elarin.md#L19069)|
+|disability policy|lerisushirotu|[L19070](elarin.md#L19070)|
+|disability service|lerisutilesha|[L19073](elarin.md#L19073)|
 |disagree|laseno|[L1722](elarin.md#L1722)|
 |disappear|thira|[L125](elarin.md#L125)|
 |disappointed|kushovi|[L1066](elarin.md#L1066)|
 |discard|kothimen|[L1276](elarin.md#L1276)|
+|discipline (conduct)|melato|[L15026](elarin.md#L15026)|
+|discipline (verb)|makita|[L15480](elarin.md#L15480)|
 |disclaimer|rakimol|[L6608](elarin.md#L6608)|
 |disclaimer notice|rakimolrasusar|[L8784](elarin.md#L8784)|
 |disclaimer text|rakimolsarimen|[L8782](elarin.md#L8782)|
 |disclosure|natula|[L6609](elarin.md#L6609)|
 |disclosure form|natulavasinol|[L8786](elarin.md#L8786)|
+|disclosure requirement|natulanilavel|[L18684](elarin.md#L18684)|
 |disclosure rule|natulaturetho|[L8787](elarin.md#L8787)|
+|disclosure statement|natularuleki|[L18685](elarin.md#L18685)|
 |disconnect|shameso|[L1367](elarin.md#L1367)|
+|disconnection (utility)|nutelo|[L15771](elarin.md#L15771)|
 |discount|vaskul|[L699](elarin.md#L699)|
 |discount card|vaskulkarel|[L1932](elarin.md#L1932)|
 |discount coupon|vaskulkinevum|[L2890](elarin.md#L2890)|
+|discount voucher|vaskulsevota|[L20559](elarin.md#L20559)|
 |discounted price|vaskulmara|[L1933](elarin.md#L1933)|
 |discover|tavenun|[L2146](elarin.md#L2146)|
+|discrimination|metuko|[L15365](elarin.md#L15365)|
+|discrimination (unfair treatment)|rimisi|[L15804](elarin.md#L15804)|
+|discrimination case|rimisirenoto|[L19078](elarin.md#L19078)|
+|discrimination complaint|rimisilunavo|[L19076](elarin.md#L19076)|
+|discrimination investigation|rimisimeroki|[L19079](elarin.md#L19079)|
+|discrimination law|rimisitotim|[L19077](elarin.md#L19077)|
 |discus|salero|[L10427](elarin.md#L10427)|
 |discus coach|saleroravushin|[L12654](elarin.md#L12654)|
 |discus competition|saleromeshola|[L12653](elarin.md#L12653)|
 |discuss|kemisha|[L1732](elarin.md#L1732)|
+|discussion|makeni|[L15225](elarin.md#L15225)|
+|discussion facilitator|makenimutivu|[L16803](elarin.md#L16803)|
+|discussion group|makenisorin|[L16929](elarin.md#L16929)|
+|discussion leader|makenivekaso|[L16699](elarin.md#L16699)|
+|discussion panel|makenimavane|[L16915](elarin.md#L16915)|
+|discussion question|makenitoral|[L18045](elarin.md#L18045)|
+|discussion room|makenitorin|[L17058](elarin.md#L17058)|
+|discussion session|makenimateme|[L17187](elarin.md#L17187)|
+|discussion topic|makenirumival|[L18070](elarin.md#L18070)|
+|disembarkation|tasevo|[L16068](elarin.md#L16068)|
+|disembarkation point|tasevotasamu|[L20212](elarin.md#L20212)|
+|disembarkation port|tasevokothani|[L20213](elarin.md#L20213)|
+|disembarkation procedure|tasevokilatu|[L20214](elarin.md#L20214)|
+|disembarkation time|tasevovel|[L20215](elarin.md#L20215)|
 |disguise (noun)|nonos|[L3459](elarin.md#L3459)|
 |dishwasher|thutile|[L1679](elarin.md#L1679)|
+|disinformation|nevama|[L15943](elarin.md#L15943)|
 |dislike|mutethim|[L2063](elarin.md#L2063)|
+|dismiss (employee)|mireli|[L15451](elarin.md#L15451)|
+|dismissal (job)|kamana|[L15396](elarin.md#L15396)|
+|dismissal letter|kamanarima|[L17593](elarin.md#L17593)|
+|dismissal notice|kamanamiseru|[L17615](elarin.md#L17615)|
 |dispatch (delivery)|teshethi|[L6969](elarin.md#L6969)|
 |dispatch (goods)|shakolun|[L1452](elarin.md#L1452)|
 |dispatch (news)|nukoshur|[L6566](elarin.md#L6566)|
+|dispatch (vehicles)|tolone|[L16164](elarin.md#L16164)|
+|dispatch center|tolonetusimu|[L20630](elarin.md#L20630)|
 |dispatch date|nukoshurvelir|[L8659](elarin.md#L8659)|
+|dispatch office|tolonesoral|[L20631](elarin.md#L20631)|
 |dispatcher|thirula|[L6901](elarin.md#L6901)|
+|displacement|suvemo|[L15789](elarin.md#L15789)|
 |display|veloni|[L10923](elarin.md#L10923)|
 |display cable|velonirokima|[L14637](elarin.md#L14637)|
 |display panel|velonilathara|[L13786](elarin.md#L13786)|
+|dispute|ronomi|[L15641](elarin.md#L15641)|
+|disqualification|nokivi|[L15709](elarin.md#L15709)|
+|disruption (transport)|tavimo|[L16352](elarin.md#L16352)|
+|disruption alert|tavimotamelu|[L21345](elarin.md#L21345)|
+|dissent|rumeko|[L15716](elarin.md#L15716)|
+|dissertation|manuru|[L15096](elarin.md#L15096)|
+|dissolve (assembly)|niresi|[L15993](elarin.md#L15993)|
 |dissonance|ramin|[L3370](elarin.md#L3370)|
 |dissonant chord|ramintishevom|[L4733](elarin.md#L4733)|
 |distaff|navulu|[L10481](elarin.md#L10481)|
@@ -3791,16 +5526,33 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |distance marker|kasothuonir|[L9101](elarin.md#L9101)|
 |distance scale|kasothuthothoki|[L9029](elarin.md#L9029)|
 |distance sensor|kasothutevim|[L14713](elarin.md#L14713)|
+|distribution (supplies)|naloke|[L15838](elarin.md#L15838)|
 |district|muleshol|[L1528](elarin.md#L1528)|
+|district board|mulesholresele|[L18325](elarin.md#L18325)|
 |district boundary|mulesholtivika|[L9046](elarin.md#L9046)|
+|district commissioner|mulesholsunosu|[L18326](elarin.md#L18326)|
+|district council|mulesholthakel|[L18320](elarin.md#L18320)|
+|district court|mulesholrakilu|[L18323](elarin.md#L18323)|
+|district election|mulesholaser|[L18321](elarin.md#L18321)|
+|district judge|mulesholukam|[L18324](elarin.md#L18324)|
 |district map|mulesholtenai|[L9093](elarin.md#L9093)|
+|district office|mulesholsoral|[L18322](elarin.md#L18322)|
 |district representative|mulesholvashul|[L5852](elarin.md#L5852)|
 |ditch|lutur|[L3100](elarin.md#L3100)|
 |ditch culvert|luturetire|[L9943](elarin.md#L9943)|
+|diversion (flight)|visomu|[L16031](elarin.md#L16031)|
+|diversion airport|visomuvarin|[L20066](elarin.md#L20066)|
+|diversion notice|visomumiseru|[L20067](elarin.md#L20067)|
+|diversion route|visomutukano|[L20068](elarin.md#L20068)|
+|diverted|tiraku|[L16358](elarin.md#L16358)|
+|diverted bus|tirakunoka|[L21366](elarin.md#L21366)|
+|diverted flight|tirakuaertal|[L21365](elarin.md#L21365)|
+|diverted traffic|tirakumavoti|[L21367](elarin.md#L21367)|
 |diving (sport)|surase|[L10414](elarin.md#L10414)|
 |diving board|suraserokiru|[L12615](elarin.md#L12615)|
 |diving instructor|suraserusakun|[L12617](elarin.md#L12617)|
 |diving team|surasethineru|[L12616](elarin.md#L12616)|
+|division (organization)|masolu|[L15294](elarin.md#L15294)|
 |divorce (noun)|laroshu|[L2241](elarin.md#L2241)|
 |divorce (verb)|mothekum|[L2118](elarin.md#L2118)|
 |dizziness|rovalim|[L1597](elarin.md#L1597)|
@@ -3808,15 +5560,29 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |dock (basin)|thivor|[L3690](elarin.md#L3690)|
 |dock crane|thivorarana|[L14296](elarin.md#L14296)|
 |dock fender|thivorethusho|[L9361](elarin.md#L9361)|
+|docket|norimu|[L15635](elarin.md#L15635)|
 |docking pontoon|thivorthiromi|[L9340](elarin.md#L9340)|
 |doctor|kiran|[L172](elarin.md#L172)|
 |doctor's appointment|kiranshalon|[L7863](elarin.md#L7863)|
+|doctoral candidate|lovusuunon|[L16709](elarin.md#L16709)|
+|doctoral student|lovususelin|[L16757](elarin.md#L16757)|
+|doctoral supervisor|lovusukimono|[L16878](elarin.md#L16878)|
+|doctorate|lovusu|[L15112](elarin.md#L15112)|
 |document|lavan|[L407](elarin.md#L407)|
+|document check|lavannomula|[L18638](elarin.md#L18638)|
+|document copy|lavanthemason|[L18639](elarin.md#L18639)|
+|document fee|lavanlisheval|[L18640](elarin.md#L18640)|
 |document folder|lavanmasher|[L1975](elarin.md#L1975)|
+|document translation|lavankavoshi|[L18641](elarin.md#L18641)|
+|document verification|lavanremonu|[L18642](elarin.md#L18642)|
 |documentary|kerushin|[L2378](elarin.md#L2378)|
 |documentary director|kerushinsikeshom|[L13248](elarin.md#L13248)|
 |documentary episode|kerushinlothuti|[L13249](elarin.md#L13249)|
+|documentary footage|kerushinrasethi|[L19744](elarin.md#L19744)|
+|documentary interview|kerushinnuveve|[L19743](elarin.md#L19743)|
 |documentary narration|kerushinsashavi|[L13196](elarin.md#L13196)|
+|documentary premiere|kerushinnushave|[L19742](elarin.md#L19742)|
+|documentary producer|kerushinrathule|[L19741](elarin.md#L19741)|
 |documentary series|kerushintevulol|[L13247](elarin.md#L13247)|
 |dog|naku|[L334](elarin.md#L334)|
 |dog allergy|nakuoshenu|[L7791](elarin.md#L7791)|
@@ -3843,8 +5609,21 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |domino game|sukivulkivamu|[L12745](elarin.md#L12745)|
 |domino pattern|sukivulsamiko|[L8569](elarin.md#L8569)|
 |domino set|sukivulmuthove|[L8570](elarin.md#L8570)|
+|donate|nisora|[L15972](elarin.md#L15972)|
 |donation|velisom|[L1435](elarin.md#L1435)|
+|donation amount|velisomsheramo|[L18962](elarin.md#L18962)|
+|donation box|velisomsorna|[L18959](elarin.md#L18959)|
+|donation campaign|velisomsatesu|[L18965](elarin.md#L18965)|
+|donation form|velisomvasinol|[L18961](elarin.md#L18961)|
+|donation limit|velisomnukola|[L18963](elarin.md#L18963)|
+|donation receipt|velisomreshanu|[L18960](elarin.md#L18960)|
+|donation record|velisommotiven|[L18964](elarin.md#L18964)|
 |donkey|leto|[L3155](elarin.md#L3155)|
+|donor|relake|[L15695](elarin.md#L15695)|
+|donor list|relakelerai|[L18966](elarin.md#L18966)|
+|donor name|relakenara|[L18968](elarin.md#L18968)|
+|donor privacy|relakekeroti|[L18969](elarin.md#L18969)|
+|donor register|relakeramaku|[L18967](elarin.md#L18967)|
 |donut|mutavu|[L6113](elarin.md#L6113)|
 |door|lenaer|[L210](elarin.md#L210)|
 |door alarm|lenaerluthivol|[L14731](elarin.md#L14731)|
@@ -3866,10 +5645,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |doorbell|lenaersisheko|[L2502](elarin.md#L2502)|
 |doormat|lenaerthoshusa|[L2504](elarin.md#L2504)|
 |doorway arch|lenaervoshor|[L13974](elarin.md#L13974)|
+|dormitory|mitena|[L15118](elarin.md#L15118)|
+|dormitory bed|mitenasima|[L20979](elarin.md#L20979)|
+|dormitory room|mitenatorin|[L20980](elarin.md#L20980)|
 |dose|lavoku|[L606](elarin.md#L606)|
+|double (room)|tilare|[L16265](elarin.md#L16265)|
 |double (twofold)|nelutu|[L10667](elarin.md#L10667)|
+|double bed|tilaresima|[L21024](elarin.md#L21024)|
 |double exclamation mark|nelutunirete|[L13361](elarin.md#L13361)|
+|double occupancy|tilareritino|[L21019](elarin.md#L21019)|
 |double question mark|nelutunelashe|[L13362](elarin.md#L13362)|
+|double room|tilaretorin|[L21023](elarin.md#L21023)|
 |doubt (noun)|ronemam|[L2039](elarin.md#L2039)|
 |doubt (verb)|sothuten|[L1723](elarin.md#L1723)|
 |dough|katemu|[L1039](elarin.md#L1039)|
@@ -3880,10 +5666,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |dowel|rotil|[L3989](elarin.md#L3989)|
 |dowel joint|rotilmuran|[L5999](elarin.md#L5999)|
 |dowel pin|rotilthulelo|[L14535](elarin.md#L14535)|
+|down payment|suruso|[L15727](elarin.md#L15727)|
 |downbeat|noshol|[L3377](elarin.md#L3377)|
 |downdraft|teviru|[L6841](elarin.md#L6841)|
 |downpour|tathola|[L6843](elarin.md#L6843)|
 |downspout|utimo|[L10751](elarin.md#L10751)|
+|downtown|terise|[L16334](elarin.md#L16334)|
+|downtown area|terisetamevo|[L21264](elarin.md#L21264)|
+|downtown bus|terisenoka|[L21263](elarin.md#L21263)|
+|downtown hotel|teriseturan|[L21262](elarin.md#L21262)|
 |dowry|relalo|[L10557](elarin.md#L10557)|
 |dowry chest|relaloruthitu|[L13047](elarin.md#L13047)|
 |draft (text)|nekin|[L3557](elarin.md#L3557)|
@@ -3900,11 +5691,19 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |drainage|enuthu|[L6975](elarin.md#L6975)|
 |drainage basin|enuthuesur|[L11302](elarin.md#L11302)|
 |drainage canal|enuthukili|[L10001](elarin.md#L10001)|
+|drainage channel|enuthuuvun|[L19388](elarin.md#L19388)|
 |drainage pipe|enuthumakure|[L12148](elarin.md#L12148)|
+|drainage plan|enuthurelan|[L19387](elarin.md#L19387)|
 |drainage pump|enuthurasushom|[L9998](elarin.md#L9998)|
 |drainage trench|enuthuthimosi|[L14267](elarin.md#L14267)|
 |drama|roleni|[L2377](elarin.md#L2377)|
+|drama (subject)|liviri|[L15075](elarin.md#L15075)|
+|drama class|livirirasose|[L17161](elarin.md#L17161)|
+|drama club|liviririsunon|[L16936](elarin.md#L16936)|
 |drama coach|roleninirelur|[L8212](elarin.md#L8212)|
+|drama school|livirilarin|[L16983](elarin.md#L16983)|
+|drama teacher|livirimaren|[L16505](elarin.md#L16505)|
+|drama workshop|liviriruvome|[L17148](elarin.md#L17148)|
 |draw (a picture)|rumivon|[L918](elarin.md#L918)|
 |draw (tie)|vimesa|[L2414](elarin.md#L2414)|
 |drawer|kunemo|[L620](elarin.md#L620)|
@@ -3942,14 +5741,24 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |drive shaft|teliavitovu|[L14570](elarin.md#L14570)|
 |drive sprocket|teliatenose|[L9185](elarin.md#L9185)|
 |driver|rathelu|[L932](elarin.md#L932)|
+|driver training|rathelukaviki|[L17306](elarin.md#L17306)|
+|driving exam|teliatharuni|[L17353](elarin.md#L17353)|
+|driving examiner|telianakoshar|[L16639](elarin.md#L16639)|
 |driving instructor|teliarusakun|[L8218](elarin.md#L8218)|
+|driving lesson|telialanel|[L17348](elarin.md#L17348)|
+|driving school|telialarin|[L16987](elarin.md#L16987)|
 |drizzle|kushel|[L3124](elarin.md#L3124)|
 |drone (aircraft)|theshos|[L3901](elarin.md#L3901)|
 |drone (music)|shashem|[L3382](elarin.md#L3382)|
 |drone camera|theshosnuvare|[L5871](elarin.md#L5871)|
 |drop (let fall)|istano|[L724](elarin.md#L724)|
 |drop (liquid)|sashiron|[L1663](elarin.md#L1663)|
+|drop-off|voranu|[L16162](elarin.md#L16162)|
 |drop-off (service)|vethuro|[L6971](elarin.md#L6971)|
+|drop-off fee|voranulisheval|[L20626](elarin.md#L20626)|
+|drop-off point|voranutasamu|[L20625](elarin.md#L20625)|
+|drop-off zone|voranukasoru|[L20624](elarin.md#L20624)|
+|dropout (person)|lusoko|[L15271](elarin.md#L15271)|
 |drought|lenur|[L3126](elarin.md#L3126)|
 |drought map|lenurtenai|[L11110](elarin.md#L11110)|
 |drought warning|lenurlemotha|[L11517](elarin.md#L11517)|
@@ -3979,6 +5788,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |drywall|toneli|[L10740](elarin.md#L10740)|
 |drywall partition|tonelitilova|[L13964](elarin.md#L13964)|
 |drywall screw|tonelinivosa|[L14517](elarin.md#L14517)|
+|dual|vetomi|[L16407](elarin.md#L16407)|
+|dual nationality|vetomiresito|[L20179](elarin.md#L20179)|
 |dubbing (film)|nuthalu|[L10610](elarin.md#L10610)|
 |dubbing actor|nuthaluranimu|[L13197](elarin.md#L13197)|
 |duchy|thiluk|[L3809](elarin.md#L3809)|
@@ -3997,17 +5808,24 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |duct|toneto|[L10752](elarin.md#L10752)|
 |duct fan|tonetolemothul|[L14227](elarin.md#L14227)|
 |duct insulation|tonetolokome|[L13822](elarin.md#L13822)|
+|dues|sumeva|[L15835](elarin.md#L15835)|
 |duet|shatom|[L3410](elarin.md#L3410)|
+|duffel|vutisi|[L16044](elarin.md#L16044)|
 |dumbbell|seruke|[L10463](elarin.md#L10463)|
 |dumbbell exercise|serukekomavem|[L12713](elarin.md#L12713)|
 |dumbbell rack|serukethushele|[L12711](elarin.md#L12711)|
 |dumbbell set|serukemuthove|[L12712](elarin.md#L12712)|
+|dumping (waste)|sivotu|[L15780](elarin.md#L15780)|
 |dumpling|kuvasho|[L6079](elarin.md#L6079)|
 |dune|miro|[L3086](elarin.md#L3086)|
 |dune boardwalk|mirotinuro|[L9115](elarin.md#L9115)|
 |dung|kevine|[L10231](elarin.md#L10231)|
 |duotone|ravuku|[L10691](elarin.md#L10691)|
 |duotone print|ravukusivam|[L13384](elarin.md#L13384)|
+|duplex (house)|nomite|[L15739](elarin.md#L15739)|
+|duplex apartment|nomitevomira|[L19310](elarin.md#L19310)|
+|duplex rental|nomitethulako|[L19309](elarin.md#L19309)|
+|duration|mosolu|[L15517](elarin.md#L15517)|
 |dusk|kushosa|[L10114](elarin.md#L10114)|
 |dusk light|kushosamir|[L11529](elarin.md#L11529)|
 |dusk sky|kushosaaer|[L11532](elarin.md#L11532)|
@@ -4028,12 +5846,21 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |duster cloth|surotovenuta|[L8353](elarin.md#L8353)|
 |duster handle|surotorukina|[L8352](elarin.md#L8352)|
 |dustpan|mishasu|[L1296](elarin.md#L1296)|
+|duty|lesero|[L15340](elarin.md#L15340)|
 |duty (obligation)|voler|[L3860](elarin.md#L3860)|
+|duty-free|tenuso|[L16065](elarin.md#L16065)|
+|duty-free allowance|tenusoveture|[L20203](elarin.md#L20203)|
+|duty-free area|tenusotamevo|[L20205](elarin.md#L20205)|
+|duty-free purchase|tenusoveresi|[L20204](elarin.md#L20204)|
+|duty-free shop|tenusoserai|[L20202](elarin.md#L20202)|
 |duvet|nithasu|[L1303](elarin.md#L1303)|
 |duvet cover|nithasuvenuta|[L2551](elarin.md#L2551)|
 |dwarf (myth)|rokishen|[L6635](elarin.md#L6635)|
 |dwarf king|rokishenithum|[L8866](elarin.md#L8866)|
 |dwarf mine|rokishenvokur|[L8865](elarin.md#L8865)|
+|dwelling|sonuvu|[L15746](elarin.md#L15746)|
+|dwelling inspection|sonuvututiki|[L19315](elarin.md#L19315)|
+|dwelling permit|sonuvusanire|[L19314](elarin.md#L19314)|
 |dye (noun)|kuver|[L3265](elarin.md#L3265)|
 |dye (substance)|thukek|[L3791](elarin.md#L3791)|
 |dye from leaves|vesithukek|[L5650](elarin.md#L5650)|
@@ -4041,6 +5868,16 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |dyer|vithom|[L3770](elarin.md#L3770)|
 |dynastic chronicle|asunvunus|[L5681](elarin.md#L5681)|
 |dynasty|asun|[L3803](elarin.md#L3803)|
+|dyslexia|lireka|[L15036](elarin.md#L15036)|
+|e-bike|varuto|[L16175](elarin.md#L16175)|
+|e-bike battery|varutotevuko|[L20663](elarin.md#L20663)|
+|e-bike charger|varutotasoro|[L20665](elarin.md#L20665)|
+|e-bike rental|varutothulako|[L20664](elarin.md#L20664)|
+|e-bike route|varutotukano|[L20666](elarin.md#L20666)|
+|e-passport|vunuki|[L16081](elarin.md#L16081)|
+|e-passport application|vunukishunori|[L20264](elarin.md#L20264)|
+|e-passport chip|vunukivotum|[L20262](elarin.md#L20262)|
+|e-passport reader|vunukivorete|[L20263](elarin.md#L20263)|
 |each|nalir|[L533](elarin.md#L533)|
 |eager|mirutha|[L2263](elarin.md#L2263)|
 |eagle|konor|[L3169](elarin.md#L3169)|
@@ -4059,6 +5896,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |early|mikal|[L361](elarin.md#L361)|
 |early antiquity|mikalnivute|[L13695](elarin.md#L13695)|
 |early borrowing|taneisevomar|[L8133](elarin.md#L8133)|
+|early checkout|mikalvamasi|[L21093](elarin.md#L21093)|
+|early retirement|mikalrisashe|[L18120](elarin.md#L18120)|
+|early shift|mikallasevo|[L17426](elarin.md#L17426)|
 |earn|vathuro|[L1442](elarin.md#L1442)|
 |earring|mishuki|[L6212](elarin.md#L6212)|
 |Earth|Ter|[L003](elarin.md#L003)|
@@ -4070,6 +5910,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |earthquake drill|vututharisikur|[L9583](elarin.md#L9583)|
 |earthquake hazard|vututhathusoti|[L9620](elarin.md#L9620)|
 |easel|siman|[L3571](elarin.md#L3571)|
+|easement|sutovi|[L15754](elarin.md#L15754)|
+|easement agreement|sutovishosanu|[L19905](elarin.md#L19905)|
+|easement boundary|sutovisetane|[L19906](elarin.md#L19906)|
 |east|sori|[L302](elarin.md#L302)|
 |east bank|sorikumir|[L5521](elarin.md#L5521)|
 |east wind|soriliriun|[L4199](elarin.md#L4199)|
@@ -4078,20 +5921,67 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |eaves|thiseki|[L10735](elarin.md#L10735)|
 |echo|rinaku|[L861](elarin.md#L861)|
 |eclipse|koketu|[L10030](elarin.md#L10030)|
+|economics|kamavi|[L15064](elarin.md#L15064)|
+|economics course|kamavirisate|[L17331](elarin.md#L17331)|
+|economics faculty|kamavimunuke|[L16959](elarin.md#L16959)|
+|economics professor|kamavikovela|[L16520](elarin.md#L16520)|
+|economics student|kamaviselin|[L16759](elarin.md#L16759)|
+|economics teacher|kamavimaren|[L16509](elarin.md#L16509)|
+|economy class|veneri|[L16126](elarin.md#L16126)|
+|economy class cabin|veneritukavu|[L20473](elarin.md#L20473)|
+|economy class fare|venerivara|[L20474](elarin.md#L20474)|
+|economy class seat|venerilokesh|[L20472](elarin.md#L20472)|
+|economy class ticket|venerilirenai|[L20471](elarin.md#L20471)|
 |ecosystem|lulure|[L10073](elarin.md#L10073)|
+|ecotourism|tinale|[L16311](elarin.md#L16311)|
+|ecotourism guide|tinalekethira|[L21178](elarin.md#L21178)|
+|ecotourism project|tinalesunar|[L21179](elarin.md#L21179)|
 |eddy (water)|thatoshe|[L6804](elarin.md#L6804)|
 |edit (text)|naton|[L3568](elarin.md#L3568)|
 |edition|nesis|[L3551](elarin.md#L3551)|
 |edition number|nesisliriel|[L5097](elarin.md#L5097)|
 |editor|shenar|[L3559](elarin.md#L3559)|
+|editor interview|shenarnuveve|[L19769](elarin.md#L19769)|
+|editor letter|shenarrima|[L19768](elarin.md#L19768)|
 |editor's assistant|shenarnathate|[L13671](elarin.md#L13671)|
 |editor's comment|shenarnirola|[L13669](elarin.md#L13669)|
 |editor's foreword|shenarnikano|[L8437](elarin.md#L8437)|
 |editor's office|shenarsoral|[L13670](elarin.md#L13670)|
 |editorial (article)|sinothi|[L6501](elarin.md#L6501)|
 |editorial annotation|shenarsikothen|[L8446](elarin.md#L8446)|
+|editorial board|sinothiresele|[L19770](elarin.md#L19770)|
+|editorial column|sinothirotuvo|[L19942](elarin.md#L19942)|
+|editorial decision|sinothisekavim|[L19773](elarin.md#L19773)|
 |editorial draft|sinothinekin|[L8473](elarin.md#L8473)|
+|editorial meeting|sinothitinal|[L19771](elarin.md#L19771)|
+|editorial page|sinothitarin|[L19941](elarin.md#L19941)|
+|editorial policy|sinothishirotu|[L19772](elarin.md#L19772)|
+|editorial team|sinothithineru|[L19774](elarin.md#L19774)|
+|educate|metilo|[L15195](elarin.md#L15195)|
+|education|molova|[L15002](elarin.md#L15002)|
+|education (public instruction)|revano|[L15917](elarin.md#L15917)|
+|education budget|molovaleravom|[L17941](elarin.md#L17941)|
+|education conference|molovamisiri|[L17110](elarin.md#L17110)|
+|education consultant|molovalesuva|[L16656](elarin.md#L16656)|
+|education council|molovathakel|[L16924](elarin.md#L16924)|
+|education department|molovakirolo|[L16945](elarin.md#L16945)|
+|education faculty|molovamunuke|[L16957](elarin.md#L16957)|
+|education fair|molovativol|[L17104](elarin.md#L17104)|
+|education institute|molovalutere|[L17010](elarin.md#L17010)|
+|education level|molovakuseto|[L17922](elarin.md#L17922)|
+|education policy|molovashirotu|[L17743](elarin.md#L17743)|
+|education quality|molovamevemo|[L18006](elarin.md#L18006)|
+|education requirement|molovanilavel|[L17789](elarin.md#L17789)|
+|education researcher|molovamunuve|[L16644](elarin.md#L16644)|
+|education specialist|molovalosolu|[L16652](elarin.md#L16652)|
+|education standard|molovamatera|[L17792](elarin.md#L17792)|
+|education symposium|molovakotere|[L17205](elarin.md#L17205)|
+|education webinar|molovakuseli|[L17212](elarin.md#L17212)|
+|educator|kusala|[L15136](elarin.md#L15136)|
 |eel|mamar|[L3192](elarin.md#L3192)|
+|efficiency|monure|[L15346](elarin.md#L15346)|
+|efficient|kasevu|[L15435](elarin.md#L15435)|
+|effort|mivito|[L15046](elarin.md#L15046)|
 |egg|lenaun|[L253](elarin.md#L253)|
 |egg allergy|lenaunoshenu|[L7784](elarin.md#L7784)|
 |egg basket|lenaunmukelo|[L4593](elarin.md#L4593)|
@@ -4117,21 +6007,61 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |elderberry wine|luvovesumo|[L4041](elarin.md#L4041)|
 |elderflower|luvolonae|[L4063](elarin.md#L4063)|
 |elderflower syrup|luvomaketo|[L4095](elarin.md#L4095)|
+|elect|rusuvu|[L15957](elarin.md#L15957)|
 |election|aser|[L3845](elarin.md#L3845)|
+|election appeal|aserrovuki|[L18773](elarin.md#L18773)|
+|election board|aserresele|[L18759](elarin.md#L18759)|
+|election broadcast|asernikoko|[L18776](elarin.md#L18776)|
+|election budget|aserleravom|[L18790](elarin.md#L18790)|
+|election campaign|asersatesu|[L18761](elarin.md#L18761)|
+|election commission|asersanaso|[L18758](elarin.md#L18758)|
+|election committee|aserturim|[L18789](elarin.md#L18789)|
+|election complaint|aserlunavo|[L18771](elarin.md#L18771)|
+|election coverage|aserraleti|[L18775](elarin.md#L18775)|
 |election date|aservelir|[L5768](elarin.md#L5768)|
+|election day|asersul|[L18765](elarin.md#L18765)|
 |election debate|aservese|[L5765](elarin.md#L5765)|
+|election dispute|aserronomi|[L18772](elarin.md#L18772)|
+|election district|asermuleshol|[L18782](elarin.md#L18782)|
+|election fraud|aserretiva|[L18770](elarin.md#L18770)|
+|election fund|aservusu|[L18768](elarin.md#L18768)|
+|election guide|asernukonu|[L18784](elarin.md#L18784)|
 |election hashtag|aserretilin|[L8732](elarin.md#L8732)|
+|election hotline|aserrikekun|[L18786](elarin.md#L18786)|
+|election law|asertotim|[L18760](elarin.md#L18760)|
 |election leaflet|asernemuthin|[L8397](elarin.md#L8397)|
 |election news|asershemur|[L5770](elarin.md#L5770)|
+|election night|asernora|[L18764](elarin.md#L18764)|
+|election notice|asersuvalu|[L18774](elarin.md#L18774)|
+|election observer|aserromera|[L18767](elarin.md#L18767)|
+|election office|asersoral|[L18756](elarin.md#L18756)|
+|election officer|asersateve|[L18757](elarin.md#L18757)|
+|election official|aserusor|[L18788](elarin.md#L18788)|
 |election pamphlet|asernurite|[L8389](elarin.md#L8389)|
+|election pledge|aserronira|[L18780](elarin.md#L18780)|
+|election poster|asersumoki|[L18777](elarin.md#L18777)|
+|election procedure|aserkilatu|[L18783](elarin.md#L18783)|
+|election rally|asersuranu|[L18779](elarin.md#L18779)|
+|election recount|asernuvako|[L18781](elarin.md#L18781)|
 |election report|aserkinova|[L5771](elarin.md#L5771)|
+|election result|asernasamo|[L18763](elarin.md#L18763)|
 |election rule|aserturetho|[L5769](elarin.md#L5769)|
+|election schedule|aserviloku|[L18762](elarin.md#L18762)|
+|election slogan|aserritoko|[L18778](elarin.md#L18778)|
+|election spending|asernivese|[L18769](elarin.md#L18769)|
+|election turnout|asersokuva|[L18766](elarin.md#L18766)|
+|election volunteer|asertanithe|[L18787](elarin.md#L18787)|
+|election website|aseraveshi|[L18785](elarin.md#L18785)|
+|elective (course)|miline|[L15105](elarin.md#L15105)|
+|elective course|milinerisate|[L17336](elarin.md#L17336)|
+|electorate|rusuki|[L15662](elarin.md#L15662)|
 |electric|visasa|[L10939](elarin.md#L10939)|
 |electric bicycle motor|lokiasan|[L5863](elarin.md#L5863)|
 |electric boiler|visasatoshik|[L14240](elarin.md#L14240)|
 |electric brake|visasaotharan|[L14603](elarin.md#L14603)|
 |electric compressor|visasatinolu|[L14255](elarin.md#L14255)|
 |electric conduit|visasathuvuki|[L14259](elarin.md#L14259)|
+|electric cooler|visasathikasi|[L21144](elarin.md#L21144)|
 |electric crane|visasaarana|[L14299](elarin.md#L14299)|
 |electric drill|visasashirevun|[L14335](elarin.md#L14335)|
 |electric fan|visasalemothul|[L14232](elarin.md#L14232)|
@@ -4142,11 +6072,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |electric hoist|visasatolasu|[L14303](elarin.md#L14303)|
 |electric instrument|ranilomelirun|[L4667](elarin.md#L4667)|
 |electric kettle|ranilonomakul|[L2522](elarin.md#L2522)|
+|electric kick scooter|visasatuleki|[L20676](elarin.md#L20676)|
 |electric kiln|visasakemor|[L14453](elarin.md#L14453)|
+|electric locomotive|visasathalethi|[L20375](elarin.md#L20375)|
 |electric oven|ranilovakito|[L7636](elarin.md#L7636)|
 |electric piano|ranilokishaten|[L4672](elarin.md#L4672)|
 |electric plane|visasasener|[L14398](elarin.md#L14398)|
 |electric pump|visasarasushom|[L14161](elarin.md#L14161)|
+|electric recliner|visasalothale|[L20439](elarin.md#L20439)|
 |electric sander|visasathikusu|[L14424](elarin.md#L14424)|
 |electric saw|visasatathiru|[L14359](elarin.md#L14359)|
 |electric screwdriver|visasakumelom|[L14412](elarin.md#L14412)|
@@ -4161,11 +6094,16 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |electricity|ranilo|[L1321](elarin.md#L1321)|
 |electricity bill|ranilonukito|[L2825](elarin.md#L2825)|
 |electricity meter|ranilotikuto|[L14178](elarin.md#L14178)|
+|electricity outage|raniloseleka|[L19376](elarin.md#L19376)|
+|electricity payment|ranilorushelim|[L19375](elarin.md#L19375)|
 |electricity utility|ranilothisome|[L9853](elarin.md#L9853)|
 |electrode|tinime|[L10902](elarin.md#L10902)|
 |electron|matuva|[L10004](elarin.md#L10004)|
 |electronic|toveku|[L10938](elarin.md#L10938)|
 |electronic circuit|tovekuvonan|[L14710](elarin.md#L14710)|
+|electronic declaration|tovekutoveki|[L20145](elarin.md#L20145)|
+|electronic entry card|tovekuvalusi|[L20207](elarin.md#L20207)|
+|electronic farebox|tovekutaremi|[L20283](elarin.md#L20283)|
 |electronic lock|tovekusokethu|[L14010](elarin.md#L14010)|
 |electronic relay|tovekutavusa|[L14690](elarin.md#L14690)|
 |elegy|suthom|[L3474](elarin.md#L3474)|
@@ -4190,6 +6128,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |elf (myth)|rereru|[L6634](elarin.md#L6634)|
 |elf queen|rererutharan|[L8862](elarin.md#L8862)|
 |elf village|rererulona|[L8863](elarin.md#L8863)|
+|eligibility|sotasi|[L15613](elarin.md#L15613)|
+|eligible|lomire|[L15162](elarin.md#L15162)|
 |elk|lothaku|[L10133](elarin.md#L10133)|
 |elk antler|lothakumashur|[L11719](elarin.md#L11719)|
 |elk calf|lothakumival|[L11570](elarin.md#L11570)|
@@ -4217,6 +6157,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |email signature|siramamuki|[L2980](elarin.md#L2980)|
 |email thread|siramresava|[L8709](elarin.md#L8709)|
 |embankment|vukathe|[L6918](elarin.md#L6918)|
+|embargo|vikolo|[L16076](elarin.md#L16076)|
+|embargo notice|vikolomiseru|[L20248](elarin.md#L20248)|
+|embarkation|vikeri|[L16067](elarin.md#L16067)|
+|embarkation card|vikerikarel|[L20211](elarin.md#L20211)|
+|embarkation point|vikeritasamu|[L20208](elarin.md#L20208)|
+|embarkation port|vikerikothani|[L20209](elarin.md#L20209)|
+|embarkation time|vikerivel|[L20210](elarin.md#L20210)|
 |embarrassed|kusheta|[L1062](elarin.md#L1062)|
 |embarrassment|lotose|[L6299](elarin.md#L6299)|
 |embassy|naviru|[L1521](elarin.md#L1521)|
@@ -4234,25 +6181,37 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |embroidery pattern|rishonsamiko|[L12973](elarin.md#L12973)|
 |embroidery thread|rishonmukoten|[L12974](elarin.md#L12974)|
 |embroidery workshop|rishonruvome|[L13559](elarin.md#L13559)|
+|emcee|relino|[L15870](elarin.md#L15870)|
 |emergency|surenal|[L550](elarin.md#L550)|
 |emergency aid|surenaltheshuk|[L5741](elarin.md#L5741)|
 |emergency alarm|surenalluthivol|[L14736](elarin.md#L14736)|
+|emergency appeal|surenalrovuki|[L19186](elarin.md#L19186)|
 |emergency bivouac|surenalteshera|[L9261](elarin.md#L9261)|
 |emergency blanket|surenalmilai|[L9319](elarin.md#L9319)|
 |emergency brake|surenalotharan|[L14605](elarin.md#L14605)|
 |emergency call|surenallakumo|[L1902](elarin.md#L1902)|
+|emergency call button|surenalvisomi|[L20459](elarin.md#L20459)|
 |emergency doctor|surenalkiran|[L7883](elarin.md#L7883)|
+|emergency drill|surenalrisikur|[L19589](elarin.md#L19589)|
 |emergency exit|surenaloshita|[L1230](elarin.md#L1230)|
+|emergency exit sign|surenaloshitanekoto|[L19923](elarin.md#L19923)|
 |emergency flare|surenaltekite|[L9580](elarin.md#L9580)|
+|emergency fund|surenalvusu|[L19185](elarin.md#L19185)|
 |emergency generator|surenalosos|[L5899](elarin.md#L5899)|
+|emergency grant|surenalthikir|[L19184](elarin.md#L19184)|
 |emergency hotline|surenalrikekun|[L8694](elarin.md#L8694)|
+|emergency housing|surenalrisevi|[L19183](elarin.md#L19183)|
 |emergency light|surenalnorai|[L1904](elarin.md#L1904)|
 |emergency message|surenalvalen|[L1231](elarin.md#L1231)|
 |emergency number|surenalliriel|[L832](elarin.md#L832)|
 |emergency nurse|surenallemi|[L7887](elarin.md#L7887)|
 |emergency plan|surenalrelan|[L1903](elarin.md#L1903)|
+|emergency procedure|surenalkilatu|[L17755](elarin.md#L17755)|
+|emergency route|surenaltukano|[L19588](elarin.md#L19588)|
 |emergency service|surenaltilesha|[L2834](elarin.md#L2834)|
 |emergency shelter|surenallareso|[L2833](elarin.md#L2833)|
+|emergency stairwell|surenaltiloni|[L20798](elarin.md#L20798)|
+|emergency team|surenalthineru|[L16894](elarin.md#L16894)|
 |emergency waypoint|surenalthithive|[L9007](elarin.md#L9007)|
 |emission|lekase|[L10101](elarin.md#L10101)|
 |emission spectrum|lekasemanami|[L11089](elarin.md#L11089)|
@@ -4264,15 +6223,61 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |emperor|ovon|[L3796](elarin.md#L3796)|
 |emphasize|norilal|[L2088](elarin.md#L2088)|
 |empire|anal|[L3802](elarin.md#L3802)|
+|employ|lavane|[L15448](elarin.md#L15448)|
 |employee|savokun|[L937](elarin.md#L937)|
+|employee absence|savokunmevike|[L18217](elarin.md#L18217)|
+|employee account|savokuntashum|[L18173](elarin.md#L18173)|
+|employee badge|savokunmosaru|[L17846](elarin.md#L17846)|
+|employee benefit|savokunmeveko|[L18087](elarin.md#L18087)|
+|employee complaint|savokunlunavo|[L18096](elarin.md#L18096)|
+|employee conduct|savokunlivari|[L18222](elarin.md#L18222)|
+|employee entrance|savokunvaroku|[L17079](elarin.md#L17079)|
+|employee evaluation|savokunnunoshul|[L18025](elarin.md#L18025)|
+|employee feedback|savokunnutota|[L18019](elarin.md#L18019)|
+|employee file|savokunvikusto|[L17831](elarin.md#L17831)|
+|employee grievance|savokunmerama|[L18233](elarin.md#L18233)|
 |employee handbook|savokunteli|[L2917](elarin.md#L2917)|
 |employee ID card|savokunkarel|[L1959](elarin.md#L1959)|
+|employee manual|savokunremuku|[L17456](elarin.md#L17456)|
+|employee misconduct|savokunmatene|[L18225](elarin.md#L18225)|
+|employee motivation|savokunlunami|[L18205](elarin.md#L18205)|
 |employee number|savokunliriel|[L2916](elarin.md#L2916)|
+|employee orientation|savokunloraka|[L17289](elarin.md#L17289)|
+|employee participation|savokunkotiva|[L18211](elarin.md#L18211)|
+|employee performance|savokunmotoni|[L18001](elarin.md#L18001)|
+|employee questionnaire|savokunkolese|[L17692](elarin.md#L17692)|
+|employee record|savokunmotiven|[L17561](elarin.md#L17561)|
+|employee recruitment|savokunkarela|[L18198](elarin.md#L18198)|
+|employee representative|savokunkaromo|[L16686](elarin.md#L16686)|
+|employee roster|savokunmusuka|[L17681](elarin.md#L17681)|
+|employee safety|savokuniseme|[L18241](elarin.md#L18241)|
+|employee satisfaction|savokunlesove|[L18208](elarin.md#L18208)|
+|employee schedule|savokunviloku|[L17664](elarin.md#L17664)|
+|employee survey|savokunreviror|[L17700](elarin.md#L17700)|
+|employee training|savokunkaviki|[L17295](elarin.md#L17295)|
 |employee uniform|savokuntishavu|[L2915](elarin.md#L2915)|
+|employee workload|savokunkotoli|[L17993](elarin.md#L17993)|
 |employer|merathi|[L938](elarin.md#L938)|
+|employer association|merathiotol|[L16966](elarin.md#L16966)|
+|employer recommendation|merathimusera|[L17810](elarin.md#L17810)|
+|employer roundtable|merathilatovu|[L17219](elarin.md#L17219)|
+|employment|lekova|[L15279](elarin.md#L15279)|
+|employment agency|lekovakiseka|[L16968](elarin.md#L16968)|
+|employment agreement|lekovashosanu|[L17735](elarin.md#L17735)|
+|employment application|lekovashunori|[L17584](elarin.md#L17584)|
+|employment certificate|lekovathumosham|[L17718](elarin.md#L17718)|
+|employment confirmation|lekovasumolo|[L18043](elarin.md#L18043)|
 |employment contract|kelarotaru|[L1237](elarin.md#L1237)|
+|employment counselor|lekovalukivo|[L16596](elarin.md#L16596)|
+|employment discrimination|lekovametuko|[L18231](elarin.md#L18231)|
+|employment policy|lekovashirotu|[L17753](elarin.md#L17753)|
+|employment record|lekovamotiven|[L17559](elarin.md#L17559)|
+|employment reference|lekovameseve|[L17805](elarin.md#L17805)|
+|employment service|lekovatilesha|[L18167](elarin.md#L18167)|
+|employment specialist|lekovalosolu|[L16655](elarin.md#L16655)|
 |empty|nilun|[L442](elarin.md#L442)|
 |empty (verb)|natheku|[L1278](elarin.md#L1278)|
+|enactment|reviro|[L15539](elarin.md#L15539)|
 |enamel|kethoro|[L10325](elarin.md#L10325)|
 |enamel (art)|sinelor|[L6667](elarin.md#L6667)|
 |enamel (tooth)|malithi|[L6228](elarin.md#L6228)|
@@ -4281,6 +6286,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |enamel color|sinelorlanai|[L8962](elarin.md#L8962)|
 |enamel paint|kethororitake|[L12209](elarin.md#L12209)|
 |enamel pin|sinelorlosim|[L8961](elarin.md#L8961)|
+|encampment|nesaki|[L15790](elarin.md#L15790)|
 |enchantment|reseshun|[L6649](elarin.md#L6649)|
 |encoder|vimato|[L10918](elarin.md#L10918)|
 |encore|namer|[L3427](elarin.md#L3427)|
@@ -4293,6 +6299,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |endive|manishi|[L6014](elarin.md#L6014)|
 |endnote|rukoni|[L6491](elarin.md#L6491)|
 |endnote number|rukoniliriel|[L8442](elarin.md#L8442)|
+|endorse|lamiri|[L15472](elarin.md#L15472)|
+|endorsement|mokoli|[L15417](elarin.md#L15417)|
+|endorsement (formal support)|neveso|[L15616](elarin.md#L15616)|
+|endowment|liketu|[L15009](elarin.md#L15009)|
 |endpaper|lolas|[L3966](elarin.md#L3966)|
 |enemy|emon|[L3832](elarin.md#L3832)|
 |enemy fleet|emonulir|[L5751](elarin.md#L5751)|
@@ -4300,6 +6310,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |energy|lushure|[L10037](elarin.md#L10037)|
 |energy conservation|lushurekevoka|[L11465](elarin.md#L11465)|
 |energy meter|lushuretikuto|[L14179](elarin.md#L14179)|
+|enforce|soreke|[L15968](elarin.md#L15968)|
+|enforcement|nosano|[L15626](elarin.md#L15626)|
+|enforcement notice|nosanosuvalu|[L18741](elarin.md#L18741)|
+|enforcement officer|nosanosateve|[L18742](elarin.md#L18742)|
 |engagement (marriage)|mushila|[L6287](elarin.md#L6287)|
 |engagement ceremony|mushilatileko|[L7949](elarin.md#L7949)|
 |engagement gift|mushilasakithu|[L13114](elarin.md#L13114)|
@@ -4318,19 +6332,60 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |engine lathe|mothikalrenir|[L14434](elarin.md#L14434)|
 |engine torque|mothikaltosavu|[L14925](elarin.md#L14925)|
 |engine valve|mothikalsunalo|[L14045](elarin.md#L14045)|
+|engineer|letomo|[L15310](elarin.md#L15310)|
+|engineering|kolunu|[L15070](elarin.md#L15070)|
+|engineering apprenticeship|kolunumevola|[L17395](elarin.md#L17395)|
+|engineering college|kolunumetume|[L16998](elarin.md#L16998)|
+|engineering company|kolunukavama|[L16972](elarin.md#L16972)|
+|engineering consultant|kolunulesuva|[L16663](elarin.md#L16663)|
+|engineering course|kolunurisate|[L17328](elarin.md#L17328)|
+|engineering degree|kolunumevisu|[L18136](elarin.md#L18136)|
+|engineering department|kolunukirolo|[L16948](elarin.md#L16948)|
+|engineering faculty|kolunumunuke|[L16958](elarin.md#L16958)|
+|engineering graduate|kolunumevusu|[L16771](elarin.md#L16771)|
+|engineering intern|kolununivotal|[L16832](elarin.md#L16832)|
+|engineering laboratory|kolunukanusa|[L17047](elarin.md#L17047)|
+|engineering professor|kolunukovela|[L16519](elarin.md#L16519)|
+|engineering school|kolunularin|[L16988](elarin.md#L16988)|
+|engineering student|kolunuselin|[L16754](elarin.md#L16754)|
 |engraving|ruvar|[L3587](elarin.md#L3587)|
 |enjoy|rishathe|[L2065](elarin.md#L2065)|
 |enough|teliur|[L532](elarin.md#L532)|
+|enrollment|livoru|[L15015](elarin.md#L15015)|
+|enrollment confirmation|livorusumolo|[L18040](elarin.md#L18040)|
+|enrollment date|livoruvelir|[L17879](elarin.md#L17879)|
+|enrollment deadline|livorulasirun|[L17873](elarin.md#L17873)|
+|enrollment form|livoruvasinol|[L17570](elarin.md#L17570)|
 |ensemble|sothan|[L3413](elarin.md#L3413)|
+|ensuite|timeve|[L16268](elarin.md#L16268)|
+|ensuite bathroom|timevelurai|[L21030](elarin.md#L21030)|
+|ensuite room|timevetorin|[L21031](elarin.md#L21031)|
+|ensuite shower|timeveomaku|[L21032](elarin.md#L21032)|
 |enter|kelia|[L473](elarin.md#L473)|
+|entertainment|tolori|[L16470](elarin.md#L16470)|
 |enthusiastic|mothuli|[L2264](elarin.md#L2264)|
+|entitlement|rimuti|[L15612](elarin.md#L15612)|
+|entourage|sunevo|[L15880](elarin.md#L15880)|
 |entrance|varoku|[L574](elarin.md#L574)|
 |entrance canopy|varokuterove|[L13965](elarin.md#L13965)|
 |entrance cue|varokunatun|[L4910](elarin.md#L4910)|
 |entrance door|varokulenaer|[L13994](elarin.md#L13994)|
+|entrance exam|varokutharuni|[L17350](elarin.md#L17350)|
 |entrance fee|varokulisheval|[L9915](elarin.md#L9915)|
 |entrance ramp|varokushithokul|[L9807](elarin.md#L9807)|
+|entrepreneur|litosi|[L15308](elarin.md#L15308)|
+|entry (country)|vurale|[L16054](elarin.md#L16054)|
 |entry (dictionary)|sikisul|[L6495](elarin.md#L6495)|
+|entry ban|vuraletuluvo|[L20149](elarin.md#L20149)|
+|entry card|valusi|[L16066](elarin.md#L16066)|
+|entry card number|valusiliriel|[L20206](elarin.md#L20206)|
+|entry date|vuralevelir|[L20151](elarin.md#L20151)|
+|entry permit|vuralesanire|[L20146](elarin.md#L20146)|
+|entry point|vuraletasamu|[L20152](elarin.md#L20152)|
+|entry requirement|vuralenilavel|[L20150](elarin.md#L20150)|
+|entry stamp|vuraletavime|[L20147](elarin.md#L20147)|
+|entry visa|vuraleustari|[L20148](elarin.md#L20148)|
+|entry-level|latomu|[L15441](elarin.md#L15441)|
 |envelope|sheriku|[L1403](elarin.md#L1403)|
 |envoy|tames|[L3873](elarin.md#L3873)|
 |envy (noun)|notel|[L3641](elarin.md#L3641)|
@@ -4354,26 +6409,34 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |equally|sui|[L1254](elarin.md#L1254)|
 |equestrian statue|toriarkinetam|[L5181](elarin.md#L5181)|
 |equipment rental|sonutamthulako|[L9833](elarin.md#L9833)|
+|equivalence|makuna|[L15278](elarin.md#L15278)|
 |era|vivos|[L3812](elarin.md#L3812)|
 |eraser|nerir|[L3542](elarin.md#L3542)|
 |erosion|taveto|[L6866](elarin.md#L6866)|
 |errata|mokil|[L3963](elarin.md#L3963)|
 |error|voltek|[L692](elarin.md#L692)|
 |escalator|vinale|[L6896](elarin.md#L6896)|
+|escalator entrance|vinalevaroku|[L20270](elarin.md#L20270)|
 |escape|nulova|[L2149](elarin.md#L2149)|
 |esplanade|usham|[L3751](elarin.md#L3751)|
 |espresso|kuline|[L6122](elarin.md#L6122)|
 |espresso cup|kulinelomi|[L7554](elarin.md#L7554)|
 |essay|niker|[L3532](elarin.md#L3532)|
 |essay anthology|nikernutur|[L5105](elarin.md#L5105)|
+|essay deadline|nikerlasirun|[L17875](elarin.md#L17875)|
+|essay grade|nikerushiko|[L17921](elarin.md#L17921)|
 |essay rubric|nikerneraku|[L8250](elarin.md#L8250)|
+|essay topic|nikerrumival|[L18069](elarin.md#L18069)|
+|estimate (verb)|losuli|[L15189](elarin.md#L15189)|
 |estuary|liro|[L3093](elarin.md#L3093)|
 |etching|rasikur|[L6661](elarin.md#L6661)|
 |etching ink|rasikurnanem|[L8942](elarin.md#L8942)|
 |etching plate|rasikurvarael|[L8943](elarin.md#L8943)|
 |eternity|eternai|[L123](elarin.md#L123)|
 |ethics|saraki|[L10391](elarin.md#L10391)|
+|ethics code|sarakirikate|[L19850](elarin.md#L19850)|
 |ethics committee|sarakiturim|[L12500](elarin.md#L12500)|
+|ethics complaint|sarakilunavo|[L19851](elarin.md#L19851)|
 |ethics course|sarakirisate|[L12498](elarin.md#L12498)|
 |ethics debate|sarakivese|[L12499](elarin.md#L12499)|
 |ethnography|sitove|[L10384](elarin.md#L10384)|
@@ -4387,39 +6450,115 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |eulogy|rovise|[L10579](elarin.md#L10579)|
 |eulogy draft|rovisenekin|[L13097](elarin.md#L13097)|
 |evacuation|oluvi|[L6873](elarin.md#L6873)|
+|evacuation center|oluvisareli|[L19594](elarin.md#L19594)|
 |evacuation drill|oluvirisikur|[L9582](elarin.md#L9582)|
+|evacuation flight|oluviaertal|[L20243](elarin.md#L20243)|
+|evacuation hotline|oluvirikekun|[L19895](elarin.md#L19895)|
+|evacuation map|oluvitenai|[L19592](elarin.md#L19592)|
+|evacuation notice|oluvisuvalu|[L19595](elarin.md#L19595)|
+|evacuation order|oluvirikevu|[L19593](elarin.md#L19593)|
+|evacuation plan|oluvirelan|[L19591](elarin.md#L19591)|
+|evacuation point|oluvitasamu|[L20244](elarin.md#L20244)|
+|evacuation procedure|oluvikilatu|[L17764](elarin.md#L17764)|
+|evacuation route|oluvitukano|[L19590](elarin.md#L19590)|
+|evacuation shelter|oluvilareso|[L19893](elarin.md#L19893)|
+|evacuation volunteer|oluvitanithe|[L19894](elarin.md#L19894)|
+|evaluate|letuni|[L15168](elarin.md#L15168)|
 |evaluation|nunoshul|[L6430](elarin.md#L6430)|
+|evaluation criterion|nunoshullisaku|[L17802](elarin.md#L17802)|
 |evaluation form|nunoshulvasinol|[L8264](elarin.md#L8264)|
+|evaluation questionnaire|nunoshulkolese|[L17697](elarin.md#L17697)|
+|evaluation report|nunoshulkinova|[L17554](elarin.md#L17554)|
+|evaluation result|nunoshullatoki|[L17909](elarin.md#L17909)|
 |evaporation|kulove|[L10110](elarin.md#L10110)|
 |evaporator|umili|[L10844](elarin.md#L10844)|
 |evening|luran|[L356](elarin.md#L356)|
 |evening breeze|luranvukosem|[L4204](elarin.md#L4204)|
+|evening class|luranrasose|[L17151](elarin.md#L17151)|
+|evening course|luranrisate|[L17319](elarin.md#L17319)|
 |evening fog|luranrumekan|[L4225](elarin.md#L4225)|
 |evening hymn|luransukar|[L4821](elarin.md#L4821)|
+|evening lecture|luranravevo|[L17175](elarin.md#L17175)|
 |evening light|luranmir|[L11530](elarin.md#L11530)|
 |evening newscast|luranraketho|[L13148](elarin.md#L13148)|
 |evening newspaper|luranvithashom|[L13667](elarin.md#L13667)|
 |evening prayer|luranrithal|[L5256](elarin.md#L5256)|
+|evening rush hour|luranturase|[L20310](elarin.md#L20310)|
+|evening school|luranlarin|[L16979](elarin.md#L16979)|
+|evening session|luranmateme|[L17193](elarin.md#L17193)|
 |evening shadow|luranlomir|[L4250](elarin.md#L4250)|
+|evening shift|luranlasevo|[L17421](elarin.md#L17421)|
+|evening student|luranselin|[L16767](elarin.md#L16767)|
 |evening sunshine|luranvuthoshe|[L9529](elarin.md#L9529)|
+|evening turndown|lurantekovi|[L21098](elarin.md#L21098)|
 |evening twilight|luranvuvike|[L9537](elarin.md#L9537)|
 |event|latushil|[L2255](elarin.md#L2255)|
+|event badge|latushilmosaru|[L19922](elarin.md#L19922)|
+|event budget|latushilleravom|[L19527](elarin.md#L19527)|
+|event calendar|latushillotemi|[L17674](elarin.md#L17674)|
+|event cancellation|latushilateme|[L19535](elarin.md#L19535)|
+|event coordinator|latushillokuvu|[L16581](elarin.md#L16581)|
+|event entrance|latushilvaroku|[L19534](elarin.md#L19534)|
+|event insurance|latushilmuvesho|[L19536](elarin.md#L19536)|
+|event invitation|latushilkaleshi|[L19537](elarin.md#L19537)|
+|event manager|latushilvesaku|[L19530](elarin.md#L19530)|
+|event map|latushiltenai|[L19533](elarin.md#L19533)|
+|event organizer|latushilshikone|[L16799](elarin.md#L16799)|
+|event page|latushiltarin|[L19538](elarin.md#L19538)|
+|event permit|latushilsanire|[L19524](elarin.md#L19524)|
+|event plan|latushilrelan|[L19528](elarin.md#L19528)|
 |event poster|latushilsumoki|[L13689](elarin.md#L13689)|
+|event registration|latushilmonomo|[L19532](elarin.md#L19532)|
+|event safety|latushiliseme|[L19539](elarin.md#L19539)|
+|event schedule|latushilviloku|[L19526](elarin.md#L19526)|
+|event sponsor|latushiltuluk|[L19525](elarin.md#L19525)|
+|event staff|latushilluseme|[L19529](elarin.md#L19529)|
+|event ticket|latushillirenai|[L19531](elarin.md#L19531)|
+|event venue|latushilsinatum|[L19523](elarin.md#L19523)|
+|event volunteer|latushiltanithe|[L16746](elarin.md#L16746)|
+|event wristband|latushilnusale|[L19921](elarin.md#L19921)|
 |everything|ala|[L117](elarin.md#L117)|
+|evict|ranuto|[L15973](elarin.md#L15973)|
+|eviction|nalumo|[L15724](elarin.md#L15724)|
+|eviction appeal|nalumorovuki|[L19258](elarin.md#L19258)|
+|eviction case|nalumorenoto|[L19259](elarin.md#L19259)|
+|eviction hearing|nalumonevere|[L19256](elarin.md#L19256)|
+|eviction notice|nalumosuvalu|[L19255](elarin.md#L19255)|
+|eviction order|nalumorikevu|[L19257](elarin.md#L19257)|
+|eviction prevention|nalumoleveso|[L19260](elarin.md#L19260)|
+|evidence|murilu|[L15087](elarin.md#L15087)|
 |exact|shosati|[L1745](elarin.md#L1745)|
 |exam|tharuni|[L690](elarin.md#L690)|
 |exam answer|tharunisivan|[L1981](elarin.md#L1981)|
 |exam answer key|tharuniritemu|[L8247](elarin.md#L8247)|
+|exam calendar|tharunilotemi|[L17675](elarin.md#L17675)|
 |exam date|tharunivelir|[L1203](elarin.md#L1203)|
+|exam day|tharunisul|[L17895](elarin.md#L17895)|
+|exam fee|tharunilisheval|[L17928](elarin.md#L17928)|
 |exam grade|tharuniushiko|[L1202](elarin.md#L1202)|
+|exam guide|tharuniinono|[L17478](elarin.md#L17478)|
+|exam instruction|tharuniremisu|[L17773](elarin.md#L17773)|
 |exam invigilator|tharunirimisher|[L8236](elarin.md#L8236)|
+|exam material|tharunikurumu|[L18157](elarin.md#L18157)|
+|exam notice|tharunimiseru|[L17612](elarin.md#L17612)|
 |exam paper|tharunisiral|[L2941](elarin.md#L2941)|
 |exam question|tharunitoral|[L1201](elarin.md#L1201)|
+|exam registration|tharunimonomo|[L18123](elarin.md#L18123)|
+|exam result|tharunilatoki|[L17907](elarin.md#L17907)|
 |exam room|tharunitorin|[L1982](elarin.md#L1982)|
+|exam rubric|tharunineraku|[L17522](elarin.md#L17522)|
 |exam rule|tharunituretho|[L2942](elarin.md#L2942)|
 |exam schedule|tharuniviloku|[L2940](elarin.md#L2940)|
+|exam score|tharunilasuta|[L17912](elarin.md#L17912)|
+|exam supervisor|tharunikimono|[L16879](elarin.md#L16879)|
 |exam syllabus|tharunisureva|[L8185](elarin.md#L8185)|
+|exam time|tharunivel|[L17887](elarin.md#L17887)|
+|exam transcript|tharuniethunol|[L17711](elarin.md#L17711)|
+|exam tutor|tharunishikutem|[L16546](elarin.md#L16546)|
+|exam week|tharunitevan|[L17897](elarin.md#L17897)|
 |examination (medical)|vosathem|[L1590](elarin.md#L1590)|
+|examination record|tharunimotiven|[L17568](elarin.md#L17568)|
+|examine (test)|lurovu|[L15170](elarin.md#L15170)|
 |examiner|nakoshar|[L6420](elarin.md#L6420)|
 |examiner's report|nakosharkinova|[L8235](elarin.md#L8235)|
 |example|rivatun|[L2005](elarin.md#L2005)|
@@ -4437,18 +6576,29 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |excavator|thetela|[L10852](elarin.md#L10852)|
 |excerpt|ravilil|[L6485](elarin.md#L6485)|
 |exchange (goods)|veratin|[L1408](elarin.md#L1408)|
+|exchange (study)|kotali|[L15150](elarin.md#L15150)|
 |exchange (swap)|vinatol|[L1447](elarin.md#L1447)|
+|exchange coordinator|kotalilokuvu|[L16583](elarin.md#L16583)|
+|exchange participant|kotalirolashum|[L16795](elarin.md#L16795)|
 |exchange policy|veratinshirotu|[L2870](elarin.md#L2870)|
+|exchange student|kotaliselin|[L16749](elarin.md#L16749)|
 |excited|selaiun|[L415](elarin.md#L415)|
 |excitement|nasher|[L3662](elarin.md#L3662)|
 |exciting|thevurim|[L2285](elarin.md#L2285)|
 |exclamation mark|nirete|[L10680](elarin.md#L10680)|
+|exclusion (social)|nisiko|[L15803](elarin.md#L15803)|
 |excursion|shonathun|[L2500](elarin.md#L2500)|
 |excursion itinerary|shonathunthanishi|[L9073](elarin.md#L9073)|
 |excuse me|minael|[L549](elarin.md#L549)|
+|executive (person)|kasule|[L15297](elarin.md#L15297)|
+|executive assistant|kasulenathate|[L16574](elarin.md#L16574)|
+|exempt|katumi|[L15201](elarin.md#L15201)|
+|exemption|kulusu|[L15277](elarin.md#L15277)|
+|exercise (learning)|kaleno|[L15245](elarin.md#L15245)|
 |exercise (noun)|komavem|[L2432](elarin.md#L2432)|
 |exercise (verb)|tinero|[L2155](elarin.md#L2155)|
 |exercise book|komavemteli|[L5113](elarin.md#L5113)|
+|exercise class|kalenorasose|[L17168](elarin.md#L17168)|
 |exhaust|vuviri|[L10879](elarin.md#L10879)|
 |exhaust duct|vuviritoneto|[L14206](elarin.md#L14206)|
 |exhaust fan|vuvirilemothul|[L14222](elarin.md#L14222)|
@@ -4458,16 +6608,30 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |exhaust vent|vuviritakuve|[L14220](elarin.md#L14220)|
 |exhausted|vunosan|[L2279](elarin.md#L2279)|
 |exhibition|kulase|[L2358](elarin.md#L2358)|
+|exhibition booth|kulaseimoro|[L19573](elarin.md#L19573)|
 |exhibition catalog|nokumu|[L6478](elarin.md#L6478)|
 |exhibition catalog cover|nokumusenir|[L8406](elarin.md#L8406)|
 |exhibition guide|kulasekethira|[L13486](elarin.md#L13486)|
+|exhibition hall|kulaserotuko|[L19571](elarin.md#L19571)|
 |exhibition map|kulasetenai|[L13485](elarin.md#L13485)|
+|exhibition opening|kulaseriveta|[L19572](elarin.md#L19572)|
 |exhibition poster|kulasesumoki|[L13484](elarin.md#L13484)|
 |exhibition schedule|kulaseviloku|[L13487](elarin.md#L13487)|
 |exhibition ticket|kulaselirenai|[L13483](elarin.md#L13483)|
+|exhibitor|relutu|[L15873](elarin.md#L15873)|
 |exist|asa|[L129](elarin.md#L129)|
 |exit|oshita|[L575](elarin.md#L575)|
+|exit interview|oshitanuveve|[L17245](elarin.md#L17245)|
+|exit poll|sikosi|[L16001](elarin.md#L16001)|
+|exit poll data|sikosivomar|[L19883](elarin.md#L19883)|
+|exit poll question|sikositoral|[L19882](elarin.md#L19882)|
+|exit poll result|sikosinasamo|[L19881](elarin.md#L19881)|
 |exit ramp|oshitashithokul|[L9806](elarin.md#L9806)|
+|exit slip road|oshitatikeme|[L20728](elarin.md#L20728)|
+|expatriate|tanuro|[L16070](elarin.md#L16070)|
+|expatriate club|tanurorisunon|[L20222](elarin.md#L20222)|
+|expatriate community|tanuronevutha|[L20220](elarin.md#L20220)|
+|expatriate family|tanurosora|[L20221](elarin.md#L20221)|
 |expect|mothuse|[L1725](elarin.md#L1725)|
 |expedition|elil|[L3707](elarin.md#L3707)|
 |expedition camp|elilshikuva|[L5490](elarin.md#L5490)|
@@ -4477,29 +6641,62 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |expedition route|eliltukano|[L5451](elarin.md#L5451)|
 |expedition team|elilthineru|[L5452](elarin.md#L5452)|
 |expedition tent|elilromusil|[L9308](elarin.md#L9308)|
+|expenditure|nusiru|[L15643](elarin.md#L15643)|
 |expensive|linal|[L463](elarin.md#L463)|
 |experience (event)|mishenu|[L2347](elarin.md#L2347)|
+|experience (practice)|maveta|[L15266](elarin.md#L15266)|
+|experienced|kirivu|[L15423](elarin.md#L15423)|
 |experiment|rorovun|[L6438](elarin.md#L6438)|
 |experiment result|rorovunrinelum|[L8288](elarin.md#L8288)|
 |experimental hypothesis|rorovunsumome|[L8294](elarin.md#L8294)|
 |expert|navithon|[L2049](elarin.md#L2049)|
+|expert panel|navithonmavane|[L16916](elarin.md#L16916)|
+|expiration|nivero|[L15619](elarin.md#L15619)|
 |expire|mitoru|[L1457](elarin.md#L1457)|
 |expired|thatuvo|[L1741](elarin.md#L1741)|
+|expiry|verunu|[L16154](elarin.md#L16154)|
+|expiry date|verunuvelir|[L20585](elarin.md#L20585)|
+|expiry notice|verunumiseru|[L20586](elarin.md#L20586)|
 |explain|silaen|[L502](elarin.md#L502)|
 |explanation|thateshi|[L2007](elarin.md#L2007)|
 |explore|litome|[L2147](elarin.md#L2147)|
 |explorer|vener|[L3708](elarin.md#L3708)|
 |explorer's journal|venerteli|[L5453](elarin.md#L5453)|
+|expo|rulora|[L15853](elarin.md#L15853)|
 |exposition (story)|nareler|[L6616](elarin.md#L6616)|
 |exposition dialogue|narelernomuva|[L8807](elarin.md#L8807)|
 |exposition scene|narelertimevo|[L8806](elarin.md#L8806)|
+|express (transport)|vilase|[L16092](elarin.md#L16092)|
+|express bus|vilasenoka|[L20311](elarin.md#L20311)|
+|express checkout|vilasevamasi|[L21094](elarin.md#L21094)|
+|express fare|vilasevara|[L20315](elarin.md#L20315)|
+|express route|vilasetukano|[L20314](elarin.md#L20314)|
+|express service|vilasetilesha|[L20313](elarin.md#L20313)|
+|express stop|vilaseakuron|[L20316](elarin.md#L20316)|
+|express train|vilasetavin|[L20312](elarin.md#L20312)|
 |expression (language)|thoseva|[L2043](elarin.md#L2043)|
 |expression of gratitude|sheshanthoseva|[L5349](elarin.md#L5349)|
 |expression of sympathy|sunulthoseva|[L5348](elarin.md#L5348)|
+|expressway|vetumo|[L16190](elarin.md#L16190)|
+|expressway exit|vetumooshita|[L20721](elarin.md#L20721)|
+|expressway map|vetumotenai|[L20720](elarin.md#L20720)|
+|expressway toll|vetumoshisema|[L20719](elarin.md#L20719)|
+|expulsion|lavuka|[L15025](elarin.md#L15025)|
 |extension (phone)|norivi|[L6580](elarin.md#L6580)|
+|extension (route)|tivime|[L16425](elarin.md#L16425)|
+|extension (stay)|tunolu|[L16058](elarin.md#L16058)|
+|extension (time)|kovotu|[L15274](elarin.md#L15274)|
+|extension fee|tunolulisheval|[L20166](elarin.md#L20166)|
+|extension request|kovotusevamo|[L18036](elarin.md#L18036)|
 |exterior wall|tuloritaren|[L13880](elarin.md#L13880)|
 |external|tulori|[L10961](elarin.md#L10961)|
+|external auditor|tulorikutili|[L16835](elarin.md#L16835)|
+|external candidate|tuloriunon|[L16708](elarin.md#L16708)|
 |external diameter|tulorithiluso|[L14937](elarin.md#L14937)|
+|external examiner|tulorinakoshar|[L16637](elarin.md#L16637)|
+|extra|virosi|[L16395](elarin.md#L16395)|
+|extra legroom|virositeramo|[L20433](elarin.md#L20433)|
+|extra luggage allowance|virositamoke|[L20124](elarin.md#L20124)|
 |extract (food)|lirovo|[L10299](elarin.md#L10299)|
 |extruder|omini|[L10788](elarin.md#L10788)|
 |eye|sili|[L182](elarin.md#L182)|
@@ -4519,6 +6716,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |eyelet|nemano|[L10522](elarin.md#L10522)|
 |eyelid|munavu|[L6214](elarin.md#L6214)|
 |eyelid swelling|munavumaruthon|[L7798](elarin.md#L7798)|
+|eyewitness|sutoso|[L15927](elarin.md#L15927)|
 |eyrie|konorlimun|[L4349](elarin.md#L4349)|
 |fable|nosur|[L3504](elarin.md#L3504)|
 |fabric|venuta|[L637](elarin.md#L637)|
@@ -4545,23 +6743,49 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |facial sketch|minashenos|[L5161](elarin.md#L5161)|
 |facial soap|minaralin|[L2615](elarin.md#L2615)|
 |facial swelling|minamaruthon|[L7797](elarin.md#L7797)|
+|facilitate|mekono|[L15199](elarin.md#L15199)|
+|facilitator|mutivu|[L15512](elarin.md#L15512)|
 |facsimile|runoku|[L6484](elarin.md#L6484)|
 |facsimile edition|runokunesis|[L8423](elarin.md#L8423)|
 |fact|mishuval|[L2016](elarin.md#L2016)|
+|faction|sutaki|[L15685](elarin.md#L15685)|
 |factory|shesokul|[L1519](elarin.md#L1519)|
+|factory cafeteria|shesokullutuse|[L17069](elarin.md#L17069)|
 |factory conveyor|shesokuletamu|[L14633](elarin.md#L14633)|
 |factory crane|shesokularana|[L14297](elarin.md#L14297)|
 |factory entrance|shesokulvaroku|[L2931](elarin.md#L2931)|
 |factory floor|shesokulmera|[L13898](elarin.md#L13898)|
+|factory gate|shesokulalkivo|[L17082](elarin.md#L17082)|
+|factory inspection|shesokultutiki|[L18244](elarin.md#L18244)|
 |factory inventory|shesokulasolu|[L14915](elarin.md#L14915)|
 |factory roof|shesokulserin|[L13891](elarin.md#L13891)|
+|factory supervisor|shesokulkimono|[L16630](elarin.md#L16630)|
+|factory tour|shesokulkathetu|[L17411](elarin.md#L17411)|
+|factory visit|shesokullareni|[L17406](elarin.md#L17406)|
 |factory window|shesokulliren|[L13991](elarin.md#L13991)|
+|factory worker|shesokulkamoti|[L16727](elarin.md#L16727)|
+|faculty (academic unit)|munuke|[L15123](elarin.md#L15123)|
+|faculty council|munukethakel|[L16922](elarin.md#L16922)|
+|faculty handbook|munukesakiror|[L17465](elarin.md#L17465)|
+|faculty library|munukemuneko|[L17039](elarin.md#L17039)|
+|faculty meeting|munuketinal|[L17233](elarin.md#L17233)|
+|faculty office|munukesoral|[L17025](elarin.md#L17025)|
+|faculty panel|munukemavane|[L16917](elarin.md#L16917)|
+|faculty representative|munukekaromo|[L16690](elarin.md#L16690)|
 |fail|thikushon|[L2100](elarin.md#L2100)|
 |failure|tuseta|[L10990](elarin.md#L10990)|
 |faint (verb)|nivusham|[L1598](elarin.md#L1598)|
 |fair (event)|somon|[L3605](elarin.md#L3605)|
 |fair (just)|shovike|[L2312](elarin.md#L2312)|
 |fair (market)|tivol|[L3757](elarin.md#L3757)|
+|fair admission|somonsimiru|[L19465](elarin.md#L19465)|
+|fair booth|somonimoro|[L19463](elarin.md#L19463)|
+|fair date|somonvelir|[L19466](elarin.md#L19466)|
+|fair gate|somonalkivo|[L19461](elarin.md#L19461)|
+|fair organizer|somonshikone|[L19462](elarin.md#L19462)|
+|fair poster|somonsumoki|[L19467](elarin.md#L19467)|
+|fair program|somonnimite|[L19468](elarin.md#L19468)|
+|fair ticket|somonlirenai|[L19464](elarin.md#L19464)|
 |fairy|renul|[L3950](elarin.md#L3950)|
 |fairy tale|renullirael|[L5954](elarin.md#L5954)|
 |fairy wand|renulsirothan|[L8898](elarin.md#L8898)|
@@ -4582,10 +6806,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |family backstory|sorasaniso|[L8801](elarin.md#L8801)|
 |family brunch|soralekini|[L7937](elarin.md#L7937)|
 |family budget|soraleravom|[L2667](elarin.md#L2667)|
+|family bungalow|soranemiru|[L20968](elarin.md#L20968)|
 |family celebration|sorashosakun|[L13132](elarin.md#L13132)|
 |family chronicle|soravunus|[L5684](elarin.md#L5684)|
 |family chronology|sorasuthuti|[L12494](elarin.md#L12494)|
+|family compartment|soravinimo|[L20404](elarin.md#L20404)|
 |family curse|sorarunekol|[L8885](elarin.md#L8885)|
+|family day trip|soratamusi|[L21191](elarin.md#L21191)|
 |family dinner|sorasavel|[L1169](elarin.md#L1169)|
 |family doctor|sorakiran|[L7880](elarin.md#L7880)|
 |family feast|soranorus|[L5236](elarin.md#L5236)|
@@ -4593,14 +6820,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |family gathering|sorashitekom|[L7946](elarin.md#L7946)|
 |family grave|soraresavi|[L12428](elarin.md#L12428)|
 |family grief|sorasoven|[L5288](elarin.md#L5288)|
+|family guesthouse|soratarole|[L20944](elarin.md#L20944)|
 |family heirloom|sorasolul|[L5267](elarin.md#L5267)|
 |family historian|sorathosem|[L5688](elarin.md#L5688)|
 |family history|soravelsen|[L12525](elarin.md#L12525)|
 |family holiday|sorarushika|[L1846](elarin.md#L1846)|
 |family home|soralar|[L1168](elarin.md#L1168)|
 |family language|sorarin|[L2669](elarin.md#L2669)|
+|family leave|sorakevini|[L18119](elarin.md#L18119)|
 |family meeting|soratinal|[L1170](elarin.md#L1170)|
 |family memoir|sorarushol|[L5059](elarin.md#L5059)|
+|family minivan|soratasuno|[L20648](elarin.md#L20648)|
 |family motto|soranotul|[L4999](elarin.md#L4999)|
 |family name|soranara|[L851](elarin.md#L851)|
 |family outcast|soranuroshal|[L8842](elarin.md#L8842)|
@@ -4622,6 +6852,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |family stereotype|sorasarolun|[L8828](elarin.md#L8828)|
 |family story|soralirael|[L1171](elarin.md#L1171)|
 |family stress|sorashosuma|[L7808](elarin.md#L7808)|
+|family suite|soratakuso|[L20986](elarin.md#L20986)|
 |family tent|soraromusil|[L9306](elarin.md#L9306)|
 |family theme|soranonem|[L5340](elarin.md#L5340)|
 |family therapist|sorakoturi|[L7888](elarin.md#L7888)|
@@ -4638,6 +6869,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |fan filter|lemothulthosivu|[L14125](elarin.md#L14125)|
 |fan motor|lemothulasan|[L14609](elarin.md#L14609)|
 |fan switch|lemothulvokuse|[L7601](elarin.md#L7601)|
+|fanfare|ronatu|[L15892](elarin.md#L15892)|
 |fang|kumoki|[L6227](elarin.md#L6227)|
 |fantasy (genre)|setil|[L3527](elarin.md#L3527)|
 |fantasy author|setilrothikam|[L13647](elarin.md#L13647)|
@@ -4649,7 +6881,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |far|talu|[L305](elarin.md#L305)|
 |farce|shivem|[L3448](elarin.md#L3448)|
 |fare|vara|[L042](elarin.md#L042)|
+|fare cap|valeko|[L16087](elarin.md#L16087)|
 |fare zone|thomutu|[L6897](elarin.md#L6897)|
+|fare zone boundary|thomututanavi|[L20276](elarin.md#L20276)|
+|fare zone map|thomututenai|[L20274](elarin.md#L20274)|
+|fare zone number|thomutuliriel|[L20275](elarin.md#L20275)|
+|farebox|taremi|[L16084](elarin.md#L16084)|
+|farebox slot|taremitinisu|[L20281](elarin.md#L20281)|
 |farewell|rekamol|[L2023](elarin.md#L2023)|
 |farewell banquet|rekamolnekis|[L5239](elarin.md#L5239)|
 |farewell gift|rekamolsakithu|[L5326](elarin.md#L5326)|
@@ -4671,6 +6909,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |farm terrace|kinumavishono|[L9950](elarin.md#L9950)|
 |farm tractor|kinumathushuto|[L9952](elarin.md#L9952)|
 |farm waste|kinumamevuru|[L11491](elarin.md#L11491)|
+|farm worker|kinumakamoti|[L16736](elarin.md#L16736)|
 |farmer|kenol|[L3302](elarin.md#L3302)|
 |farmer's almanac|kenolnakorun|[L8360](elarin.md#L8360)|
 |farmers' cooperative|kinumavukik|[L5834](elarin.md#L5834)|
@@ -4698,15 +6937,24 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |feather pillow|kesarrani|[L4588](elarin.md#L4588)|
 |feather shuttlecock|kesarrukemo|[L12705](elarin.md#L12705)|
 |fee|lisheval|[L1416](elarin.md#L1416)|
+|fee waiver|lishevallorise|[L20189](elarin.md#L20189)|
 |feed|shuthokil|[L1704](elarin.md#L1704)|
 |feed bag|temamuturi|[L12030](elarin.md#L12030)|
 |feed pail|menithukaro|[L4318](elarin.md#L4318)|
 |feed pellet|temamukomove|[L12134](elarin.md#L12134)|
 |feed trough|shuthokilanivo|[L9984](elarin.md#L9984)|
 |feedback|nutota|[L6428](elarin.md#L6428)|
+|feedback form|nutotavasinol|[L17572](elarin.md#L17572)|
 |feedback from the coach|nirelurnutota|[L8213](elarin.md#L8213)|
+|feedback letter|nutotarima|[L19825](elarin.md#L19825)|
+|feedback questionnaire|nutotakolese|[L17695](elarin.md#L17695)|
+|feedback request|nutotasevamo|[L19826](elarin.md#L19826)|
+|feedback session|nutotamateme|[L17181](elarin.md#L17181)|
+|feedback survey|nutotareviror|[L19943](elarin.md#L19943)|
 |feel|kiraun|[L511](elarin.md#L511)|
 |feeling (noun)|tethunan|[L2301](elarin.md#L2301)|
+|fellowship (academic)|kiramu|[L15008](elarin.md#L15008)|
+|fellowship application|kiramushunori|[L17583](elarin.md#L17583)|
 |felt (fabric)|kiromo|[L10331](elarin.md#L10331)|
 |felt cloth|rovithu|[L10515](elarin.md#L10515)|
 |felt doll|rovithusirakul|[L13554](elarin.md#L13554)|
@@ -4745,6 +6993,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |ferry deck|nisulatirim|[L5358](elarin.md#L5358)|
 |ferry departure|nisulakathivo|[L2759](elarin.md#L2759)|
 |ferry fare|nisulamara|[L2760](elarin.md#L2760)|
+|ferry gangway|nisulavokiro|[L20895](elarin.md#L20895)|
+|ferry jetty|nisulavuthel|[L20887](elarin.md#L20887)|
+|ferry lounge|nisulavisari|[L21404](elarin.md#L21404)|
 |ferry operator|nisulatoseri|[L9687](elarin.md#L9687)|
 |ferry pier|nisulathakon|[L5400](elarin.md#L5400)|
 |ferry pontoon|nisulathiromi|[L9339](elarin.md#L9339)|
@@ -4753,25 +7004,39 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |ferry ticket|nisulalirenai|[L2758](elarin.md#L2758)|
 |ferry waiting list|nisulavathusho|[L9695](elarin.md#L9695)|
 |ferryboat|nisulanava|[L9404](elarin.md#L9404)|
+|ferryman|tamake|[L16245](elarin.md#L16245)|
 |fertilizer|esite|[L6991](elarin.md#L6991)|
 |festival|sireshun|[L2250](elarin.md#L2250)|
 |festival banner|sireshunrukur|[L5268](elarin.md#L5268)|
 |festival bonfire|sireshunrevor|[L5276](elarin.md#L5276)|
+|festival brochure|sireshunsosirun|[L19459](elarin.md#L19459)|
+|festival budget|sireshunleravom|[L19460](elarin.md#L19460)|
 |festival concert|sireshunvikole|[L13584](elarin.md#L13584)|
 |festival costume|sireshunshetel|[L4895](elarin.md#L4895)|
+|festival crowd|sireshunnilatu|[L19456](elarin.md#L19456)|
 |festival dance|sireshunsethoshul|[L13135](elarin.md#L13135)|
 |festival date|sireshunvelir|[L13579](elarin.md#L13579)|
 |festival drum|sireshunverilum|[L4658](elarin.md#L4658)|
+|festival gate|sireshunalkivo|[L19454](elarin.md#L19454)|
+|festival guide|sireshunnukonu|[L19918](elarin.md#L19918)|
 |festival logo|sireshunrevoki|[L13709](elarin.md#L13709)|
+|festival map|sireshuntenai|[L19453](elarin.md#L19453)|
 |festival meal|sireshunnorae|[L13136](elarin.md#L13136)|
 |festival organizer|sireshunshikone|[L13582](elarin.md#L13582)|
 |festival parade|sireshunrokun|[L5836](elarin.md#L5836)|
 |festival poster|sireshunsumoki|[L13413](elarin.md#L13413)|
 |festival prize|sireshunnituthe|[L13583](elarin.md#L13583)|
 |festival program|sireshunnimite|[L13580](elarin.md#L13580)|
+|festival schedule|sireshunviloku|[L19452](elarin.md#L19452)|
+|festival site|sireshunsikoshe|[L19451](elarin.md#L19451)|
 |festival song|sireshunmeral|[L4802](elarin.md#L4802)|
+|festival sponsor|sireshuntuluk|[L19458](elarin.md#L19458)|
 |festival stage|sireshunloshate|[L4888](elarin.md#L4888)|
+|festival tent|sireshunromusil|[L19455](elarin.md#L19455)|
 |festival ticket|sireshunlirenai|[L13581](elarin.md#L13581)|
+|festival volunteer|sireshuntanithe|[L19457](elarin.md#L19457)|
+|festival wristband|sireshunnusale|[L19917](elarin.md#L19917)|
+|festivity|romosi|[L15847](elarin.md#L15847)|
 |feta|maleso|[L6104](elarin.md#L6104)|
 |fever|sairaen|[L207](elarin.md#L207)|
 |fever medicine|sairaenlema|[L7813](elarin.md#L7813)|
@@ -4796,10 +7061,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |field path|sivaluvia|[L4125](elarin.md#L4125)|
 |field stile|sivaluvusheno|[L9121](elarin.md#L9121)|
 |field windbreak|sivalutuvuve|[L9946](elarin.md#L9946)|
+|fieldwork|musame|[L15099](elarin.md#L15099)|
 |fig|leshu|[L3013](elarin.md#L3013)|
 |fig preserves|leshusukavil|[L4031](elarin.md#L4031)|
 |fig sauce|leshulenoku|[L4635](elarin.md#L4635)|
 |fig tree|leshumilu|[L4043](elarin.md#L4043)|
+|figure (number)|rovese|[L15955](elarin.md#L15955)|
 |figurine|nemokol|[L6655](elarin.md#L6655)|
 |file (digital)|vikusto|[L674](elarin.md#L674)|
 |file (tool)|vishes|[L3766](elarin.md#L3766)|
@@ -4808,6 +7075,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |file list|vikustolerai|[L2986](elarin.md#L2986)|
 |file name|vikustonara|[L1991](elarin.md#L1991)|
 |file size|vikustoteramu|[L2984](elarin.md#L2984)|
+|filibuster|rilaki|[L15994](elarin.md#L15994)|
 |fill|rethasi|[L1279](elarin.md#L1279)|
 |fillet|lemusha|[L6327](elarin.md#L6327)|
 |filling (food)|mirura|[L6310](elarin.md#L6310)|
@@ -4832,6 +7100,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |finch|kavila|[L10165](elarin.md#L10165)|
 |find|renaer|[L488](elarin.md#L488)|
 |fine (penalty)|ruthaki|[L1431](elarin.md#L1431)|
+|fine appeal|ruthakirovuki|[L18740](elarin.md#L18740)|
+|fine notice|ruthakisuvalu|[L18739](elarin.md#L18739)|
+|fine payment|ruthakirushelim|[L18738](elarin.md#L18738)|
+|fine print|revini|[L15916](elarin.md#L15916)|
 |finger|ikuto|[L586](elarin.md#L586)|
 |finger fracture|ikutovushito|[L7771](elarin.md#L7771)|
 |finger pain|ikutosuren|[L7744](elarin.md#L7744)|
@@ -4846,6 +7118,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |fire alarm|sairluthivol|[L2831](elarin.md#L2831)|
 |fire brick|sairroveshu|[L12160](elarin.md#L12160)|
 |fire clay|sairkumo|[L11250](elarin.md#L11250)|
+|fire department|sairsomelu|[L19440](elarin.md#L19440)|
 |fire detector|sairlaviru|[L14726](elarin.md#L14726)|
 |fire door|sairlenaer|[L13997](elarin.md#L13997)|
 |fire dragon|sairsenelo|[L8852](elarin.md#L8852)|
@@ -4855,11 +7128,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |fire hazard|sairthusoti|[L9573](elarin.md#L9573)|
 |fire hose|sairnuthotal|[L14028](elarin.md#L14028)|
 |fire hydrant|sairthushuthe|[L9859](elarin.md#L9859)|
+|fire inspection|sairtutiki|[L19437](elarin.md#L19437)|
 |fire ladder|sairrilame|[L14319](elarin.md#L14319)|
 |fire nozzle|sairarusa|[L14156](elarin.md#L14156)|
 |fire pit|thesheki|[L6772](elarin.md#L6772)|
 |fire pump|sairrasushom|[L14166](elarin.md#L14166)|
+|fire safety|sairiseme|[L19438](elarin.md#L19438)|
 |fire siren|sairtuthevo|[L9560](elarin.md#L9560)|
+|fire station|sairrelai|[L19439](elarin.md#L19439)|
 |fire tower|sairteten|[L11521](elarin.md#L11521)|
 |fire wall|sairtaren|[L13883](elarin.md#L13883)|
 |fire warning|sairlemotha|[L11516](elarin.md#L11516)|
@@ -4868,6 +7144,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |fireplace|lukenu|[L6164](elarin.md#L6164)|
 |firewood|visoka|[L6769](elarin.md#L6769)|
 |fireworks|navul|[L3627](elarin.md#L3627)|
+|first class|tasiki|[L16124](elarin.md#L16124)|
+|first class carriage|tasikitaviro|[L20379](elarin.md#L20379)|
+|first class fare|tasikivara|[L20466](elarin.md#L20466)|
+|first class lounge|tasikivisari|[L20465](elarin.md#L20465)|
+|first class passenger|tasikimishokun|[L20464](elarin.md#L20464)|
+|first class seat|tasikilokesh|[L20463](elarin.md#L20463)|
+|first class ticket|tasikilirenai|[L20462](elarin.md#L20462)|
 |first person|enasetiser|[L8059](elarin.md#L8059)|
 |fish|tori|[L251](elarin.md#L251)|
 |fish bait|torivutivo|[L9383](elarin.md#L9383)|
@@ -4927,6 +7210,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |fishing season|lomutemeshuva|[L11419](elarin.md#L11419)|
 |fishing tackle|lomutethovune|[L9391](elarin.md#L9391)|
 |fishing weight|lomutevutatho|[L9389](elarin.md#L9389)|
+|fishing wharf|lomutetisori|[L20889](elarin.md#L20889)|
 |fit (clothes)|sothuri|[L1450](elarin.md#L1450)|
 |fitting|vikasu|[L10833](elarin.md#L10833)|
 |five|lem|[L144](elarin.md#L144)|
@@ -4949,6 +7233,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |flannel shirt|kokitamila|[L7672](elarin.md#L7672)|
 |flare (signal)|tekite|[L6880](elarin.md#L6880)|
 |flashback|riren|[L3522](elarin.md#L3522)|
+|flashcard|muline|[L15231](elarin.md#L15231)|
 |flashforward|rarumon|[L6618](elarin.md#L6618)|
 |flashforward scene|rarumontimevo|[L8812](elarin.md#L8812)|
 |flashlight|tarishu|[L1353](elarin.md#L1353)|
@@ -4964,29 +7249,53 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |fleet|ulir|[L3682](elarin.md#L3682)|
 |fleet commander|ulirvekaso|[L5382](elarin.md#L5382)|
 |fleet maintenance|ulirthiloro|[L9850](elarin.md#L9850)|
+|flexibility|mevaka|[L15353](elarin.md#L15353)|
 |flexible|thuvuma|[L10955](elarin.md#L10955)|
+|flexible booking|thuvumakoshem|[L20518](elarin.md#L20518)|
 |flexible conduit|thuvumathuvuki|[L14263](elarin.md#L14263)|
 |flexible coupling|thuvumaotuva|[L14084](elarin.md#L14084)|
+|flexible date|thuvumavelir|[L20519](elarin.md#L20519)|
 |flexible duct|thuvumatoneto|[L14211](elarin.md#L14211)|
+|flexible fare|thuvumavara|[L20517](elarin.md#L20517)|
 |flexible hose|thuvumanuthotal|[L14036](elarin.md#L14036)|
 |flexible pipe|thuvumamakure|[L14022](elarin.md#L14022)|
+|flexible schedule|thuvumaviloku|[L17669](elarin.md#L17669)|
+|flexible ticket|thuvumalirenai|[L20516](elarin.md#L20516)|
 |flexible tube|thuvumalikosi|[L13768](elarin.md#L13768)|
 |Flight|Aertal|[L014](elarin.md#L014)|
+|flight alert|aertaltamelu|[L21451](elarin.md#L21451)|
 |flight cancellation|kavuruateme|[L9698](elarin.md#L9698)|
+|flight crew|aertalthenem|[L21445](elarin.md#L21445)|
 |flight delay|kavuruoshan|[L2763](elarin.md#L2763)|
+|flight duration|aertalmosolu|[L21448](elarin.md#L21448)|
+|flight insurance|aertalmuvesho|[L21453](elarin.md#L21453)|
+|flight itinerary|aertalthanishi|[L20186](elarin.md#L20186)|
 |flight manifest|aertalaliro|[L14905](elarin.md#L14905)|
+|flight number|aertalliriel|[L21443](elarin.md#L21443)|
+|flight overbooking|aertaltesole|[L20061](elarin.md#L20061)|
+|flight rebooking|aertaltalino|[L20548](elarin.md#L20548)|
+|flight refund|aertallutevin|[L21450](elarin.md#L21450)|
+|flight rerouting|aertaltenori|[L21341](elarin.md#L21341)|
 |flight reservation|kavurukoshem|[L2762](elarin.md#L2762)|
+|flight schedule|aertalviloku|[L21446](elarin.md#L21446)|
 |flight simulation|aertalsorutin|[L8283](elarin.md#L8283)|
+|flight status|aertaltavero|[L21447](elarin.md#L21447)|
+|flight time|aertalvel|[L21444](elarin.md#L21444)|
+|flight upgrade|aertalvatuse|[L21449](elarin.md#L21449)|
+|flight voucher|aertalsevota|[L21452](elarin.md#L21452)|
 |flight waiting list|kavuruvathusho|[L9696](elarin.md#L9696)|
+|flight waitlist|aertalteluve|[L20554](elarin.md#L20554)|
 |flint|mamel|[L3118](elarin.md#L3118)|
 |flint knife|mamelkiri|[L4513](elarin.md#L4513)|
 |flipper|melemi|[L10228](elarin.md#L10228)|
 |flipper (swimming)|tokeshi|[L6799](elarin.md#L6799)|
 |flirt|nathito|[L2115](elarin.md#L2115)|
+|float (parade)|rukuni|[L15889](elarin.md#L15889)|
 |float device|thuveri|[L10840](elarin.md#L10840)|
 |flock|kamu|[L3234](elarin.md#L3234)|
 |flood|letun|[L3127](elarin.md#L3127)|
 |flood alarm|letunluthivol|[L14732](elarin.md#L14732)|
+|flood alert|letunnutamu|[L19896](elarin.md#L19896)|
 |flood barricade|letuntuthusi|[L9617](elarin.md#L9617)|
 |flood barrier|letuntovavi|[L14275](elarin.md#L14275)|
 |flood debris|letuntakama|[L9877](elarin.md#L9877)|
@@ -5070,6 +7379,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |fly larva|lekonkuniru|[L11615](elarin.md#L11615)|
 |fly lure|lekonthutami|[L9388](elarin.md#L9388)|
 |fly reel|lekontothimi|[L9395](elarin.md#L9395)|
+|flyer (handbill)|nuluno|[L15895](elarin.md#L15895)|
+|flyer design|nulunosukonil|[L19644](elarin.md#L19644)|
+|flyer distribution|nulunonaloke|[L19645](elarin.md#L19645)|
+|flyer text|nulunosarimen|[L19646](elarin.md#L19646)|
 |flyleaf|reseshi|[L10660](elarin.md#L10660)|
 |flyleaf inscription|reseshinuris|[L13456](elarin.md#L13456)|
 |flywheel|vumeno|[L10817](elarin.md#L10817)|
@@ -5082,6 +7395,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |foam insulation|ketilokome|[L12202](elarin.md#L12202)|
 |foam rubber|ketithusovu|[L13845](elarin.md#L13845)|
 |foam sheet|ketivilivu|[L13741](elarin.md#L13741)|
+|foam sleeping mat|ketivulinu|[L21145](elarin.md#L21145)|
 |foam strip|ketivomeka|[L13753](elarin.md#L13753)|
 |foam surfboard|ketivishera|[L9371](elarin.md#L9371)|
 |fodder|temamu|[L6999](elarin.md#L6999)|
@@ -5092,7 +7406,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |fold|lothutem|[L1268](elarin.md#L1268)|
 |folder|masher|[L675](elarin.md#L675)|
 |folder name|mashernara|[L2988](elarin.md#L2988)|
+|folding|tirovu|[L16393](elarin.md#L16393)|
+|folding armrest|tirovutevune|[L20431](elarin.md#L20431)|
 |folding chair|lothutemnavi|[L7660](elarin.md#L7660)|
+|folding footrest|tirovukinare|[L20438](elarin.md#L20438)|
+|folding kick scooter|tirovutuleki|[L20675](elarin.md#L20675)|
+|folding stroller|tirovuterivi|[L20119](elarin.md#L20119)|
+|folding tray table|tirovuvikoru|[L20442](elarin.md#L20442)|
+|folding trekking pole|tirovuverutu|[L21154](elarin.md#L21154)|
 |folk ballad|sonasnuves|[L4812](elarin.md#L4812)|
 |folk concert|sonasvikole|[L4781](elarin.md#L4781)|
 |folk dance|sonasnalis|[L4914](elarin.md#L4914)|
@@ -5107,6 +7428,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |folk song poetry|sonasnurivo|[L4960](elarin.md#L4960)|
 |folklore|shethus|[L3507](elarin.md#L3507)|
 |follow|lani|[L478](elarin.md#L478)|
+|follow-up|konimu|[L15505](elarin.md#L15505)|
+|follow-up email|konimusiram|[L17604](elarin.md#L17604)|
 |follower (online)|nakose|[L6598](elarin.md#L6598)|
 |follower count|nakosetamivo|[L8754](elarin.md#L8754)|
 |follower list|nakoselerai|[L8753](elarin.md#L8753)|
@@ -5117,14 +7440,27 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |food|meni|[L239](elarin.md#L239)|
 |food aid|menitheshuk|[L5740](elarin.md#L5740)|
 |food allergy|menioshenu|[L1159](elarin.md#L1159)|
+|food bank|seveku|[L15840](elarin.md#L15840)|
+|food bank coordinator|sevekulokuvu|[L19915](elarin.md#L19915)|
+|food bank delivery|sevekunokalin|[L19152](elarin.md#L19152)|
+|food bank donation|sevekuvelisom|[L19149](elarin.md#L19149)|
+|food bank fund|sevekuvusu|[L19916](elarin.md#L19916)|
+|food bank queue|sevekunulasho|[L19150](elarin.md#L19150)|
+|food bank shelf|sevekusovika|[L19151](elarin.md#L19151)|
+|food bank volunteer|sevekutanithe|[L19148](elarin.md#L19148)|
 |food box|menisorna|[L784](elarin.md#L784)|
+|food collection|menianima|[L19147](elarin.md#L19147)|
 |food compost|menimeman|[L12025](elarin.md#L12025)|
 |food contamination|menikothonu|[L11482](elarin.md#L11482)|
+|food distribution|meninaloke|[L19144](elarin.md#L19144)|
+|food donation|menivelisom|[L19146](elarin.md#L19146)|
 |food festival|menisireshun|[L5219](elarin.md#L5219)|
 |food offering|menirunul|[L5263](elarin.md#L5263)|
+|food parcel|menishosunil|[L19145](elarin.md#L19145)|
 |food processing|menikovoto|[L12306](elarin.md#L12306)|
 |food ration|menivemus|[L5476](elarin.md#L5476)|
 |food storage|menimaruve|[L11904](elarin.md#L11904)|
+|food voucher|menisevota|[L19143](elarin.md#L19143)|
 |food waste|menimevuru|[L11484](elarin.md#L11484)|
 |foot|tariun|[L192](elarin.md#L192)|
 |foot balm|tariunkuthove|[L7825](elarin.md#L7825)|
@@ -5152,12 +7488,18 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |ford (river)|lokir|[L3097](elarin.md#L3097)|
 |ford stepping stone|lokirthukite|[L9133](elarin.md#L9133)|
 |forecast (weather)|telivu|[L6825](elarin.md#L6825)|
+|foreclosure|samuri|[L15725](elarin.md#L15725)|
+|foreclosure hearing|samurinevere|[L19270](elarin.md#L19270)|
+|foreclosure notice|samurisuvalu|[L19269](elarin.md#L19269)|
 |foreground|nosunal|[L6679](elarin.md#L6679)|
 |foreground color|nosunallanai|[L8997](elarin.md#L8997)|
 |foreground figure|nosunalilan|[L8996](elarin.md#L8996)|
 |foreground tree|nosunalmilu|[L8998](elarin.md#L8998)|
 |forehead|lethomi|[L976](elarin.md#L976)|
 |forehead thermometer|lethominaveshu|[L7844](elarin.md#L7844)|
+|foreign|varimo|[L16476](elarin.md#L16476)|
+|foreign holidaymaker|varimovitose|[L21188](elarin.md#L21188)|
+|foreman|lasiku|[L15302](elarin.md#L15302)|
 |foreshadowing|talan|[L3945](elarin.md#L3945)|
 |forest|loraen|[L296](elarin.md#L296)|
 |forest animal|loraenkalia|[L2723](elarin.md#L2723)|
@@ -5178,6 +7520,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |forest habitat|loraenlakuva|[L11331](elarin.md#L11331)|
 |forest hike|loraenvorevo|[L9150](elarin.md#L9150)|
 |forest lake|loraensanai|[L4169](elarin.md#L4169)|
+|forest lodge|loraenvesaro|[L20956](elarin.md#L20956)|
 |forest map|loraentenai|[L11116](elarin.md#L11116)|
 |forest path|loraenvia|[L1866](elarin.md#L1866)|
 |forest pest|loraenmutheno|[L12018](elarin.md#L12018)|
@@ -5195,6 +7538,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |forest survey|loraenthikeno|[L9042](elarin.md#L9042)|
 |forest trailhead|loraenethatu|[L9136](elarin.md#L9136)|
 |forest valley|loraenlekasom|[L4163](elarin.md#L4163)|
+|forest waterfall trail|loraentoniki|[L21279](elarin.md#L21279)|
 |forest zone|loraenkasoru|[L11329](elarin.md#L11329)|
 |foreword|nikano|[L6489](elarin.md#L6489)|
 |forge (workplace)|tavan|[L3764](elarin.md#L3764)|
@@ -5223,6 +7567,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |fossil|lukale|[L10056](elarin.md#L10056)|
 |fossil specimen|lukalelonumo|[L11063](elarin.md#L11063)|
 |foster care|menera|[L6284](elarin.md#L6284)|
+|foster care agency|meneranukuli|[L19100](elarin.md#L19100)|
+|foster care case|menerarenoto|[L19101](elarin.md#L19101)|
 |foster child|meneramira|[L7906](elarin.md#L7906)|
 |foster family|menerasora|[L7921](elarin.md#L7921)|
 |foster father|meneraata|[L7898](elarin.md#L7898)|
@@ -5231,7 +7577,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |foster sibling|meneraneli|[L7911](elarin.md#L7911)|
 |foul (sport)|tishis|[L3930](elarin.md#L3930)|
 |foundation|thiveve|[L10732](elarin.md#L10732)|
+|foundation (organization)|ravuta|[L15828](elarin.md#L15828)|
+|foundation board|ravutaresele|[L18998](elarin.md#L18998)|
 |foundation depth|thivevekunolo|[L14947](elarin.md#L14947)|
+|foundation fund|ravutavusu|[L19000](elarin.md#L19000)|
+|foundation grant|ravutathikir|[L18999](elarin.md#L18999)|
 |foundation pile|thivevethisonu|[L13932](elarin.md#L13932)|
 |foundation slab|thivevememoto|[L13780](elarin.md#L13780)|
 |foundation trench|thivevethimosi|[L14269](elarin.md#L14269)|
@@ -5255,16 +7605,23 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |frame (picture)|sokon|[L3586](elarin.md#L3586)|
 |frame (structure)|noroti|[L10540](elarin.md#L10540)|
 |frame drum|sokonverilum|[L4654](elarin.md#L4654)|
+|fraud|retiva|[L15710](elarin.md#L15710)|
 |freckle|litino|[L6234](elarin.md#L6234)|
 |free (no cost)|terukal|[L734](elarin.md#L734)|
+|free audio guide|terukaltasele|[L21216](elarin.md#L21216)|
 |free kick|ruvoli|[L10447](elarin.md#L10447)|
 |free kick technique|ruvolisekuno|[L12687](elarin.md#L12687)|
 |freedom|vite|[L3861](elarin.md#L3861)|
 |freedom of speech|vanivite|[L5799](elarin.md#L5799)|
+|freelancer|lutuma|[L15307](elarin.md#L15307)|
 |freestyle (sport)|thesothu|[L6824](elarin.md#L6824)|
 |freestyle skiing|titotethesothu|[L9436](elarin.md#L9436)|
 |freestyle snowboard|thesothuathile|[L9424](elarin.md#L9424)|
 |freestyle snowboarding|athilethesothu|[L9437](elarin.md#L9437)|
+|freeway|tekelo|[L16189](elarin.md#L16189)|
+|freeway entrance|tekelovaroku|[L20716](elarin.md#L20716)|
+|freeway exit|tekelooshita|[L20717](elarin.md#L20717)|
+|freeway interchange|tekelovukulo|[L20718](elarin.md#L20718)|
 |freeze|malethon|[L1692](elarin.md#L1692)|
 |freeze (weather)|telumo|[L6855](elarin.md#L6855)|
 |freezer|vimaro|[L1019](elarin.md#L1019)|
@@ -5274,6 +7631,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |freight|titura|[L10863](elarin.md#L10863)|
 |freight depot|titurathunuko|[L14892](elarin.md#L14892)|
 |freight manifest|tituraaliro|[L14902](elarin.md#L14902)|
+|freight railhead|tituraverali|[L20384](elarin.md#L20384)|
 |freight rate|oran|[L3702](elarin.md#L3702)|
 |freight shipment|tituravunase|[L14899](elarin.md#L14899)|
 |freight siding|evoriraso|[L9714](elarin.md#L9714)|
@@ -5284,8 +7642,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |frequency|thesane|[L10890](elarin.md#L10890)|
 |frequency converter|thesanethesuli|[L14767](elarin.md#L14767)|
 |frequency meter|thesanetikuto|[L14184](elarin.md#L14184)|
+|frequent flyer|vurule|[L16150](elarin.md#L16150)|
+|frequent flyer card|vurulekarel|[L20571](elarin.md#L20571)|
+|frequent flyer number|vuruleliriel|[L20570](elarin.md#L20570)|
+|frequent flyer program|vuruletavuke|[L20569](elarin.md#L20569)|
+|frequent flyer status|vuruletavero|[L20572](elarin.md#L20572)|
 |fresco|rothis|[L3579](elarin.md#L3579)|
 |fresh (food)|vesotu|[L1090](elarin.md#L1090)|
+|freshman|lasive|[L15116](elarin.md#L15116)|
+|freshman orientation|lasiveloraka|[L17292](elarin.md#L17292)|
 |fret (instrument)|nolar|[L3360](elarin.md#L3360)|
 |friction|thuvune|[L10970](elarin.md#L10970)|
 |fridge|tureko|[L628](elarin.md#L628)|
@@ -5304,7 +7669,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |frog species|kishomatoke|[L11372](elarin.md#L11372)|
 |frogspawn|kisholenaun|[L4357](elarin.md#L4357)|
 |from|su|[L059](elarin.md#L059)|
+|front (vehicle)|vikuti|[L16445](elarin.md#L16445)|
 |front (weather)|kurite|[L10113](elarin.md#L10113)|
+|front mudguard|vikutieshile|[L20697](elarin.md#L20697)|
 |frontispiece|rothamo|[L10658](elarin.md#L10658)|
 |frost|kushu|[L3122](elarin.md#L3122)|
 |frost warning|kushulemotha|[L9593](elarin.md#L9593)|
@@ -5336,6 +7703,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |fruit syrup|maraimaketo|[L7307](elarin.md#L7307)|
 |fruit tart|maraimishoke|[L7338](elarin.md#L7338)|
 |fruit topping|maraikonuli|[L7257](elarin.md#L7257)|
+|fruit trail mix|maraitasumu|[L21158](elarin.md#L21158)|
 |fruit tray|maraithelanu|[L7990](elarin.md#L7990)|
 |fruit tree|maraimilu|[L841](elarin.md#L841)|
 |fruit yield|maraikevalo|[L11901](elarin.md#L11901)|
@@ -5358,6 +7726,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |fuel pressure|valoshinmokivo|[L14921](elarin.md#L14921)|
 |fuel pump|valoshinrasushom|[L12349](elarin.md#L12349)|
 |fuel regulator|valoshinthirume|[L14754](elarin.md#L14754)|
+|fuel surcharge|valoshintovalu|[L20537](elarin.md#L20537)|
 |fuel tank|valoshinteviki|[L14138](elarin.md#L14138)|
 |fuel truck|valoshinvokita|[L14857](elarin.md#L14857)|
 |fuel valve|valoshinsunalo|[L14040](elarin.md#L14040)|
@@ -5366,8 +7735,41 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |fugitive's tale|nosaselirael|[L8850](elarin.md#L8850)|
 |fugue|serem|[L3388](elarin.md#L3388)|
 |full|senaun|[L441](elarin.md#L441)|
+|full board|vasomi|[L16273](elarin.md#L16273)|
+|full board option|vasomishitaro|[L21047](elarin.md#L21047)|
+|full board package|vasomivanari|[L21048](elarin.md#L21048)|
+|full board rate|vasomivarile|[L21046](elarin.md#L21046)|
+|full-fare|tusevu|[L16142](elarin.md#L16142)|
+|full-fare passenger|tusevumishokun|[L20536](elarin.md#L20536)|
+|full-fare ticket|tusevulirenai|[L20535](elarin.md#L20535)|
+|full-time|lemuvi|[L15428](elarin.md#L15428)|
+|full-time contract|lemuviotaru|[L17733](elarin.md#L17733)|
+|full-time employee|lemuvisavokun|[L16718](elarin.md#L16718)|
+|full-time student|lemuviselin|[L16751](elarin.md#L16751)|
+|full-time worker|lemuvikamoti|[L16729](elarin.md#L16729)|
+|fully booked|tusori|[L16369](elarin.md#L16369)|
+|fully booked flight|tusoriaertal|[L21401](elarin.md#L21401)|
+|fully booked hotel|tusorituran|[L21400](elarin.md#L21400)|
+|fully booked tour|tusorikathetu|[L21402](elarin.md#L21402)|
 |fun (noun)|shuvile|[L2292](elarin.md#L2292)|
 |fund (money)|vusu|[L3877](elarin.md#L3877)|
+|fund (verb)|rumito|[L15971](elarin.md#L15971)|
+|funding|rakore|[L15606](elarin.md#L15606)|
+|funding decision|rakoresekavim|[L18754](elarin.md#L18754)|
+|funding request|rakoresevamo|[L18753](elarin.md#L18753)|
+|funding source|rakoreriluka|[L18755](elarin.md#L18755)|
+|fundraiser (event)|nukini|[L15858](elarin.md#L15858)|
+|fundraiser invitation|nukinikaleshi|[L19890](elarin.md#L19890)|
+|fundraiser sponsor|nukinituluk|[L19892](elarin.md#L19892)|
+|fundraiser ticket|nukinilirenai|[L19889](elarin.md#L19889)|
+|fundraiser venue|nukinisinatum|[L19891](elarin.md#L19891)|
+|fundraising|nakuvo|[L15696](elarin.md#L15696)|
+|fundraising auction|nakuvorimovo|[L18974](elarin.md#L18974)|
+|fundraising campaign|nakuvosatesu|[L18970](elarin.md#L18970)|
+|fundraising concert|nakuvovikole|[L18973](elarin.md#L18973)|
+|fundraising dinner|nakuvosavel|[L18972](elarin.md#L18972)|
+|fundraising event|nakuvolatushil|[L18971](elarin.md#L18971)|
+|fundraising team|nakuvothineru|[L18975](elarin.md#L18975)|
 |funeral|noshil|[L3608](elarin.md#L3608)|
 |funeral bell|noshilsisheko|[L13576](elarin.md#L13576)|
 |funeral ceremony|noshiltileko|[L13122](elarin.md#L13122)|
@@ -5401,6 +7803,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |gable|tivivo|[L10736](elarin.md#L10736)|
 |gable roof|tivivoserin|[L13892](elarin.md#L13892)|
 |gaiter|vetheshe|[L6774](elarin.md#L6774)|
+|gala|rukumi|[L15851](elarin.md#L15851)|
+|gala concert|rukumivikole|[L19517](elarin.md#L19517)|
+|gala dinner|rukumisavel|[L19515](elarin.md#L19515)|
+|gala invitation|rukumikaleshi|[L19518](elarin.md#L19518)|
+|gala ticket|rukumilirenai|[L19516](elarin.md#L19516)|
 |galaxy|kamiki|[L10034](elarin.md#L10034)|
 |galaxy map|kamikitenai|[L11101](elarin.md#L11101)|
 |gale|ushimu|[L6835](elarin.md#L6835)|
@@ -5429,8 +7836,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |game soundtrack|kivamurenate|[L13201](elarin.md#L13201)|
 |game strategy|kivamusanarul|[L8326](elarin.md#L8326)|
 |game trailer|kivamusalishe|[L13188](elarin.md#L13188)|
+|gangway|vokiro|[L16235](elarin.md#L16235)|
+|gangway entrance|vokirovaroku|[L20894](elarin.md#L20894)|
+|gangway rail|vokirovamine|[L20893](elarin.md#L20893)|
 |gantry|vukane|[L10765](elarin.md#L10765)|
 |gantry crane|vukanearana|[L14294](elarin.md#L14294)|
+|gantry sign|vukaneluretha|[L20748](elarin.md#L20748)|
 |garage|kivuta|[L1004](elarin.md#L1004)|
 |garage door|kivutalenaer|[L1766](elarin.md#L1766)|
 |garage drain|kivutatasevu|[L14201](elarin.md#L14201)|
@@ -5439,7 +7850,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |garage lock|kivutasokethu|[L7615](elarin.md#L7615)|
 |garage roof|kivutaserin|[L13889](elarin.md#L13889)|
 |garage window|kivutaliren|[L13992](elarin.md#L13992)|
+|garbage|nakavo|[L15777](elarin.md#L15777)|
+|garbage bag|nakavoturi|[L19394](elarin.md#L19394)|
+|garbage bin|nakavouvute|[L19395](elarin.md#L19395)|
 |garbage collection|nuthevianima|[L9894](elarin.md#L9894)|
+|garbage day|nakavosul|[L19398](elarin.md#L19398)|
+|garbage fee|nakavolisheval|[L19396](elarin.md#L19396)|
+|garbage service|nakavotilesha|[L19397](elarin.md#L19397)|
 |garbage truck|nuthevivokita|[L1914](elarin.md#L1914)|
 |garden|senuva|[L965](elarin.md#L965)|
 |garden bench|senuvashiroman|[L2524](elarin.md#L2524)|
@@ -5513,6 +7930,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |gas hose|thakeronuthotal|[L14025](elarin.md#L14025)|
 |gas kiln|thakerokemor|[L14452](elarin.md#L14452)|
 |gas lamp|thakeronorai|[L9317](elarin.md#L9317)|
+|gas leak|thakerotukivo|[L19377](elarin.md#L19377)|
 |gas line|thakerotalir|[L14845](elarin.md#L14845)|
 |gas meter|thakerotikuto|[L14177](elarin.md#L14177)|
 |gas mixture|kusanikuremi|[L11031](elarin.md#L11031)|
@@ -5524,6 +7942,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |gas pressure|kusanimokivo|[L11133](elarin.md#L11133)|
 |gas regulator|thakerothirume|[L14750](elarin.md#L14750)|
 |gas sensor|kusanitevim|[L11081](elarin.md#L11081)|
+|gas service|thakerotilesha|[L19378](elarin.md#L19378)|
 |gas stove|thakerolumevo|[L2521](elarin.md#L2521)|
 |gas tail|kusanimitur|[L11095](elarin.md#L11095)|
 |gas torch|thakerovenona|[L14442](elarin.md#L14442)|
@@ -5541,11 +7960,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |gate|alkivo|[L555](elarin.md#L555)|
 |gate arch|alkivovoshor|[L5540](elarin.md#L5540)|
 |gate checkpoint|alkivovesem|[L5505](elarin.md#L5505)|
+|gate closure|alkivotemuto|[L21495](elarin.md#L21495)|
 |gate handle|alkivorukina|[L14004](elarin.md#L14004)|
 |gate hinge|alkivoniloshul|[L7619](elarin.md#L7619)|
 |gate key|alkivoselar|[L7621](elarin.md#L7621)|
 |gate latch|alkivolether|[L4508](elarin.md#L4508)|
 |gate lock|alkivosokethu|[L7616](elarin.md#L7616)|
+|gate number|alkivoliriel|[L21494](elarin.md#L21494)|
+|gate screen|alkivoniraun|[L21496](elarin.md#L21496)|
 |gate tower|alkivoteten|[L5578](elarin.md#L5578)|
 |gatehouse|alkivolar|[L5577](elarin.md#L5577)|
 |gathering|shitekom|[L2256](elarin.md#L2256)|
@@ -5554,11 +7976,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |gauze bandage|livoshukanuvo|[L7835](elarin.md#L7835)|
 |gazetteer|nuvike|[L6464](elarin.md#L6464)|
 |gear (cog)|vakim|[L3888](elarin.md#L3888)|
+|gear (equipment)|tinomo|[L16371](elarin.md#L16371)|
 |gear coupling|vakimotuva|[L14082](elarin.md#L14082)|
 |gear motor|vakimasan|[L14611](elarin.md#L14611)|
 |gear pump|vakimrasushom|[L14173](elarin.md#L14173)|
 |gear shaft|vakimvitovu|[L14572](elarin.md#L14572)|
 |gearbox|vakimsorna|[L5854](elarin.md#L5854)|
+|gearshift|tokere|[L16228](elarin.md#L16228)|
+|gearshift knob|tokeretireli|[L20863](elarin.md#L20863)|
 |gearshift lever|vakimemo|[L5855](elarin.md#L5855)|
 |gecko|lothono|[L10187](elarin.md#L10187)|
 |gelatin|lulevo|[L6108](elarin.md#L6108)|
@@ -5577,6 +8002,16 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |genre fiction|semamonkuramil|[L8796](elarin.md#L8796)|
 |gentle|suthema|[L2315](elarin.md#L2315)|
 |gently|seni|[L127](elarin.md#L127)|
+|geography|moluso|[L15062](elarin.md#L15062)|
+|geography class|molusorasose|[L17158](elarin.md#L17158)|
+|geography lesson|molusolanel|[L17345](elarin.md#L17345)|
+|geography professor|molusokovela|[L16528](elarin.md#L16528)|
+|geography student|molusoselin|[L16760](elarin.md#L16760)|
+|geography teacher|molusomaren|[L16503](elarin.md#L16503)|
+|geography worksheet|molusoruresor|[L17491](elarin.md#L17491)|
+|geometry|mevota|[L15059](elarin.md#L15059)|
+|geometry teacher|mevotamaren|[L16511](elarin.md#L16511)|
+|geometry worksheet|mevotaruresor|[L17493](elarin.md#L17493)|
 |gerund|sivonel|[L6353](elarin.md#L6353)|
 |gerund clause|sivonelrikitil|[L8037](elarin.md#L8037)|
 |gerund phrase|sivonelshituthem|[L8035](elarin.md#L8035)|
@@ -5584,6 +8019,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |gesture of affection|nishinroshan|[L5298](elarin.md#L5298)|
 |gesture of thanks|sheshanroshan|[L5299](elarin.md#L5299)|
 |get off (vehicle)|thesulon|[L1563](elarin.md#L1563)|
+|getaway|venaso|[L16317](elarin.md#L16317)|
 |ghost|moshus|[L3949](elarin.md#L3949)|
 |ghost play|moshusthekotum|[L5961](elarin.md#L5961)|
 |ghost story|moshuslirael|[L5953](elarin.md#L5953)|
@@ -5622,6 +8058,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |girl|thinashom|[L2185](elarin.md#L2185)|
 |girlfriend|lotisha|[L2198](elarin.md#L2198)|
 |give|tava|[L072](elarin.md#L072)|
+|given name|neroti|[L15594](elarin.md#L15594)|
 |glacial lake|lumonsanai|[L4143](elarin.md#L4143)|
 |glacial valley|lumonlekasom|[L4182](elarin.md#L4182)|
 |glacier|lumon|[L3109](elarin.md#L3109)|
@@ -5630,6 +8067,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |glacier map|lumontenai|[L11118](elarin.md#L11118)|
 |glacier traverse|lumontitavo|[L9164](elarin.md#L9164)|
 |glacier trek|lumontiseti|[L9155](elarin.md#L9155)|
+|glamping|vokumi|[L16297](elarin.md#L16297)|
+|glamping holiday|vokumirushika|[L21126](elarin.md#L21126)|
+|glamping site|vokumisikoshe|[L21124](elarin.md#L21124)|
+|glamping tent|vokumiromusil|[L21125](elarin.md#L21125)|
 |glare|vulire|[L6859](elarin.md#L6859)|
 |glare off the water|tiravulire|[L9533](elarin.md#L9533)|
 |glass (material)|keshiro|[L633](elarin.md#L633)|
@@ -5670,6 +8111,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |glaze (ceramics)|kutuva|[L6313](elarin.md#L6313)|
 |glaze (ceramics)|shovus|[L3591](elarin.md#L3591)|
 |glaze (food)|kutuva|[L6313](elarin.md#L6313)|
+|glider|venemu|[L16023](elarin.md#L16023)|
+|glider club|venemurisunon|[L20037](elarin.md#L20037)|
+|glider flight|venemuaertal|[L20036](elarin.md#L20036)|
+|glider pilot|venemulimokun|[L20035](elarin.md#L20035)|
 |glossary|sotul|[L3555](elarin.md#L3555)|
 |glossary entry|sotulsikisul|[L8455](elarin.md#L8455)|
 |glove|kamuri|[L1028](elarin.md#L1028)|
@@ -5735,6 +8180,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |golf cart|rushithoinil|[L12775](elarin.md#L12775)|
 |golf handicap|rushithorovoler|[L8643](elarin.md#L8643)|
 |gondola (cable car)|vitathe|[L6886](elarin.md#L6886)|
+|gondola lift|vatike|[L16100](elarin.md#L16100)|
+|gondola lift ride|vatikelimuvan|[L20353](elarin.md#L20353)|
+|gondola lift station|vatikerelai|[L20352](elarin.md#L20352)|
+|gondola lift ticket|vatikelirenai|[L20354](elarin.md#L20354)|
 |gong|sivus|[L3347](elarin.md#L3347)|
 |gong mallet|sivussevar|[L4693](elarin.md#L4693)|
 |good|minalur|[L424](elarin.md#L424)|
@@ -5758,22 +8207,57 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |gouache set|setemimuthove|[L8965](elarin.md#L8965)|
 |gouge (tool)|nenum|[L3993](elarin.md#L3993)|
 |government|thumom|[L3850](elarin.md#L3850)|
+|government advisory|thumomtonuvo|[L20250](elarin.md#L20250)|
+|government agency|thumomnukuli|[L18451](elarin.md#L18451)|
+|government bond|thumomrekosi|[L18462](elarin.md#L18462)|
 |government budget|thumomleravom|[L5782](elarin.md#L5782)|
 |government building|thumomtukovi|[L5780](elarin.md#L5780)|
+|government contract|thumomotaru|[L18455](elarin.md#L18455)|
+|government department|thumomsomelu|[L18452](elarin.md#L18452)|
+|government grant|thumomthikir|[L18453](elarin.md#L18453)|
+|government office|thumomsoral|[L18457](elarin.md#L18457)|
+|government official|thumomusor|[L18458](elarin.md#L18458)|
+|government policy|thumomshirotu|[L18454](elarin.md#L18454)|
 |government report|thumomkinova|[L5781](elarin.md#L5781)|
+|government spending|thumomnivese|[L18460](elarin.md#L18460)|
+|government spokesperson|thumomnatona|[L18459](elarin.md#L18459)|
+|government subsidy|thumomroseva|[L18456](elarin.md#L18456)|
+|government website|thumomaveshi|[L18461](elarin.md#L18461)|
 |gown|suremi|[L10651](elarin.md#L10651)|
 |grace (elegance)|rothes|[L3499](elarin.md#L3499)|
 |grade (school)|ushiko|[L691](elarin.md#L691)|
+|grade (verb)|lavoso|[L15169](elarin.md#L15169)|
 |gradient (color)|nothule|[L10687](elarin.md#L10687)|
 |gradient (slope)|vishotha|[L6693](elarin.md#L6693)|
+|graduate (person)|mevusu|[L15113](elarin.md#L15113)|
+|graduate (verb)|lusate|[L15166](elarin.md#L15166)|
+|graduate admission|mevusumolako|[L18130](elarin.md#L18130)|
+|graduate assistant|mevusunathate|[L16577](elarin.md#L16577)|
+|graduate diploma|mevusulenuri|[L17724](elarin.md#L17724)|
+|graduate exhibition|mevusukulase|[L17108](elarin.md#L17108)|
+|graduate internship|mevusulimasi|[L17392](elarin.md#L17392)|
+|graduate mentor|mevusuvoremum|[L16561](elarin.md#L16561)|
+|graduate scholarship|mevusuthiram|[L18134](elarin.md#L18134)|
+|graduate school|mevusularin|[L16977](elarin.md#L16977)|
+|graduate seminar|mevusurusili|[L17122](elarin.md#L17122)|
+|graduate trainee|mevususituki|[L16739](elarin.md#L16739)|
 |graduation|nuromu|[L10574](elarin.md#L10574)|
+|graduation announcement|nuromurasusar|[L17620](elarin.md#L17620)|
 |graduation cap|nuromusethino|[L13079](elarin.md#L13079)|
 |graduation ceremony|nuromutileko|[L13083](elarin.md#L13083)|
+|graduation certificate|nuromuthumosham|[L17715](elarin.md#L17715)|
+|graduation committee|nuromuturim|[L16908](elarin.md#L16908)|
+|graduation date|nuromuvelir|[L17878](elarin.md#L17878)|
+|graduation day|nuromusul|[L17894](elarin.md#L17894)|
 |graduation gift|nuromusakithu|[L13082](elarin.md#L13082)|
 |graduation gown|nuromusuremi|[L13078](elarin.md#L13078)|
+|graduation invitation|nuromukaleshi|[L17637](elarin.md#L17637)|
 |graduation party|nuromutuvola|[L13081](elarin.md#L13081)|
 |graduation photo|nuromukemoro|[L13080](elarin.md#L13080)|
+|graduation project|nuromusunar|[L18064](elarin.md#L18064)|
+|graduation requirement|nuromunilavel|[L17784](elarin.md#L17784)|
 |graduation speech|nuromureruti|[L13084](elarin.md#L13084)|
+|graffiti|neveko|[L15781](elarin.md#L15781)|
 |grain|masen|[L3243](elarin.md#L3243)|
 |grain bag|masenturi|[L12028](elarin.md#L12028)|
 |grain bin|masenuvute|[L14883](elarin.md#L14883)|
@@ -5793,13 +8277,19 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |grain warehouse|masenlusavem|[L14888](elarin.md#L14888)|
 |grain yield|masenkevalo|[L11896](elarin.md#L11896)|
 |grammar|retalim|[L2052](elarin.md#L2052)|
+|grammar flashcard|retalimmuline|[L17504](elarin.md#L17504)|
 |grammar glossary|retalimsotul|[L5114](elarin.md#L5114)|
 |grammar handbook|retalimsakiror|[L8367](elarin.md#L8367)|
+|grammar lesson|retalimlanel|[L17343](elarin.md#L17343)|
 |grammar mistake|retalimvoltek|[L5137](elarin.md#L5137)|
 |grammar module|retalimsurusu|[L8202](elarin.md#L8202)|
+|grammar quiz|retalimnutevul|[L17380](elarin.md#L17380)|
 |grammar rule|retalimturetho|[L5133](elarin.md#L5133)|
+|grammar school|retalimlarin|[L16984](elarin.md#L16984)|
+|grammar test|retalimtharuni|[L17373](elarin.md#L17373)|
 |grammar workbook|retalimsolonu|[L8375](elarin.md#L8375)|
 |grammar worksheet|retalimruresor|[L8245](elarin.md#L8245)|
+|grammar workshop|retalimruvome|[L17145](elarin.md#L17145)|
 |grammatical morpheme|retalimrameler|[L8086](elarin.md#L8086)|
 |grammatical number morpheme|lirielrameler|[L8088](elarin.md#L8088)|
 |granary|thotheta|[L6993](elarin.md#L6993)|
@@ -5811,6 +8301,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |grandmother's father|loraata|[L2663](elarin.md#L2663)|
 |grandmother's mother|loraama|[L2661](elarin.md#L2661)|
 |grandparent|seniar|[L161](elarin.md#L161)|
+|grandstand|retoni|[L15885](elarin.md#L15885)|
 |granite|kerin|[L3117](elarin.md#L3117)|
 |granite block|kerinkerune|[L12086](elarin.md#L12086)|
 |granite bridge|kerinnurin|[L5653](elarin.md#L5653)|
@@ -5824,6 +8315,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |granite tile|kerinsholase|[L13790](elarin.md#L13790)|
 |granola|likoto|[L6070](elarin.md#L6070)|
 |grant (funding)|thikir|[L3878](elarin.md#L3878)|
+|grant agreement|thikirshosanu|[L18722](elarin.md#L18722)|
+|grant application|thikirshunori|[L17585](elarin.md#L17585)|
+|grant committee|thikirturim|[L18725](elarin.md#L18725)|
+|grant deadline|thikirlasirun|[L18724](elarin.md#L18724)|
+|grant payment|thikirrushelim|[L18723](elarin.md#L18723)|
+|grant proposal|thikirmelete|[L18721](elarin.md#L18721)|
 |grape|kiretu|[L663](elarin.md#L663)|
 |grape cutting|kiretumatelu|[L11952](elarin.md#L11952)|
 |grape harvest|kiretumoleri|[L11885](elarin.md#L11885)|
@@ -5843,9 +8340,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |graphite rod|mushisikethuve|[L12083](elarin.md#L12083)|
 |graphite sheet|mushisivilivu|[L13744](elarin.md#L13744)|
 |grass|toraun|[L330](elarin.md#L330)|
+|grass airstrip|torauntasavu|[L20001](elarin.md#L20001)|
 |grass field|toraunsivalu|[L11862](elarin.md#L11862)|
 |grass fire|toraunsair|[L1133](elarin.md#L1133)|
 |grass growth|toraunmathula|[L11435](elarin.md#L11435)|
+|grass median|torauneshero|[L20730](elarin.md#L20730)|
 |grass mower|toraunimothe|[L9964](elarin.md#L9964)|
 |grass pollen|toraunlali|[L12002](elarin.md#L12002)|
 |grass seed|toraunluraiar|[L4100](elarin.md#L4100)|
@@ -5879,11 +8378,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |grid (map)|thusuvi|[L6688](elarin.md#L6688)|
 |grid coordinate|thusuvitotiku|[L9022](elarin.md#L9022)|
 |grid map|thusuvitenai|[L9090](elarin.md#L9090)|
+|gridlock|tosore|[L16202](elarin.md#L16202)|
 |grief|soven|[L3634](elarin.md#L3634)|
+|grievance|merama|[L15366](elarin.md#L15366)|
+|grievance committee|meramaturim|[L18675](elarin.md#L18675)|
+|grievance hearing|meramanevere|[L18674](elarin.md#L18674)|
+|grievance procedure|meramakilatu|[L17762](elarin.md#L17762)|
 |grill (verb)|thasukin|[L1688](elarin.md#L1688)|
 |grind|lisor|[L3330](elarin.md#L3330)|
 |grinder|iteme|[L10782](elarin.md#L10782)|
 |grinding stone|lisortaluar|[L11253](elarin.md#L11253)|
+|grip|timuki|[L16444](elarin.md#L16444)|
 |grocery store|meniserai|[L1939](elarin.md#L1939)|
 |groom (wedding)|suvemu|[L10548](elarin.md#L10548)|
 |groom's family|suvemusora|[L13033](elarin.md#L13033)|
@@ -5897,10 +8402,18 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |grounds for objection|sovavikarotul|[L8769](elarin.md#L8769)|
 |groundsheet|thekute|[L6763](elarin.md#L6763)|
 |group|sorin|[L176](elarin.md#L176)|
+|group assignment|sorinsekoru|[L17526](elarin.md#L17526)|
 |group chat|sorinsarunel|[L8705](elarin.md#L8705)|
+|group discussion|sorinmakeni|[L17271](elarin.md#L17271)|
+|group facilitator|sorinmutivu|[L16802](elarin.md#L16802)|
 |group improvisation|sorinnaral|[L4790](elarin.md#L4790)|
+|group interview|sorinnuveve|[L17243](elarin.md#L17243)|
+|group leader|sorinvekaso|[L16694](elarin.md#L16694)|
+|group lesson|sorinlanel|[L17339](elarin.md#L17339)|
 |group of mourners|rikithisorin|[L13107](elarin.md#L13107)|
 |group portrait|sorinsalothi|[L5153](elarin.md#L5153)|
+|group presentation|sorinlenatu|[L17262](elarin.md#L17262)|
+|group project|sorinsunar|[L18062](elarin.md#L18062)|
 |group recitation|sorinretis|[L4975](elarin.md#L4975)|
 |group tutorial|sorinruvuvun|[L8191](elarin.md#L8191)|
 |grout|tovuli|[L10695](elarin.md#L10695)|
@@ -5912,21 +8425,42 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |growth cycle|mathulakukuso|[L11443](elarin.md#L11443)|
 |guard|nutholi|[L1508](elarin.md#L1508)|
 |guardhouse|nutholilar|[L5572](elarin.md#L5572)|
+|guardian (child)|muvuru|[L15140](elarin.md#L15140)|
+|guardian (legal)|nulovi|[L15597](elarin.md#L15597)|
+|guardian appointment|nulovisevuki|[L18621](elarin.md#L18621)|
+|guardian consent|nuloviremole|[L18620](elarin.md#L18620)|
+|guardian signature|nuloviamuki|[L18622](elarin.md#L18622)|
 |guardianship|kurave|[L6286](elarin.md#L6286)|
 |guardrail|voshuno|[L6925](elarin.md#L6925)|
 |guava|kolova|[L6056](elarin.md#L6056)|
 |guess (verb)|nevatho|[L909](elarin.md#L909)|
 |guest|vaniar|[L168](elarin.md#L168)|
+|guest badge|vaniarmosaru|[L19557](elarin.md#L19557)|
 |guest editorial|vaniarsinothi|[L8472](elarin.md#L8472)|
+|guest instructor|vaniarrusakun|[L16535](elarin.md#L16535)|
+|guest lecture|vaniarravevo|[L17169](elarin.md#L17169)|
 |guest lecturer|vaniarsikimor|[L8219](elarin.md#L8219)|
 |guest list|vaniarlerai|[L7978](elarin.md#L7978)|
+|guest presenter|vaniarroveri|[L16788](elarin.md#L16788)|
 |guest room|vaniartorin|[L790](elarin.md#L790)|
 |guest room at an inn|vuletorin|[L5511](elarin.md#L5511)|
+|guest slipper|vaniartelose|[L21107](elarin.md#L21107)|
+|guest speaker|vaniarmorashan|[L16781](elarin.md#L16781)|
 |guest table|vaniartelar|[L7961](elarin.md#L7961)|
 |guestbook|vaniarteli|[L5109](elarin.md#L5109)|
+|guesthouse|tarole|[L16247](elarin.md#L16247)|
+|guesthouse owner|tarolethunorem|[L20942](elarin.md#L20942)|
+|guesthouse room|taroletorin|[L20943](elarin.md#L20943)|
+|guide (instructional text)|nukonu|[L15904](elarin.md#L15904)|
 |guide (person)|kethira|[L934](elarin.md#L934)|
 |guide (verb)|maletun|[L1578](elarin.md#L1578)|
 |guidebook|inono|[L6758](elarin.md#L6758)|
+|guided|valome|[L16348](elarin.md#L16348)|
+|guided excursion|valomeshonathun|[L21325](elarin.md#L21325)|
+|guided hike|valomevorevo|[L21326](elarin.md#L21326)|
+|guided tour|valomekathetu|[L21323](elarin.md#L21323)|
+|guided walk|valomevutemi|[L21324](elarin.md#L21324)|
+|guideline|lutila|[L15501](elarin.md#L15501)|
 |guild|thukal|[L3776](elarin.md#L3776)|
 |guild master|thukalvekaso|[L5608](elarin.md#L5608)|
 |guildhall|thukallar|[L5609](elarin.md#L5609)|
@@ -5964,6 +8498,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |gym bag|venashituri|[L7860](elarin.md#L7860)|
 |gym locker|venashiurova|[L9886](elarin.md#L9886)|
 |gym towel|venashimeri|[L7846](elarin.md#L7846)|
+|gymnasium|limoki|[L15122](elarin.md#L15122)|
 |gymnastics|thukes|[L3940](elarin.md#L3940)|
 |gymnastics coach|thukesravushin|[L5936](elarin.md#L5936)|
 |gymnastics competition|thukesmeshola|[L12787](elarin.md#L12787)|
@@ -5973,6 +8508,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |gypsum|tanila|[L10697](elarin.md#L10697)|
 |gypsum board|tanilasathine|[L13814](elarin.md#L13814)|
 |gypsum plaster|tanilavatono|[L13811](elarin.md#L13811)|
+|habitable|serova|[L15731](elarin.md#L15731)|
 |habitat|lakuva|[L10072](elarin.md#L10072)|
 |habitat conservation|lakuvakevoka|[L11464](elarin.md#L11464)|
 |habitat map|lakuvatenai|[L11103](elarin.md#L11103)|
@@ -5992,20 +8528,29 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |hairbrush|sariveshko|[L1112](elarin.md#L1112)|
 |hairdresser|soshila|[L1494](elarin.md#L1494)|
 |hairpin bend|thitheve|[L6923](elarin.md#L6923)|
+|half board|timoru|[L16272](elarin.md#L16272)|
+|half board option|timorushitaro|[L21044](elarin.md#L21044)|
+|half board package|timoruvanari|[L21045](elarin.md#L21045)|
+|half board rate|timoruvarile|[L21043](elarin.md#L21043)|
 |halibut|lirase|[L10207](elarin.md#L10207)|
+|hall|valike|[L16389](elarin.md#L16389)|
+|hall (public building)|rotuko|[L15744](elarin.md#L15744)|
 |hallway|vesholim|[L1533](elarin.md#L1533)|
 |ham|lorivu|[L6089](elarin.md#L6089)|
 |ham croissant|lorivulanole|[L7361](elarin.md#L7361)|
 |ham omelet|lorivulivema|[L7080](elarin.md#L7080)|
 |ham pizza|lorivulonare|[L7135](elarin.md#L7135)|
 |ham sandwich|lorivusukira|[L7124](elarin.md#L7124)|
+|hamlet|nolito|[L15531](elarin.md#L15531)|
 |hammer|shitonel|[L1336](elarin.md#L1336)|
 |hammer drill|shitonelshirevun|[L14338](elarin.md#L14338)|
 |hammer handle|shitonelrukina|[L4497](elarin.md#L4497)|
 |hammock|loshevu|[L6172](elarin.md#L6172)|
+|hammock strap|loshevuritin|[L21136](elarin.md#L21136)|
 |hamster|kovamo|[L10146](elarin.md#L10146)|
 |hand|mati|[L189](elarin.md#L189)|
 |hand balm|matikuthove|[L7826](elarin.md#L7826)|
+|hand bike pump|matitekine|[L20689](elarin.md#L20689)|
 |hand cramp|matiarusho|[L7756](elarin.md#L7756)|
 |hand drill|matishirevun|[L14334](elarin.md#L14334)|
 |hand drum|mativerilum|[L4652](elarin.md#L4652)|
@@ -6043,23 +8588,40 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |handicap score|rovolersimenol|[L8644](elarin.md#L8644)|
 |handle|rukina|[L1330](elarin.md#L1330)|
 |handlebar|vumosu|[L6728](elarin.md#L6728)|
+|handlebar bag|vumosuturi|[L20696](elarin.md#L20696)|
+|handlebar bell|vumosusisheko|[L20695](elarin.md#L20695)|
+|handlebar grip|vumosutimuki|[L20694](elarin.md#L20694)|
 |handloom|matikoshu|[L5594](elarin.md#L5594)|
 |handmade pottery|matinetim|[L5195](elarin.md#L5195)|
+|handout|katovu|[L15230](elarin.md#L15230)|
+|handout (printed sheet)|nivusi|[L15911](elarin.md#L15911)|
+|handover|lisuni|[L15493](elarin.md#L15493)|
 |handprint|matisivam|[L5191](elarin.md#L5191)|
+|handrail|voriko|[L16212](elarin.md#L16212)|
 |handsaw|matitathiru|[L4518](elarin.md#L4518)|
+|handwriting|kuviri|[L15077](elarin.md#L15077)|
 |handwritten letter|matiumivan|[L5132](elarin.md#L5132)|
 |hang up (clothes)|misoshu|[L1270](elarin.md#L1270)|
+|hangar|toleno|[L16006](elarin.md#L16006)|
+|hangar door|tolenolenaer|[L19964](elarin.md#L19964)|
+|hangar number|tolenoliriel|[L19966](elarin.md#L19966)|
+|hangar roof|tolenoserin|[L19965](elarin.md#L19965)|
 |hanger (clothes)|vamoshu|[L1300](elarin.md#L1300)|
 |hanging sculpture design|noresilsukonil|[L8941](elarin.md#L8941)|
 |happen|soshume|[L2130](elarin.md#L2130)|
 |happiness|lotheru|[L2297](elarin.md#L2297)|
 |happy|miral|[L410](elarin.md#L410)|
+|harassment|lareva|[L15364](elarin.md#L15364)|
+|harassment case|larevarenoto|[L19082](elarin.md#L19082)|
+|harassment complaint|larevalunavo|[L19080](elarin.md#L19080)|
+|harassment policy|larevashirotu|[L19081](elarin.md#L19081)|
 |harbor|kothani|[L964](elarin.md#L964)|
 |harbor breakwater|kothanithethuli|[L9350](elarin.md#L9350)|
 |harbor channel|kothaniuvun|[L5417](elarin.md#L5417)|
 |harbor congestion|kothanithushoso|[L9742](elarin.md#L9742)|
 |harbor district|kothanimuleshol|[L5568](elarin.md#L5568)|
 |harbor entrance|kothanivaroku|[L5419](elarin.md#L5419)|
+|harbor esplanade|kothaniusham|[L21241](elarin.md#L21241)|
 |harbor light|kothanimir|[L5410](elarin.md#L5410)|
 |harbor map|kothanitenai|[L9094](elarin.md#L9094)|
 |harbor pilot|kothanivethu|[L5433](elarin.md#L5433)|
@@ -6069,6 +8631,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |hardback binding|rinunishuler|[L8411](elarin.md#L8411)|
 |hardback edition|rinuninesis|[L8410](elarin.md#L8410)|
 |hardback price|rinunimara|[L8412](elarin.md#L8412)|
+|hardship|sanike|[L15795](elarin.md#L15795)|
 |hare|linun|[L3145](elarin.md#L3145)|
 |hare trail|linunlanun|[L4256](elarin.md#L4256)|
 |harmonic interval|kiruvoshukan|[L4724](elarin.md#L4724)|
@@ -6091,6 +8654,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |hat designer|lorainaroki|[L13560](elarin.md#L13560)|
 |hat tassel|loraikokum|[L5987](elarin.md#L5987)|
 |hatbox|loraisorna|[L7670](elarin.md#L7670)|
+|hatchback|vukasi|[L16168](elarin.md#L16168)|
+|hatchback door|vukasilenaer|[L20642](elarin.md#L20642)|
 |hatchery|omame|[L6815](elarin.md#L6815)|
 |hatching (drawing)|rarilol|[L6678](elarin.md#L6678)|
 |hatchling|marumo|[L10182](elarin.md#L10182)|
@@ -6124,18 +8689,34 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |headboard|kushena|[L6176](elarin.md#L6176)|
 |heading (navigation)|umisa|[L6684](elarin.md#L6684)|
 |headlamp|vevuti|[L6773](elarin.md#L6773)|
+|headlamp battery|vevutitevuko|[L21151](elarin.md#L21151)|
 |headlight|vinaru|[L6932](elarin.md#L6932)|
+|headlight bulb|vinarukilote|[L20869](elarin.md#L20869)|
 |headlight glare|vinaruvulire|[L9534](elarin.md#L9534)|
+|headlight switch|vinaruvokuse|[L20868](elarin.md#L20868)|
 |headline|soresan|[L6498](elarin.md#L6498)|
+|headline size|soresanteramu|[L19780](elarin.md#L19780)|
+|headline story|soresanlirael|[L19781](elarin.md#L19781)|
+|headline text|soresansarimen|[L19779](elarin.md#L19779)|
 |headline typeface|soresanronem|[L8464](elarin.md#L8464)|
 |headphones|nuroshi|[L874](elarin.md#L874)|
+|headquarters|makenu|[L15292](elarin.md#L15292)|
+|headrest|vusalu|[L16114](elarin.md#L16114)|
+|headrest cover|vusalutirevu|[L20427](elarin.md#L20427)|
+|headrest height|vusalutovata|[L20428](elarin.md#L20428)|
+|headset|vekoti|[L16479](elarin.md#L16479)|
 |headword|sekavu|[L6496](elarin.md#L6496)|
 |headword list|sekavulerai|[L8456](elarin.md#L8456)|
 |headword pronunciation|sekavuvasiku|[L8458](elarin.md#L8458)|
 |headword spelling|sekavueshavon|[L8457](elarin.md#L8457)|
 |healthy|lenae|[L203](elarin.md#L203)|
 |hear|laviun|[L504](elarin.md#L504)|
+|hearing (public session)|nevere|[L15549](elarin.md#L15549)|
 |hearing aid|kosava|[L6278](elarin.md#L6278)|
+|hearing date|neverevelir|[L18527](elarin.md#L18527)|
+|hearing notice|neveresuvalu|[L18529](elarin.md#L18529)|
+|hearing room|neveretorin|[L18528](elarin.md#L18528)|
+|hearing transcript|nevereethunol|[L18530](elarin.md#L18530)|
 |heart|moraen|[L193](elarin.md#L193)|
 |heart emoji|moraenreresen|[L8729](elarin.md#L8729)|
 |heart examination|moraenvosathem|[L7872](elarin.md#L7872)|
@@ -6160,10 +8741,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |heater valve|lithokesunalo|[L14046](elarin.md#L14046)|
 |heater vent|lithoketakuve|[L14219](elarin.md#L14219)|
 |heating|vavuma|[L10847](elarin.md#L10847)|
+|heating allowance|vavumarusonu|[L19381](elarin.md#L19381)|
+|heating bill|vavumanukito|[L19379](elarin.md#L19379)|
 |heating coil|vavumathovono|[L14773](elarin.md#L14773)|
 |heating controller|vavumaosoto|[L14745](elarin.md#L14745)|
 |heating duct|vavumatoneto|[L14207](elarin.md#L14207)|
 |heating pipe|vavumamakure|[L14015](elarin.md#L14015)|
+|heating subsidy|vavumaroseva|[L19380](elarin.md#L19380)|
 |heavy|varel|[L439](elarin.md#L439)|
 |hedge|kute|[L3082](elarin.md#L3082)|
 |hedgehog|kithun|[L3152](elarin.md#L3152)|
@@ -6174,6 +8758,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |heir|iton|[L3798](elarin.md#L3798)|
 |heir to the throne|velikiton|[L5660](elarin.md#L5660)|
 |heirloom|solul|[L3622](elarin.md#L3622)|
+|helipad|tokimo|[L16020](elarin.md#L16020)|
+|helipad light|tokimomir|[L20023](elarin.md#L20023)|
+|helipad marking|tokimovekane|[L20022](elarin.md#L20022)|
 |helium|lasiro|[L10017](elarin.md#L10017)|
 |helium atom|lasiromunile|[L11003](elarin.md#L11003)|
 |helium gas|lasirokusani|[L11047](elarin.md#L11047)|
@@ -6198,6 +8785,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |herder|tovati|[L7001](elarin.md#L7001)|
 |here|nai|[L307](elarin.md#L307)|
 |heritage|soson|[L3619](elarin.md#L3619)|
+|heritage museum|sosonkethan|[L21319](elarin.md#L21319)|
+|heritage site|sosonsikoshe|[L21316](elarin.md#L21316)|
+|heritage tour|sosonkathetu|[L21318](elarin.md#L21318)|
+|heritage trail|sosonvakone|[L21317](elarin.md#L21317)|
 |hero|siton|[L3510](elarin.md#L3510)|
 |hero archetype|sitonrurelo|[L8824](elarin.md#L8824)|
 |hero's sidekick|sitonsesolu|[L8833](elarin.md#L8833)|
@@ -6225,30 +8816,47 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |high jump mat|rulitothoshusa|[L12648](elarin.md#L12648)|
 |high note|karithureshomi|[L4727](elarin.md#L4727)|
 |high-pitched|karithu|[L1083](elarin.md#L1083)|
+|high-speed|turane|[L16102](elarin.md#L16102)|
+|high-speed ferry|turanenisula|[L20366](elarin.md#L20366)|
+|high-speed railway|turaneshumerim|[L20365](elarin.md#L20365)|
+|high-speed service|turanetilesha|[L20367](elarin.md#L20367)|
+|high-speed train|turanetavin|[L20364](elarin.md#L20364)|
 |high-water mark|runevoltalir|[L5426](elarin.md#L5426)|
+|highlight (text)|mikeru|[L15179](elarin.md#L15179)|
+|highlighter|kaluti|[L15232](elarin.md#L15232)|
 |highway|thosiku|[L952](elarin.md#L952)|
 |highway bypass|thosikuthishuko|[L9729](elarin.md#L9729)|
 |highway checkpoint|thosikuvesem|[L5504](elarin.md#L5504)|
 |highway guardrail|thosikuvoshuno|[L9736](elarin.md#L9736)|
+|highway junction|thosikutothum|[L20771](elarin.md#L20771)|
 |highway map|thosikutenai|[L9096](elarin.md#L9096)|
 |highway median|thosikueshero|[L9723](elarin.md#L9723)|
+|highway milepost|thosikutameso|[L20752](elarin.md#L20752)|
 |highway overpass|thosikuvasoso|[L9126](elarin.md#L9126)|
 |highway ramp|thosikushithokul|[L9805](elarin.md#L9805)|
 |highway rest area|thosikuvashamu|[L9143](elarin.md#L9143)|
 |highway roadworks|thosikuvitheri|[L9738](elarin.md#L9738)|
 |highway shoulder|thosikutukenu|[L9726](elarin.md#L9726)|
+|highway speed limit|thosikuvuloru|[L20756](elarin.md#L20756)|
+|highway tollbooth|thosikutuvoku|[L20744](elarin.md#L20744)|
 |hike|vorevo|[L6722](elarin.md#L6722)|
 |hike (verb)|nethiru|[L2157](elarin.md#L2157)|
 |hiking|seshino|[L2437](elarin.md#L2437)|
 |hiking boot|teraenthenuka|[L2645](elarin.md#L2645)|
+|hiking daypack|seshinovaseto|[L20112](elarin.md#L20112)|
 |hiking gaiter|vorevovetheshe|[L9302](elarin.md#L9302)|
 |hiking guidebook|vorevoinono|[L9258](elarin.md#L9258)|
+|hiking headlamp|seshinovevuti|[L21152](elarin.md#L21152)|
+|hiking hydration pack|seshinotirasu|[L21156](elarin.md#L21156)|
 |hiking route|vorevotukano|[L9169](elarin.md#L9169)|
 |hill|tameson|[L2447](elarin.md#L2447)|
 |hill footpath|tamesontelena|[L9110](elarin.md#L9110)|
 |hill slope|tamesonkethun|[L11287](elarin.md#L11287)|
 |hill wind|tamesonliriun|[L9634](elarin.md#L9634)|
 |hilltop|tamesonlamur|[L4132](elarin.md#L4132)|
+|hilltop fort|tamesonlamurtharak|[L21257](elarin.md#L21257)|
+|hilltop temple|tamesonlamurrelal|[L21258](elarin.md#L21258)|
+|hilltop village|tamesonlamurlona|[L21256](elarin.md#L21256)|
 |hinge|niloshul|[L1331](elarin.md#L1331)|
 |hinge pin|niloshulthulelo|[L14532](elarin.md#L14532)|
 |hint|shevolam|[L2009](elarin.md#L2009)|
@@ -6258,7 +8866,19 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |hip surgery|tokashamrunavin|[L7876](elarin.md#L7876)|
 |hippopotamus|lutona|[L10122](elarin.md#L10122)|
 |hippopotamus calf|lutonamival|[L11573](elarin.md#L11573)|
+|hire|kumova|[L15447](elarin.md#L15447)|
+|hiring|kiruto|[L15406](elarin.md#L15406)|
+|hiring checklist|kirutoluvula|[L17512](elarin.md#L17512)|
+|hiring committee|kirutoturim|[L16897](elarin.md#L16897)|
+|hiring criterion|kirutolisaku|[L17803](elarin.md#L17803)|
+|hiring decision|kirutosekavim|[L18029](elarin.md#L18029)|
+|hiring manager|kirutovesaku|[L16605](elarin.md#L16605)|
+|hiring panel|kirutomavane|[L16918](elarin.md#L16918)|
+|hiring policy|kirutoshirotu|[L17749](elarin.md#L17749)|
+|hiring procedure|kirutokilatu|[L17758](elarin.md#L17758)|
 |historian|thosem|[L3814](elarin.md#L3814)|
+|historic|takome|[L16462](elarin.md#L16462)|
+|historic landmark|takomethekutho|[L20825](elarin.md#L20825)|
 |historical digression|velsennoluvil|[L8817](elarin.md#L8817)|
 |historical documentary|velsenkerushin|[L13250](elarin.md#L13250)|
 |historical monograph|velsensevekir|[L8378](elarin.md#L8378)|
@@ -6287,22 +8907,56 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |hoist|tolasu|[L10856](elarin.md#L10856)|
 |hoist chain|tolasumuvela|[L14554](elarin.md#L14554)|
 |hold|tena|[L487](elarin.md#L487)|
+|hold (aircraft)|tikaso|[L16040](elarin.md#L16040)|
+|hold capacity|tikasothenuli|[L20099](elarin.md#L20099)|
+|hold door|tikasolenaer|[L20098](elarin.md#L20098)|
 |holder (support)|sakeno|[L10637](elarin.md#L10637)|
+|holder (ticket owner)|tusime|[L16426](elarin.md#L16426)|
 |holiday|rushika|[L1095](elarin.md#L1095)|
+|holiday blackout|rushikatamenu|[L20581](elarin.md#L20581)|
+|holiday bonus|rushikakumusu|[L17937](elarin.md#L17937)|
+|holiday cottage|rushikatonesi|[L20971](elarin.md#L20971)|
 |holiday feast|rushikanorus|[L5237](elarin.md#L5237)|
 |holiday gathering|rushikashitekom|[L7947](elarin.md#L7947)|
 |holiday parade|rushikarokun|[L5233](elarin.md#L5233)|
 |holiday song|rushikameral|[L4795](elarin.md#L4795)|
+|holiday villa|rushikatoveru|[L20964](elarin.md#L20964)|
+|holidaymaker|vitose|[L16315](elarin.md#L16315)|
 |home|lar|[L056](elarin.md#L056)|
 |home altar|larnoshir|[L5252](elarin.md#L5252)|
 |home caregiver|larthorashi|[L7889](elarin.md#L7889)|
+|home inspection|lartutiki|[L19275](elarin.md#L19275)|
+|home insurance|larmuvesho|[L19272](elarin.md#L19272)|
+|home loan|lartekamo|[L19271](elarin.md#L19271)|
 |home nurse|larlemi|[L7885](elarin.md#L7885)|
 |home parcel pickup|lartemaki|[L9890](elarin.md#L9890)|
+|home renovation|larresuni|[L19274](elarin.md#L19274)|
+|home repair|larsavirun|[L19273](elarin.md#L19273)|
+|homelessness|rumuko|[L15720](elarin.md#L15720)|
+|homelessness fund|rumukovusu|[L19125](elarin.md#L19125)|
+|homelessness policy|rumukoshirotu|[L19124](elarin.md#L19124)|
+|homelessness prevention|rumukoleveso|[L19122](elarin.md#L19122)|
+|homelessness service|rumukotilesha|[L19123](elarin.md#L19123)|
+|homeowner|nuveko|[L15735](elarin.md#L15735)|
+|homeowner association|nuvekootol|[L19276](elarin.md#L19276)|
+|homeowner grant|nuvekothikir|[L19277](elarin.md#L19277)|
+|homeowner insurance|nuvekomuvesho|[L19278](elarin.md#L19278)|
+|homeroom|lutuno|[L15147](elarin.md#L15147)|
+|homeschooling|lekima|[L15005](elarin.md#L15005)|
 |homesick|simuta|[L2277](elarin.md#L2277)|
+|homestay|vamotu|[L16248](elarin.md#L16248)|
+|homestay booking|vamotukoshem|[L20947](elarin.md#L20947)|
+|homestay host|vamotutiren|[L20946](elarin.md#L20946)|
 |hometown|mashilun|[L2482](elarin.md#L2482)|
 |homework|shemina|[L694](elarin.md#L694)|
+|homework assignment|sheminasekoru|[L17523](elarin.md#L17523)|
 |homework deadline|sheminalasirun|[L2943](elarin.md#L2943)|
+|homework folder|sheminamasher|[L17836](elarin.md#L17836)|
 |homework notebook|sheminateli|[L2944](elarin.md#L2944)|
+|homework page|sheminatarin|[L17864](elarin.md#L17864)|
+|homework problem|sheminakoshasem|[L18050](elarin.md#L18050)|
+|homework tutor|sheminashikutem|[L16545](elarin.md#L16545)|
+|homework worksheet|sheminaruresor|[L17486](elarin.md#L17486)|
 |homonym|remomel|[L6384](elarin.md#L6384)|
 |homonym joke|remomelnurimen|[L8129](elarin.md#L8129)|
 |honest|kenavi|[L742](elarin.md#L742)|
@@ -6321,7 +8975,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |honeymoon destination|sateriramuko|[L13044](elarin.md#L13044)|
 |honeymoon hotel|saterituran|[L13042](elarin.md#L13042)|
 |honeymoon photo|saterikemoro|[L13043](elarin.md#L13043)|
+|honeymoon suite|sateritakuso|[L20987](elarin.md#L20987)|
 |honeymoon trip|saterivotesal|[L13041](elarin.md#L13041)|
+|honorary|torulu|[L16401](elarin.md#L16401)|
+|honorary consul|torulutimeki|[L20140](elarin.md#L20140)|
+|honoree|sevino|[L15876](elarin.md#L15876)|
 |hood (clothing)|kikumi|[L6184](elarin.md#L6184)|
 |hoof|ketol|[L3223](elarin.md#L3223)|
 |hoofprint|toriarmavel|[L4273](elarin.md#L4273)|
@@ -6372,6 +9030,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |hospital|miren|[L282](elarin.md#L282)|
 |hospital appointment|mirenshalon|[L7865](elarin.md#L7865)|
 |hospital evacuation|mirenoluvi|[L9555](elarin.md#L9555)|
+|hospital helipad|mirentokimo|[L20024](elarin.md#L20024)|
 |hospital incinerator|mirenvushore|[L9875](elarin.md#L9875)|
 |hospital nurse|mirenlemi|[L7886](elarin.md#L7886)|
 |host|tiren|[L169](elarin.md#L169)|
@@ -6379,6 +9038,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |hostel|thikal|[L3737](elarin.md#L3737)|
 |hostel bathroom|thikallurai|[L14990](elarin.md#L14990)|
 |hostel bed|thikalsima|[L5512](elarin.md#L5512)|
+|hostel dormitory|thikalmitena|[L20981](elarin.md#L20981)|
 |hostel entrance|thikalvaroku|[L5513](elarin.md#L5513)|
 |hostel kitchen|thikalmarenai|[L14989](elarin.md#L14989)|
 |hostel lobby|thikalnolikal|[L14991](elarin.md#L14991)|
@@ -6387,15 +9047,26 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |hostel reservation|thikalkoshem|[L14994](elarin.md#L14994)|
 |hot|lume|[L268](elarin.md#L268)|
 |hot spring|lumekema|[L11309](elarin.md#L11309)|
+|hot spring bath|lumekematonomi|[L21308](elarin.md#L21308)|
+|hot spring resort|lumekemavanaki|[L21307](elarin.md#L21307)|
 |hotel|turan|[L284](elarin.md#L284)|
 |hotel address|turanlivar|[L14983](elarin.md#L14983)|
+|hotel annex|turanvuresi|[L20992](elarin.md#L20992)|
+|hotel atrium|turantokomu|[L21005](elarin.md#L21005)|
 |hotel balcony|turanthikoru|[L14977](elarin.md#L14977)|
+|hotel bathrobe|turanvisamu|[L21103](elarin.md#L21103)|
 |hotel bathroom|turanlurai|[L14974](elarin.md#L14974)|
 |hotel bed|turansima|[L14964](elarin.md#L14964)|
+|hotel bellhop|turanvemeso|[L20107](elarin.md#L20107)|
 |hotel blanket|turanmilai|[L14973](elarin.md#L14973)|
 |hotel breakfast|turanarunal|[L14988](elarin.md#L14988)|
 |hotel brochure|turansosirun|[L8393](elarin.md#L8393)|
+|hotel carport|turantosile|[L20838](elarin.md#L20838)|
+|hotel chambermaid|turantelimo|[L21073](elarin.md#L21073)|
+|hotel chauffeur|turanvimani|[L20635](elarin.md#L20635)|
 |hotel concierge|turanviketha|[L9808](elarin.md#L9808)|
+|hotel courtyard|turanthunim|[L20996](elarin.md#L20996)|
+|hotel crib|turanlinisima|[L21117](elarin.md#L21117)|
 |hotel drop-off|turanvethuro|[L9897](elarin.md#L9897)|
 |hotel elevator|turanravuto|[L14976](elarin.md#L14976)|
 |hotel entrance|turanvaroku|[L14981](elarin.md#L14981)|
@@ -6403,10 +9074,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |hotel garage|turankivuta|[L14980](elarin.md#L14980)|
 |hotel garden|turansenuva|[L14978](elarin.md#L14978)|
 |hotel key|turanselar|[L14965](elarin.md#L14965)|
+|hotel keycard|turanvumano|[L21081](elarin.md#L21081)|
 |hotel kitchen|turanmarenai|[L14975](elarin.md#L14975)|
+|hotel laundry|turanonthira|[L21406](elarin.md#L21406)|
 |hotel lobby|turannolikal|[L14966](elarin.md#L14966)|
 |hotel manager|turanvesaku|[L14969](elarin.md#L14969)|
 |hotel parking lot|turanishanu|[L14979](elarin.md#L14979)|
+|hotel pickup|turantalivu|[L20623](elarin.md#L20623)|
 |hotel pillow|turanrani|[L14972](elarin.md#L14972)|
 |hotel pool|turanothumin|[L14986](elarin.md#L14986)|
 |hotel porter|turanevil|[L14970](elarin.md#L14970)|
@@ -6416,27 +9090,84 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |hotel reservation|turankoshem|[L14984](elarin.md#L14984)|
 |hotel restaurant|turantemuro|[L14985](elarin.md#L14985)|
 |hotel room|turantorin|[L14963](elarin.md#L14963)|
+|hotel safe|turanvokase|[L21086](elarin.md#L21086)|
+|hotel sauna|turanvukose|[L21305](elarin.md#L21305)|
 |hotel shuttle|turanthokona|[L9637](elarin.md#L9637)|
+|hotel slipper|turantelose|[L21105](elarin.md#L21105)|
+|hotel suite|turantakuso|[L20985](elarin.md#L20985)|
 |hotel switchboard|turansasavu|[L8698](elarin.md#L8698)|
 |hotel terrace|turanthari|[L14987](elarin.md#L14987)|
 |hotel towel|turanmeri|[L14971](elarin.md#L14971)|
+|hotel vacancy|turanvumeni|[L21016](elarin.md#L21016)|
+|hotel veranda|turanvikine|[L20999](elarin.md#L20999)|
+|hotel voucher|turansevota|[L20557](elarin.md#L20557)|
 |hotline|rikekun|[L6578](elarin.md#L6578)|
 |hotline call|rikekunlakumo|[L8696](elarin.md#L8696)|
 |hotline number|rikekunliriel|[L8695](elarin.md#L8695)|
+|hotline service|rikekuntilesha|[L19849](elarin.md#L19849)|
 |hour|tirael|[L352](elarin.md#L352)|
+|hourly|mesevi|[L15446](elarin.md#L15446)|
+|hourly employee|mesevisavokun|[L16720](elarin.md#L16720)|
+|hourly wage|mesevikamesu|[L17933](elarin.md#L17933)|
 |house|lar|[L056](elarin.md#L056)|
 |house blessing|larnimun|[L5261](elarin.md#L5261)|
+|house door|larlenaer|[L19291](elarin.md#L19291)|
 |house entrance|larvaroku|[L1107](elarin.md#L1107)|
+|house fire|larsair|[L19293](elarin.md#L19293)|
 |house foundation|larthiveve|[L13939](elarin.md#L13939)|
 |house key|larselar|[L792](elarin.md#L792)|
 |house number|larliriel|[L1116](elarin.md#L1116)|
+|house plan|larrelan|[L19292](elarin.md#L19292)|
+|houseboat|tamaso|[L16243](elarin.md#L16243)|
+|houseboat deck|tamasotirim|[L20927](elarin.md#L20927)|
+|houseboat holiday|tamasorushika|[L20926](elarin.md#L20926)|
+|houseboat rental|tamasothulako|[L20925](elarin.md#L20925)|
 |household|lathushe|[L6294](elarin.md#L6294)|
+|household budget|lathusheleravom|[L18630](elarin.md#L18630)|
+|household income|lathushenokeli|[L18628](elarin.md#L18628)|
 |household meeting|lathushetinal|[L7951](elarin.md#L7951)|
+|household register|lathusheramaku|[L18631](elarin.md#L18631)|
+|household size|lathusheteramu|[L18627](elarin.md#L18627)|
+|household survey|lathushereviror|[L18629](elarin.md#L18629)|
+|housekeeping|vekomu|[L16280](elarin.md#L16280)|
+|housekeeping cart|vekomuinil|[L21069](elarin.md#L21069)|
+|housekeeping request|vekomusevamo|[L21071](elarin.md#L21071)|
+|housekeeping service|vekomutilesha|[L21070](elarin.md#L21070)|
+|housekeeping staff|vekomutenamo|[L21068](elarin.md#L21068)|
 |housewarming|nevome|[L10576](elarin.md#L10576)|
 |housewarming gift|nevomesakithu|[L13088](elarin.md#L13088)|
 |housewarming invitation|nevomekaleshi|[L13090](elarin.md#L13090)|
 |housewarming party|nevometuvola|[L13089](elarin.md#L13089)|
+|housing|risevi|[L15719](elarin.md#L15719)|
+|housing agency|risevinukuli|[L19188](elarin.md#L19188)|
+|housing allocation|risevinelavo|[L19202](elarin.md#L19202)|
+|housing application|risevishunori|[L19199](elarin.md#L19199)|
+|housing benefit|risevirimelo|[L19191](elarin.md#L19191)|
+|housing board|riseviresele|[L19197](elarin.md#L19197)|
+|housing budget|risevileravom|[L19198](elarin.md#L19198)|
+|housing code|risevirikate|[L19207](elarin.md#L19207)|
+|housing committee|riseviturim|[L19196](elarin.md#L19196)|
+|housing contract|riseviotaru|[L19211](elarin.md#L19211)|
 |housing cooperative|larvukik|[L5835](elarin.md#L5835)|
+|housing development|salori|[L15748](elarin.md#L15748)|
+|housing fund|risevivusu|[L19192](elarin.md#L19192)|
+|housing grant|risevithikir|[L19193](elarin.md#L19193)|
+|housing inspection|risevitutiki|[L19206](elarin.md#L19206)|
+|housing law|risevitotim|[L19212](elarin.md#L19212)|
+|housing loan|risevitekamo|[L19209](elarin.md#L19209)|
+|housing market|risevimar|[L19204](elarin.md#L19204)|
+|housing office|risevisoral|[L19187](elarin.md#L19187)|
+|housing permit|risevisanire|[L19213](elarin.md#L19213)|
+|housing plan|risevirelan|[L19194](elarin.md#L19194)|
+|housing policy|risevishirotu|[L19189](elarin.md#L19189)|
+|housing project|risevisunar|[L19195](elarin.md#L19195)|
+|housing reform|risevisetele|[L19208](elarin.md#L19208)|
+|housing register|riseviramaku|[L19200](elarin.md#L19200)|
+|housing stock|risevinashuto|[L19203](elarin.md#L19203)|
+|housing subsidy|riseviroseva|[L19190](elarin.md#L19190)|
+|housing survey|risevireviror|[L19205](elarin.md#L19205)|
+|housing voucher|risevisevota|[L19210](elarin.md#L19210)|
+|housing waiting list|risevivathusho|[L19201](elarin.md#L19201)|
 |how|Ke|[L041](elarin.md#L041)|
 |how many|senu|[L141](elarin.md#L141)|
 |how much|melaur|[L541](elarin.md#L541)|
@@ -6466,8 +9197,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |hurt|maki|[L205](elarin.md#L205)|
 |husband|rolinum|[L2195](elarin.md#L2195)|
 |husk|molethe|[L6321](elarin.md#L6321)|
+|hybrid (work)|kiroku|[L15430](elarin.md#L15430)|
 |hydrant|thushuthe|[L6954](elarin.md#L6954)|
 |hydrant valve|thushuthesunalo|[L14049](elarin.md#L14049)|
+|hydration pack|tirasu|[L16304](elarin.md#L16304)|
+|hydration pack tube|tirasulikosi|[L21155](elarin.md#L21155)|
 |hydraulic|thomena|[L10936](elarin.md#L10936)|
 |hydraulic brake|thomenaotharan|[L14601](elarin.md#L14601)|
 |hydraulic cement|thomenalulomu|[L13806](elarin.md#L13806)|
@@ -6490,6 +9224,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |hydraulic turbine|thomenatakem|[L14621](elarin.md#L14621)|
 |hydraulic valve|thomenasunalo|[L14056](elarin.md#L14056)|
 |hydraulic winch|thomenavulose|[L14314](elarin.md#L14314)|
+|hydrofoil|teraso|[L16241](elarin.md#L16241)|
+|hydrofoil ride|terasolimuvan|[L20921](elarin.md#L20921)|
+|hydrofoil service|terasotilesha|[L20920](elarin.md#L20920)|
+|hydrofoil ticket|terasolirenai|[L20919](elarin.md#L20919)|
 |hydrogen|kakumi|[L10014](elarin.md#L10014)|
 |hydrogen atom|kakumimunile|[L11002](elarin.md#L11002)|
 |hydrogen compound|kakumiketuso|[L11030](elarin.md#L11030)|
@@ -6548,69 +9286,143 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |icy slope|saraenkethun|[L9450](elarin.md#L9450)|
 |ID|tamithom|[L1466](elarin.md#L1466)|
 |idea|vusitha|[L2013](elarin.md#L2013)|
+|identity|nevanu|[L15601](elarin.md#L15601)|
+|identity card|nevanukarel|[L18634](elarin.md#L18634)|
+|identity check|nevanunomula|[L18633](elarin.md#L18633)|
 |identity document|tamithom|[L1466](elarin.md#L1466)|
+|identity verification|nevanuremonu|[L18632](elarin.md#L18632)|
 |idiom|mavuton|[L2044](elarin.md#L2044)|
 |if|ise|[L138](elarin.md#L138)|
 |ignition|ulani|[L10881](elarin.md#L10881)|
 |ignition coil|ulanithovono|[L14772](elarin.md#L14772)|
+|ignition key|ulaniselar|[L20861](elarin.md#L20861)|
 |ignition switch|ulanivokuse|[L14678](elarin.md#L14678)|
 |iguana|kisina|[L10188](elarin.md#L10188)|
 |ill|sama|[L202](elarin.md#L202)|
 |illuminate|miran|[L113](elarin.md#L113)|
+|illustrate|konasa|[L15186](elarin.md#L15186)|
 |illustrated biography|niraelshivon|[L5068](elarin.md#L5068)|
 |illustration|sinim|[L3562](elarin.md#L3562)|
 |illustrator|nosol|[L3563](elarin.md#L3563)|
 |imagery (literature)|rusor|[L3493](elarin.md#L3493)|
 |imagine|lokatu|[L2073](elarin.md#L2073)|
+|immigration|rivoni|[L15599](elarin.md#L15599)|
+|immigration control|rivonivulore|[L20135](elarin.md#L20135)|
+|immigration counter|rivonishiveso|[L20132](elarin.md#L20132)|
+|immigration form|rivonivasinol|[L18612](elarin.md#L18612)|
+|immigration hearing|rivoninevere|[L18610](elarin.md#L18610)|
+|immigration interview|rivoninuveve|[L20134](elarin.md#L20134)|
+|immigration office|rivonisoral|[L18608](elarin.md#L18608)|
+|immigration officer|rivonisateve|[L18609](elarin.md#L18609)|
+|immigration policy|rivonishirotu|[L18611](elarin.md#L18611)|
+|immigration queue|rivoninulasho|[L20133](elarin.md#L20133)|
+|immigration record|rivonimotiven|[L18613](elarin.md#L18613)|
 |impact|ukiko|[L10972](elarin.md#L10972)|
 |impact drill|ukikoshirevun|[L14339](elarin.md#L14339)|
 |impact screwdriver|ukikokumelom|[L14416](elarin.md#L14416)|
 |impact sensor|ukikotevim|[L14718](elarin.md#L14718)|
 |impact wrench|ukikonutaso|[L14409](elarin.md#L14409)|
+|impairment|nikasi|[L15800](elarin.md#L15800)|
 |impatient|sinuka|[L1067](elarin.md#L1067)|
+|impeach|naloku|[L15983](elarin.md#L15983)|
+|impeachment|nemote|[L15982](elarin.md#L15982)|
+|impeachment hearing|nemotenevere|[L19864](elarin.md#L19864)|
+|impeachment inquiry|nemoterevika|[L19866](elarin.md#L19866)|
+|impeachment vote|nemotetumer|[L19865](elarin.md#L19865)|
 |impeller|vuviku|[L10820](elarin.md#L10820)|
 |imperative mood|torsikasan|[L8044](elarin.md#L8044)|
 |imperial chronicle|analvunus|[L5680](elarin.md#L5680)|
+|implement|laruse|[L15486](elarin.md#L15486)|
 |important|merin|[L450](elarin.md#L450)|
 |impossible|sharenu|[L2332](elarin.md#L2332)|
 |impostor|riroto|[L6629](elarin.md#L6629)|
 |impostor story|rirotolirael|[L8844](elarin.md#L8844)|
 |impostor's mask|rirotonelom|[L8846](elarin.md#L8846)|
+|impound|tomini|[L16224](elarin.md#L16224)|
+|impound fee|tominilisheval|[L20849](elarin.md#L20849)|
+|impound lot|tominiishanu|[L20848](elarin.md#L20848)|
 |impressed|surithem|[L2271](elarin.md#L2271)|
 |imprint (publishing)|nukuvon|[L6482](elarin.md#L6482)|
 |imprint name|nukuvonnara|[L8416](elarin.md#L8416)|
 |improve|neshitu|[L2098](elarin.md#L2098)|
+|improvement|korola|[L15270](elarin.md#L15270)|
 |improvisation|naral|[L3398](elarin.md#L3398)|
 |in|en|[L057](elarin.md#L057)|
 |in front of|serael|[L315](elarin.md#L315)|
+|inauguration|rokumu|[L15561](elarin.md#L15561)|
+|inauguration ceremony|rokumutileko|[L19869](elarin.md#L19869)|
+|inauguration invitation|rokumukaleshi|[L19871](elarin.md#L19871)|
+|inauguration speech|rokumureruti|[L19870](elarin.md#L19870)|
+|inbound|teluse|[L16132](elarin.md#L16132)|
+|inbound flight|teluseaertal|[L20493](elarin.md#L20493)|
+|inbound passenger|telusemishokun|[L20496](elarin.md#L20496)|
+|inbound traffic|telusemavoti|[L20495](elarin.md#L20495)|
+|inbound train|telusetavin|[L20494](elarin.md#L20494)|
 |inbox|nukinu|[L6593](elarin.md#L6593)|
 |inbox folder|nukinumasher|[L8739](elarin.md#L8739)|
 |inbox message|nukinuvalen|[L8740](elarin.md#L8740)|
+|incident|mirume|[L15372](elarin.md#L15372)|
+|incident report|mirumekinova|[L17544](elarin.md#L17544)|
 |incinerator|vushore|[L6961](elarin.md#L6961)|
 |include|shekithul|[L2090](elarin.md#L2090)|
+|inclusion|mesiva|[L15033](elarin.md#L15033)|
+|inclusion (social)|rekana|[L15802](elarin.md#L15802)|
+|inclusion initiative|rekananutura|[L19075](elarin.md#L19075)|
+|inclusion plan|rekanarelan|[L19074](elarin.md#L19074)|
+|inclusion policy|mesivashirotu|[L17744](elarin.md#L17744)|
+|income|nokeli|[L15749](elarin.md#L15749)|
+|incorporation (town)|ravoma|[L15991](elarin.md#L15991)|
+|increase|vusini|[L16372](elarin.md#L16372)|
+|incumbent|satiko|[L15558](elarin.md#L15558)|
 |indentation (text)|saveku|[L6508](elarin.md#L6508)|
 |indentation error|savekuvoltek|[L8494](elarin.md#L8494)|
+|independence|lunulo|[L15040](elarin.md#L15040)|
 |independent|sikemol|[L2320](elarin.md#L2320)|
+|independent consultant|sikemollesuva|[L16662](elarin.md#L16662)|
+|independent contractor|sikemollinamo|[L16826](elarin.md#L16826)|
+|independent recruiter|sikemollamutu|[L16714](elarin.md#L16714)|
 |index (book)|risil|[L3549](elarin.md#L3549)|
 |index cross-reference|risilsivikir|[L8450](elarin.md#L8450)|
 |index entry|risilsikisul|[L8454](elarin.md#L8454)|
 |index page|risiltarin|[L5092](elarin.md#L5092)|
 |indicator|thotaro|[L10924](elarin.md#L10924)|
+|indoor|tevaku|[L16458](elarin.md#L16458)|
+|indoor skywalk|tevakuvuresu|[L20792](elarin.md#L20792)|
 |inductor|oleli|[L10907](elarin.md#L10907)|
 |industrial robot|shesokultothak|[L5869](elarin.md#L5869)|
+|industry|veroki|[L16474](elarin.md#L16474)|
 |infection|ekuvo|[L598](elarin.md#L598)|
+|infer|lusunu|[L15184](elarin.md#L15184)|
+|infestation|sireku|[L15768](elarin.md#L15768)|
 |infinitive|suvetur|[L6351](elarin.md#L6351)|
 |infinitive clause|suveturrikitil|[L8030](elarin.md#L8030)|
 |infinitive phrase|suveturshituthem|[L8029](elarin.md#L8029)|
+|inflatable|volaso|[L16469](elarin.md#L16469)|
+|inflatable liferaft|volasotikimu|[L20901](elarin.md#L20901)|
+|inflatable sleeping mat|volasovulinu|[L21147](elarin.md#L21147)|
 |infographic|ronati|[L10684](elarin.md#L10684)|
 |infographic design|ronatisukonil|[L13369](elarin.md#L13369)|
 |informal|therivu|[L2338](elarin.md#L2338)|
 |informal register|therivusatutal|[L8161](elarin.md#L8161)|
+|information|silesa|[L15907](elarin.md#L15907)|
+|information center|silesasareli|[L19629](elarin.md#L19629)|
+|information counter|silesashiveso|[L19628](elarin.md#L19628)|
+|information leaflet|silesanemuthin|[L19630](elarin.md#L19630)|
+|information office|silesasoral|[L19631](elarin.md#L19631)|
+|information officer|silesasateve|[L19634](elarin.md#L19634)|
+|information request|silesasevamo|[L19632](elarin.md#L19632)|
+|information service|silesatilesha|[L19633](elarin.md#L19633)|
 |ingredient|namethin|[L1036](elarin.md#L1036)|
 |inhaler|molite|[L6274](elarin.md#L6274)|
 |inheritance|rakivo|[L10586](elarin.md#L10586)|
 |inheritance tax|rakivothorek|[L13108](elarin.md#L13108)|
+|initiative (ballot proposal)|nutura|[L15676](elarin.md#L15676)|
+|initiative (trait)|linime|[L15354](elarin.md#L15354)|
+|initiative campaign|nuturasatesu|[L18929](elarin.md#L18929)|
+|initiative petition|nuturavises|[L18928](elarin.md#L18928)|
+|initiative vote|nuturatumer|[L18930](elarin.md#L18930)|
 |injection|itharo|[L607](elarin.md#L607)|
+|injunction|rilesa|[L15999](elarin.md#L15999)|
 |injured|shakem|[L602](elarin.md#L602)|
 |ink|nanem|[L3539](elarin.md#L3539)|
 |ink bottle|nanemnamiku|[L13423](elarin.md#L13423)|
@@ -6622,7 +9434,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |inlet|thirar|[L3699](elarin.md#L3699)|
 |inn|vule|[L3736](elarin.md#L3736)|
 |inn courtyard|vulesilokul|[L5510](elarin.md#L5510)|
+|inner|viralu|[L16449](elarin.md#L16449)|
+|inner courtyard|viraluthunim|[L20997](elarin.md#L20997)|
+|inner ring road|viralutilame|[L20725](elarin.md#L20725)|
 |innkeeper|vulethunorem|[L5509](elarin.md#L5509)|
+|inoculation card|tukamu|[L16079](elarin.md#L16079)|
+|inquiry (investigation)|revika|[L15534](elarin.md#L15534)|
 |inscription|nuris|[L3489](elarin.md#L3489)|
 |insect|lumin|[L337](elarin.md#L337)|
 |insect egg|luminlenaun|[L11605](elarin.md#L11605)|
@@ -6636,7 +9453,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |inside|nalan|[L309](elarin.md#L309)|
 |insist|rukashen|[L1719](elarin.md#L1719)|
 |insomnia|vilota|[L1604](elarin.md#L1604)|
+|inspect|matami|[L15462](elarin.md#L15462)|
 |inspection|tutiki|[L10992](elarin.md#L10992)|
+|inspection certificate|tutikithumosham|[L19904](elarin.md#L19904)|
+|inspection checklist|tutikiluvula|[L17509](elarin.md#L17509)|
+|inspection date|tutikivelir|[L18748](elarin.md#L18748)|
+|inspection fee|tutikilisheval|[L18746](elarin.md#L18746)|
+|inspection notice|tutikisuvalu|[L18747](elarin.md#L18747)|
+|inspection report|tutikikinova|[L17546](elarin.md#L17546)|
+|inspection team|tutikithineru|[L16895](elarin.md#L16895)|
 |inspector|silashun|[L1510](elarin.md#L1510)|
 |inspiration|setin|[L3496](elarin.md#L3496)|
 |install|vosinu|[L1361](elarin.md#L1361)|
@@ -6644,10 +9469,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |installation (art)|sirenun|[L6656](elarin.md#L6656)|
 |installation tool|ominosonutam|[L14483](elarin.md#L14483)|
 |installment (payment)|ritheka|[L1428](elarin.md#L1428)|
+|institute|lutere|[L15127](elarin.md#L15127)|
 |instruction|remisu|[L1484](elarin.md#L1484)|
 |instruction booklet|remisunatumel|[L8399](elarin.md#L8399)|
 |instruction leaflet|remisunemuthin|[L8396](elarin.md#L8396)|
 |instructor|rusakun|[L6414](elarin.md#L6414)|
+|instructor manual|rusakunremuku|[L17461](elarin.md#L17461)|
 |instrument (music)|melirun|[L2387](elarin.md#L2387)|
 |instrument shop|melirunserai|[L4705](elarin.md#L4705)|
 |instrumental counterpoint|melirunseken|[L4757](elarin.md#L4757)|
@@ -6662,8 +9489,18 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |insulator|vumose|[L10904](elarin.md#L10904)|
 |insult|vukomen|[L2026](elarin.md#L2026)|
 |insurance|muvesho|[L1427](elarin.md#L1427)|
+|insurance deductible|muveshovelune|[L20854](elarin.md#L20854)|
+|intake (service entry)|renole|[L15638](elarin.md#L15638)|
+|intake (students)|karale|[L15017](elarin.md#L15017)|
+|integrity|limori|[L15091](elarin.md#L15091)|
 |intend|vithomam|[L2078](elarin.md#L2078)|
 |interchange (transport)|vukulo|[L6892](elarin.md#L6892)|
+|intercity|tikive|[L16095](elarin.md#L16095)|
+|intercity bus|tikivenoka|[L20331](elarin.md#L20331)|
+|intercity route|tikivetukano|[L20333](elarin.md#L20333)|
+|intercity service|tikivetilesha|[L20332](elarin.md#L20332)|
+|intercity train|tikivetavin|[L20330](elarin.md#L20330)|
+|intercity travel|tikivetasulo|[L20334](elarin.md#L20334)|
 |intercom|kaveva|[L6340](elarin.md#L6340)|
 |interest (financial)|nomuke|[L1424](elarin.md#L1424)|
 |interested|nevimul|[L2262](elarin.md#L2262)|
@@ -6676,16 +9513,39 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |interjection of surprise|nerukilrilisha|[L8017](elarin.md#L8017)|
 |intermission|shalus|[L3433](elarin.md#L3433)|
 |intern|nivotal|[L6417](elarin.md#L6417)|
+|intern handbook|nivotalsakiror|[L17469](elarin.md#L17469)|
 |internal|vumere|[L10960](elarin.md#L10960)|
+|internal auditor|vumerekutili|[L16834](elarin.md#L16834)|
+|internal candidate|vumereunon|[L16707](elarin.md#L16707)|
 |internal diameter|vumerethiluso|[L14936](elarin.md#L14936)|
+|internal examiner|vumerenakoshar|[L16638](elarin.md#L16638)|
+|internal memo|vumereramushin|[L17609](elarin.md#L17609)|
 |internal rhyme|nalanniser|[L4932](elarin.md#L4932)|
+|international|tamoku|[L16419](elarin.md#L16419)|
+|international inoculation card|tamokutukamu|[L20256](elarin.md#L20256)|
+|international tour operator|tamokukathetutoseri|[L21208](elarin.md#L21208)|
+|international tourism|tamokutisoku|[L21177](elarin.md#L21177)|
 |internet|terai|[L404](elarin.md#L404)|
 |internet access fee|terailisheval|[L2970](elarin.md#L2970)|
 |internet bill|terainukito|[L2969](elarin.md#L2969)|
 |internet service|teraitilesha|[L2968](elarin.md#L2968)|
 |internet signal|teraishival|[L2967](elarin.md#L2967)|
 |internet speed|teraikesithu|[L2971](elarin.md#L2971)|
+|internship|limasi|[L15211](elarin.md#L15211)|
+|internship agreement|limasishosanu|[L17737](elarin.md#L17737)|
+|internship application|limasishunori|[L17580](elarin.md#L17580)|
+|internship contract|limasiotaru|[L17728](elarin.md#L17728)|
+|internship coordinator|limasilokuvu|[L16589](elarin.md#L16589)|
+|internship offer|limasimuvemi|[L18039](elarin.md#L18039)|
+|internship opportunity|limasimalata|[L17963](elarin.md#L17963)|
+|internship supervisor|limasikimono|[L16623](elarin.md#L16623)|
+|interpret (explain)|kemuri|[L15181](elarin.md#L15181)|
+|interpretation (languages)|sikuni|[L15846](elarin.md#L15846)|
+|interpretation (meaning)|lesoka|[L15081](elarin.md#L15081)|
 |interpreter|lethuna|[L924](elarin.md#L924)|
+|interpreter fee|lethunalisheval|[L19911](elarin.md#L19911)|
+|interpreter request|lethunasevamo|[L19912](elarin.md#L19912)|
+|interpreter service|lethunatilesha|[L20226](elarin.md#L20226)|
 |interrogative clause|toralrikitil|[L8068](elarin.md#L8068)|
 |interrogative determiner|toralnusuthur|[L8021](elarin.md#L8021)|
 |interrupt|thesavi|[L890](elarin.md#L890)|
@@ -6695,17 +9555,56 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |interval between buses|nokaoshushi|[L9692](elarin.md#L9692)|
 |interval between trains|tavinoshushi|[L9693](elarin.md#L9693)|
 |interval between trams|sivureoshushi|[L9694](elarin.md#L9694)|
+|intervention|rotonu|[L15808](elarin.md#L15808)|
 |interview|nuveve|[L6562](elarin.md#L6562)|
+|interview (verb)|levoma|[L15475](elarin.md#L15475)|
+|interview advice|nuvevekilavum|[L18179](elarin.md#L18179)|
+|interview agenda|nuvevelenero|[L17643](elarin.md#L17643)|
+|interview answer|nuvevesivan|[L18047](elarin.md#L18047)|
+|interview checklist|nuveveluvula|[L17511](elarin.md#L17511)|
+|interview coach|nuvevenirelur|[L16549](elarin.md#L16549)|
+|interview committee|nuveveturim|[L16906](elarin.md#L16906)|
+|interview confirmation|nuvevesumolo|[L18042](elarin.md#L18042)|
+|interview date|nuvevevelir|[L17877](elarin.md#L17877)|
+|interview email|nuvevesiram|[L17602](elarin.md#L17602)|
+|interview feedback|nuvevenutota|[L18018](elarin.md#L18018)|
+|interview guide|nuveveinono|[L17477](elarin.md#L17477)|
+|interview guideline|nuvevelutila|[L17770](elarin.md#L17770)|
+|interview invitation|nuvevekaleshi|[L17633](elarin.md#L17633)|
+|interview meeting|nuvevetinal|[L17230](elarin.md#L17230)|
+|interview panel|nuvevemavane|[L16911](elarin.md#L16911)|
+|interview procedure|nuvevekilatu|[L17760](elarin.md#L17760)|
 |interview question|nuvevetoral|[L8648](elarin.md#L8648)|
+|interview questionnaire|nuvevekolese|[L17694](elarin.md#L17694)|
 |interview recording|nuveveverimu|[L13259](elarin.md#L13259)|
+|interview report|nuvevekinova|[L17555](elarin.md#L17555)|
+|interview request|nuvevesevamo|[L18035](elarin.md#L18035)|
+|interview result|nuvevelatoki|[L17908](elarin.md#L17908)|
+|interview room|nuvevetorin|[L17051](elarin.md#L17051)|
+|interview schedule|nuveveviloku|[L17660](elarin.md#L17660)|
+|interview session|nuvevemateme|[L17180](elarin.md#L17180)|
+|interview site|nuvevesikoshe|[L17098](elarin.md#L17098)|
+|interview skill|nuvevemotoli|[L17974](elarin.md#L17974)|
+|interview summary|nuvevemukoma|[L17816](elarin.md#L17816)|
+|interview team|nuvevethineru|[L16889](elarin.md#L16889)|
+|interview time|nuvevevel|[L17888](elarin.md#L17888)|
+|interview topic|nuveverumival|[L18071](elarin.md#L18071)|
 |interview transcript|nuveveethunol|[L13258](elarin.md#L13258)|
+|interview workshop|nuveveruvome|[L17137](elarin.md#L17137)|
+|interviewee|likuli|[L15320](elarin.md#L15320)|
+|interviewer|kavesa|[L15319](elarin.md#L15319)|
 |intestine|mishuto|[L6257](elarin.md#L6257)|
 |intonation|retika|[L6391](elarin.md#L6391)|
 |intonation error|retikavoltek|[L8150](elarin.md#L8150)|
 |intonation pattern|retikasamiko|[L8149](elarin.md#L8149)|
 |introduce (a person)|nivashu|[L893](elarin.md#L893)|
+|introductory|kiteke|[L15153](elarin.md#L15153)|
+|introductory course|kitekerisate|[L17314](elarin.md#L17314)|
 |inventory|asolu|[L10865](elarin.md#L10865)|
 |inverter|tatito|[L10914](elarin.md#L10914)|
+|investigate|lavena|[L15464](elarin.md#L15464)|
+|investigation|meroki|[L15377](elarin.md#L15377)|
+|investigator|senele|[L15924](elarin.md#L15924)|
 |invigilator|rimisher|[L6421](elarin.md#L6421)|
 |invigilator's instruction|rimisherremisu|[L8237](elarin.md#L8237)|
 |invitation|kaleshi|[L2029](elarin.md#L2029)|
@@ -6757,11 +9656,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |irritability|lalusho|[L6296](elarin.md#L6296)|
 |is|es|[L030](elarin.md#L030)|
 |island|isla|[L294](elarin.md#L294)|
+|island airstrip|islatasavu|[L20002](elarin.md#L20002)|
 |island atlas|islathemusha|[L9059](elarin.md#L9059)|
 |island breakwater|islathethuli|[L9351](elarin.md#L9351)|
 |island circuit|islavarisu|[L9082](elarin.md#L9082)|
 |island climate|islathuthule|[L9476](elarin.md#L9476)|
 |island colony|islaeris|[L5695](elarin.md#L5695)|
+|island cruise|islatukuro|[L20912](elarin.md#L20912)|
+|island day trip|islatamusi|[L21192](elarin.md#L21192)|
 |island ecosystem|islalulure|[L11363](elarin.md#L11363)|
 |island evacuation|islaoluvi|[L9554](elarin.md#L9554)|
 |island ferry|islanisula|[L15000](elarin.md#L15000)|
@@ -6772,17 +9674,24 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |island stopover|islavumeme|[L9705](elarin.md#L9705)|
 |island tour|islakathetu|[L14999](elarin.md#L14999)|
 |island village|islalona|[L5525](elarin.md#L5525)|
+|issue (officially)|resaku|[L15966](elarin.md#L15966)|
 |italic font|niselenikishal|[L8488](elarin.md#L8488)|
 |italic letter|niseleumivan|[L8486](elarin.md#L8486)|
 |italic title|niseletekani|[L8487](elarin.md#L8487)|
 |italic type|nisele|[L6506](elarin.md#L6506)|
 |itch (noun)|nimora|[L989](elarin.md#L989)|
 |itch (verb)|motushu|[L6265](elarin.md#L6265)|
+|item|vetiri|[L16492](elarin.md#L16492)|
+|item (entry)|soline|[L15946](elarin.md#L15946)|
 |itinerary|thanishi|[L6705](elarin.md#L6705)|
+|itinerary change|thanishivunosu|[L20183](elarin.md#L20183)|
+|itinerary copy|thanishithemason|[L20184](elarin.md#L20184)|
 |ivy|kusal|[L3045](elarin.md#L3045)|
 |ivy leaf|kusalvesi|[L4017](elarin.md#L4017)|
 |ivy vine|kusalkekar|[L4056](elarin.md#L4056)|
+|jack (vehicle)|tisome|[L16186](elarin.md#L16186)|
 |jack for lifting|thakemu|[L10857](elarin.md#L10857)|
+|jack handle|tisomerukina|[L20709](elarin.md#L20709)|
 |jacket|setiko|[L1624](elarin.md#L1624)|
 |jacket lining|setikokukim|[L5977](elarin.md#L5977)|
 |jacket pocket|setikouloma|[L7718](elarin.md#L7718)|
@@ -6815,17 +9724,37 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |jealousy|sivar|[L3642](elarin.md#L3642)|
 |jellyfish|lekali|[L10197](elarin.md#L10197)|
 |jersey (sport)|narate|[L10452](elarin.md#L10452)|
+|jet (aircraft)|velumo|[L16016](elarin.md#L16016)|
+|jet engine|velumomothikal|[L20005](elarin.md#L20005)|
+|jet fuel|velumovaloshin|[L20006](elarin.md#L20006)|
+|jet lag|temusi|[L16033](elarin.md#L16033)|
+|jet lag symptom|temusishukisa|[L20072](elarin.md#L20072)|
 |jetty|vuthel|[L3696](elarin.md#L3696)|
+|jetway|vimoni|[L16007](elarin.md#L16007)|
+|jetway door|vimonilenaer|[L19968](elarin.md#L19968)|
+|jetway entrance|vimonivaroku|[L19967](elarin.md#L19967)|
+|jetway operator|vimonitoseri|[L19969](elarin.md#L19969)|
 |jig|thonuka|[L10775](elarin.md#L10775)|
 |jigsaw puzzle|savuthi|[L10471](elarin.md#L10471)|
 |jigsaw puzzle box|savuthisorna|[L12730](elarin.md#L12730)|
 |jigsaw puzzle piece|savuthimarusi|[L12729](elarin.md#L12729)|
 |job|kelar|[L374](elarin.md#L374)|
+|job announcement|kelarrasusar|[L17617](elarin.md#L17617)|
+|job applicant|kelarmukumu|[L16711](elarin.md#L16711)|
 |job application|kelarshunori|[L2902](elarin.md#L2902)|
+|job candidate|kelarunon|[L16710](elarin.md#L16710)|
+|job change|kelarvaira|[L18110](elarin.md#L18110)|
+|job fair|kelartivol|[L17101](elarin.md#L17101)|
 |job interview|kelarnuveve|[L8646](elarin.md#L8646)|
 |job listings|kelarlerai|[L2905](elarin.md#L2905)|
+|job offer|kelarmuvemi|[L18037](elarin.md#L18037)|
+|job opportunity|kelarmalata|[L17959](elarin.md#L17959)|
+|job performance|kelarmotoni|[L18003](elarin.md#L18003)|
 |job requirement|kelarnilavel|[L2904](elarin.md#L2904)|
+|job responsibility|kelarlovare|[L18100](elarin.md#L18100)|
+|job satisfaction|kelarlesove|[L18206](elarin.md#L18206)|
 |job status report|kelarkinova|[L2903](elarin.md#L2903)|
+|job training|kelarkaviki|[L17296](elarin.md#L17296)|
 |jog|shisunan|[L2156](elarin.md#L2156)|
 |join|kuvosa|[L2122](elarin.md#L2122)|
 |joint|atuvo|[L10793](elarin.md#L10793)|
@@ -6841,11 +9770,22 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |joker rule|rusaraturetho|[L8630](elarin.md#L8630)|
 |journal (academic)|nenovur|[L6470](elarin.md#L6470)|
 |journal editor|nenovurshenar|[L8382](elarin.md#L8382)|
+|journalism|kulevu|[L15072](elarin.md#L15072)|
+|journalism student|kulevuselin|[L16763](elarin.md#L16763)|
 |journalist|mosashil|[L2222](elarin.md#L2222)|
+|journalist association|mosashilotol|[L19680](elarin.md#L19680)|
+|journalist award|mosashilrokusho|[L19681](elarin.md#L19681)|
+|journalist interview|mosashilnuveve|[L19682](elarin.md#L19682)|
+|journalist investigation|mosashilmeroki|[L19683](elarin.md#L19683)|
 |journey|votesal|[L1551](elarin.md#L1551)|
 |journey metaphor|votesalnusis|[L4985](elarin.md#L4985)|
 |joy|sumavo|[L2293](elarin.md#L2293)|
+|jubilee|sakeri|[L15848](elarin.md#L15848)|
+|jubilee celebration|sakerishosakun|[L19485](elarin.md#L19485)|
+|jubilee concert|sakerivikole|[L19486](elarin.md#L19486)|
+|jubilee parade|sakerirokun|[L19487](elarin.md#L19487)|
 |judge (court)|ukam|[L3852](elarin.md#L3852)|
+|judge appointment|ukamsevuki|[L18485](elarin.md#L18485)|
 |judo|setoko|[L10418](elarin.md#L10418)|
 |judo belt|setokosomaki|[L12630](elarin.md#L12630)|
 |judo club|setokorisunon|[L12631](elarin.md#L12631)|
@@ -6861,14 +9801,23 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |jump|shetun|[L728](elarin.md#L728)|
 |jumper (clothing)|musita|[L1625](elarin.md#L1625)|
 |junction|tothum|[L3733](elarin.md#L3733)|
+|junction number|tothumliriel|[L20769](elarin.md#L20769)|
+|junction sign|tothumluretha|[L20770](elarin.md#L20770)|
 |junction signpost|tothumvituku|[L9060](elarin.md#L9060)|
+|junior (rank)|lemike|[L15439](elarin.md#L15439)|
+|junior accountant|lemikemeseku|[L16840](elarin.md#L16840)|
+|junior colleague|lemikethivolem|[L16821](elarin.md#L16821)|
+|junior engineer|lemikeletomo|[L16676](elarin.md#L16676)|
+|junior researcher|lemikemunuve|[L16641](elarin.md#L16641)|
 |juniper|moken|[L3024](elarin.md#L3024)|
 |juniper berry|mokenrushel|[L4042](elarin.md#L4042)|
+|jurisdiction|sivolo|[L15529](elarin.md#L15529)|
 |juror|vinikkenathum|[L5789](elarin.md#L5789)|
 |jury|vinik|[L3854](elarin.md#L3854)|
 |jury trial|vinikthashir|[L5794](elarin.md#L5794)|
 |jury verdict|vinikvulan|[L5790](elarin.md#L5790)|
 |justice|oshus|[L3858](elarin.md#L3858)|
+|justify|kalimu|[L15183](elarin.md#L15183)|
 |jute|niveru|[L10500](elarin.md#L10500)|
 |jute bag|niveruturi|[L12864](elarin.md#L12864)|
 |jute mat|niveruthoshusa|[L12866](elarin.md#L12866)|
@@ -6905,17 +9854,28 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |key (music)|silus|[L3369](elarin.md#L3369)|
 |key change|silusvaira|[L4735](elarin.md#L4735)|
 |keyboard (computer)|vethan|[L3911](elarin.md#L3911)|
+|keycard|vumano|[L16283](elarin.md#L16283)|
+|keycard reader|vumanovorete|[L21079](elarin.md#L21079)|
+|keycard slot|vumanotinisu|[L21080](elarin.md#L21080)|
+|keynote speech|kumeko|[L15515](elarin.md#L15515)|
 |kick|movelim|[L2166](elarin.md#L2166)|
+|kick scooter|tuleki|[L16178](elarin.md#L16178)|
+|kick scooter wheel|tulekikasheli|[L20674](elarin.md#L20674)|
 |kickboxing|sironu|[L10421](elarin.md#L10421)|
 |kickboxing coach|sironuravushin|[L12643](elarin.md#L12643)|
 |kickboxing glove|sironukamuri|[L12641](elarin.md#L12641)|
 |kickboxing gym|sironuvenashi|[L12642](elarin.md#L12642)|
 |kickstand|thushoru|[L6736](elarin.md#L6736)|
+|kickstand spring|thushoruvekeso|[L20699](elarin.md#L20699)|
 |kidney|omethun|[L983](elarin.md#L983)|
 |kidney infection|omethunekuvo|[L7776](elarin.md#L7776)|
 |kiln|kemor|[L3255](elarin.md#L3255)|
 |kilogram|kilo|[L154](elarin.md#L154)|
 |kind|kiren|[L422](elarin.md#L422)|
+|kindergarten|kumaso|[L15004](elarin.md#L15004)|
+|kindergarten curriculum|kumasoravile|[L17438](elarin.md#L17438)|
+|kindergarten playground|kumasoorshena|[L17086](elarin.md#L17086)|
+|kindergarten teacher|kumasomaren|[L16506](elarin.md#L16506)|
 |kindling|ithatha|[L6770](elarin.md#L6770)|
 |king|ithum|[L3792](elarin.md#L3792)|
 |king's gambit|ithumsumote|[L8610](elarin.md#L8610)|
@@ -6953,6 +9913,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |kitchen vent|marenaitakuve|[L14217](elarin.md#L14217)|
 |kitchen wall|marenaitaren|[L13884](elarin.md#L13884)|
 |kitchen window|marenailiren|[L7582](elarin.md#L7582)|
+|kitchenette|virume|[L16294](elarin.md#L16294)|
+|kitchenette sink|virumeshokal|[L21118](elarin.md#L21118)|
 |kite (toy)|sikire|[L6515](elarin.md#L6515)|
 |kite festival|sikiresireshun|[L8515](elarin.md#L8515)|
 |kite string|sikirekirune|[L8514](elarin.md#L8514)|
@@ -6981,6 +9943,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |knitting club|kathalrisunon|[L12976](elarin.md#L12976)|
 |knitting needle|kathalmaloshun|[L4460](elarin.md#L4460)|
 |knitting pattern|kathalsamiko|[L12975](elarin.md#L12975)|
+|knob|tireli|[L16466](elarin.md#L16466)|
 |knock (door)|vinathum|[L1580](elarin.md#L1580)|
 |knot|kera|[L3274](elarin.md#L3274)|
 |knot (rope)|tishil|[L3686](elarin.md#L3686)|
@@ -6991,6 +9954,19 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |lab partner|retomon|[L6418](elarin.md#L6418)|
 |lab partners' report|retomonkinova|[L8228](elarin.md#L8228)|
 |label|thosashe|[L1396](elarin.md#L1396)|
+|laboratory|kanusa|[L15121](elarin.md#L15121)|
+|laboratory accident|kanusashiluthe|[L18094](elarin.md#L18094)|
+|laboratory assignment|kanusasekoru|[L17529](elarin.md#L17529)|
+|laboratory assistant|kanusanathate|[L16567](elarin.md#L16567)|
+|laboratory building|kanusatukovi|[L17020](elarin.md#L17020)|
+|laboratory instructor|kanusarusakun|[L16811](elarin.md#L16811)|
+|laboratory key|kanusaselar|[L18163](elarin.md#L18163)|
+|laboratory manual|kanusaremuku|[L17458](elarin.md#L17458)|
+|laboratory report|kanusakinova|[L17542](elarin.md#L17542)|
+|laboratory supervisor|kanusakimono|[L16624](elarin.md#L16624)|
+|laboratory technician|kanusakisome|[L16664](elarin.md#L16664)|
+|laboratory tour|kanusakathetu|[L17413](elarin.md#L17413)|
+|laborer|menate|[L15328](elarin.md#L15328)|
 |lace (fabric)|lutol|[L3273](elarin.md#L3273)|
 |lace (shoe)|tusashi|[L1631](elarin.md#L1631)|
 |lace bodice|lutolnutithi|[L12906](elarin.md#L12906)|
@@ -7036,6 +10012,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |lake water|sanaitira|[L1137](elarin.md#L1137)|
 |lake wind|sanailiriun|[L9633](elarin.md#L9633)|
 |lakeshore|sanaiiruk|[L5423](elarin.md#L5423)|
+|lakeside|terule|[L16330](elarin.md#L16330)|
+|lakeside campsite|teruleshikuva|[L21250](elarin.md#L21250)|
+|lakeside hotel|teruleturan|[L21249](elarin.md#L21249)|
 |lamb (animal)|misar|[L3160](elarin.md#L3160)|
 |lamb (meat)|tusholim|[L1648](elarin.md#L1648)|
 |lamb curry|tusholimmusheko|[L7032](elarin.md#L7032)|
@@ -7049,36 +10028,90 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |lamp socket|noraivetilo|[L14663](elarin.md#L14663)|
 |lamp switch|noraivokuse|[L7600](elarin.md#L7600)|
 |lamp wick|noraimekil|[L4576](elarin.md#L4576)|
+|land (ground)|ralare|[L15769](elarin.md#L15769)|
+|land (terrain)|vusitu|[L16420](elarin.md#L16420)|
+|land border crossing|vusitutimolu|[L20260](elarin.md#L20260)|
+|land dispute|ralareronomi|[L19283](elarin.md#L19283)|
+|land map|ralaretenai|[L19281](elarin.md#L19281)|
+|land parcel boundary|sivamusetane|[L19290](elarin.md#L19290)|
+|land parcel map|sivamutenai|[L19288](elarin.md#L19288)|
+|land parcel number|sivamuliriel|[L19289](elarin.md#L19289)|
+|land reform|ralaresetele|[L19282](elarin.md#L19282)|
 |land register|uthene|[L6704](elarin.md#L6704)|
+|land tax|ralarethorek|[L19280](elarin.md#L19280)|
+|land title|ralaresunomi|[L19279](elarin.md#L19279)|
 |landfill|tanino|[L6960](elarin.md#L6960)|
+|landfill fee|taninolisheval|[L19405](elarin.md#L19405)|
+|landfill site|taninosikoshe|[L19404](elarin.md#L19404)|
+|landing (aircraft)|tivire|[L16009](elarin.md#L16009)|
+|landing clearance|tivirevunamo|[L19978](elarin.md#L19978)|
+|landing fee|tivirelisheval|[L19977](elarin.md#L19977)|
+|landing gear|tiviretinomo|[L19974](elarin.md#L19974)|
+|landing light|tiviremir|[L19975](elarin.md#L19975)|
 |landing on stairs|thurisi|[L10745](elarin.md#L10745)|
+|landing time|tivirevel|[L19976](elarin.md#L19976)|
 |landlord|reshina|[L1503](elarin.md#L1503)|
+|landlord address|reshinalivar|[L19228](elarin.md#L19228)|
+|landlord association|reshinaotol|[L19225](elarin.md#L19225)|
+|landlord consent|reshinaremole|[L19229](elarin.md#L19229)|
+|landlord duty|reshinavoler|[L19227](elarin.md#L19227)|
+|landlord license|reshinamashitul|[L19230](elarin.md#L19230)|
+|landlord register|reshinaramaku|[L19226](elarin.md#L19226)|
 |landmark|thekutho|[L6681](elarin.md#L6681)|
 |landmark bearing|thekuthotukata|[L9011](elarin.md#L9011)|
+|landowner|sarasa|[L15736](elarin.md#L15736)|
 |landscape (picture)|mekirol|[L2355](elarin.md#L2355)|
 |landscape artist|mekirolthimakel|[L13476](elarin.md#L13476)|
 |landscape painting|mekirolvemoshan|[L5169](elarin.md#L5169)|
 |landscape photograph|mekirolkemoro|[L13477](elarin.md#L13477)|
+|landside|vonesu|[L16019](elarin.md#L16019)|
+|landside entrance|vonesuvaroku|[L20019](elarin.md#L20019)|
+|landside parking lot|vonesuishanu|[L20020](elarin.md#L20020)|
+|landside restaurant|vonesutemuro|[L20021](elarin.md#L20021)|
 |landslide|televo|[L6863](elarin.md#L6863)|
 |landslide warning|televolemotha|[L9594](elarin.md#L9594)|
 |lane (road)|lurakon|[L953](elarin.md#L953)|
 |Language|Rin|[L011](elarin.md#L011)|
+|language academy|rinlukonu|[L17006](elarin.md#L17006)|
 |language aptitude|rinsokinor|[L8311](elarin.md#L8311)|
+|language assessment|rinnuraka|[L17369](elarin.md#L17369)|
+|language certificate|rinthumosham|[L17717](elarin.md#L17717)|
+|language class|rinrasose|[L17155](elarin.md#L17155)|
+|language club|rinrisunon|[L16940](elarin.md#L16940)|
 |language course|rinrisate|[L8199](elarin.md#L8199)|
+|language curriculum|rinravile|[L17441](elarin.md#L17441)|
+|language department|rinkirolo|[L16947](elarin.md#L16947)|
+|language education|rinmolova|[L18182](elarin.md#L18182)|
 |language exam|rintharuni|[L1977](elarin.md#L1977)|
 |language examiner|rinnakoshar|[L8233](elarin.md#L8233)|
 |language guide|rinkethira|[L2948](elarin.md#L2948)|
 |language history|rinvelsen|[L12523](elarin.md#L12523)|
+|language institute|rinlutere|[L17011](elarin.md#L17011)|
+|language instructor|rinrusakun|[L16531](elarin.md#L16531)|
+|language knowledge|rinsen|[L18014](elarin.md#L18014)|
+|language laboratory|rinkanusa|[L17043](elarin.md#L17043)|
 |language lesson|sirun|[L409](elarin.md#L409)|
+|language level|rinkuseto|[L17923](elarin.md#L17923)|
 |Language of thought|Elarin|[L019](elarin.md#L019)|
 |language primer|rinnokeker|[L8369](elarin.md#L8369)|
 |language proficiency|rinnolorer|[L8313](elarin.md#L8313)|
+|language requirement|rinnilavel|[L17788](elarin.md#L17788)|
+|language researcher|rinmunuve|[L16645](elarin.md#L16645)|
 |language school|rinlarin|[L2947](elarin.md#L2947)|
+|language score|rinlasuta|[L17917](elarin.md#L17917)|
+|language seminar|rinrusili|[L17131](elarin.md#L17131)|
+|language skill|rinmotoli|[L17970](elarin.md#L17970)|
+|language syllabus|rinsureva|[L17436](elarin.md#L17436)|
 |language teacher|rinmaren|[L1204](elarin.md#L1204)|
+|language training|rinkaviki|[L17300](elarin.md#L17300)|
+|language tutor|rinshikutem|[L16542](elarin.md#L16542)|
+|language tutorial|rinruvuvun|[L17201](elarin.md#L17201)|
+|language workshop|rinruvome|[L17144](elarin.md#L17144)|
 |lantern|kushal|[L3283](elarin.md#L3283)|
 |lantern festival|kushalsireshun|[L5221](elarin.md#L5221)|
 |lantern oil|kushalnarin|[L5473](elarin.md#L5473)|
 |lantern wick|kushalmekil|[L4575](elarin.md#L4575)|
+|lanyard|lokivo|[L15241](elarin.md#L15241)|
 |lap (race)|thasar|[L3921](elarin.md#L3921)|
 |lap time|thasarvel|[L5917](elarin.md#L5917)|
 |lapel|litiva|[L6183](elarin.md#L6183)|
@@ -7096,6 +10129,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |latch|lether|[L3289](elarin.md#L3289)|
 |late|lorin|[L362](elarin.md#L362)|
 |late antiquity|lorinnivute|[L13694](elarin.md#L13694)|
+|late arrival|virune|[L16287](elarin.md#L16287)|
+|late arrival fee|virunelisheval|[L21095](elarin.md#L21095)|
+|late arrival notice|virunemiseru|[L21096](elarin.md#L21096)|
+|late checkout|lorinvamasi|[L21092](elarin.md#L21092)|
+|late shift|lorinlasevo|[L17425](elarin.md#L17425)|
+|lateness|lusoro|[L15021](elarin.md#L15021)|
 |later|vairaen|[L364](elarin.md#L364)|
 |latex|kisamu|[L10330](elarin.md#L10330)|
 |latex paint|kisamuritake|[L12210](elarin.md#L12210)|
@@ -7117,6 +10156,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |lava formation|lusovomonelo|[L11230](elarin.md#L11230)|
 |lava lake|lusovosanai|[L11271](elarin.md#L11271)|
 |lava stream|lusovonatithol|[L11308](elarin.md#L11308)|
+|lavatory|tusave|[L16121](elarin.md#L16121)|
+|lavatory door|tusavelenaer|[L20453](elarin.md#L20453)|
+|lavatory sign|tusaveluretha|[L20454](elarin.md#L20454)|
 |lavender|mitan|[L3032](elarin.md#L3032)|
 |lavender field|mitansivalu|[L4113](elarin.md#L4113)|
 |lavender flower|mitanlonae|[L4067](elarin.md#L4067)|
@@ -7126,23 +10168,44 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |lavender tea|mitantavi|[L7450](elarin.md#L7450)|
 |law (statute)|totim|[L3851](elarin.md#L3851)|
 |law code|totimteli|[L5784](elarin.md#L5784)|
+|law enforcement|totimnosano|[L18509](elarin.md#L18509)|
 |law of succession|thatheltotim|[L5696](elarin.md#L5696)|
+|law proposal|totimmelete|[L18510](elarin.md#L18510)|
+|law reform|totimsetele|[L18507](elarin.md#L18507)|
 |law school|totimlarin|[L5785](elarin.md#L5785)|
 |law student|totimselin|[L5786](elarin.md#L5786)|
 |lawyer|tukon|[L3853](elarin.md#L3853)|
+|lay-by|takese|[L16194](elarin.md#L16194)|
 |layer|kakova|[L10049](elarin.md#L10049)|
+|layoff|keleku|[L15397](elarin.md#L15397)|
 |layout (page)|numoshe|[L6511](elarin.md#L6511)|
 |layout pattern|numoshesamiko|[L8503](elarin.md#L8503)|
 |layover|vatuta|[L6906](elarin.md#L6906)|
+|layover duration|vatutamosolu|[L19979](elarin.md#L19979)|
+|layover hotel|vatutaturan|[L19980](elarin.md#L19980)|
 |lazy|volashin|[L1073](elarin.md#L1073)|
 |lead (metal)|tuveni|[L10693](elarin.md#L10693)|
 |lead (metal)|ukul|[L3783](elarin.md#L3783)|
+|lead (team)|moketu|[L15455](elarin.md#L15455)|
 |lead foil|tuvenilaneshu|[L13756](elarin.md#L13756)|
 |lead metal|tuveni|[L10693](elarin.md#L10693)|
 |lead ore|ukulivol|[L12060](elarin.md#L12060)|
 |lead pipe|ukulmakure|[L5646](elarin.md#L5646)|
 |lead sheet|tuvenivilivu|[L13740](elarin.md#L13740)|
+|lead teacher|moketumaren|[L16880](elarin.md#L16880)|
 |leader|vekaso|[L2205](elarin.md#L2205)|
+|leadership|mekoto|[L15296](elarin.md#L15296)|
+|leadership coach|mekotonirelur|[L16551](elarin.md#L16551)|
+|leadership conference|mekotomisiri|[L17116](elarin.md#L17116)|
+|leadership course|mekotorisate|[L17327](elarin.md#L17327)|
+|leadership masterclass|mekotolukuvi|[L17218](elarin.md#L17218)|
+|leadership role|mekotokiruna|[L18103](elarin.md#L18103)|
+|leadership roundtable|mekotolatovu|[L17222](elarin.md#L17222)|
+|leadership seminar|mekotorusili|[L17128](elarin.md#L17128)|
+|leadership skill|mekotomotoli|[L17976](elarin.md#L17976)|
+|leadership team|mekotothineru|[L16888](elarin.md#L16888)|
+|leadership training|mekotokaviki|[L17298](elarin.md#L17298)|
+|leadership workshop|mekotoruvome|[L17141](elarin.md#L17141)|
 |leaf|vesi|[L329](elarin.md#L329)|
 |leaf bud|vesileshol|[L11958](elarin.md#L11958)|
 |leaf compost|vesimeman|[L4567](elarin.md#L4567)|
@@ -7158,6 +10221,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |leaf surface|vesilesheva|[L11215](elarin.md#L11215)|
 |leaf wreath|vesisimor|[L5272](elarin.md#L5272)|
 |leaflet|nemuthin|[L6475](elarin.md#L6475)|
+|leaflet campaign|nemuthinsatesu|[L19648](elarin.md#L19648)|
+|leaflet design|nemuthinsukonil|[L19649](elarin.md#L19649)|
+|leaflet distribution|nemuthinnaloke|[L19647](elarin.md#L19647)|
 |league|olom|[L3928](elarin.md#L3928)|
 |league champion|olomnatuthen|[L12805](elarin.md#L12805)|
 |league game|olomshivare|[L5922](elarin.md#L5922)|
@@ -7166,6 +10232,20 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |leak (verb)|vithuko|[L1375](elarin.md#L1375)|
 |leak detector|tukivolaviru|[L14727](elarin.md#L14727)|
 |learn|senael|[L108](elarin.md#L108)|
+|learning journal|senaelnenovur|[L17822](elarin.md#L17822)|
+|learning objective|senaelnamirel|[L17982](elarin.md#L17982)|
+|learning opportunity|senaelmalata|[L17961](elarin.md#L17961)|
+|learning path|senaelvia|[L18108](elarin.md#L18108)|
+|learning strategy|senaelsanarul|[L18080](elarin.md#L18080)|
+|learning task|senaellisunu|[L18054](elarin.md#L18054)|
+|lease|neretu|[L15722](elarin.md#L15722)|
+|lease agreement|neretushosanu|[L19235](elarin.md#L19235)|
+|lease condition|neretuthomuni|[L19238](elarin.md#L19238)|
+|lease copy|neretuthemason|[L19241](elarin.md#L19241)|
+|lease expiration|neretunivero|[L19239](elarin.md#L19239)|
+|lease notice|neretusuvalu|[L19240](elarin.md#L19240)|
+|lease payment|nereturushelim|[L19237](elarin.md#L19237)|
+|lease renewal|neretusoteve|[L19236](elarin.md#L19236)|
 |leather|kukel|[L3263](elarin.md#L3263)|
 |leather apron|kukelmashal|[L4427](elarin.md#L4427)|
 |leather bag|kukelturi|[L4461](elarin.md#L4461)|
@@ -7174,18 +10254,32 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |leather bracelet|kukelkuteni|[L7731](elarin.md#L7731)|
 |leather case|kukelnishuse|[L12993](elarin.md#L12993)|
 |leather coat|kukelteliar|[L7681](elarin.md#L7681)|
+|leather duffel|kukelvutisi|[L20109](elarin.md#L20109)|
 |leather flask|kukeltivor|[L5475](elarin.md#L5475)|
 |leather glove|kukelkamuri|[L4426](elarin.md#L4426)|
 |leather jacket|kukelsetiko|[L4429](elarin.md#L4429)|
+|leather recliner|kukellothale|[L20440](elarin.md#L20440)|
 |leather rein|kukeltokan|[L5463](elarin.md#L5463)|
+|leather saddlebag|kukellelanturi|[L20693](elarin.md#L20693)|
 |leather sandal|kukelranikom|[L4433](elarin.md#L4433)|
+|leather satchel|kukelvelane|[L20114](elarin.md#L20114)|
 |leather shoe|kukelnisa|[L7708](elarin.md#L7708)|
 |leather strap|kukelritin|[L12991](elarin.md#L12991)|
 |leather vest|kukelkovashi|[L12992](elarin.md#L12992)|
 |leatherworking shop|kukelthetira|[L5599](elarin.md#L5599)|
 |leave|varelai|[L474](elarin.md#L474)|
+|leave (time off)|kevini|[L15394](elarin.md#L15394)|
+|leave form|kevinivasinol|[L17575](elarin.md#L17575)|
+|leave policy|kevinishirotu|[L17747](elarin.md#L17747)|
+|leave request|kevinisevamo|[L18033](elarin.md#L18033)|
+|lectern|kinusa|[L15238](elarin.md#L15238)|
 |lecture|ravevo|[L6406](elarin.md#L6406)|
+|lecture handout|ravevokatovu|[L17495](elarin.md#L17495)|
 |lecture recording|ravevoverimu|[L8195](elarin.md#L8195)|
+|lecture room|ravevotorin|[L17049](elarin.md#L17049)|
+|lecture schedule|ravevoviloku|[L17665](elarin.md#L17665)|
+|lecture summary|ravevomukoma|[L17813](elarin.md#L17813)|
+|lecture transcript|ravevoethunol|[L17819](elarin.md#L17819)|
 |lecturer|sikimor|[L6415](elarin.md#L6415)|
 |ledge|takovi|[L6748](elarin.md#L6748)|
 |leek|naliso|[L1657](elarin.md#L1657)|
@@ -7193,6 +10287,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |left|sela|[L061](elarin.md#L061)|
 |left alignment|selasukakur|[L8495](elarin.md#L8495)|
 |left parenthesis|selarithovi|[L13359](elarin.md#L13359)|
+|left turn signal|selavukori|[L20873](elarin.md#L20873)|
 |leftovers|rumathon|[L1038](elarin.md#L1038)|
 |leg|tami|[L191](elarin.md#L191)|
 |leg cramp|tamiarusho|[L1828](elarin.md#L1828)|
@@ -7203,6 +10298,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |legend|nashal|[L3502](elarin.md#L3502)|
 |legend (map)|vakitha|[L6690](elarin.md#L6690)|
 |leggings|lemavo|[L6197](elarin.md#L6197)|
+|legislature|suneta|[L15575](elarin.md#L15575)|
+|legroom|teramo|[L16116](elarin.md#L16116)|
 |leisure|sovati|[L2344](elarin.md#L2344)|
 |lemon|shovian|[L662](elarin.md#L662)|
 |lemon cake|shovianliri|[L2579](elarin.md#L2579)|
@@ -7245,12 +10342,16 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |leopard cub|lanisekituva|[L11555](elarin.md#L11555)|
 |less (comparison)|nio|[L1253](elarin.md#L1253)|
 |lesson|lanel|[L379](elarin.md#L379)|
+|lesson handout|lanelkatovu|[L17497](elarin.md#L17497)|
 |lesson objective|lanelnamirel|[L8322](elarin.md#L8322)|
 |lesson on articles|notisallanel|[L8016](elarin.md#L8016)|
 |lesson plan|lanelrelan|[L1198](elarin.md#L1198)|
 |lesson question|laneltoral|[L2946](elarin.md#L2946)|
 |lesson recording|lanelverimu|[L1987](elarin.md#L1987)|
 |lesson schedule|lanelviloku|[L2945](elarin.md#L2945)|
+|lesson summary|lanelmukoma|[L17812](elarin.md#L17812)|
+|lesson time|lanelvel|[L17886](elarin.md#L17886)|
+|lesson topic|lanelrumival|[L18067](elarin.md#L18067)|
 |letter|rima|[L094](elarin.md#L094)|
 |letter (alphabet)|umivan|[L870](elarin.md#L870)|
 |letter draft|rimanekin|[L5120](elarin.md#L5120)|
@@ -7269,10 +10370,19 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |lettuce salad|eshivumvarushi|[L7109](elarin.md#L7109)|
 |lettuce seed|eshivumluraiar|[L4101](elarin.md#L4101)|
 |levee|theshishi|[L6976](elarin.md#L6976)|
+|level (ability)|kuseto|[L15259](elarin.md#L15259)|
 |level crossing|vomoshi|[L6916](elarin.md#L6916)|
+|level crossing barrier|vomoshitovavi|[L20387](elarin.md#L20387)|
+|level crossing gate|vomoshialkivo|[L20385](elarin.md#L20385)|
+|level crossing signal|vomoshishival|[L20386](elarin.md#L20386)|
+|level crossing warning|vomoshilemotha|[L20388](elarin.md#L20388)|
 |level tool|vusulo|[L10773](elarin.md#L10773)|
 |lever|emo|[L3889](elarin.md#L3889)|
+|levy (tax)|netimi|[L15647](elarin.md#L15647)|
+|liaison (person)|sovumo|[L15823](elarin.md#L15823)|
+|librarian|letisa|[L15137](elarin.md#L15137)|
 |library|muneko|[L581](elarin.md#L581)|
+|library assistant|munekonathate|[L16569](elarin.md#L16569)|
 |library book|munekoteli|[L1223](elarin.md#L1223)|
 |library card|munekokarel|[L1222](elarin.md#L1222)|
 |library catalog|munekolerai|[L1916](elarin.md#L1916)|
@@ -7284,9 +10394,16 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |library membership|munekorelithon|[L2848](elarin.md#L2848)|
 |library office|munekosoral|[L2846](elarin.md#L2846)|
 |library schedule|munekoviloku|[L2849](elarin.md#L2849)|
+|library volunteer|munekotanithe|[L16742](elarin.md#L16742)|
 |licence|mashitul|[L1464](elarin.md#L1464)|
 |license|mashitul|[L1464](elarin.md#L1464)|
+|license application|mashitulshunori|[L18654](elarin.md#L18654)|
+|license fee|mashitullisheval|[L18652](elarin.md#L18652)|
+|license number|mashitulliriel|[L18655](elarin.md#L18655)|
 |license plate|atholi|[L6934](elarin.md#L6934)|
+|license renewal|mashitulsoteve|[L18653](elarin.md#L18653)|
+|license revocation|mashitulnomilu|[L18657](elarin.md#L18657)|
+|license suspension|mashitulsevuma|[L18656](elarin.md#L18656)|
 |lichen|kivor|[L3044](elarin.md#L3044)|
 |lid|shetoki|[L1020](elarin.md#L1020)|
 |lie (noun)|shisune|[L2020](elarin.md#L2020)|
@@ -7295,9 +10412,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |life cycle|virkukuso|[L11442](elarin.md#L11442)|
 |Life in darkness|Norvir|[L021](elarin.md#L021)|
 |life jacket|ikasha|[L6796](elarin.md#L6796)|
+|life jacket strap|ikasharitin|[L20899](elarin.md#L20899)|
 |lifeboat|rushetinava|[L5356](elarin.md#L5356)|
+|lifeboat drill|rushetinavarisikur|[L20897](elarin.md#L20897)|
+|lifeboat station|rushetinavarelai|[L20896](elarin.md#L20896)|
 |lifebuoy|tanini|[L6797](elarin.md#L6797)|
 |lifeguard|thimumo|[L6939](elarin.md#L6939)|
+|liferaft|tikimu|[L16236](elarin.md#L16236)|
 |lift (elevator)|ravuto|[L572](elarin.md#L572)|
 |lift (raise)|avurol|[L723](elarin.md#L723)|
 |lift (ski)|theritha|[L6821](elarin.md#L6821)|
@@ -7314,6 +10435,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |light metaphor|mirnusis|[L4986](elarin.md#L4986)|
 |light meter|mirtikuto|[L14187](elarin.md#L14187)|
 |light pollution|mirmokisi|[L11475](elarin.md#L11475)|
+|light rail|vokali|[L16096](elarin.md#L16096)|
+|light rail line|vokalivuniso|[L20336](elarin.md#L20336)|
+|light rail network|vokalietumo|[L20339](elarin.md#L20339)|
+|light rail station|vokalirelai|[L20335](elarin.md#L20335)|
+|light rail ticket|vokalilirenai|[L20338](elarin.md#L20338)|
+|light rail vehicle|vokalivekini|[L20337](elarin.md#L20337)|
 |light sensor|mirtevim|[L5865](elarin.md#L5865)|
 |light show|mirnutisham|[L4883](elarin.md#L4883)|
 |light spectrum|mirmanami|[L11087](elarin.md#L11087)|
@@ -7322,6 +10449,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |lighthouse|omuk|[L3692](elarin.md#L3692)|
 |lighthouse keeper|omuknutholi|[L5414](elarin.md#L5414)|
 |lighthouse lamp|omuknorai|[L5413](elarin.md#L5413)|
+|lighting|vinoti|[L16370](elarin.md#L16370)|
 |lighting cue|mirnatun|[L4907](elarin.md#L4907)|
 |lightning|likoman|[L2466](elarin.md#L2466)|
 |lightning warning|likomanlemotha|[L9599](elarin.md#L9599)|
@@ -7343,7 +10471,20 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |limestone outcrop|loshorethoke|[L9248](elarin.md#L9248)|
 |limestone quarry|loshorvusur|[L12064](elarin.md#L12064)|
 |limestone scree|loshortirevo|[L9245](elarin.md#L9245)|
+|limit|tosimi|[L16376](elarin.md#L16376)|
+|limit (restriction)|nukola|[L15741](elarin.md#L15741)|
+|limited|vakilu|[L16433](elarin.md#L16433)|
+|limited legroom|vakiluteramo|[L20434](elarin.md#L20434)|
+|limited-stop|vunusi|[L16094](elarin.md#L16094)|
+|limited-stop bus|vunusinoka|[L20327](elarin.md#L20327)|
+|limited-stop route|vunusitukano|[L20328](elarin.md#L20328)|
+|limited-stop service|vunusitilesha|[L20326](elarin.md#L20326)|
+|limousine|vamili|[L16166](elarin.md#L16166)|
+|limousine driver|vamilirathelu|[L20637](elarin.md#L20637)|
+|limousine rental|vamilithulako|[L20638](elarin.md#L20638)|
+|limousine service|vamilitilesha|[L20636](elarin.md#L20636)|
 |line|talir|[L388](elarin.md#L388)|
+|line (transport route)|vuniso|[L16496](elarin.md#L16496)|
 |line (waiting)|nulasho|[L1388](elarin.md#L1388)|
 |line dance|talirsethoshul|[L13710](elarin.md#L13710)|
 |line drawing|talirkethimum|[L5162](elarin.md#L5162)|
@@ -7354,9 +10495,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |linear|tovaka|[L10954](elarin.md#L10954)|
 |linear motor|tovakaasan|[L14614](elarin.md#L14614)|
 |linen|lenu|[L3262](elarin.md#L3262)|
+|linen (bedding)|teroko|[L16292](elarin.md#L16292)|
 |linen (fabric)|ilil|[L3790](elarin.md#L3790)|
 |linen blouse|lenumuthusha|[L7686](elarin.md#L7686)|
 |linen canvas|lenususham|[L12201](elarin.md#L12201)|
+|linen cart|terokoinil|[L21109](elarin.md#L21109)|
+|linen closet|terokolavetu|[L21110](elarin.md#L21110)|
 |linen cloth|lenuvenuta|[L4407](elarin.md#L4407)|
 |linen curtain|lenuroniku|[L4413](elarin.md#L4413)|
 |linen dress|lenuomesh|[L4423](elarin.md#L4423)|
@@ -7368,6 +10512,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |linen shirt|lenumila|[L4422](elarin.md#L4422)|
 |linen thread|lenumukoten|[L4398](elarin.md#L4398)|
 |linen towel|lenumeri|[L4584](elarin.md#L4584)|
+|lineup (performers)|nuroku|[L15896](elarin.md#L15896)|
 |linguistics|soramo|[L10396](elarin.md#L10396)|
 |linguistics journal|soramonenovur|[L12516](elarin.md#L12516)|
 |linguistics student|soramoselin|[L12517](elarin.md#L12517)|
@@ -7403,13 +10548,25 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |list of lab partners|retomonlerai|[L8229](elarin.md#L8229)|
 |listen|sorae|[L107](elarin.md#L107)|
 |listener|ithaku|[L923](elarin.md#L923)|
+|listener feedback|ithakunutota|[L19819](elarin.md#L19819)|
+|listener letter|ithakurima|[L19818](elarin.md#L19818)|
+|listener question|ithakutoral|[L19817](elarin.md#L19817)|
+|listener survey|ithakureviror|[L19816](elarin.md#L19816)|
 |listening comprehension|soraesevoku|[L8299](elarin.md#L8299)|
+|listing|setere|[L15913](elarin.md#L15913)|
 |liter|litar|[L152](elarin.md#L152)|
 |literacy|notakan|[L6393](elarin.md#L6393)|
+|literacy class|notakanrasose|[L17163](elarin.md#L17163)|
 |literacy project|notakansunar|[L8156](elarin.md#L8156)|
 |literary essay|komivunniker|[L5062](elarin.md#L5062)|
 |literary periodical|komivunniveke|[L8384](elarin.md#L8384)|
 |literature|komivun|[L2364](elarin.md#L2364)|
+|literature course|komivunrisate|[L17330](elarin.md#L17330)|
+|literature lecture|komivunravevo|[L17174](elarin.md#L17174)|
+|literature professor|komivunkovela|[L16522](elarin.md#L16522)|
+|literature seminar|komivunrusili|[L17132](elarin.md#L17132)|
+|literature student|komivunselin|[L16765](elarin.md#L16765)|
+|literature teacher|komivunmaren|[L16517](elarin.md#L16517)|
 |lithograph|sasare|[L6662](elarin.md#L6662)|
 |lithographic print|sasaresivam|[L8946](elarin.md#L8946)|
 |lithographic stone|sasaretaluar|[L8947](elarin.md#L8947)|
@@ -7417,6 +10574,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |litter removal|thelishuteshama|[L9841](elarin.md#L9841)|
 |live (broadcast)|nulivu|[L10606](elarin.md#L10606)|
 |live (reside)|telosi|[L2132](elarin.md#L2132)|
+|live audience|nulivutomelu|[L19736](elarin.md#L19736)|
+|live broadcast|nulivunikoko|[L19730](elarin.md#L19730)|
+|live commentary|nulivurikusa|[L19737](elarin.md#L19737)|
+|live coverage|nulivuraleti|[L19733](elarin.md#L19733)|
+|live debate|nulivuvese|[L19734](elarin.md#L19734)|
+|live footage|nulivurasethi|[L19738](elarin.md#L19738)|
+|live interview|nulivunuveve|[L19732](elarin.md#L19732)|
+|live recording|nulivuverimu|[L19735](elarin.md#L19735)|
+|live report|nulivukinova|[L19731](elarin.md#L19731)|
 |live telecast|nulivusitasho|[L13179](elarin.md#L13179)|
 |liver|thesokun|[L982](elarin.md#L982)|
 |livestock|meruki|[L10224](elarin.md#L10224)|
@@ -7443,20 +10609,52 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |loanword|sevomar|[L6386](elarin.md#L6386)|
 |loanword spelling|sevomareshavon|[L8135](elarin.md#L8135)|
 |lobby|nolikal|[L962](elarin.md#L962)|
+|lobbyist|sinuke|[L15571](elarin.md#L15571)|
 |lobster|kunonu|[L6097](elarin.md#L6097)|
 |lobster claw|kunonukiro|[L11705](elarin.md#L11705)|
 |local|shusavo|[L2339](elarin.md#L2339)|
+|local agritourism|shusavotolaki|[L21181](elarin.md#L21181)|
+|local attraction|shusavotovini|[L21168](elarin.md#L21168)|
+|local bus|shusavonoka|[L20317](elarin.md#L20317)|
+|local college|shusavometume|[L16997](elarin.md#L16997)|
+|local employer|shusavomerathi|[L16824](elarin.md#L16824)|
+|local fare|shusavovara|[L20321](elarin.md#L20321)|
+|local ferryman|shusavotamake|[L20935](elarin.md#L20935)|
+|local innkeeper|shusavovulethunorem|[L20941](elarin.md#L20941)|
+|local landmark|shusavothekutho|[L20826](elarin.md#L20826)|
 |local mythology|shusavorarethe|[L12480](elarin.md#L12480)|
+|local route|shusavotukano|[L20320](elarin.md#L20320)|
+|local service|shusavotilesha|[L20319](elarin.md#L20319)|
+|local speed limit|shusavovuloru|[L20754](elarin.md#L20754)|
+|local tour guide|shusavotelomo|[L21211](elarin.md#L21211)|
+|local tour operator|shusavokathetutoseri|[L21207](elarin.md#L21207)|
+|local tourism|shusavotisoku|[L21175](elarin.md#L21175)|
+|local train|shusavotavin|[L20318](elarin.md#L20318)|
+|local travel agent|shusavotonemu|[L21204](elarin.md#L21204)|
+|local university|shusavoshukamo|[L17001](elarin.md#L17001)|
+|location|vilemo|[L16450](elarin.md#L16450)|
 |lock (canal)|thukos|[L3694](elarin.md#L3694)|
 |lock (noun)|sokethu|[L1329](elarin.md#L1329)|
 |lock (verb)|keravo|[L719](elarin.md#L719)|
 |lock nut|sokethuoteru|[L14503](elarin.md#L14503)|
 |lock washer|sokethuvuneri|[L14511](elarin.md#L14511)|
 |locker|urova|[L6966](elarin.md#L6966)|
+|locker code|urovatesule|[L20093](elarin.md#L20093)|
+|locker fee|urovalisheval|[L20095](elarin.md#L20095)|
+|locker key|urovaselar|[L18162](elarin.md#L18162)|
+|locker rental|urovathulako|[L20094](elarin.md#L20094)|
 |locksmith|oroni|[L6941](elarin.md#L6941)|
 |locksmith service|oronitilesha|[L9907](elarin.md#L9907)|
 |locksmith shop|oroniserai|[L9921](elarin.md#L9921)|
 |locomotive|thalethi|[L6909](elarin.md#L6909)|
+|locomotive driver|thalethirathelu|[L20372](elarin.md#L20372)|
+|locomotive engine|thalethimothikal|[L20373](elarin.md#L20373)|
+|lodge (accommodation)|vesaro|[L16250](elarin.md#L16250)|
+|lodge (complaint)|sokosi|[L15970](elarin.md#L15970)|
+|lodge room|vesarotorin|[L20954](elarin.md#L20954)|
+|lodger|noravu|[L15734](elarin.md#L15734)|
+|lodging|vomini|[L16262](elarin.md#L16262)|
+|lodging fee|vominilisheval|[L21012](elarin.md#L21012)|
 |loft|leruse|[L6161](elarin.md#L6161)|
 |logic|satelu|[L10392](elarin.md#L10392)|
 |logic class|satelurasose|[L12504](elarin.md#L12504)|
@@ -7474,6 +10672,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |long jump|retuvi|[L10425](elarin.md#L10425)|
 |long jump competition|retuvimeshola|[L12650](elarin.md#L12650)|
 |long note|savirreshomi|[L4730](elarin.md#L4730)|
+|long-haul|talake|[L16399](elarin.md#L16399)|
+|long-haul airline|talakevumune|[L21419](elarin.md#L21419)|
+|long-haul flight|talakeaertal|[L21416](elarin.md#L21416)|
+|long-haul passenger|talakemishokun|[L21418](elarin.md#L21418)|
+|long-haul route|talaketukano|[L21417](elarin.md#L21417)|
+|long-haul truck|talakevokita|[L21420](elarin.md#L21420)|
+|long-stay|tilusu|[L16276](elarin.md#L16276)|
+|long-stay guest|tilusuvaniar|[L21050](elarin.md#L21050)|
+|long-stay hotel|tilusuturan|[L21052](elarin.md#L21052)|
+|long-stay parking lot|tilusuishanu|[L21053](elarin.md#L21053)|
+|long-stay rate|tilusuvarile|[L21051](elarin.md#L21051)|
 |longing|sikim|[L3632](elarin.md#L3632)|
 |longing for childhood|nilevolsikim|[L5302](elarin.md#L5302)|
 |longing for home|larsikim|[L5300](elarin.md#L5300)|
@@ -7482,6 +10691,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |look at|sorea|[L505](elarin.md#L505)|
 |lookout (viewpoint)|tevive|[L6720](elarin.md#L6720)|
 |lookout (watcher)|tisashe|[L6879](elarin.md#L6879)|
+|lookout platform|teviveventuro|[L21225](elarin.md#L21225)|
+|lookout tower|teviveteten|[L21224](elarin.md#L21224)|
 |loom|koshu|[L3257](elarin.md#L3257)|
 |loom frame|koshunoroti|[L13011](elarin.md#L13011)|
 |loom treadle|koshuneveto|[L12818](elarin.md#L12818)|
@@ -7490,12 +10701,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |lose|sorael|[L489](elarin.md#L489)|
 |lose (contest)|sotenal|[L2164](elarin.md#L2164)|
 |lost (unable to find the way)|nekavo|[L736](elarin.md#L736)|
+|lost property|vikilu|[L16048](elarin.md#L16048)|
+|lost property desk|vikiluvasali|[L20122](elarin.md#L20122)|
+|lost property form|vikiluvasinol|[L20121](elarin.md#L20121)|
+|lost property office|vikilusoral|[L20120](elarin.md#L20120)|
 |lotion|nilethu|[L1616](elarin.md#L1616)|
 |lotus|movemi|[L10263](elarin.md#L10263)|
 |lotus petal|movemimurir|[L12008](elarin.md#L12008)|
 |lotus root|movemimashul|[L11971](elarin.md#L11971)|
 |loud|toraur|[L462](elarin.md#L462)|
 |loudspeaker|tavoki|[L875](elarin.md#L875)|
+|lounge|visari|[L16378](elarin.md#L16378)|
 |love|lira|[L025](elarin.md#L025)|
 |love ballad|liranuves|[L4811](elarin.md#L4811)|
 |love duet|lirashatom|[L4833](elarin.md#L4833)|
@@ -7514,23 +10730,39 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |low note|neshuvoreshomi|[L4728](elarin.md#L4728)|
 |low tide|sinalrunevol|[L11537](elarin.md#L11537)|
 |low-pitched|neshuvo|[L1084](elarin.md#L1084)|
+|lower|verani|[L16430](elarin.md#L16430)|
+|lower bunk|veranimuvose|[L20409](elarin.md#L20409)|
+|loyalty|vekulu|[L16151](elarin.md#L16151)|
+|loyalty card|vekulukarel|[L20573](elarin.md#L20573)|
+|loyalty discount|vekuluvaskul|[L20576](elarin.md#L20576)|
+|loyalty point|vekulutasamu|[L20575](elarin.md#L20575)|
+|loyalty program|vekulutavuke|[L20574](elarin.md#L20574)|
 |lozenge|likotu|[L6273](elarin.md#L6273)|
 |lubricant|voviru|[L10718](elarin.md#L10718)|
 |lucky|nikaru|[L1075](elarin.md#L1075)|
 |lucky talisman|nikaruretorun|[L8894](elarin.md#L8894)|
 |luggage|kovena|[L564](elarin.md#L564)|
+|luggage allowance|tamoke|[L16050](elarin.md#L16050)|
 |luggage compartment|kovenavinimo|[L9711](elarin.md#L9711)|
+|luggage desk|kovenavasali|[L21501](elarin.md#L21501)|
+|luggage limit|kovenatosimi|[L21498](elarin.md#L21498)|
 |luggage locker|kovenaurova|[L9887](elarin.md#L9887)|
+|luggage padlock|kovenatelasom|[L20097](elarin.md#L20097)|
 |luggage rack|kovenathushele|[L9196](elarin.md#L9196)|
+|luggage receipt|kovenareshanu|[L21499](elarin.md#L21499)|
 |luggage room|kovenatorin|[L1890](elarin.md#L1890)|
+|luggage service|kovenatilesha|[L21500](elarin.md#L21500)|
 |luggage storage|kovenaekori|[L9836](elarin.md#L9836)|
 |luggage tag|kovenakarel|[L1891](elarin.md#L1891)|
+|luggage weight|kovenavukire|[L21497](elarin.md#L21497)|
 |lullaby|nimameral|[L1842](elarin.md#L1842)|
 |lunar eclipse|lunkoketu|[L11092](elarin.md#L11092)|
 |lunar surface|lunlesheva|[L11213](elarin.md#L11213)|
 |lunch|lirun|[L242](elarin.md#L242)|
 |lunch bag|lirunturi|[L785](elarin.md#L785)|
+|lunch break|lirunkuramo|[L17414](elarin.md#L17414)|
 |lunch buffet|lirunmisike|[L7941](elarin.md#L7941)|
+|lunch hour|liruntirael|[L17891](elarin.md#L17891)|
 |lunch menu|lirunsevikon|[L7956](elarin.md#L7956)|
 |lunch tray|lirunthelanu|[L7965](elarin.md#L7965)|
 |lunchbox|lirunsorna|[L2569](elarin.md#L2569)|
@@ -7568,6 +10800,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |magazine publisher|thumashennovin|[L13661](elarin.md#L13661)|
 |magazine subscription|thumashenmashive|[L13660](elarin.md#L13660)|
 |magazine title|thumashentekani|[L13658](elarin.md#L13658)|
+|magistrate|rovanu|[L15986](elarin.md#L15986)|
+|maglev|vomalu|[L16101](elarin.md#L16101)|
+|maglev line|vomaluvuniso|[L20362](elarin.md#L20362)|
+|maglev station|vomalurelai|[L20363](elarin.md#L20363)|
+|maglev train|vomalutavin|[L20361](elarin.md#L20361)|
 |magnesium|motana|[L10317](elarin.md#L10317)|
 |magnesium alloy|motanakuvelo|[L12052](elarin.md#L12052)|
 |magnesium ion|motanalashiko|[L11023](elarin.md#L11023)|
@@ -7589,12 +10826,31 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mail server|sirameme|[L5886](elarin.md#L5886)|
 |mailbox|rimasorna|[L2841](elarin.md#L2841)|
 |mailing list|siramlerai|[L1994](elarin.md#L1994)|
+|main|voreto|[L16473](elarin.md#L16473)|
+|main attraction|voretotovini|[L21169](elarin.md#L21169)|
 |mainland|thothar|[L3729](elarin.md#L3729)|
 |maintenance|thiloro|[L6950](elarin.md#L6950)|
+|maintenance contract|thilorootaru|[L19353](elarin.md#L19353)|
+|maintenance contractor|thilorolinamo|[L16828](elarin.md#L16828)|
 |maintenance depot|thilorothunuko|[L14895](elarin.md#L14895)|
+|maintenance engineer|thiloroletomo|[L16678](elarin.md#L16678)|
 |maintenance fee|thilorolisheval|[L9916](elarin.md#L9916)|
+|maintenance manual|thilororemuku|[L17462](elarin.md#L17462)|
+|maintenance office|thilorosoral|[L19907](elarin.md#L19907)|
+|maintenance request|thilorosevamo|[L19352](elarin.md#L19352)|
+|maintenance schedule|thiloroviloku|[L19354](elarin.md#L19354)|
+|maintenance service|thilorotilesha|[L19355](elarin.md#L19355)|
+|maintenance supervisor|thilorokimono|[L16631](elarin.md#L16631)|
+|maintenance team|thilorothineru|[L16893](elarin.md#L16893)|
+|maintenance technician|thilorokisome|[L16666](elarin.md#L16666)|
 |maintenance tunnel|thilorothunel|[L14290](elarin.md#L14290)|
+|maintenance worker|thilorokamoti|[L16734](elarin.md#L16734)|
 |maize|sakuro|[L652](elarin.md#L652)|
+|major (subject)|latimo|[L15106](elarin.md#L15106)|
+|majority|rinimi|[L15698](elarin.md#L15698)|
+|majority leader|rinimivekaso|[L18888](elarin.md#L18888)|
+|majority party|rinimiserela|[L18886](elarin.md#L18886)|
+|majority vote|rinimitumer|[L18887](elarin.md#L18887)|
 |make|sava|[L092](elarin.md#L092)|
 |makeup (cosmetics)|ronun|[L3462](elarin.md#L3462)|
 |mall (shopping)|lotame|[L1514](elarin.md#L1514)|
@@ -7602,14 +10858,29 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mall escalator|lotamevinale|[L9664](elarin.md#L9664)|
 |mall parking lot|lotameishanu|[L2866](elarin.md#L2866)|
 |mallet|sevar|[L3357](elarin.md#L3357)|
+|malnutrition|nuteku|[L15798](elarin.md#L15798)|
 |malt|lashero|[L10297](elarin.md#L10297)|
 |malt extract|lasherolirovo|[L12269](elarin.md#L12269)|
 |malt vinegar|lasherovelashil|[L12281](elarin.md#L12281)|
 |mammal|lithete|[L10221](elarin.md#L10221)|
 |mammal species|lithetematoke|[L11368](elarin.md#L11368)|
 |man|tulamel|[L2182](elarin.md#L2182)|
+|manage|kemono|[L15454](elarin.md#L15454)|
+|management|kilevo|[L15295](elarin.md#L15295)|
+|management consultant|kilevolesuva|[L16657](elarin.md#L16657)|
+|management course|kilevorisate|[L17325](elarin.md#L17325)|
+|management decision|kilevosekavim|[L18030](elarin.md#L18030)|
+|management experience|kilevomaveta|[L18012](elarin.md#L18012)|
+|management institute|kilevolutere|[L17013](elarin.md#L17013)|
+|management report|kilevokinova|[L17551](elarin.md#L17551)|
+|management responsibility|kilevolovare|[L18102](elarin.md#L18102)|
+|management skill|kilevomotoli|[L17977](elarin.md#L17977)|
+|management team|kilevothineru|[L16884](elarin.md#L16884)|
+|management trainee|kilevosituki|[L16737](elarin.md#L16737)|
+|management training|kilevokaviki|[L17299](elarin.md#L17299)|
 |manager|vesaku|[L935](elarin.md#L935)|
 |mandarin (fruit)|kutavo|[L6055](elarin.md#L6055)|
+|mandate (authority)|nokiti|[L15556](elarin.md#L15556)|
 |mandolin|nilom|[L3337](elarin.md#L3337)|
 |mane|kathul|[L3226](elarin.md#L3226)|
 |mango|musuvi|[L6046](elarin.md#L6046)|
@@ -7629,6 +10900,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mangrove forest|komaraloraen|[L11315](elarin.md#L11315)|
 |manhole|thoravu|[L10755](elarin.md#L10755)|
 |manifest|aliro|[L10867](elarin.md#L10867)|
+|manifesto|rasema|[L15690](elarin.md#L15690)|
 |manifold|thimuku|[L10830](elarin.md#L10830)|
 |mantelpiece|mirore|[L6165](elarin.md#L6165)|
 |manual|veruno|[L10945](elarin.md#L10945)|
@@ -7692,15 +10964,25 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |marble tile|nuvarsholase|[L12156](elarin.md#L12156)|
 |marble urn|nuvarrithuku|[L13104](elarin.md#L13104)|
 |march (music)|rakas|[L3391](elarin.md#L3391)|
+|march (protest)|numone|[L15714](elarin.md#L15714)|
+|march leader|numonevekaso|[L18942](elarin.md#L18942)|
+|march organizer|numoneshikone|[L18941](elarin.md#L18941)|
+|march permit|numonesanire|[L18943](elarin.md#L18943)|
 |march rhythm|rakasmuthalin|[L4741](elarin.md#L4741)|
+|march route|numonetukano|[L18940](elarin.md#L18940)|
 |marching beat|rakasunetha|[L4747](elarin.md#L4747)|
 |marching drum|rakasverilum|[L4660](elarin.md#L4660)|
 |marching song|rakasmeral|[L4794](elarin.md#L4794)|
 |mare|kesha|[L3161](elarin.md#L3161)|
 |margin (page)|rinam|[L3543](elarin.md#L3543)|
+|margin (votes)|setoru|[L15701](elarin.md#L15701)|
 |marginal annotation|rinamsikothen|[L8445](elarin.md#L8445)|
 |marigold|livalo|[L10262](elarin.md#L10262)|
 |marina|tisoti|[L6781](elarin.md#L6781)|
+|marina berth|tisotitinure|[L20880](elarin.md#L20880)|
+|marina entrance|tisotivaroku|[L20882](elarin.md#L20882)|
+|marina map|tisotitenai|[L20883](elarin.md#L20883)|
+|marina office|tisotisoral|[L20881](elarin.md#L20881)|
 |marinade|kukore|[L6309](elarin.md#L6309)|
 |marine animal|navekalia|[L2724](elarin.md#L2724)|
 |marine forecast|navetelivu|[L9457](elarin.md#L9457)|
@@ -7709,59 +10991,112 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |marionette|shosum|[L3444](elarin.md#L3444)|
 |marjoram|lakotu|[L10294](elarin.md#L10294)|
 |marker (pen)|salulal|[L6454](elarin.md#L6454)|
+|marker (route)|vutisu|[L16463](elarin.md#L16463)|
 |marker ink|salulalnanem|[L8336](elarin.md#L8336)|
 |market|mar|[L064](elarin.md#L064)|
+|market day|marsul|[L19574](elarin.md#L19574)|
+|market fee|marlisheval|[L19577](elarin.md#L19577)|
+|market hall|marrotuko|[L19578](elarin.md#L19578)|
+|market permit|marsanire|[L19576](elarin.md#L19576)|
 |market square|marthuseran|[L5569](elarin.md#L5569)|
 |market stall|marthoru|[L5560](elarin.md#L5560)|
 |market street|marsiran|[L5619](elarin.md#L5619)|
+|market vendor|marseteno|[L19575](elarin.md#L19575)|
+|marking|vekane|[L16379](elarin.md#L16379)|
 |marmalade|kurosha|[L6060](elarin.md#L6060)|
 |marmot|lethele|[L10144](elarin.md#L10144)|
 |marmot burrow|lethelemokal|[L11650](elarin.md#L11650)|
+|marquee (tent)|nusive|[L15888](elarin.md#L15888)|
 |marriage|kotinen|[L2239](elarin.md#L2239)|
 |marriage certificate|kotinenthumosham|[L13129](elarin.md#L13129)|
 |marriage contract|kotinenotaru|[L13130](elarin.md#L13130)|
+|marriage license|kotinenmashitul|[L18597](elarin.md#L18597)|
+|marriage register|kotinenramaku|[L18596](elarin.md#L18596)|
 |marry|thorushim|[L2117](elarin.md#L2117)|
 |marsh|likol|[L3084](elarin.md#L3084)|
 |marsh boardwalk|likoltinuro|[L9113](elarin.md#L9113)|
 |marsh island|likolisla|[L4185](elarin.md#L4185)|
+|marshal (event steward)|sativa|[L15871](elarin.md#L15871)|
 |marshmallow|laleti|[L6111](elarin.md#L6111)|
 |martyr|raniki|[L10380](elarin.md#L10380)|
 |martyr memorial|ranikirirum|[L12471](elarin.md#L12471)|
 |martyr's tomb|ranikirathate|[L12472](elarin.md#L12472)|
 |mask (costume)|nelom|[L3460](elarin.md#L3460)|
 |mask (protective)|rukashom|[L1001](elarin.md#L1001)|
+|mask (snorkeling)|temolo|[L16484](elarin.md#L16484)|
 |mask dance|nelomnalis|[L4918](elarin.md#L4918)|
 |mason|tosum|[L3768](elarin.md#L3768)|
 |mason's hammer|tosumshitonel|[L5592](elarin.md#L5592)|
 |mass|motole|[L10041](elarin.md#L10041)|
 |mast|anum|[L3666](elarin.md#L3666)|
 |mast guy line|anumthishosi|[L9272](elarin.md#L9272)|
+|masterclass|lukuvi|[L15217](elarin.md#L15217)|
 |masthead|sukeri|[L6500](elarin.md#L6500)|
 |masthead design|sukerisukonil|[L8470](elarin.md#L8470)|
 |masthead light|anummir|[L5365](elarin.md#L5365)|
 |mat|thoshusa|[L1306](elarin.md#L1306)|
 |match (fire)|rinavul|[L1355](elarin.md#L1355)|
 |match (sport)|shivare|[L2404](elarin.md#L2404)|
+|material (learning)|kurumu|[L15243](elarin.md#L15243)|
 |maternal aunt|amakeli|[L847](elarin.md#L847)|
 |maternal grandfather|amaata|[L845](elarin.md#L845)|
 |maternal grandmother|amaama|[L843](elarin.md#L843)|
 |maternal uncle|amanaro|[L849](elarin.md#L849)|
+|mathematics|livane|[L15057](elarin.md#L15057)|
+|mathematics class|livanerasose|[L17156](elarin.md#L17156)|
+|mathematics club|livanerisunon|[L16937](elarin.md#L16937)|
+|mathematics course|livanerisate|[L17324](elarin.md#L17324)|
+|mathematics curriculum|livaneravile|[L17442](elarin.md#L17442)|
+|mathematics department|livanekirolo|[L16946](elarin.md#L16946)|
+|mathematics exam|livanetharuni|[L17352](elarin.md#L17352)|
+|mathematics flashcard|livanemuline|[L17507](elarin.md#L17507)|
+|mathematics instructor|livanerusakun|[L16813](elarin.md#L16813)|
+|mathematics lecture|livaneravevo|[L17173](elarin.md#L17173)|
+|mathematics lesson|livanelanel|[L17346](elarin.md#L17346)|
+|mathematics problem|livanekoshasem|[L18049](elarin.md#L18049)|
+|mathematics professor|livanekovela|[L16518](elarin.md#L16518)|
+|mathematics quiz|livanenutevul|[L17382](elarin.md#L17382)|
+|mathematics seminar|livanerusili|[L17130](elarin.md#L17130)|
+|mathematics student|livaneselin|[L16758](elarin.md#L16758)|
+|mathematics syllabus|livanesureva|[L17435](elarin.md#L17435)|
+|mathematics teacher|livanemaren|[L16502](elarin.md#L16502)|
+|mathematics tutor|livaneshikutem|[L16541](elarin.md#L16541)|
+|mathematics tutorial|livaneruvuvun|[L17199](elarin.md#L17199)|
+|mathematics workbook|livanesolonu|[L17450](elarin.md#L17450)|
+|mathematics workshop|livaneruvome|[L17146](elarin.md#L17146)|
 |matinee|solane|[L10638](elarin.md#L10638)|
 |matinee audience|solanetomelu|[L13279](elarin.md#L13279)|
 |matinee ticket|solanelirenai|[L13278](elarin.md#L13278)|
 |mattress|kulevo|[L1302](elarin.md#L1302)|
+|maximum|votire|[L16377](elarin.md#L16377)|
+|maximum altitude|votirelutulo|[L20010](elarin.md#L20010)|
+|maximum occupancy|votireritino|[L21020](elarin.md#L21020)|
 |maybe|lair|[L542](elarin.md#L542)|
 |mayonnaise|lavushi|[L6033](elarin.md#L6033)|
 |mayor|vunan|[L3841](elarin.md#L3841)|
 |mayor's office|vunansoral|[L5779](elarin.md#L5779)|
+|mayor's residence|vunanrukuvu|[L18387](elarin.md#L18387)|
+|mayoral appointment|vunansevuki|[L18381](elarin.md#L18381)|
+|mayoral campaign|vunansatesu|[L18383](elarin.md#L18383)|
 |mayoral candidate|vunanunon|[L5778](elarin.md#L5778)|
+|mayoral debate|vunanvese|[L18384](elarin.md#L18384)|
 |mayoral election|vunanaser|[L5767](elarin.md#L5767)|
+|mayoral proclamation|vunannolovu|[L18388](elarin.md#L18388)|
+|mayoral race|vunantheminum|[L18386](elarin.md#L18386)|
+|mayoral speech|vunanreruti|[L18385](elarin.md#L18385)|
+|mayoral term of office|vunanrukila|[L18382](elarin.md#L18382)|
+|mayoral veto|vunanrutuvu|[L18380](elarin.md#L18380)|
 |maze|rimisha|[L6529](elarin.md#L6529)|
 |maze entrance|rimishavaroku|[L8557](elarin.md#L8557)|
 |me|Mi|[L023](elarin.md#L023)|
 |meadow|rokanul|[L2446](elarin.md#L2446)|
 |meadow habitat|rokanullakuva|[L11340](elarin.md#L11340)|
 |meal|norae|[L240](elarin.md#L240)|
+|meal allowance|noraekeroma|[L17939](elarin.md#L17939)|
+|meal delivery|noraenokalin|[L19157](elarin.md#L19157)|
+|meal plan|noraerelan|[L19159](elarin.md#L19159)|
+|meal service|noraetilesha|[L19158](elarin.md#L19158)|
+|meal voucher|noraesevota|[L19156](elarin.md#L19156)|
 |mealtime prayer|noraerithal|[L5257](elarin.md#L5257)|
 |mean (intend to say)|keshato|[L2077](elarin.md#L2077)|
 |mean (unkind)|rinato|[L2314](elarin.md#L2314)|
@@ -7783,31 +11118,69 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mechanic|nuvaki|[L940](elarin.md#L940)|
 |mechanical|vuvali|[L10940](elarin.md#L10940)|
 |mechanical brake|vuvaliotharan|[L14602](elarin.md#L14602)|
+|mechanical engineer|vuvaliletomo|[L16671](elarin.md#L16671)|
 |mechanical press|vuvalithevosi|[L14429](elarin.md#L14429)|
 |mechanical seal|vuvalitorolu|[L14113](elarin.md#L14113)|
 |medal|kurithol|[L2416](elarin.md#L2416)|
+|media (press and broadcasting)|nareki|[L15931](elarin.md#L15931)|
+|media briefing|narekirunerel|[L19701](elarin.md#L19701)|
+|media campaign|narekisatesu|[L19695](elarin.md#L19695)|
+|media center|narekisareli|[L19698](elarin.md#L19698)|
+|media coverage|narekiraleti|[L19693](elarin.md#L19693)|
+|media group|narekisorin|[L19696](elarin.md#L19696)|
+|media interview|narekinuveve|[L19694](elarin.md#L19694)|
+|media law|narekitotim|[L19702](elarin.md#L19702)|
 |media literacy|sekorannotakan|[L8155](elarin.md#L8155)|
+|media officer|narekisateve|[L19700](elarin.md#L19700)|
+|media policy|narekishirotu|[L19703](elarin.md#L19703)|
+|media report|narekikinova|[L19697](elarin.md#L19697)|
+|media team|narekithineru|[L19699](elarin.md#L19699)|
 |median (road)|eshero|[L6920](elarin.md#L6920)|
+|median barrier|esherotovavi|[L20729](elarin.md#L20729)|
 |median strip|tuseku|[L10762](elarin.md#L10762)|
+|mediate|lonema|[L15481](elarin.md#L15481)|
+|mediation|metimo|[L15368](elarin.md#L15368)|
+|mediation agreement|metimoshosanu|[L18677](elarin.md#L18677)|
+|mediation service|metimotilesha|[L18676](elarin.md#L18676)|
+|mediation session|metimosirolu|[L18678](elarin.md#L18678)|
+|mediator|metemo|[L15335](elarin.md#L15335)|
+|medical college|kurilumetume|[L16992](elarin.md#L16992)|
+|medical graduate|kurilumevusu|[L16772](elarin.md#L16772)|
+|medical intern|kurilunivotal|[L16833](elarin.md#L16833)|
 |medical jargon|lemariruthul|[L8158](elarin.md#L8158)|
 |medical journal|lemanenovur|[L8381](elarin.md#L8381)|
+|medical researcher|kurilumunuve|[L16646](elarin.md#L16646)|
+|medical school|kurilularin|[L16981](elarin.md#L16981)|
+|medical student|kuriluselin|[L16753](elarin.md#L16753)|
+|medical university|kurilushukamo|[L17003](elarin.md#L17003)|
 |medicine|lema|[L201](elarin.md#L201)|
+|medicine (discipline)|kurilu|[L15071](elarin.md#L15071)|
 |medicine bag|lematuri|[L7859](elarin.md#L7859)|
 |medicine box|lemasorna|[L806](elarin.md#L806)|
 |medicine cabinet|lemalavetu|[L2536](elarin.md#L2536)|
+|medicine faculty|kurilumunuke|[L16956](elarin.md#L16956)|
+|medicine professor|kurilukovela|[L16524](elarin.md#L16524)|
 |meet|reni|[L477](elarin.md#L477)|
 |meet each other|reni|[L477](elarin.md#L477)|
 |meeting|tinal|[L376](elarin.md#L376)|
 |meeting agenda|tinallerai|[L1245](elarin.md#L1245)|
+|meeting calendar|tinallotemi|[L17677](elarin.md#L17677)|
+|meeting cancellation|tinalateme|[L18524](elarin.md#L18524)|
 |meeting date|tinalvelir|[L1246](elarin.md#L1246)|
 |meeting document|tinallavan|[L1968](elarin.md#L1968)|
+|meeting invitation|tinalkaleshi|[L17634](elarin.md#L17634)|
+|meeting minutes|tinallitiso|[L17644](elarin.md#L17644)|
 |meeting notice|tinalvalen|[L2927](elarin.md#L2927)|
 |meeting recording|tinalverimu|[L1969](elarin.md#L1969)|
 |meeting reminder|tinallimathul|[L2926](elarin.md#L2926)|
 |meeting report|tinalkinova|[L1970](elarin.md#L1970)|
+|meeting request|tinalsevamo|[L18034](elarin.md#L18034)|
 |meeting room|tinaltorin|[L791](elarin.md#L791)|
 |meeting schedule|tinalviloku|[L2928](elarin.md#L2928)|
+|meeting secretary|tinalomu|[L16683](elarin.md#L16683)|
+|meeting summary|tinalmukoma|[L17815](elarin.md#L17815)|
 |meeting time|tinalvel|[L1971](elarin.md#L1971)|
+|meeting transcript|tinalethunol|[L17820](elarin.md#L17820)|
 |melodic interval|thalomishukan|[L4723](elarin.md#L4723)|
 |melody|thalomi|[L858](elarin.md#L858)|
 |melon|eshakum|[L1053](elarin.md#L1053)|
@@ -7815,6 +11188,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |melt|kanin|[L3316](elarin.md#L3316)|
 |member|kenathum|[L2204](elarin.md#L2204)|
 |membership|relithon|[L1434](elarin.md#L1434)|
+|membership application|relithonshunori|[L17586](elarin.md#L17586)|
+|membership card|relithonkarel|[L19002](elarin.md#L19002)|
+|membership fee|relithonlisheval|[L19001](elarin.md#L19001)|
+|membership form|relithonvasinol|[L19004](elarin.md#L19004)|
+|membership list|relithonlerai|[L19003](elarin.md#L19003)|
+|membership number|relithonliriel|[L20577](elarin.md#L20577)|
+|membership renewal|relithonsoteve|[L19005](elarin.md#L19005)|
+|membership rule|relithonturetho|[L19006](elarin.md#L19006)|
+|membership vote|relithontumer|[L19007](elarin.md#L19007)|
 |membrane|thutimi|[L10839](elarin.md#L10839)|
 |membrane filter|thutimithosivu|[L14131](elarin.md#L14131)|
 |memo|ramushin|[L6575](elarin.md#L6575)|
@@ -7823,11 +11205,23 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |memoir|rushol|[L3529](elarin.md#L3529)|
 |memorial|thovok|[L3754](elarin.md#L3754)|
 |memorial (monument)|rirum|[L3609](elarin.md#L3609)|
+|memorial ceremony|thovoktileko|[L19489](elarin.md#L19489)|
+|memorial concert|thovokvikole|[L19495](elarin.md#L19495)|
+|memorial day|thovoksul|[L19493](elarin.md#L19493)|
+|memorial fund|thovokvusu|[L19494](elarin.md#L19494)|
+|memorial garden|thovoksenuva|[L19492](elarin.md#L19492)|
+|memorial plaque|thovokthirere|[L19491](elarin.md#L19491)|
+|memorial service|thovoktilesha|[L19488](elarin.md#L19488)|
+|memorial speech|thovokreruti|[L19490](elarin.md#L19490)|
 |memorial stone|thovoktaluar|[L5557](elarin.md#L5557)|
 |memorial to the king|ithumthovok|[L5700](elarin.md#L5700)|
 |memorize|rothusin|[L2081](elarin.md#L2081)|
+|mentee|latiri|[L15324](elarin.md#L15324)|
 |mention|kiseshu|[L1733](elarin.md#L1733)|
 |mentor|voremum|[L2231](elarin.md#L2231)|
+|mentor (verb)|letani|[L15197](elarin.md#L15197)|
+|mentoring|kivone|[L15212](elarin.md#L15212)|
+|mentoring session|kivonemateme|[L17184](elarin.md#L17184)|
 |menu|sevikon|[L1034](elarin.md#L1034)|
 |merchant|thorer|[L3777](elarin.md#L3777)|
 |merchant route|thorertukano|[L5518](elarin.md#L5518)|
@@ -7842,7 +11236,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mesh fence|lolusemariku|[L11814](elarin.md#L11814)|
 |mesh filter|lolusethosivu|[L14121](elarin.md#L14121)|
 |message|valen|[L403](elarin.md#L403)|
+|message alert|valennutamu|[L19640](elarin.md#L19640)|
 |message of clarification|neterevalen|[L8775](elarin.md#L8775)|
+|message service|valentilesha|[L19639](elarin.md#L19639)|
 |metal|lukima|[L635](elarin.md#L635)|
 |metal assemblage|lukimanonene|[L8930](elarin.md#L8930)|
 |metal bead|lukimalurol|[L13535](elarin.md#L13535)|
@@ -7863,6 +11259,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |metal eyelet|lukimanemano|[L12910](elarin.md#L12910)|
 |metal flake|lukimamoroku|[L12132](elarin.md#L12132)|
 |metal gasket|lukimavotori|[L14097](elarin.md#L14097)|
+|metal handrail|lukimavoriko|[L20800](elarin.md#L20800)|
 |metal lathe|lukimarenir|[L5992](elarin.md#L5992)|
 |metal mobile|lukimanoresil|[L8940](elarin.md#L8940)|
 |metal mold|lukimarumilu|[L12965](elarin.md#L12965)|
@@ -7873,6 +11270,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |metal rivet|lukimatesar|[L6000](elarin.md#L6000)|
 |metal rod|lukimakethuve|[L12078](elarin.md#L12078)|
 |metal roof|lukimaserin|[L12168](elarin.md#L12168)|
+|metal rucksack frame|lukimaeshuma|[L20116](elarin.md#L20116)|
 |metal saw|lukimatathiru|[L14355](elarin.md#L14355)|
 |metal scaffolding|lukimathatari|[L14325](elarin.md#L14325)|
 |metal scrap|lukimavalite|[L9878](elarin.md#L9878)|
@@ -7884,6 +11282,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |metal strip|lukimamosoti|[L12120](elarin.md#L12120)|
 |metal stud|lukimavinate|[L13926](elarin.md#L13926)|
 |metal surface|lukimalesheva|[L11219](elarin.md#L11219)|
+|metal tent peg|lukimauroli|[L21137](elarin.md#L21137)|
 |metal thimble|lukimasisun|[L5990](elarin.md#L5990)|
 |metal tread|lukimatokime|[L13984](elarin.md#L13984)|
 |metal tube|lukimalikosi|[L12106](elarin.md#L12106)|
@@ -7898,7 +11297,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |meter|metar|[L153](elarin.md#L153)|
 |meter (parking)|thomeva|[L6931](elarin.md#L6931)|
 |meter (poetry)|nerom|[L3469](elarin.md#L3469)|
+|meter (utility)|novani|[L15772](elarin.md#L15772)|
+|meter check|novaninomula|[L19383](elarin.md#L19383)|
 |meter instrument|tikuto|[L10921](elarin.md#L10921)|
+|meter number|novaniliriel|[L19382](elarin.md#L19382)|
+|method|kavela|[L15083](elarin.md#L15083)|
 |metro|shomai|[L553](elarin.md#L553)|
 |metronome|soshum|[L3362](elarin.md#L3362)|
 |metronome beat|soshumunetha|[L4748](elarin.md#L4748)|
@@ -7914,14 +11317,30 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |midwinter thaw|resukitonavi|[L9511](elarin.md#L9511)|
 |migraine|letari|[L6259](elarin.md#L6259)|
 |migraine medicine|letarilema|[L7815](elarin.md#L7815)|
+|migrant|suvosu|[L15819](elarin.md#L15819)|
+|migrant aid|suvosutheshuk|[L19120](elarin.md#L19120)|
+|migrant center|suvosusareli|[L19118](elarin.md#L19118)|
+|migrant family|suvosusora|[L19119](elarin.md#L19119)|
+|migrant shelter|suvosulareso|[L19121](elarin.md#L19121)|
 |migration|makive|[L10076](elarin.md#L10076)|
 |migration map|makivetenai|[L11115](elarin.md#L11115)|
 |migration route|makivetukano|[L11411](elarin.md#L11411)|
 |migration season|makivemeshuva|[L11413](elarin.md#L11413)|
 |mildew|monori|[L10252](elarin.md#L10252)|
+|mile (unit)|vatomu|[L16218](elarin.md#L16218)|
+|mile marker|vatomuvutisu|[L20829](elarin.md#L20829)|
+|mileage (loyalty)|valeri|[L16149](elarin.md#L16149)|
+|mileage balance|valerivuseka|[L20566](elarin.md#L20566)|
+|mileage credit|valerivemini|[L20567](elarin.md#L20567)|
+|mileage program|valeritavuke|[L20568](elarin.md#L20568)|
+|milepost|tameso|[L16197](elarin.md#L16197)|
+|milepost number|tamesoliriel|[L20751](elarin.md#L20751)|
+|milestone|kesiti|[L15258](elarin.md#L15258)|
 |milestone (road marker)|vishun|[L3734](elarin.md#L3734)|
+|military|taloro|[L16453](elarin.md#L16453)|
 |military parade|ulimrokun|[L5712](elarin.md#L5712)|
 |military patrol|votheokom|[L5716](elarin.md#L5716)|
+|military roadblock|taloroverumo|[L20768](elarin.md#L20768)|
 |milk|lima|[L244](elarin.md#L244)|
 |milk allergy|limaoshenu|[L7783](elarin.md#L7783)|
 |milk bottle|limanamiku|[L2559](elarin.md#L2559)|
@@ -7972,11 +11391,36 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |miniature garden|nimiminsenuva|[L8920](elarin.md#L8920)|
 |miniature painting|nimiminvemoshan|[L8919](elarin.md#L8919)|
 |miniature portrait|nimiminsalothi|[L8918](elarin.md#L8918)|
+|minibar|tireso|[L16282](elarin.md#L16282)|
+|minibar charge|tiresotosome|[L21078](elarin.md#L21078)|
+|minibar list|tiresolerai|[L21077](elarin.md#L21077)|
+|minibar price|tiresomara|[L21076](elarin.md#L21076)|
 |minibus|isasu|[L6882](elarin.md#L6882)|
 |minibus seat|isasulokesh|[L9781](elarin.md#L9781)|
 |minibus stop|isasutariar|[L9769](elarin.md#L9769)|
 |minibus ticket|isasulirenai|[L9765](elarin.md#L9765)|
+|minimum|taselo|[L16434](elarin.md#L16434)|
+|minimum legroom|taseloteramo|[L20435](elarin.md#L20435)|
 |mining colony|vokureris|[L5694](elarin.md#L5694)|
+|ministry (government)|sotura|[L15578](elarin.md#L15578)|
+|ministry budget|soturaleravom|[L18465](elarin.md#L18465)|
+|ministry notice|soturasuvalu|[L18468](elarin.md#L18468)|
+|ministry office|soturasoral|[L18467](elarin.md#L18467)|
+|ministry official|soturausor|[L18463](elarin.md#L18463)|
+|ministry report|soturakinova|[L18464](elarin.md#L18464)|
+|ministry spokesperson|soturanatona|[L18466](elarin.md#L18466)|
+|minivan|tasuno|[L16170](elarin.md#L16170)|
+|minivan rental|tasunothulako|[L20646](elarin.md#L20646)|
+|minivan seat|tasunolokesh|[L20647](elarin.md#L20647)|
+|minor|turome|[L16493](elarin.md#L16493)|
+|minor (child)|nulaka|[L15815](elarin.md#L15815)|
+|minor (child)|turome|[L16493](elarin.md#L16493)|
+|minor (subject)|mirilu|[L15107](elarin.md#L15107)|
+|minority|sovata|[L15699](elarin.md#L15699)|
+|minority government|sovatathumom|[L18891](elarin.md#L18891)|
+|minority leader|sovatavekaso|[L18890](elarin.md#L18890)|
+|minority party|sovataserela|[L18889](elarin.md#L18889)|
+|minority right|sovataomor|[L18892](elarin.md#L18892)|
 |mint (herb)|rumikol|[L1044](elarin.md#L1044)|
 |mint candy|rumikolmovatim|[L7407](elarin.md#L7407)|
 |mint chocolate|rumikoltemoku|[L7415](elarin.md#L7415)|
@@ -7990,16 +11434,27 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mint syrup|rumikolmaketo|[L7305](elarin.md#L7305)|
 |mint tea|rumikoltavi|[L1811](elarin.md#L1811)|
 |minute|saren|[L353](elarin.md#L353)|
+|minutes (meeting record)|resike|[L15546](elarin.md#L15546)|
+|minutes (meeting)|litiso|[L15495](elarin.md#L15495)|
 |mirage|venuru|[L6862](elarin.md#L6862)|
 |mirror|umeko|[L616](elarin.md#L616)|
 |mirror glass|umekokeshiro|[L13838](elarin.md#L13838)|
 |mirror maze|umekorimisha|[L8556](elarin.md#L8556)|
 |mirror symmetry|umekosulevi|[L8984](elarin.md#L8984)|
+|misconduct|matene|[L15028](elarin.md#L15028)|
 |mishear|thoteni|[L2103](elarin.md#L2103)|
+|misinformation|ramoki|[L15942](elarin.md#L15942)|
+|misinformation campaign|ramokisatesu|[L19847](elarin.md#L19847)|
+|misinformation report|ramokikinova|[L19848](elarin.md#L19848)|
 |miso|lashasi|[L6042](elarin.md#L6042)|
 |miso soup|lashasisenae|[L7005](elarin.md#L7005)|
 |miss (a person)|nokeru|[L1728](elarin.md#L1728)|
 |miss (transport)|ratove|[L1565](elarin.md#L1565)|
+|missed|vumonu|[L16359](elarin.md#L16359)|
+|missed connection|vumonutisulo|[L21368](elarin.md#L21368)|
+|missed departure|vumonukathivo|[L21371](elarin.md#L21371)|
+|missed flight|vumonuaertal|[L21369](elarin.md#L21369)|
+|missed train|vumonutavin|[L21370](elarin.md#L21370)|
 |missing|tethora|[L1748](elarin.md#L1748)|
 |mist|lekuso|[L10107](elarin.md#L10107)|
 |mistake|voltek|[L692](elarin.md#L692)|
@@ -8014,7 +11469,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mnemonic|rerokon|[L6434](elarin.md#L6434)|
 |mnemonic phrase|rerokonshituthem|[L8276](elarin.md#L8276)|
 |moat|tatek|[L3808](elarin.md#L3808)|
+|mobile (portable)|tenuku|[L16451](elarin.md#L16451)|
 |mobile (sculpture)|noresil|[L6660](elarin.md#L6660)|
+|mobile speed camera|tenukuvatilu|[L20762](elarin.md#L20762)|
+|mobility|tikasu|[L16216](elarin.md#L16216)|
+|mobility (movement)|nusene|[L15801](elarin.md#L15801)|
+|mobility aid|tikasutovire|[L20816](elarin.md#L20816)|
+|mobility scooter|tikasuvarite|[L20817](elarin.md#L20817)|
+|mobility service|tikasutilesha|[L20818](elarin.md#L20818)|
 |mock-up|rotheni|[L10690](elarin.md#L10690)|
 |model (product)|vosuthi|[L1394](elarin.md#L1394)|
 |model (scale replica)|nuvina|[L6659](elarin.md#L6659)|
@@ -8039,6 +11501,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mold (casting)|rumilu|[L10545](elarin.md#L10545)|
 |mold (casting)|tilive|[L10778](elarin.md#L10778)|
 |mold (fungus)|shathuvi|[L1292](elarin.md#L1292)|
+|mold inspection|shathuvitutiki|[L19435](elarin.md#L19435)|
+|mold problem|shathuvikoshasem|[L19436](elarin.md#L19436)|
 |molding (trim)|mamena|[L6167](elarin.md#L6167)|
 |mole (animal)|kulemo|[L10148](elarin.md#L10148)|
 |mole (skin)|musomu|[L6235](elarin.md#L6235)|
@@ -8052,6 +11516,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |monastery wall|rutusotaren|[L12445](elarin.md#L12445)|
 |money|minal|[L396](elarin.md#L396)|
 |monitor|tarane|[L10922](elarin.md#L10922)|
+|monitor (observer)|sotole|[L15697](elarin.md#L15697)|
 |monitor cable|taranerokima|[L14636](elarin.md#L14636)|
 |monkey|kimano|[L10150](elarin.md#L10150)|
 |monkey sanctuary|kimanokemisu|[L11754](elarin.md#L11754)|
@@ -8070,10 +11535,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |monsoon wind|tosimaliriun|[L9635](elarin.md#L9635)|
 |montage|suthosu|[L10614](elarin.md#L10614)|
 |month|larun|[L350](elarin.md#L350)|
+|monthly|munelu|[L15443](elarin.md#L15443)|
+|monthly fare cap|muneluvaleko|[L20294](elarin.md#L20294)|
 |monthly fee|larunlisheval|[L2892](elarin.md#L2892)|
+|monthly meeting|munelutinal|[L17236](elarin.md#L17236)|
 |monthly pass|larununoko|[L9674](elarin.md#L9674)|
 |monthly precipitation|laruntorini|[L9467](elarin.md#L9467)|
+|monthly rail pass|muneluvemeli|[L20371](elarin.md#L20371)|
 |monthly rainfall|laruntiraen|[L9623](elarin.md#L9623)|
+|monthly report|munelukinova|[L17550](elarin.md#L17550)|
 |monthly salary|larunikano|[L1973](elarin.md#L1973)|
 |monument|thamam|[L3753](elarin.md#L3753)|
 |monument plaque|thamamthirere|[L9068](elarin.md#L9068)|
@@ -8094,6 +11564,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mooring bollard|inalvolati|[L9731](elarin.md#L9731)|
 |mooring buoy|inaltomir|[L5392](elarin.md#L5392)|
 |mooring cleat|inalthonisi|[L9358](elarin.md#L9358)|
+|mooring fee|inallisheval|[L20892](elarin.md#L20892)|
 |mooring line|inalmevori|[L5391](elarin.md#L5391)|
 |moose|misito|[L10132](elarin.md#L10132)|
 |moose antler|misitomashur|[L11720](elarin.md#L11720)|
@@ -8101,28 +11572,52 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mop|tishelu|[L1012](elarin.md#L1012)|
 |mop (verb)|kerasom|[L1262](elarin.md#L1262)|
 |mop handle|tishelurukina|[L7611](elarin.md#L7611)|
+|moped|verano|[L16174](elarin.md#L16174)|
+|moped helmet|veranotikamu|[L20661](elarin.md#L20661)|
+|moped rental|veranothulako|[L20660](elarin.md#L20660)|
+|moped ride|veranolimuvan|[L20662](elarin.md#L20662)|
+|morale|kuvoka|[L15360](elarin.md#L15360)|
 |more|mora|[L039](elarin.md#L039)|
 |more (comparison)|mei|[L1252](elarin.md#L1252)|
 |morning|aruna|[L084](elarin.md#L084)|
+|morning assembly|arunakurane|[L17283](elarin.md#L17283)|
+|morning break|arunakuramo|[L17417](elarin.md#L17417)|
 |morning breeze|arunavukosem|[L4205](elarin.md#L4205)|
+|morning briefing|arunarunerel|[L17256](elarin.md#L17256)|
 |morning chill|arunatoseve|[L9525](elarin.md#L9525)|
+|morning class|arunarasose|[L17152](elarin.md#L17152)|
+|morning commute|arunanolisel|[L20268](elarin.md#L20268)|
 |morning fog|arunarumekan|[L4224](elarin.md#L4224)|
 |morning frost|arunakushu|[L4236](elarin.md#L4236)|
 |morning hymn|arunasukar|[L4820](elarin.md#L4820)|
 |morning light|arunamir|[L11531](elarin.md#L11531)|
+|morning meeting|arunatinal|[L17237](elarin.md#L17237)|
 |morning mist|arunalekuso|[L11499](elarin.md#L11499)|
 |morning newscast|arunaraketho|[L13149](elarin.md#L13149)|
 |morning newspaper|arunavithashom|[L13668](elarin.md#L13668)|
 |morning prayer|arunarithal|[L5255](elarin.md#L5255)|
 |morning rain|arunatiraen|[L4216](elarin.md#L4216)|
+|morning rush hour|arunaturase|[L20309](elarin.md#L20309)|
+|morning session|arunamateme|[L17191](elarin.md#L17191)|
 |morning shadow|arunalomir|[L2747](elarin.md#L2747)|
+|morning shift|arunalasevo|[L17420](elarin.md#L17420)|
 |morning sunshine|arunavuthoshe|[L9528](elarin.md#L9528)|
 |morning twilight|arunavuvike|[L9536](elarin.md#L9536)|
+|morning wake-up call|arunavoloti|[L21089](elarin.md#L21089)|
 |morpheme|rameler|[L6370](elarin.md#L6370)|
 |morphological rule|nesimeturetho|[L8144](elarin.md#L8144)|
 |morphology (linguistics)|nesime|[L6389](elarin.md#L6389)|
 |mortar (bowl)|ketosu|[L6148](elarin.md#L6148)|
 |mortar (building)|thishik|[L3789](elarin.md#L3789)|
+|mortgage|sukutu|[L15726](elarin.md#L15726)|
+|mortgage application|sukutushunori|[L19263](elarin.md#L19263)|
+|mortgage arrears|sukutunolanu|[L19268](elarin.md#L19268)|
+|mortgage contract|sukutuotaru|[L19266](elarin.md#L19266)|
+|mortgage insurance|sukutumuvesho|[L19267](elarin.md#L19267)|
+|mortgage interest|sukutunomuke|[L19264](elarin.md#L19264)|
+|mortgage loan|sukututekamo|[L19262](elarin.md#L19262)|
+|mortgage payment|sukuturushelim|[L19261](elarin.md#L19261)|
+|mortgage rate|sukutunikore|[L19265](elarin.md#L19265)|
 |mosaic|nishor|[L3580](elarin.md#L3580)|
 |mosaic floor|nishormera|[L13005](elarin.md#L13005)|
 |mosaic pattern|nishorsamiko|[L13007](elarin.md#L13007)|
@@ -8135,10 +11630,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mosque roof|nanotheserin|[L12460](elarin.md#L12460)|
 |mosquito|mathir|[L3206](elarin.md#L3206)|
 |mosquito larva|mathirkuniru|[L11613](elarin.md#L11613)|
+|mosquito net|teseki|[L16302](elarin.md#L16302)|
 |mosquito population|mathirmelosa|[L11397](elarin.md#L11397)|
 |mosquito repellent|mathirekino|[L9305](elarin.md#L9305)|
 |mosquito swarm|mathirlenal|[L4366](elarin.md#L4366)|
 |moss|lumal|[L3043](elarin.md#L3043)|
+|motel|tovame|[L16246](elarin.md#L16246)|
+|motel parking lot|tovameishanu|[L20938](elarin.md#L20938)|
+|motel room|tovametorin|[L20936](elarin.md#L20936)|
+|motel sign|tovameluretha|[L20937](elarin.md#L20937)|
 |moth|mimu|[L3208](elarin.md#L3208)|
 |moth antenna|mimuthonos|[L11739](elarin.md#L11739)|
 |moth cocoon|mimukoreku|[L11740](elarin.md#L11740)|
@@ -8149,6 +11649,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mother archetype|amarurelo|[L8825](elarin.md#L8825)|
 |mother-in-law|nivusoama|[L7892](elarin.md#L7892)|
 |motif|satun|[L3495](elarin.md#L3495)|
+|motion (proposal)|satasa|[L15544](elarin.md#L15544)|
+|motion debate|satasavese|[L18520](elarin.md#L18520)|
+|motion text|satasasarimen|[L18518](elarin.md#L18518)|
+|motion vote|satasatumer|[L18519](elarin.md#L18519)|
+|motivate|losini|[L15200](elarin.md#L15200)|
+|motivation|lunami|[L15038](elarin.md#L15038)|
 |motor (electric)|asan|[L3896](elarin.md#L3896)|
 |motor bearing|asantileka|[L14583](elarin.md#L14583)|
 |motor belt|asansomaki|[L14591](elarin.md#L14591)|
@@ -8163,16 +11669,30 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |motorcycle|mesoku|[L943](elarin.md#L943)|
 |motorcycle handlebar|mesokuvumosu|[L9173](elarin.md#L9173)|
 |motorcycle headlight|mesokuvinaru|[L9755](elarin.md#L9755)|
+|motorcycle kickstand|mesokuthushoru|[L20700](elarin.md#L20700)|
 |motorcycle license plate|mesokuatholi|[L9760](elarin.md#L9760)|
 |motorcycle mudguard|mesokueshile|[L9190](elarin.md#L9190)|
 |motorcycle pannier|mesokuvoshusa|[L9192](elarin.md#L9192)|
 |motorcycle parking space|mesokuthevino|[L9801](elarin.md#L9801)|
+|motorcycle sidecar|mesokutinelo|[L20673](elarin.md#L20673)|
 |motorcycle taxi|mesokukustel|[L9798](elarin.md#L9798)|
+|motorhome|tomiku|[L16172](elarin.md#L16172)|
+|motorhome park|tomikuselaiar|[L20652](elarin.md#L20652)|
+|motorhome rental|tomikuthulako|[L20653](elarin.md#L20653)|
+|motorhome site|tomikusikoshe|[L20654](elarin.md#L20654)|
+|motorway|taruno|[L16188](elarin.md#L16188)|
+|motorway bridge|tarunonurin|[L20714](elarin.md#L20714)|
+|motorway exit|tarunooshita|[L20713](elarin.md#L20713)|
 |motorway interchange|thethema|[L6919](elarin.md#L6919)|
+|motorway service area|tarunotesilu|[L20738](elarin.md#L20738)|
+|motorway slip road|tarunotikeme|[L20727](elarin.md#L20727)|
+|motorway traffic|tarunomavoti|[L20715](elarin.md#L20715)|
 |motto|notul|[L3487](elarin.md#L3487)|
 |mould (fungus)|shathuvi|[L1292](elarin.md#L1292)|
 |mountain|teraen|[L295](elarin.md#L295)|
 |mountain air|teraenvirai|[L1868](elarin.md#L1868)|
+|mountain airstrip|teraentasavu|[L20004](elarin.md#L20004)|
+|mountain bivouac|teraenteshera|[L21129](elarin.md#L21129)|
 |mountain blizzard|teraenumive|[L9503](elarin.md#L9503)|
 |mountain breeze|teraenvukosem|[L11505](elarin.md#L11505)|
 |mountain climate|teraenthuthule|[L9478](elarin.md#L9478)|
@@ -8181,6 +11701,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mountain fortress|teraentharak|[L5675](elarin.md#L5675)|
 |mountain gazetteer|teraennuvike|[L8364](elarin.md#L8364)|
 |mountain giant|teraenrokira|[L8855](elarin.md#L8855)|
+|mountain guesthouse|teraentarole|[L20945](elarin.md#L20945)|
 |mountain guide|teraenkethira|[L5455](elarin.md#L5455)|
 |mountain habitat|teraenlakuva|[L11338](elarin.md#L11338)|
 |mountain hairpin bend|teraenthitheve|[L9730](elarin.md#L9730)|
@@ -8189,14 +11710,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mountain landmark|teraenthekutho|[L9004](elarin.md#L9004)|
 |mountain landslide|teraentelevo|[L9540](elarin.md#L9540)|
 |mountain legend|teraennashal|[L5030](elarin.md#L5030)|
+|mountain lodge|teraenvesaro|[L20955](elarin.md#L20955)|
 |mountain lookout|teraentevive|[L9139](elarin.md#L9139)|
 |mountain mist|teraenlekuso|[L11500](elarin.md#L11500)|
+|mountain panorama|teraenvasunu|[L21231](elarin.md#L21231)|
 |mountain pass|teraenlomer|[L4130](elarin.md#L4130)|
 |mountain pass closure|lomertemuto|[L9569](elarin.md#L9569)|
 |mountain pass elevation|lomertukaso|[L9035](elarin.md#L9035)|
 |mountain pass road|vurukvia|[L5493](elarin.md#L5493)|
 |mountain pasture|teraenkokan|[L11805](elarin.md#L11805)|
 |mountain pool|teraenmuke|[L11307](elarin.md#L11307)|
+|mountain railhead|teraenverali|[L20383](elarin.md#L20383)|
 |mountain rain|teraentiraen|[L4217](elarin.md#L4217)|
 |mountain rescue climber|rushetithusano|[L9256](elarin.md#L9256)|
 |mountain reservoir|teraenthilevo|[L9870](elarin.md#L9870)|
@@ -8222,6 +11746,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mountain whiteout|teraenvetuvu|[L9506](elarin.md#L9506)|
 |mountain wind|teraenliriun|[L1869](elarin.md#L1869)|
 |mountaineer|thusano|[L6757](elarin.md#L6757)|
+|mountaintop|vetome|[L16333](elarin.md#L16333)|
+|mountaintop shrine|vetomerothal|[L21261](elarin.md#L21261)|
+|mountaintop station|vetomerelai|[L21259](elarin.md#L21259)|
+|mountaintop view|vetomesolumin|[L21260](elarin.md#L21260)|
 |mounted patrol|toriarokom|[L5720](elarin.md#L5720)|
 |mourner|rikithi|[L10584](elarin.md#L10584)|
 |mouse|maman|[L3147](elarin.md#L3147)|
@@ -8254,6 +11782,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |movie ticket|lekumalirenai|[L1856](elarin.md#L1856)|
 |movie trailer|lishusosalishe|[L13187](elarin.md#L13187)|
 |moving truck|shineralvokita|[L9924](elarin.md#L9924)|
+|moving walkway|tesolo|[L16210](elarin.md#L16210)|
 |mow|thomaru|[L1708](elarin.md#L1708)|
 |mower|imothe|[L6988](elarin.md#L6988)|
 |mozzarella|mototi|[L6101](elarin.md#L6101)|
@@ -8273,11 +11802,40 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mulberry wine|kulorvesumo|[L4035](elarin.md#L4035)|
 |mulch|loro|[L3300](elarin.md#L3300)|
 |mule|kuser|[L3156](elarin.md#L3156)|
+|multilingual|kisuva|[L15161](elarin.md#L15161)|
+|multilingual brochure|kisuvasosirun|[L21332](elarin.md#L21332)|
+|multilingual guide|kisuvakethira|[L21330](elarin.md#L21330)|
+|multilingual map|kisuvatenai|[L21333](elarin.md#L21333)|
+|multilingual sign|kisuvaluretha|[L21331](elarin.md#L21331)|
+|multiply|mivenu|[L15188](elarin.md#L15188)|
+|multitask|kemote|[L15489](elarin.md#L15489)|
 |mummy (preserved body)|sasuni|[L10363](elarin.md#L10363)|
 |mummy case|sasuninishuse|[L12417](elarin.md#L12417)|
 |mummy mask|sasuninelom|[L12416](elarin.md#L12416)|
+|municipal archive|sumekireneto|[L18262](elarin.md#L18262)|
+|municipal auditor|sumekikutili|[L18266](elarin.md#L18266)|
+|municipal bond|sumekirekosi|[L18260](elarin.md#L18260)|
+|municipal boundary|rutumo|[L15532](elarin.md#L15532)|
+|municipal budget|sumekileravom|[L18257](elarin.md#L18257)|
+|municipal building|sumekitukovi|[L18263](elarin.md#L18263)|
+|municipal bylaw|sumekiselona|[L18254](elarin.md#L18254)|
+|municipal charter|sumekitetar|[L18252](elarin.md#L18252)|
+|municipal clerk|sumekimathoshu|[L18267](elarin.md#L18267)|
+|municipal council|sumekithakel|[L18269](elarin.md#L18269)|
+|municipal court|sumekirakilu|[L18256](elarin.md#L18256)|
+|municipal debt|sumekirumove|[L18271](elarin.md#L18271)|
 |municipal election|valinaser|[L5766](elarin.md#L5766)|
+|municipal inspector|sumekisilashun|[L18265](elarin.md#L18265)|
+|municipal land|sumekiralare|[L18264](elarin.md#L18264)|
+|municipal law|sumekitotim|[L18253](elarin.md#L18253)|
+|municipal notice|sumekisuvalu|[L18268](elarin.md#L18268)|
 |municipal official|valinusor|[L5804](elarin.md#L5804)|
+|municipal ordinance|sumekirosivo|[L18270](elarin.md#L18270)|
+|municipal registry|sumekinirevu|[L18255](elarin.md#L18255)|
+|municipal revenue|sumekisukase|[L18259](elarin.md#L18259)|
+|municipal tax|sumekithorek|[L18258](elarin.md#L18258)|
+|municipal website|sumekiaveshi|[L18261](elarin.md#L18261)|
+|municipality|sumeki|[L15522](elarin.md#L15522)|
 |mural|ninur|[L3578](elarin.md#L3578)|
 |muscle|okami|[L594](elarin.md#L594)|
 |muscle cramp|okamiarusho|[L7753](elarin.md#L7753)|
@@ -8285,6 +11843,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |muscle strain|okamikoviku|[L7761](elarin.md#L7761)|
 |muse (inspiration)|nolis|[L3497](elarin.md#L3497)|
 |museum|kethan|[L580](elarin.md#L580)|
+|museum annex|kethanvuresi|[L20993](elarin.md#L20993)|
+|museum audio guide|kethantasele|[L21215](elarin.md#L21215)|
 |museum brochure|kethansosirun|[L8392](elarin.md#L8392)|
 |museum catalog|kethansotheto|[L12534](elarin.md#L12534)|
 |museum diorama|kethannivasa|[L8933](elarin.md#L8933)|
@@ -8293,8 +11853,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |museum guidebook|kethaninono|[L9259](elarin.md#L9259)|
 |museum intern|kethannivotal|[L8226](elarin.md#L8226)|
 |museum map|kethantenai|[L1919](elarin.md#L1919)|
+|museum postcard rack|kethantavono|[L21223](elarin.md#L21223)|
 |museum shop|kethanserai|[L12533](elarin.md#L12533)|
 |museum ticket|kethanlirenai|[L1224](elarin.md#L1224)|
+|museum tour guide|kethantelomo|[L21212](elarin.md#L21212)|
 |museum visitor|kethanvaniar|[L1225](elarin.md#L1225)|
 |mushroom|urishi|[L645](elarin.md#L645)|
 |mushroom basket|urishimukelo|[L4598](elarin.md#L4598)|
@@ -8312,23 +11874,28 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mushroom soup|urishisenae|[L1119](elarin.md#L1119)|
 |mushroom stew|urishikonera|[L7015](elarin.md#L7015)|
 |music|murel|[L392](elarin.md#L392)|
+|music academy|murellukonu|[L17004](elarin.md#L17004)|
 |music app|murellitoku|[L1219](elarin.md#L1219)|
 |music award|murelrokusho|[L13600](elarin.md#L13600)|
 |music book|murelteli|[L2703](elarin.md#L2703)|
 |music box|murelsorna|[L4701](elarin.md#L4701)|
 |music class|murelrasose|[L13602](elarin.md#L13602)|
 |music club|murelrisunon|[L13603](elarin.md#L13603)|
+|music college|murelmetume|[L16994](elarin.md#L16994)|
 |music contest|murelmeshola|[L13601](elarin.md#L13601)|
 |music curriculum|murelravile|[L8182](elarin.md#L8182)|
 |music editor|murelshenar|[L5125](elarin.md#L5125)|
+|music education|murelmolova|[L18183](elarin.md#L18183)|
 |music examiner|murelnakoshar|[L8234](elarin.md#L8234)|
 |music festival|murelsireshun|[L5210](elarin.md#L5210)|
 |music genre|murelsemamon|[L8795](elarin.md#L8795)|
 |music glossary|murelsotul|[L5115](elarin.md#L5115)|
 |music history|murelvelsen|[L12522](elarin.md#L12522)|
+|music instructor|murelrusakun|[L16533](elarin.md#L16533)|
 |music lesson|murellanel|[L824](elarin.md#L824)|
 |music library|murelmuneko|[L13599](elarin.md#L13599)|
 |music magazine|murelthumashen|[L13596](elarin.md#L13596)|
+|music masterclass|murellukuvi|[L17214](elarin.md#L17214)|
 |music primer|murelnokeker|[L8370](elarin.md#L8370)|
 |music publisher|murelnovin|[L5128](elarin.md#L5128)|
 |music recording|murelverimu|[L2704](elarin.md#L2704)|
@@ -8364,6 +11931,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |mustard spoon|muthiketisi|[L7481](elarin.md#L7481)|
 |mustard vinaigrette|muthikekevutho|[L7223](elarin.md#L7223)|
 |mute (audio)|oshakun|[L888](elarin.md#L888)|
+|mutual aid|runola|[L15832](elarin.md#L15832)|
 |my (after the noun)|na mi|[L044](elarin.md#L044)|
 |mystery (genre)|soshur|[L3526](elarin.md#L3526)|
 |mystery novel|soshurroshulil|[L5015](elarin.md#L5015)|
@@ -8379,6 +11947,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |name|nara|[L043](elarin.md#L043)|
 |name etymology|narasusiru|[L8137](elarin.md#L8137)|
 |name recall|narasusuthu|[L8302](elarin.md#L8302)|
+|name tag|lekuti|[L15239](elarin.md#L15239)|
 |name transliteration|naraninoki|[L8175](elarin.md#L8175)|
 |naming ceremony|rolashe|[L10573](elarin.md#L10573)|
 |naming ceremony gift|rolashesakithu|[L13077](elarin.md#L13077)|
@@ -8393,11 +11962,22 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |narrative verse|liraelmusekom|[L4967](elarin.md#L4967)|
 |narrator|noker|[L3508](elarin.md#L3508)|
 |narrow|lunoki|[L758](elarin.md#L758)|
+|narrow shoulder|lunokitukenu|[L20732](elarin.md#L20732)|
+|national|tosilo|[L16374](elarin.md#L16374)|
+|national airspace|tosilotanavo|[L19996](elarin.md#L19996)|
 |national anthem|torelshuren|[L4814](elarin.md#L4814)|
 |national pride|torelrasas|[L5293](elarin.md#L5293)|
+|nationality|resito|[L15591](elarin.md#L15591)|
+|nationality certificate|resitothumosham|[L20178](elarin.md#L20178)|
+|nationality law|resitototim|[L20177](elarin.md#L20177)|
+|natural|vuruke|[L16486](elarin.md#L16486)|
+|natural hot spring|vurukelumekema|[L21309](elarin.md#L21309)|
+|naturalization|sovare|[L15598](elarin.md#L15598)|
 |nausea|thumai|[L600](elarin.md#L600)|
+|nautical|taleri|[L16464](elarin.md#L16464)|
 |nautical chart|navetenai|[L5429](elarin.md#L5429)|
 |nautical fiction|navekuramil|[L5025](elarin.md#L5025)|
+|nautical mile|talerivatomu|[L20830](elarin.md#L20830)|
 |navel|lirure|[L6243](elarin.md#L6243)|
 |navigator|vethu|[L3704](elarin.md#L3704)|
 |near|salen|[L304](elarin.md#L304)|
@@ -8422,10 +12002,26 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |negation particle|nesamose|[L8012](elarin.md#L8012)|
 |negative prefix|nenurerur|[L8077](elarin.md#L8077)|
 |negotiate|thevunil|[L2108](elarin.md#L2108)|
+|negotiation|mivume|[L15369](elarin.md#L15369)|
+|negotiator|milako|[L15334](elarin.md#L15334)|
 |neighbor|lavi|[L167](elarin.md#L167)|
 |neighborhood|metutha|[L1527](elarin.md#L1527)|
+|neighborhood association|metuthaotol|[L18349](elarin.md#L18349)|
+|neighborhood cleanup|metuthasekuna|[L18352](elarin.md#L18352)|
+|neighborhood committee|metuthaturim|[L18350](elarin.md#L18350)|
+|neighborhood council|metuthathakel|[L18348](elarin.md#L18348)|
+|neighborhood festival|metuthasireshun|[L18353](elarin.md#L18353)|
+|neighborhood garden|metuthasenuva|[L18355](elarin.md#L18355)|
+|neighborhood initiative|metuthanutura|[L18357](elarin.md#L18357)|
 |neighborhood map|metuthatenai|[L2851](elarin.md#L2851)|
+|neighborhood meeting|metuthatinal|[L18351](elarin.md#L18351)|
+|neighborhood newsletter|metuthasesami|[L18358](elarin.md#L18358)|
+|neighborhood park|metuthaselaiar|[L18356](elarin.md#L18356)|
+|neighborhood patrol|metutharetere|[L18359](elarin.md#L18359)|
+|neighborhood picnic|metuthamaseshun|[L18354](elarin.md#L18354)|
+|neighborhood project|metuthasunar|[L18361](elarin.md#L18361)|
 |neighborhood recycling center|metuthatitute|[L9882](elarin.md#L9882)|
+|neighborhood volunteer|metuthatanithe|[L18360](elarin.md#L18360)|
 |neighbourhood|metutha|[L1527](elarin.md#L1527)|
 |nephew|reshusi|[L2193](elarin.md#L2193)|
 |nerve|lashelo|[L6254](elarin.md#L6254)|
@@ -8454,27 +12050,54 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |network switch|etumovokuse|[L14680](elarin.md#L14680)|
 |never|neni|[L365](elarin.md#L365)|
 |new|luvi|[L426](elarin.md#L426)|
+|new colleague|luvithivolem|[L16822](elarin.md#L16822)|
+|new employee|luvisavokun|[L16719](elarin.md#L16719)|
+|new student|luviselin|[L16752](elarin.md#L16752)|
+|newcomer|rolamu|[L15818](elarin.md#L15818)|
 |newlywed|sanulo|[L10551](elarin.md#L10551)|
 |newlywed couple|sanulosemova|[L13040](elarin.md#L13040)|
 |news|shemur|[L688](elarin.md#L688)|
+|news agency|shemurnukuli|[L19663](elarin.md#L19663)|
+|news alert|shemurnutamu|[L19673](elarin.md#L19673)|
+|news archive|shemurreneto|[L19672](elarin.md#L19672)|
+|news article|shemurnovole|[L19675](elarin.md#L19675)|
 |news broadcast|shemurnikoko|[L8653](elarin.md#L8653)|
 |news bulletin|shemurnoruma|[L8662](elarin.md#L8662)|
 |news channel|shemurnituse|[L8761](elarin.md#L8761)|
+|news coverage|shemurraleti|[L19667](elarin.md#L19667)|
+|news coverage area|ruvake|[L15948](elarin.md#L15948)|
 |news dispatch|shemurnukoshur|[L8660](elarin.md#L8660)|
 |news editor|shemurshenar|[L13673](elarin.md#L13673)|
 |news footage|shemurrasethi|[L13203](elarin.md#L13203)|
 |news headline|shemursoresan|[L8463](elarin.md#L8463)|
+|news interview|shemurnuveve|[L19666](elarin.md#L19666)|
+|news item|shemursoline|[L19676](elarin.md#L19676)|
+|news photo|shemurkemoro|[L19674](elarin.md#L19674)|
+|news presenter|shemurroveri|[L19665](elarin.md#L19665)|
 |news program|shemurnoshemu|[L13256](elarin.md#L13256)|
+|news release|shemursoruti|[L19677](elarin.md#L19677)|
 |news report|shemurkinova|[L13255](elarin.md#L13255)|
+|news source|shemurriluka|[L19670](elarin.md#L19670)|
+|news story|shemurlirael|[L19671](elarin.md#L19671)|
 |news studio|shemurrusulo|[L13445](elarin.md#L13445)|
+|news team|shemurthineru|[L19664](elarin.md#L19664)|
+|news update|shemurkereti|[L19669](elarin.md#L19669)|
+|news website|shemuraveshi|[L19668](elarin.md#L19668)|
 |newscast|raketho|[L10588](elarin.md#L10588)|
 |newscast producer|rakethorathule|[L13147](elarin.md#L13147)|
 |newscast script|rakethoshanar|[L13146](elarin.md#L13146)|
 |newsletter|sesami|[L6472](elarin.md#L6472)|
+|newsletter archive|sesamireneto|[L19657](elarin.md#L19657)|
+|newsletter article|sesaminovole|[L19653](elarin.md#L19653)|
 |newsletter editor|sesamishenar|[L8388](elarin.md#L8388)|
+|newsletter mailing list|sesamisiramlerai|[L19656](elarin.md#L19656)|
+|newsletter reader|sesamithalirem|[L19655](elarin.md#L19655)|
+|newsletter subscription|sesamimashive|[L19654](elarin.md#L19654)|
 |newspaper|vithashom|[L2368](elarin.md#L2368)|
+|newspaper advertisement|vithashomrunesi|[L19659](elarin.md#L19659)|
 |newspaper archive|vithashomreneto|[L12530](elarin.md#L12530)|
 |newspaper article|vithashomnovole|[L13393](elarin.md#L13393)|
+|newspaper circulation|vithashomsurola|[L19660](elarin.md#L19660)|
 |newspaper column|vithashomnemoko|[L13394](elarin.md#L13394)|
 |newspaper editor|vithashomshenar|[L5123](elarin.md#L5123)|
 |newspaper editorial|vithashomsinothi|[L8471](elarin.md#L8471)|
@@ -8485,11 +12108,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |newspaper office|vithashomsoral|[L13663](elarin.md#L13663)|
 |newspaper photo|vithashomkemoro|[L13662](elarin.md#L13662)|
 |newspaper publisher|vithashomnovin|[L5130](elarin.md#L5130)|
+|newspaper reader|vithashomthalirem|[L19662](elarin.md#L19662)|
+|newspaper reporter|vithashomnosata|[L19658](elarin.md#L19658)|
+|newspaper subscriber|vithashomrolushan|[L19661](elarin.md#L19661)|
 |newspaper subscription|vithashommashive|[L13664](elarin.md#L13664)|
 |newsreader|rulime|[L10590](elarin.md#L10590)|
 |newsreader's voice|rulimereshiku|[L13151](elarin.md#L13151)|
 |newsroom|nishetu|[L10589](elarin.md#L10589)|
 |newsroom editor|nishetushenar|[L13150](elarin.md#L13150)|
+|newsroom manager|nishetuvesaku|[L19808](elarin.md#L19808)|
+|newsroom meeting|nishetutinal|[L19809](elarin.md#L19809)|
+|newsroom staff|nishetuluseme|[L19810](elarin.md#L19810)|
 |newt|mithasi|[L10193](elarin.md#L10193)|
 |nickel|mevesi|[L10314](elarin.md#L10314)|
 |nickel alloy|mevesikuvelo|[L12049](elarin.md#L12049)|
@@ -8508,15 +12137,20 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |night lotion|noranilethu|[L2639](elarin.md#L2639)|
 |night patrol|noraokom|[L5718](elarin.md#L5718)|
 |night rain|noratiraen|[L4215](elarin.md#L4215)|
+|night shift|noralasevo|[L17422](elarin.md#L17422)|
 |night sky|noraaer|[L11534](elarin.md#L11534)|
 |night snow|norasunal|[L4221](elarin.md#L4221)|
+|night surcharge|noratovalu|[L20539](elarin.md#L20539)|
 |night train|noratavin|[L1190](elarin.md#L1190)|
 |night vigil|norasakim|[L5246](elarin.md#L5246)|
 |night visibility|noratenure|[L9462](elarin.md#L9462)|
+|night worker|norakamoti|[L16732](elarin.md#L16732)|
 |nightgown|noraomesh|[L2638](elarin.md#L2638)|
 |nightingale|kusir|[L3178](elarin.md#L3178)|
 |nightingale song|kusirmeral|[L4324](elarin.md#L4324)|
 |nightlight|noramir|[L7597](elarin.md#L7597)|
+|nightly|vakuru|[L16274](elarin.md#L16274)|
+|nightly rate|vakuruvarile|[L21049](elarin.md#L21049)|
 |nightstand|mavuno|[L6175](elarin.md#L6175)|
 |nighttime apparition|noraresolul|[L8909](elarin.md#L8909)|
 |nighttime fear|norakashulem|[L5281](elarin.md#L5281)|
@@ -8529,12 +12163,43 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |nitrogen gas|limutokusani|[L11048](elarin.md#L11048)|
 |nitrogen molecule|limutolekunu|[L11014](elarin.md#L11014)|
 |no|ne|[L027](elarin.md#L027)|
+|no-show|vokini|[L16146](elarin.md#L16146)|
+|no-show fee|vokinilisheval|[L20549](elarin.md#L20549)|
+|no-show penalty|vokinitomesu|[L20551](elarin.md#L20551)|
+|no-show policy|vokinishirotu|[L20550](elarin.md#L20550)|
 |nod|tithesum|[L1583](elarin.md#L1583)|
 |noise|vathuna|[L853](elarin.md#L853)|
 |noise barrier|vathunatovavi|[L14273](elarin.md#L14273)|
+|noise complaint|vathunalunavo|[L19429](elarin.md#L19429)|
+|noise limit|vathunanukola|[L19430](elarin.md#L19430)|
+|noise ordinance|vathunarosivo|[L19431](elarin.md#L19431)|
 |noise pollution|vathunamokisi|[L11474](elarin.md#L11474)|
 |noisy|thakivu|[L1087](elarin.md#L1087)|
 |nominal morphology|thorumanesime|[L8143](elarin.md#L8143)|
+|nominate|munovu|[L15473](elarin.md#L15473)|
+|nomination|satuma|[L15677](elarin.md#L15677)|
+|nomination committee|satumaturim|[L18912](elarin.md#L18912)|
+|nomination deadline|satumalasirun|[L18911](elarin.md#L18911)|
+|nomination form|satumavasinol|[L18910](elarin.md#L18910)|
+|nomination letter|satumarima|[L18914](elarin.md#L18914)|
+|nomination speech|satumareruti|[L18913](elarin.md#L18913)|
+|nominee|rovani|[L15678](elarin.md#L15678)|
+|nonprofit|sokuno|[L15827](elarin.md#L15827)|
+|nonprofit board|sokunoresele|[L18993](elarin.md#L18993)|
+|nonprofit funding|sokunorakore|[L18997](elarin.md#L18997)|
+|nonprofit manager|sokunovesaku|[L18995](elarin.md#L18995)|
+|nonprofit organization|sokunoseroni|[L18994](elarin.md#L18994)|
+|nonprofit status|sokunorasemu|[L18996](elarin.md#L18996)|
+|nonrefundable|tuvoli|[L16137](elarin.md#L16137)|
+|nonrefundable booking|tuvolikoshem|[L20515](elarin.md#L20515)|
+|nonrefundable deposit|tuvolinasoshi|[L20514](elarin.md#L20514)|
+|nonrefundable fare|tuvolivara|[L20512](elarin.md#L20512)|
+|nonrefundable ticket|tuvolilirenai|[L20513](elarin.md#L20513)|
+|nonstop|tekuse|[L16093](elarin.md#L16093)|
+|nonstop flight|tekuseaertal|[L20322](elarin.md#L20322)|
+|nonstop route|tekusetukano|[L20325](elarin.md#L20325)|
+|nonstop service|tekusetilesha|[L20324](elarin.md#L20324)|
+|nonstop train|tekusetavin|[L20323](elarin.md#L20323)|
 |noodle|numiko|[L651](elarin.md#L651)|
 |noodle bowl|numikosenaer|[L7497](elarin.md#L7497)|
 |noodle broth|numikoshasothe|[L7028](elarin.md#L7028)|
@@ -8544,6 +12209,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |north|vasi|[L300](elarin.md#L300)|
 |north shore|vasiiruk|[L5522](elarin.md#L5522)|
 |north wind|vasiliriun|[L1135](elarin.md#L1135)|
+|northern|taniku|[L16483](elarin.md#L16483)|
+|northern suburb|tanikutaron|[L21271](elarin.md#L21271)|
 |nose|nasi|[L184](elarin.md#L184)|
 |nose flute|nasimerovun|[L4662](elarin.md#L4662)|
 |nostalgia|shamen|[L3633](elarin.md#L3633)|
@@ -8551,12 +12218,29 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |nostalgic|vishothel|[L2278](elarin.md#L2278)|
 |nostril|kevasu|[L6223](elarin.md#L6223)|
 |not|ne|[L027](elarin.md#L027)|
+|notary|sevamu|[L15633](elarin.md#L15633)|
+|notary fee|sevamulisheval|[L18687](elarin.md#L18687)|
+|notary office|sevamusoral|[L18688](elarin.md#L18688)|
+|notary seal|sevamurekisa|[L18686](elarin.md#L18686)|
 |notation|ravon|[L3397](elarin.md#L3397)|
 |notch|therilo|[L10799](elarin.md#L10799)|
 |note (music)|reshomi|[L2398](elarin.md#L2398)|
+|notice (announcement)|miseru|[L15502](elarin.md#L15502)|
+|notice (posted information)|suvalu|[L15901](elarin.md#L15901)|
 |notice (verb)|thamurol|[L911](elarin.md#L911)|
+|notice copy|suvaluthemason|[L19598](elarin.md#L19598)|
+|notice date|suvaluvelir|[L19596](elarin.md#L19596)|
+|notice deadline|suvalulasirun|[L19600](elarin.md#L19600)|
+|notice number|suvaluliriel|[L19599](elarin.md#L19599)|
+|notice period|merame|[L15503](elarin.md#L15503)|
+|notice requirement|suvalunilavel|[L19601](elarin.md#L19601)|
+|notice text|suvalusarimen|[L19597](elarin.md#L19597)|
 |noticeboard|thuruko|[L6973](elarin.md#L6973)|
+|noticeboard message|thurukovalen|[L19650](elarin.md#L19650)|
+|noticeboard photo|thurukokemoro|[L19651](elarin.md#L19651)|
+|noticeboard poster|thurukosumoki|[L19652](elarin.md#L19652)|
 |notification|vitoman|[L1482](elarin.md#L1482)|
+|notify|kumilo|[L15466](elarin.md#L15466)|
 |noun|thoruma|[L2054](elarin.md#L2054)|
 |noun gender|thorumaravathen|[L8050](elarin.md#L8050)|
 |noun modifier|thorumanilisa|[L8074](elarin.md#L8074)|
@@ -8571,9 +12255,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |novella|tavim|[L3952](elarin.md#L3952)|
 |now|velan|[L086](elarin.md#L086)|
 |nozzle|arusa|[L10826](elarin.md#L10826)|
+|nuisance|relati|[L15783](elarin.md#L15783)|
+|nuisance complaint|relatilunavo|[L19432](elarin.md#L19432)|
+|nuisance law|relatitotim|[L19433](elarin.md#L19433)|
 |number|liriel|[L395](elarin.md#L395)|
 |number mnemonic|lirielrerokon|[L8275](elarin.md#L8275)|
 |number riddle|lirielnethan|[L4982](elarin.md#L4982)|
+|numeracy|letaso|[L15055](elarin.md#L15055)|
 |numeral|saniner|[L6349](elarin.md#L6349)|
 |numeral list|saninerlerai|[L8025](elarin.md#L8025)|
 |numeral pattern|saninersamiko|[L8024](elarin.md#L8024)|
@@ -8590,6 +12278,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |nut cake|moruliri|[L2578](elarin.md#L2578)|
 |nut fastener|oteru|[L10803](elarin.md#L10803)|
 |nut filling|morumirura|[L7255](elarin.md#L7255)|
+|nut trail mix|morutasumu|[L21159](elarin.md#L21159)|
 |nutmeg|mamemi|[L6029](elarin.md#L6029)|
 |nutmeg grater|mamemikolamel|[L7522](elarin.md#L7522)|
 |nylon|kokevu|[L6192](elarin.md#L6192)|
@@ -8636,10 +12325,22 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |objective|namirel|[L6450](elarin.md#L6450)|
 |oboe|shetam|[L3341](elarin.md#L3341)|
 |oboe reed|shetamsamas|[L4688](elarin.md#L4688)|
+|observance (custom)|ruveki|[L15850](elarin.md#L15850)|
 |observation|nuselo|[L6439](elarin.md#L6439)|
+|observation checklist|nuseloluvula|[L17517](elarin.md#L17517)|
+|observation deck|tusamo|[L16324](elarin.md#L16324)|
+|observation deck entrance|tusamovaroku|[L21227](elarin.md#L21227)|
+|observation deck ticket|tusamolirenai|[L21226](elarin.md#L21226)|
 |observation diary|nuselososes|[L8291](elarin.md#L8291)|
 |observation report|nuselokinova|[L8290](elarin.md#L8290)|
 |observation tower|morekanteten|[L11522](elarin.md#L11522)|
+|observer|romera|[L15706](elarin.md#L15706)|
+|occupancy|ritino|[L15729](elarin.md#L15729)|
+|occupancy certificate|ritinothumosham|[L19318](elarin.md#L19318)|
+|occupancy limit|ritinonukola|[L19316](elarin.md#L19316)|
+|occupancy permit|ritinosanire|[L19317](elarin.md#L19317)|
+|occupancy rate|ritinovarile|[L21017](elarin.md#L21017)|
+|occupancy rule|ritinoturetho|[L19319](elarin.md#L19319)|
 |ocean|rasive|[L2454](elarin.md#L2454)|
 |ocean basin|rasiveesur|[L11301](elarin.md#L11301)|
 |ocean bed|rasivesima|[L11294](elarin.md#L11294)|
@@ -8648,6 +12349,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |ocean depth|rasivekunolo|[L11179](elarin.md#L11179)|
 |ocean ecosystem|rasivelulure|[L11357](elarin.md#L11357)|
 |ocean floor|rasivemera|[L11276](elarin.md#L11276)|
+|ocean liner|turoki|[L16240](elarin.md#L16240)|
+|ocean liner cabin|turokitukavu|[L20915](elarin.md#L20915)|
+|ocean liner deck|turokitirim|[L20913](elarin.md#L20913)|
+|ocean liner ticket|turokilirenai|[L20914](elarin.md#L20914)|
 |ocean pollution|rasivemokisi|[L11476](elarin.md#L11476)|
 |ocean salinity|rasivemasoki|[L11170](elarin.md#L11170)|
 |ocean sediment|rasivelekisa|[L11233](elarin.md#L11233)|
@@ -8655,32 +12360,53 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |octopus|keresu|[L10196](elarin.md#L10196)|
 |ode|shilas|[L3473](elarin.md#L3473)|
 |odometer|totushe|[L6740](elarin.md#L6740)|
+|odometer reading|totushetolasi|[L20856](elarin.md#L20856)|
 |of|na|[L044](elarin.md#L044)|
+|off-peak|vanoto|[L16089](elarin.md#L16089)|
+|off-peak fare|vanotovara|[L20298](elarin.md#L20298)|
+|off-peak service|vanototilesha|[L20301](elarin.md#L20301)|
+|off-peak ticket|vanotolirenai|[L20299](elarin.md#L20299)|
+|off-peak train|vanototavin|[L20300](elarin.md#L20300)|
 |offer|shunosal|[L1712](elarin.md#L1712)|
+|offer (noun)|muvemi|[L15413](elarin.md#L15413)|
+|offer letter|muvemirima|[L17591](elarin.md#L17591)|
 |offering (ritual)|runul|[L3615](elarin.md#L3615)|
 |office|soral|[L375](elarin.md#L375)|
 |office address|sorallivar|[L1250](elarin.md#L1250)|
+|office assistant|soralnathate|[L16570](elarin.md#L16570)|
 |office building|soraltukovi|[L2920](elarin.md#L2920)|
+|office calendar|sorallotemi|[L17672](elarin.md#L17672)|
 |office chair|soralnavi|[L1248](elarin.md#L1248)|
+|office cleaner|soralthoshaki|[L16853](elarin.md#L16853)|
 |office computer|soralrenai|[L1251](elarin.md#L1251)|
 |office correspondence|soralselalon|[L8677](elarin.md#L8677)|
 |office desk|soraltelar|[L1963](elarin.md#L1963)|
 |office door|sorallenaer|[L13993](elarin.md#L13993)|
+|office email|soralsiram|[L17597](elarin.md#L17597)|
 |office entrance|soralvaroku|[L2919](elarin.md#L2919)|
 |office folder|soralmasher|[L2922](elarin.md#L2922)|
 |office hours|soralviloku|[L1964](elarin.md#L1964)|
 |office intern|soralnivotal|[L8227](elarin.md#L8227)|
 |office jargon|soralriruthul|[L8157](elarin.md#L8157)|
 |office key|soralselar|[L1247](elarin.md#L1247)|
+|office management|soralkilevo|[L18192](elarin.md#L18192)|
 |office manager|soralvesaku|[L2921](elarin.md#L2921)|
+|office manual|soralremuku|[L17459](elarin.md#L17459)|
+|office map|soraltenai|[L17852](elarin.md#L17852)|
 |office memo|soralramushin|[L8685](elarin.md#L8685)|
 |office partition|soraltilova|[L13961](elarin.md#L13961)|
 |office phone|soraltinel|[L1249](elarin.md#L1249)|
 |office phone extension|soralnorivi|[L8700](elarin.md#L8700)|
 |office press release|soralnunera|[L8666](elarin.md#L8666)|
+|office receptionist|soralrimase|[L16851](elarin.md#L16851)|
+|office tour|soralkathetu|[L17412](elarin.md#L17412)|
 |office window|soralliren|[L1965](elarin.md#L1965)|
 |office worker|soralsavokun|[L1962](elarin.md#L1962)|
+|officer|tuvuno|[L16397](elarin.md#L16397)|
+|officer (public official)|sateve|[L15541](elarin.md#L15541)|
+|official (authorized)|vemulu|[L16412](elarin.md#L16412)|
 |official (person)|usor|[L3871](elarin.md#L3871)|
+|official translator|vemuluseval|[L20224](elarin.md#L20224)|
 |officiant|ravishe|[L10569](elarin.md#L10569)|
 |officiant's fee|ravishelisheval|[L13068](elarin.md#L13068)|
 |often|tirenai|[L367](elarin.md#L367)|
@@ -8718,6 +12444,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |okra|laveto|[L6010](elarin.md#L6010)|
 |okra stew|lavetokonera|[L7022](elarin.md#L7022)|
 |old|tanei|[L427](elarin.md#L427)|
+|old town|vekile|[L16336](elarin.md#L16336)|
+|old town gate|vekilealkivo|[L21275](elarin.md#L21275)|
+|old town map|vekiletenai|[L21273](elarin.md#L21273)|
+|old town square|vekilethuseran|[L21274](elarin.md#L21274)|
+|old town tour|vekilekathetu|[L21276](elarin.md#L21276)|
 |olive|uthelo|[L1051](elarin.md#L1051)|
 |olive branch|utheloliten|[L11986](elarin.md#L11986)|
 |olive bread|utheloran|[L4617](elarin.md#L4617)|
@@ -8729,9 +12460,27 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |olive paste|uthelokathiri|[L12253](elarin.md#L12253)|
 |olive press|uthelolevane|[L12295](elarin.md#L12295)|
 |olive tree|uthelomilu|[L2716](elarin.md#L2716)|
+|ombudsman|netesu|[L15565](elarin.md#L15565)|
+|ombudsman complaint|netesulunavo|[L19852](elarin.md#L19852)|
+|ombudsman hearing|netesunevere|[L19853](elarin.md#L19853)|
+|ombudsman inquiry|netesurevika|[L18573](elarin.md#L18573)|
+|ombudsman office|netesusoral|[L18572](elarin.md#L18572)|
+|ombudsman report|netesukinova|[L18571](elarin.md#L18571)|
 |omelet|livema|[L6083](elarin.md#L6083)|
 |omit|vushilen|[L2089](elarin.md#L2089)|
+|onboarding|lamuno|[L15407](elarin.md#L15407)|
+|onboarding checklist|lamunoluvula|[L17513](elarin.md#L17513)|
 |one|ena|[L075](elarin.md#L075)|
+|one-night|tokene|[L16275](elarin.md#L16275)|
+|one-night booking|tokenekoshem|[L21409](elarin.md#L21409)|
+|one-night rate|tokenevarile|[L21411](elarin.md#L21411)|
+|one-night stay|tokenetalimu|[L21408](elarin.md#L21408)|
+|one-night trip|tokenevotesal|[L21410](elarin.md#L21410)|
+|one-way|vesoti|[L16128](elarin.md#L16128)|
+|one-way fare|vesotivara|[L20480](elarin.md#L20480)|
+|one-way rental|vesotithulako|[L20482](elarin.md#L20482)|
+|one-way street|vesotisiran|[L20481](elarin.md#L20481)|
+|one-way ticket|vesotilirenai|[L20479](elarin.md#L20479)|
 |ongoing action|nu|[L134](elarin.md#L134)|
 |onion|luki|[L260](elarin.md#L260)|
 |onion bulb|lukikumun|[L11964](elarin.md#L11964)|
@@ -8742,13 +12491,39 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |onion salad|lukivarushi|[L7122](elarin.md#L7122)|
 |onion sauce|lukilenoku|[L7237](elarin.md#L7237)|
 |onion soup|lukisenae|[L1118](elarin.md#L1118)|
+|online|tavuni|[L16381](elarin.md#L16381)|
+|online check-in|tavunivileti|[L20050](elarin.md#L20050)|
+|online class|terairasose|[L17154](elarin.md#L17154)|
+|online course|terairisate|[L17318](elarin.md#L17318)|
+|online discussion|teraimakeni|[L17277](elarin.md#L17277)|
+|online interview|terainuveve|[L17252](elarin.md#L17252)|
+|online lecture|terairavevo|[L17176](elarin.md#L17176)|
+|online lesson|terailanel|[L17340](elarin.md#L17340)|
+|online meeting|teraitinal|[L17238](elarin.md#L17238)|
+|online quiz|terainutevul|[L17384](elarin.md#L17384)|
+|online seminar|terairusili|[L17133](elarin.md#L17133)|
+|online session|teraimateme|[L17194](elarin.md#L17194)|
 |online store|teraiserai|[L1946](elarin.md#L1946)|
+|online student|teraiselin|[L16768](elarin.md#L16768)|
+|online training|teraikaviki|[L17307](elarin.md#L17307)|
+|online travel agent|tavunitonemu|[L21205](elarin.md#L21205)|
+|online tutor|teraishikutem|[L16544](elarin.md#L16544)|
+|online tutorial|terairuvuvun|[L17196](elarin.md#L17196)|
 |only|nui|[L530](elarin.md#L530)|
 |open|kava|[L484](elarin.md#L484)|
 |open (state)|kavel|[L447](elarin.md#L447)|
+|open-ended|tuluni|[L16138](elarin.md#L16138)|
+|open-ended booking|tulunikoshem|[L20522](elarin.md#L20522)|
+|open-ended stay|tulunitalimu|[L20521](elarin.md#L20521)|
+|open-ended ticket|tulunilirenai|[L20520](elarin.md#L20520)|
+|opening (ceremony)|riveta|[L15865](elarin.md#L15865)|
 |opening (chess)|risison|[L6549](elarin.md#L6549)|
+|opening concert|rivetavikole|[L19509](elarin.md#L19509)|
+|opening date|rivetavelir|[L19510](elarin.md#L19510)|
 |opening move|risisonnorolol|[L8613](elarin.md#L8613)|
+|opening night|rivetanora|[L19511](elarin.md#L19511)|
 |opening note|teliunreshomi|[L4729](elarin.md#L4729)|
+|opening speech|rivetareruti|[L19508](elarin.md#L19508)|
 |opening strategy|risisonsanarul|[L8614](elarin.md#L8614)|
 |opera|sunus|[L3408](elarin.md#L3408)|
 |opera aria|sunussevus|[L4826](elarin.md#L4826)|
@@ -8758,9 +12533,16 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |opera ticket|sunuslirenai|[L13309](elarin.md#L13309)|
 |operator (transport)|toseri|[L6902](elarin.md#L6902)|
 |opinion|lenova|[L2012](elarin.md#L2012)|
+|opinion article|lenovanovole|[L19767](elarin.md#L19767)|
 |opinion column|lenovanemoko|[L8465](elarin.md#L8465)|
+|opinion poll|lenovasunasa|[L19766](elarin.md#L19766)|
 |opinion survey|lenovareviror|[L8296](elarin.md#L8296)|
 |opponent|thekiral|[L2209](elarin.md#L2209)|
+|opportunity|malata|[L15265](elarin.md#L15265)|
+|opposition (political)|naseke|[L15684](elarin.md#L15684)|
+|opposition candidate|nasekeunon|[L18885](elarin.md#L18885)|
+|opposition leader|nasekevekaso|[L18883](elarin.md#L18883)|
+|opposition party|nasekeserela|[L18884](elarin.md#L18884)|
 |optical|thakamo|[L10935](elarin.md#L10935)|
 |optical cable|thakamorokima|[L14644](elarin.md#L14644)|
 |optical connector|thakamothokosa|[L14658](elarin.md#L14658)|
@@ -8774,6 +12556,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |oracle|nuremu|[L6648](elarin.md#L6648)|
 |oracle's answer|nuremusivan|[L8904](elarin.md#L8904)|
 |oracle's warning|nuremulemotha|[L8905](elarin.md#L8905)|
+|oral (spoken)|latara|[L15158](elarin.md#L15158)|
+|oral answer|latarasivan|[L18048](elarin.md#L18048)|
+|oral assessment|lataranuraka|[L17359](elarin.md#L17359)|
+|oral exam|lataratharuni|[L17351](elarin.md#L17351)|
+|oral instruction|latararemisu|[L17774](elarin.md#L17774)|
+|oral presentation|lataralenatu|[L17266](elarin.md#L17266)|
 |orange (fruit)|omista|[L661](elarin.md#L661)|
 |orange blossom|omistalonae|[L4059](elarin.md#L4059)|
 |orange blossom honey|omistamiel|[L4083](elarin.md#L4083)|
@@ -8808,12 +12596,19 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |orchid greenhouse|marimulamevi|[L11826](elarin.md#L11826)|
 |orchid nursery|marimumukamu|[L11823](elarin.md#L11823)|
 |orchid species|marimumatoke|[L11375](elarin.md#L11375)|
+|order (directive)|rikevu|[L15620](elarin.md#L15620)|
 |order (food)|vasko|[L710](elarin.md#L710)|
+|order (official instruction)|vuluro|[L16405](elarin.md#L16405)|
 |order (purchase)|somenam|[L1407](elarin.md#L1407)|
 |order detail|somenamlatesin|[L2878](elarin.md#L2878)|
 |order form|somenamvasinol|[L2877](elarin.md#L2877)|
 |order number|somenamliriel|[L2876](elarin.md#L2876)|
 |order total|somenamthukosi|[L2896](elarin.md#L2896)|
+|ordinance|rosivo|[L15536](elarin.md#L15536)|
+|ordinance amendment|rosivonamita|[L18504](elarin.md#L18504)|
+|ordinance draft|rosivonekin|[L18503](elarin.md#L18503)|
+|ordinance repeal|rosivorasuku|[L18505](elarin.md#L18505)|
+|ordinance violation|rosivonuravo|[L18506](elarin.md#L18506)|
 |ordinary|kotavum|[L2327](elarin.md#L2327)|
 |ore|ivol|[L3784](elarin.md#L3784)|
 |ore sample|ivolrimavol|[L12342](elarin.md#L12342)|
@@ -8824,6 +12619,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |organ pedal|sunimthuniso|[L4697](elarin.md#L4697)|
 |organ prelude|sunimnukes|[L4775](elarin.md#L4775)|
 |organism|komisa|[L10089](elarin.md#L10089)|
+|organization|mitomo|[L15289](elarin.md#L15289)|
+|organization (institution)|seroni|[L15799](elarin.md#L15799)|
+|organization chart|mitomosukivo|[L17871](elarin.md#L17871)|
 |organize|nutitho|[L2124](elarin.md#L2124)|
 |organizer|shikone|[L2206](elarin.md#L2206)|
 |organza|rukomi|[L10504](elarin.md#L10504)|
@@ -8831,6 +12629,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |organza dress|rukomiomesh|[L12876](elarin.md#L12876)|
 |organza ribbon|rukomimenal|[L12875](elarin.md#L12875)|
 |orientation (direction)|thuthusho|[L6698](elarin.md#L6698)|
+|orientation (induction)|loraka|[L15149](elarin.md#L15149)|
+|orientation checklist|lorakaluvula|[L17518](elarin.md#L17518)|
+|orientation session|lorakamateme|[L17185](elarin.md#L17185)|
+|orientation week|lorakatevan|[L17899](elarin.md#L17899)|
 |origami|navithal|[L6665](elarin.md#L6665)|
 |origami bird|navithalseri|[L8955](elarin.md#L8955)|
 |origami book|navithalteli|[L13516](elarin.md#L13516)|
@@ -8851,16 +12653,38 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |otter den|mokurmokal|[L4267](elarin.md#L4267)|
 |otter fur|mokurkothun|[L11723](elarin.md#L11723)|
 |ottoman|mevena|[L6179](elarin.md#L6179)|
+|outage|seleka|[L15770](elarin.md#L15770)|
+|outage alert|selekanutamu|[L19930](elarin.md#L19930)|
+|outage map|selekatenai|[L19932](elarin.md#L19932)|
+|outage notice|selekasuvalu|[L19931](elarin.md#L19931)|
+|outbound|verike|[L16131](elarin.md#L16131)|
+|outbound flight|verikeaertal|[L20489](elarin.md#L20489)|
+|outbound journey|verikevotesal|[L20491](elarin.md#L20491)|
+|outbound passenger|verikemishokun|[L20492](elarin.md#L20492)|
+|outbound train|veriketavin|[L20490](elarin.md#L20490)|
 |outbox|sokeke|[L6594](elarin.md#L6594)|
 |outbox folder|sokekemasher|[L8742](elarin.md#L8742)|
 |outbox message|sokekevalen|[L8743](elarin.md#L8743)|
 |outcast|nuroshal|[L6628](elarin.md#L6628)|
 |outcast's tale|nuroshallirael|[L8843](elarin.md#L8843)|
+|outcome|kenoru|[L15257](elarin.md#L15257)|
 |outcrop|ethoke|[L6753](elarin.md#L6753)|
+|outer|taniso|[L16448](elarin.md#L16448)|
+|outer ring road|tanisotilame|[L20724](elarin.md#L20724)|
 |outer space|talen|[L343](elarin.md#L343)|
 |outgoing (sociable)|tuthiman|[L2317](elarin.md#L2317)|
 |outlet (electrical)|shusinam|[L1322](elarin.md#L1322)|
+|outline (plan)|mavora|[L15095](elarin.md#L15095)|
 |outline (shape)|nashun|[L3583](elarin.md#L3583)|
+|outreach|rasuni|[L15809](elarin.md#L15809)|
+|outreach budget|rasunileravom|[L19914](elarin.md#L19914)|
+|outreach center|rasunisareli|[L19028](elarin.md#L19028)|
+|outreach coordinator|rasunilokuvu|[L19029](elarin.md#L19029)|
+|outreach event|rasunilatushil|[L19025](elarin.md#L19025)|
+|outreach office|rasunisoral|[L19026](elarin.md#L19026)|
+|outreach project|rasunisunar|[L19027](elarin.md#L19027)|
+|outreach team|rasunithineru|[L19024](elarin.md#L19024)|
+|outreach training|rasunikaviki|[L19913](elarin.md#L19913)|
 |outside|rala|[L310](elarin.md#L310)|
 |outskirts|tikel|[L3761](elarin.md#L3761)|
 |outtake|senute|[L10615](elarin.md#L10615)|
@@ -8870,13 +12694,43 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |oven handle|vakitorukina|[L7606](elarin.md#L7606)|
 |oven mitt|vakitokamuri|[L1779](elarin.md#L1779)|
 |oven temperature|vakitoretami|[L11161](elarin.md#L11161)|
+|overbooking|tesole|[L16029](elarin.md#L16029)|
+|overbooking compensation|tesolemitine|[L20060](elarin.md#L20060)|
+|overbooking policy|tesoleshirotu|[L20059](elarin.md#L20059)|
+|overcrowded|vokesu|[L16368](elarin.md#L16368)|
+|overcrowded bus|vokesunoka|[L21398](elarin.md#L21398)|
+|overcrowded station|vokesurelai|[L21399](elarin.md#L21399)|
+|overcrowded train|vokesutavin|[L21397](elarin.md#L21397)|
+|overcrowding|rulite|[L15733](elarin.md#L15733)|
 |overdue|nishuman|[L1739](elarin.md#L1739)|
+|overhead|veresu|[L16119](elarin.md#L16119)|
+|overhead bin|veresuuvute|[L20447](elarin.md#L20447)|
+|overhead light|veresumir|[L20449](elarin.md#L20449)|
+|overhead rack|veresuthushele|[L20448](elarin.md#L20448)|
 |overload|tekosi|[L10991](elarin.md#L10991)|
+|overlook|vusalo|[L16480](elarin.md#L16480)|
+|overnight|vatami|[L16279](elarin.md#L16279)|
+|overnight bag|vatamituri|[L21065](elarin.md#L21065)|
+|overnight ferry|vataminisula|[L21063](elarin.md#L21063)|
 |overnight freeze|noratelumo|[L9517](elarin.md#L9517)|
 |overnight layover|noravatuta|[L9703](elarin.md#L9703)|
+|overnight parking|vatamitokuvo|[L21064](elarin.md#L21064)|
 |overnight rime|noravemusho|[L9508](elarin.md#L9508)|
+|overnight stay|vatamitalimu|[L21061](elarin.md#L21061)|
+|overnight train|vatamitavin|[L21062](elarin.md#L21062)|
 |overpass|vasoso|[L6716](elarin.md#L6716)|
+|oversee|lusume|[L15461](elarin.md#L15461)|
+|oversight (supervision)|siruta|[L15628](elarin.md#L15628)|
+|oversized|tirolu|[L16037](elarin.md#L16037)|
+|oversized bag|tiroluturi|[L20086](elarin.md#L20086)|
+|oversized luggage|tirolukovena|[L20085](elarin.md#L20085)|
+|oversized vehicle|tiroluvekini|[L20087](elarin.md#L20087)|
+|overstay|tulose|[L16057](elarin.md#L16057)|
+|overstay fine|tuloseruthaki|[L20164](elarin.md#L20164)|
+|overstay record|tulosemotiven|[L20165](elarin.md#L20165)|
 |overtake|kithasho|[L1566](elarin.md#L1566)|
+|overtime|miveka|[L15389](elarin.md#L15389)|
+|overtime payment|mivekarushelim|[L17948](elarin.md#L17948)|
 |overture|sutes|[L3384](elarin.md#L3384)|
 |owe|kanoshe|[L1440](elarin.md#L1440)|
 |owl|matun|[L3172](elarin.md#L3172)|
@@ -8905,15 +12759,23 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |oyster shell|losethemirol|[L4373](elarin.md#L4373)|
 |oyster soup|losesenae|[L4629](elarin.md#L4629)|
 |pack|thakim|[L718](elarin.md#L718)|
+|pack animal|venori|[L16306](elarin.md#L16306)|
+|pack animal load|venoritimita|[L21160](elarin.md#L21160)|
 |pack saddle|letolelan|[L4313](elarin.md#L4313)|
 |package|shosunil|[L1402](elarin.md#L1402)|
+|package (travel)|vanari|[L16318](elarin.md#L16318)|
+|package deal|vanarivimoko|[L21199](elarin.md#L21199)|
+|package holiday|vanarirushika|[L21197](elarin.md#L21197)|
 |package label|shosunilthosashe|[L14911](elarin.md#L14911)|
+|package price|vanarimara|[L21198](elarin.md#L21198)|
+|package tour|vanarikathetu|[L21196](elarin.md#L21196)|
 |packaging|otiro|[L10868](elarin.md#L10868)|
 |packaging line|otirotalir|[L14852](elarin.md#L14852)|
 |packing material|thaseri|[L10837](elarin.md#L10837)|
 |paddle (boat)|thaleli|[L6795](elarin.md#L6795)|
 |paddock|erave|[L6994](elarin.md#L6994)|
 |padlock|telasom|[L1352](elarin.md#L1352)|
+|padlock code|telasomtesule|[L20096](elarin.md#L20096)|
 |padlock key|telasomselar|[L7624](elarin.md#L7624)|
 |page|tarin|[L387](elarin.md#L387)|
 |page design|tarinsukonil|[L13685](elarin.md#L13685)|
@@ -8923,6 +12785,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |page mock-up|tarinrotheni|[L13383](elarin.md#L13383)|
 |page number|tarinliriel|[L5094](elarin.md#L5094)|
 |page proof|tarinravashor|[L8474](elarin.md#L8474)|
+|pageant|nutavu|[L15852](elarin.md#L15852)|
+|paid|kituve|[L15431](elarin.md#L15431)|
+|paid apprenticeship|kituvemevola|[L17397](elarin.md#L17397)|
+|paid intern|kituvenivotal|[L16830](elarin.md#L16830)|
+|paid internship|kituvelimasi|[L17389](elarin.md#L17389)|
+|paid leave|kituvekevini|[L18115](elarin.md#L18115)|
+|paid training|kituvekaviki|[L17308](elarin.md#L17308)|
 |pain|suren|[L200](elarin.md#L200)|
 |pain medicine|surenlema|[L1157](elarin.md#L1157)|
 |painkiller|surenrumaki|[L7819](elarin.md#L7819)|
@@ -8978,18 +12847,24 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |panda cub|kilavokituva|[L11554](elarin.md#L11554)|
 |panda habitat|kilavolakuva|[L11350](elarin.md#L11350)|
 |panel|lathara|[L10341](elarin.md#L10341)|
+|panel (people)|mavane|[L15223](elarin.md#L15223)|
+|panel chair|mavanelakoli|[L16704](elarin.md#L16704)|
 |panel discussion|retavo|[L10594](elarin.md#L10594)|
 |panel discussion guest|retavovaniar|[L13161](elarin.md#L13161)|
 |panel discussion topic|retavorumival|[L13160](elarin.md#L13160)|
 |panel display|latharaveloni|[L14801](elarin.md#L14801)|
+|panel interview|mavanenuveve|[L17242](elarin.md#L17242)|
 |panel thickness|latharavuneve|[L14941](elarin.md#L14941)|
 |panic (noun)|nutis|[L3647](elarin.md#L3647)|
 |pannier|voshusa|[L6735](elarin.md#L6735)|
 |pannier rack|voshusathushele|[L9199](elarin.md#L9199)|
+|panorama|vasunu|[L16325](elarin.md#L16325)|
+|panorama photo|vasunukemoro|[L21229](elarin.md#L21229)|
 |pantomime|nilelu|[L10635](elarin.md#L10635)|
 |pantomime costume|nilelushetel|[L13274](elarin.md#L13274)|
 |pantomime role|nilelurokul|[L13275](elarin.md#L13275)|
 |pantry|lovathi|[L6133](elarin.md#L6133)|
+|pantry (community food service)|roliti|[L15841](elarin.md#L15841)|
 |pantry cupboard|menilavetu|[L2549](elarin.md#L2549)|
 |pantry door|lovathilenaer|[L7574](elarin.md#L7574)|
 |pantry shelf|lovathisovika|[L7588](elarin.md#L7588)|
@@ -8998,6 +12873,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |pants zipper|molikasholatu|[L7723](elarin.md#L7723)|
 |papaya|lashusu|[L6052](elarin.md#L6052)|
 |paper|siral|[L385](elarin.md#L385)|
+|paper boarding pass|siraltaluso|[L20053](elarin.md#L20053)|
 |paper boat|siralnava|[L13508](elarin.md#L13508)|
 |paper bookmark|siralshulus|[L5084](elarin.md#L5084)|
 |paper collage|siralshevir|[L5186](elarin.md#L5186)|
@@ -9017,6 +12893,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |paper mobile|siralnoresil|[L8939](elarin.md#L8939)|
 |paper model|siralnuvina|[L13510](elarin.md#L13510)|
 |paper napkin|siralrekuvan|[L7995](elarin.md#L7995)|
+|paper receipt stub|siralvaluri|[L20597](elarin.md#L20597)|
 |paper sheet|siralkenomo|[L12075](elarin.md#L12075)|
 |paper size|siralteramu|[L13425](elarin.md#L13425)|
 |paper staple|siralmasem|[L5972](elarin.md#L5972)|
@@ -9035,8 +12912,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |parade band|rokunmurelsorin|[L13588](elarin.md#L13588)|
 |parade banner|rokunrukur|[L5270](elarin.md#L5270)|
 |parade costume|rokunshetel|[L13586](elarin.md#L13586)|
+|parade crowd|rokunnilatu|[L19477](elarin.md#L19477)|
+|parade day|rokunsul|[L19478](elarin.md#L19478)|
+|parade float|rokunrukuni|[L19474](elarin.md#L19474)|
 |parade leader|rokunvekaso|[L13587](elarin.md#L13587)|
+|parade marshal|rokunsativa|[L19475](elarin.md#L19475)|
 |parade music|rokunmurel|[L13138](elarin.md#L13138)|
+|parade permit|rokunsanire|[L19476](elarin.md#L19476)|
 |parade route|rokuntukano|[L13137](elarin.md#L13137)|
 |paragraph|shuronam|[L2058](elarin.md#L2058)|
 |paragraph indentation|shuronamsaveku|[L8492](elarin.md#L8492)|
@@ -9046,8 +12928,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |parapet|thareri|[L10737](elarin.md#L10737)|
 |paraphrase (noun)|nivuko|[L6397](elarin.md#L6397)|
 |paraphrasing exercise|nivukokomavem|[L8168](elarin.md#L8168)|
+|parasailing|tenake|[L16340](elarin.md#L16340)|
+|parasailing boat|tenakenava|[L21290](elarin.md#L21290)|
+|parasailing operator|tenaketoseri|[L21289](elarin.md#L21289)|
+|parasailing ride|tenakelimuvan|[L21288](elarin.md#L21288)|
 |parasite|kelota|[L10082](elarin.md#L10082)|
 |parcel|shosunil|[L1402](elarin.md#L1402)|
+|parcel (land)|sivamu|[L15751](elarin.md#L15751)|
 |parcel dispatch|shosunilteshethi|[L9892](elarin.md#L9892)|
 |parcel drop-off|shosunilvethuro|[L9898](elarin.md#L9898)|
 |parcel number|shosunilliriel|[L2842](elarin.md#L2842)|
@@ -9056,30 +12943,70 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |parchment manuscript|ranulsetur|[L5071](elarin.md#L5071)|
 |parchment scroll|ranulroshur|[L5075](elarin.md#L5075)|
 |parent|nemi|[L158](elarin.md#L158)|
+|parent association|nemiotol|[L16962](elarin.md#L16962)|
 |parent group|nemisorin|[L2666](elarin.md#L2666)|
 |parent meeting|nemitinal|[L7952](elarin.md#L7952)|
+|parent representative|nemikaromo|[L16689](elarin.md#L16689)|
+|parent volunteer|nemitanithe|[L16744](elarin.md#L16744)|
 |parent-in-law|nivusonemi|[L7905](elarin.md#L7905)|
 |parenthesis|rithovi|[L10679](elarin.md#L10679)|
+|parish (district)|novelu|[L15530](elarin.md#L15530)|
+|parish council|noveluthakel|[L18327](elarin.md#L18327)|
+|parish hall|novelurotuko|[L18328](elarin.md#L18328)|
+|parish meeting|novelutinal|[L18329](elarin.md#L18329)|
+|parish register|noveluramaku|[L18330](elarin.md#L18330)|
 |park|selaiar|[L285](elarin.md#L285)|
 |park (vehicle)|letuso|[L1561](elarin.md#L1561)|
+|park bench|selaiarshiroman|[L19417](elarin.md#L19417)|
 |park boundary|selaiartivika|[L9045](elarin.md#L9045)|
 |park caretaker|selaiartokusha|[L9812](elarin.md#L9812)|
 |park circuit|selaiarvarisu|[L9080](elarin.md#L9080)|
+|park cleanup|selaiarsekuna|[L19423](elarin.md#L19423)|
 |park entrance|selaiarvaroku|[L1226](elarin.md#L1226)|
+|park event|selaiarlatushil|[L19422](elarin.md#L19422)|
+|park gate|selaiaralkivo|[L19416](elarin.md#L19416)|
+|park maintenance|selaiarthiloro|[L19425](elarin.md#L19425)|
 |park map|selaiartenai|[L1923](elarin.md#L1923)|
+|park office|selaiarsoral|[L19419](elarin.md#L19419)|
+|park path|selaiarvia|[L19418](elarin.md#L19418)|
 |park pavilion|selaiaronuk|[L5571](elarin.md#L5571)|
+|park playground|selaiarorshena|[L19420](elarin.md#L19420)|
 |park ranger|selaiartasosho|[L9816](elarin.md#L9816)|
+|park rule|selaiarturetho|[L19424](elarin.md#L19424)|
 |park shuttle|selaiarthokona|[L9640](elarin.md#L9640)|
 |park turnstile|selaiarthinola|[L9661](elarin.md#L9661)|
+|park visitor center|selaiartonolu|[L21172](elarin.md#L21172)|
+|park volunteer|selaiartanithe|[L19421](elarin.md#L19421)|
 |park warden|selaiarvamive|[L9821](elarin.md#L9821)|
+|park-and-ride|vonasi|[L16221](elarin.md#L16221)|
+|park-and-ride bus|vonasinoka|[L20841](elarin.md#L20841)|
+|park-and-ride lot|vonasiishanu|[L20840](elarin.md#L20840)|
+|park-and-ride service|vonasitilesha|[L20842](elarin.md#L20842)|
+|parking (vehicles)|tokuvo|[L16391](elarin.md#L16391)|
 |parking attendant|ishanutirishe|[L9813](elarin.md#L9813)|
 |parking bollard|ishanuvolati|[L9733](elarin.md#L9733)|
 |parking fee|ishanulisheval|[L2798](elarin.md#L2798)|
 |parking fine|ishanuruthaki|[L2800](elarin.md#L2800)|
+|parking garage|visolu|[L16219](elarin.md#L16219)|
+|parking garage entrance|visoluvaroku|[L20834](elarin.md#L20834)|
+|parking garage exit|visoluoshita|[L20835](elarin.md#L20835)|
+|parking garage level|visolusharuvi|[L20836](elarin.md#L20836)|
 |parking lot|ishanu|[L951](elarin.md#L951)|
 |parking meter|ishanuthomeva|[L9752](elarin.md#L9752)|
+|parking meter display|ishanuthomevaveloni|[L20831](elarin.md#L20831)|
+|parking meter fee|ishanuthomevalisheval|[L20832](elarin.md#L20832)|
 |parking permit|ishanusanire|[L2799](elarin.md#L2799)|
 |parking space|thevino|[L1542](elarin.md#L1542)|
+|parliament|sevete|[L15576](elarin.md#L15576)|
+|parliamentary candidate|seveteunon|[L18441](elarin.md#L18441)|
+|parliamentary committee|seveteturim|[L18439](elarin.md#L18439)|
+|parliamentary debate|sevetevese|[L18436](elarin.md#L18436)|
+|parliamentary election|seveteaser|[L18435](elarin.md#L18435)|
+|parliamentary majority|seveterinimi|[L18442](elarin.md#L18442)|
+|parliamentary report|sevetekinova|[L18443](elarin.md#L18443)|
+|parliamentary seat|sevetenokuta|[L18437](elarin.md#L18437)|
+|parliamentary session|sevetesirolu|[L18440](elarin.md#L18440)|
+|parliamentary vote|sevetetumer|[L18438](elarin.md#L18438)|
 |parmesan|lashame|[L6103](elarin.md#L6103)|
 |parody|renur|[L3450](elarin.md#L3450)|
 |parrot|kekutu|[L10156](elarin.md#L10156)|
@@ -9091,8 +13018,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |parsley pesto|muvalisuvu|[L7216](elarin.md#L7216)|
 |parsley sauce|muvalenoku|[L4088](elarin.md#L4088)|
 |parsnip|mamelo|[L6005](elarin.md#L6005)|
+|part-time|kovomu|[L15427](elarin.md#L15427)|
+|part-time contract|kovomuotaru|[L17732](elarin.md#L17732)|
+|part-time employee|kovomusavokun|[L16717](elarin.md#L16717)|
+|part-time student|kovomuselin|[L16750](elarin.md#L16750)|
+|part-time worker|kovomukamoti|[L16728](elarin.md#L16728)|
 |participant|rolashum|[L2207](elarin.md#L2207)|
 |participate|nulatom|[L2123](elarin.md#L2123)|
+|participation|kotiva|[L15041](elarin.md#L15041)|
 |participial phrase|ruletalshituthem|[L8034](elarin.md#L8034)|
 |participle|ruletal|[L6352](elarin.md#L6352)|
 |particle (grammar)|samose|[L6345](elarin.md#L6345)|
@@ -9103,32 +13036,70 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |partner's father|sairaata|[L2653](elarin.md#L2653)|
 |partner's mother|sairaama|[L2652](elarin.md#L2652)|
 |partner's sister|sairakeli|[L2654](elarin.md#L2654)|
+|partnership (collaboration)|nuseta|[L15834](elarin.md#L15834)|
 |party (celebration)|tuvola|[L2247](elarin.md#L2247)|
+|party (political)|serela|[L15682](elarin.md#L15682)|
 |party balloon|tuvolasonutor|[L8525](elarin.md#L8525)|
+|party candidate|serelaunon|[L18871](elarin.md#L18871)|
+|party convention|serelanaruke|[L18867](elarin.md#L18867)|
+|party donor|serelarelake|[L18875](elarin.md#L18875)|
 |party dress|tuvolaomesh|[L7692](elarin.md#L7692)|
+|party fund|serelavusu|[L18876](elarin.md#L18876)|
 |party game|tuvolakivamu|[L13134](elarin.md#L13134)|
 |party hat|tuvolalorai|[L13133](elarin.md#L13133)|
 |party invitation|tuvolakaleshi|[L7977](elarin.md#L7977)|
+|party leader|serelavekaso|[L18865](elarin.md#L18865)|
+|party list|serelalerai|[L18872](elarin.md#L18872)|
+|party manifesto|serelarasema|[L18874](elarin.md#L18874)|
+|party meeting|serelatinal|[L18866](elarin.md#L18866)|
+|party member|serelakenathum|[L18868](elarin.md#L18868)|
+|party membership|serelarelithon|[L18869](elarin.md#L18869)|
+|party office|serelasoral|[L18870](elarin.md#L18870)|
+|party official|serelausor|[L18878](elarin.md#L18878)|
+|party platform|serelasenoma|[L18873](elarin.md#L18873)|
+|party spokesperson|serelanatona|[L18877](elarin.md#L18877)|
+|pass (exam)|kulari|[L15175](elarin.md#L15175)|
 |pass (mountain)|lomer|[L3106](elarin.md#L3106)|
 |pass (mountains)|vuruk|[L3727](elarin.md#L3727)|
 |pass (travel ticket)|unoko|[L6898](elarin.md#L6898)|
 |pass by|vorumi|[L1570](elarin.md#L1570)|
+|pass mark|kanimo|[L15248](elarin.md#L15248)|
 |passenger|mishokun|[L958](elarin.md#L958)|
+|passenger assistance|mishokunvenamu|[L21457](elarin.md#L21457)|
+|passenger boat|mishokunnava|[L21466](elarin.md#L21466)|
+|passenger call button|mishokunvisomi|[L20458](elarin.md#L20458)|
+|passenger capacity|mishokunthenuli|[L21460](elarin.md#L21460)|
+|passenger carriage|mishokuntaviro|[L21462](elarin.md#L21462)|
 |passenger catamaran|mishokunamure|[L9337](elarin.md#L9337)|
 |passenger deck|mishokuntirim|[L9406](elarin.md#L9406)|
+|passenger door|mishokunlenaer|[L21463](elarin.md#L21463)|
+|passenger ferry|mishokunnisula|[L21465](elarin.md#L21465)|
+|passenger life jacket|mishokunikasha|[L20900](elarin.md#L20900)|
 |passenger list|mishokunlerai|[L2771](elarin.md#L2771)|
+|passenger lounge|mishokunvisari|[L21458](elarin.md#L21458)|
 |passenger railcar|mishokunvaneru|[L9710](elarin.md#L9710)|
+|passenger ramp|mishokunshithokul|[L21464](elarin.md#L21464)|
+|passenger screening|mishokunvutoso|[L20196](elarin.md#L20196)|
+|passenger seat|mishokunlokesh|[L21461](elarin.md#L21461)|
+|passenger service|mishokuntilesha|[L21456](elarin.md#L21456)|
 |passenger ship|mishokuntetik|[L5351](elarin.md#L5351)|
+|passenger terminal|mishokunvesetu|[L21454](elarin.md#L21454)|
+|passenger traffic|mishokunmavoti|[L21459](elarin.md#L21459)|
 |passenger train|mishokuntavin|[L9792](elarin.md#L9792)|
+|passenger van|mishokunserathul|[L21467](elarin.md#L21467)|
+|passenger vehicle|mishokunvekini|[L21455](elarin.md#L21455)|
+|passenger wharf|mishokuntisori|[L20891](elarin.md#L20891)|
 |passion (enthusiasm)|thenuso|[L2343](elarin.md#L2343)|
 |passion fruit|kikushe|[L6053](elarin.md#L6053)|
 |passport|namuro|[L562](elarin.md#L562)|
 |passport application|namuroshunori|[L2806](elarin.md#L2806)|
 |passport appointment|namuroshalon|[L2808](elarin.md#L2808)|
 |passport copy|namurothemason|[L2807](elarin.md#L2807)|
+|passport expiry|namuroverunu|[L20587](elarin.md#L20587)|
 |passport number|namuroliriel|[L1908](elarin.md#L1908)|
 |passport office|namurosoral|[L1906](elarin.md#L1906)|
 |passport photo|namurokemoro|[L1907](elarin.md#L1907)|
+|passport renewal|namurosoteve|[L20592](elarin.md#L20592)|
 |password|unavo|[L672](elarin.md#L672)|
 |past|ra|[L079](elarin.md#L079)|
 |past participle|raruletal|[L8032](elarin.md#L8032)|
@@ -9172,8 +13143,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |patio chair|lenisenavi|[L7659](elarin.md#L7659)|
 |patio door|leniselenaer|[L7579](elarin.md#L7579)|
 |patio table|lenisetelar|[L7656](elarin.md#L7656)|
+|patrol (activity)|retere|[L15785](elarin.md#L15785)|
 |patrol (group)|okom|[L3838](elarin.md#L3838)|
 |patrol boat|okomnava|[L9403](elarin.md#L9403)|
+|patrol car|retereveri|[L19441](elarin.md#L19441)|
+|patrol officer|reteresateve|[L19443](elarin.md#L19443)|
+|patrol route|reteretukano|[L19442](elarin.md#L19442)|
+|patrol team|reterethineru|[L19444](elarin.md#L19444)|
+|patron (supporter)|sirito|[L15877](elarin.md#L15877)|
 |pattern|samiko|[L2361](elarin.md#L2361)|
 |pattern design|samikosukonil|[L13693](elarin.md#L13693)|
 |patty|morini|[L6326](elarin.md#L6326)|
@@ -9185,6 +13162,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |pavement|orosu|[L10759](elarin.md#L10759)|
 |pavement (pedestrian)|ovaresh|[L559](elarin.md#L559)|
 |pavilion|onuk|[L3750](elarin.md#L3750)|
+|paving|vosuko|[L16459](elarin.md#L16459)|
 |paw|methun|[L3221](elarin.md#L3221)|
 |pawn (chess)|revomen|[L6542](elarin.md#L6542)|
 |pawn chain|revomenmuvela|[L8592](elarin.md#L8592)|
@@ -9195,7 +13173,21 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |payment|rushelim|[L1430](elarin.md#L1430)|
 |payment card|minalkarel|[L833](elarin.md#L833)|
 |payment confirmation|rushelimsumolo|[L8777](elarin.md#L8777)|
+|payment date|rushelimvelir|[L17884](elarin.md#L17884)|
 |payment deadline|rushelimlasirun|[L2895](elarin.md#L2895)|
+|payment option|rushelimshitaro|[L17966](elarin.md#L17966)|
+|payroll|muloso|[L15384](elarin.md#L15384)|
+|payroll account|mulosotashum|[L18174](elarin.md#L18174)|
+|payroll accountant|mulosomeseku|[L16838](elarin.md#L16838)|
+|payroll assistant|mulosonathate|[L16576](elarin.md#L16576)|
+|payroll audit|mulosomutime|[L18247](elarin.md#L18247)|
+|payroll department|mulosokirolo|[L16950](elarin.md#L16950)|
+|payroll manager|mulosovesaku|[L16608](elarin.md#L16608)|
+|payroll office|mulososoral|[L17029](elarin.md#L17029)|
+|payroll record|mulosomotiven|[L17564](elarin.md#L17564)|
+|payroll report|mulosokinova|[L17553](elarin.md#L17553)|
+|payroll specialist|mulosolosolu|[L16651](elarin.md#L16651)|
+|payslip|keturo|[L15385](elarin.md#L15385)|
 |pea|nishumi|[L1049](elarin.md#L1049)|
 |pea gravel|nishumimomen|[L11255](elarin.md#L11255)|
 |pea pod|nishumikivu|[L11968](elarin.md#L11968)|
@@ -9220,6 +13212,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |peacock|lokun|[L3183](elarin.md#L3183)|
 |peacock feather|lokunkesar|[L4338](elarin.md#L4338)|
 |peak|lamur|[L3103](elarin.md#L3103)|
+|peak-hour|tinimo|[L16090](elarin.md#L16090)|
+|peak-hour bus|tinimonoka|[L20303](elarin.md#L20303)|
+|peak-hour service|tinimotilesha|[L20306](elarin.md#L20306)|
+|peak-hour surcharge|tinimotovalu|[L20305](elarin.md#L20305)|
+|peak-hour traffic|tinimomavoti|[L20304](elarin.md#L20304)|
+|peak-hour train|tinimotavin|[L20302](elarin.md#L20302)|
 |peanut|kethulom|[L1058](elarin.md#L1058)|
 |peanut allergy|kethulomoshenu|[L7782](elarin.md#L7782)|
 |peanut butter|kethulomtashiro|[L1788](elarin.md#L1788)|
@@ -9249,6 +13247,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |pebble beach|mishurkalen|[L4180](elarin.md#L4180)|
 |pecan|lutheto|[L6063](elarin.md#L6063)|
 |pecan pie|luthetoshatulo|[L7332](elarin.md#L7332)|
+|pedagogy|lonera|[L15054](elarin.md#L15054)|
 |pedal|thuniso|[L1557](elarin.md#L1557)|
 |pedal brake|thunisootharan|[L9223](elarin.md#L9223)|
 |pedal crank|thunisotheteke|[L9186](elarin.md#L9186)|
@@ -9257,10 +13256,32 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |peddler|thitos|[L3778](elarin.md#L3778)|
 |peddler's cart|thitosinil|[L5616](elarin.md#L5616)|
 |pedestal|ikovo|[L10749](elarin.md#L10749)|
+|pedestrian|vereku|[L16206](elarin.md#L16206)|
+|pedestrian bridge|verekunurin|[L20781](elarin.md#L20781)|
+|pedestrian crossing|verekuvemore|[L20779](elarin.md#L20779)|
+|pedestrian entrance|verekuvaroku|[L20782](elarin.md#L20782)|
 |pedestrian overpass|larivasoso|[L9128](elarin.md#L9128)|
+|pedestrian route|verekutukano|[L20783](elarin.md#L20783)|
+|pedestrian signal|verekushival|[L20784](elarin.md#L20784)|
+|pedestrian traffic island|verekuvasulu|[L20776](elarin.md#L20776)|
 |pedestrian underpass|laritinishe|[L9124](elarin.md#L9124)|
+|pedestrian zone|verekukasoru|[L20780](elarin.md#L20780)|
+|pedestrianized|vuruto|[L16207](elarin.md#L16207)|
+|pedestrianized area|vurutotamevo|[L20787](elarin.md#L20787)|
+|pedestrianized square|vurutothuseran|[L20786](elarin.md#L20786)|
+|pedestrianized street|vurutosiran|[L20785](elarin.md#L20785)|
 |pediatrician|mirakiran|[L804](elarin.md#L804)|
+|pedicab|tumivi|[L16176](elarin.md#L16176)|
+|pedicab driver|tumivirathelu|[L20670](elarin.md#L20670)|
+|pedicab fare|tumivivara|[L20672](elarin.md#L20672)|
+|pedicab tour|tumivikathetu|[L20671](elarin.md#L20671)|
 |peel|ashivo|[L716](elarin.md#L716)|
+|peer (equal)|miralu|[L15093](elarin.md#L15093)|
+|peer feedback|miralunutota|[L18021](elarin.md#L18021)|
+|peer group|miralusorin|[L16933](elarin.md#L16933)|
+|peer mediator|miralumetemo|[L16818](elarin.md#L16818)|
+|peer mentor|miraluvoremum|[L16560](elarin.md#L16560)|
+|peer tutor|miralushikutem|[L16538](elarin.md#L16538)|
 |pelican|kolavi|[L10158](elarin.md#L10158)|
 |pelican beak|kolavikashil|[L11685](elarin.md#L11685)|
 |pelican chick|kolavikalaru|[L11580](elarin.md#L11580)|
@@ -9270,7 +13291,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |pen hatching|selirarilol|[L8995](elarin.md#L8995)|
 |pen ink|selinanem|[L5077](elarin.md#L5077)|
 |pen sketch|selishenos|[L5159](elarin.md#L5159)|
+|penalty (administrative)|nokomi|[L15625](elarin.md#L15625)|
 |penalty (sport)|osha|[L3931](elarin.md#L3931)|
+|penalty (travel)|tomesu|[L16404](elarin.md#L16404)|
 |penalty card|oshakarel|[L5945](elarin.md#L5945)|
 |penalty kick|oshamovelim|[L5943](elarin.md#L5943)|
 |penalty rule|oshaturetho|[L5944](elarin.md#L5944)|
@@ -9278,6 +13301,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |pencil case|sholasnishuse|[L13506](elarin.md#L13506)|
 |pencil drawing|sholaskethimum|[L5166](elarin.md#L5166)|
 |pencil hatching|sholasrarilol|[L8993](elarin.md#L8993)|
+|pencil sharpener|komovo|[L15234](elarin.md#L15234)|
 |pencil sketch|sholasshenos|[L5157](elarin.md#L5157)|
 |pendant|kokushe|[L6213](elarin.md#L6213)|
 |penguin|latono|[L10155](elarin.md#L10155)|
@@ -9288,40 +13312,87 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |penguin nest|latonolimun|[L11640](elarin.md#L11640)|
 |penguin population|latonomelosa|[L11399](elarin.md#L11399)|
 |peninsula|mulan|[L3091](elarin.md#L3091)|
+|pension|lemove|[L15388](elarin.md#L15388)|
+|pension age|lemovetekashu|[L19056](elarin.md#L19056)|
+|pension application|lemoveshunori|[L19057](elarin.md#L19057)|
+|pension fund|lemovevusu|[L19054](elarin.md#L19054)|
+|pension office|lemovesoral|[L19058](elarin.md#L19058)|
+|pension payment|lemoverushelim|[L17947](elarin.md#L17947)|
+|pension plan|lemoverelan|[L19055](elarin.md#L19055)|
+|pension reform|lemovesetele|[L19060](elarin.md#L19060)|
+|pension statement|lemoveruleki|[L19059](elarin.md#L19059)|
+|pensioner|rotuso|[L15794](elarin.md#L15794)|
+|penthouse|vosumu|[L16257](elarin.md#L16257)|
+|penthouse apartment|vosumuvomira|[L20989](elarin.md#L20989)|
+|penthouse suite|vosumutakuso|[L20988](elarin.md#L20988)|
+|penthouse terrace|vosumuthari|[L20990](elarin.md#L20990)|
 |pepper (spice)|ashumi|[L657](elarin.md#L657)|
 |pepper merchant|ashumithorer|[L5613](elarin.md#L5613)|
 |pepper mill|ashumimanar|[L12317](elarin.md#L12317)|
 |pepper sauce|ashumilenoku|[L7229](elarin.md#L7229)|
 |pepper seedling|lakimemathan|[L12353](elarin.md#L12353)|
+|percentage|kelume|[L15252](elarin.md#L15252)|
 |perch (fish)|muneki|[L10206](elarin.md#L10206)|
 |percussion|surer|[L3363](elarin.md#L3363)|
 |percussion ensemble|surersothan|[L4876](elarin.md#L4876)|
 |percussion instrument|surermelirun|[L4665](elarin.md#L4665)|
 |perfect rhyme|shosatiniser|[L4934](elarin.md#L4934)|
 |perform (on stage)|vulasem|[L2177](elarin.md#L2177)|
+|perform (task)|lerame|[L15484](elarin.md#L15484)|
 |performance|shusonal|[L2383](elarin.md#L2383)|
+|performance (work)|motoni|[L15345](elarin.md#L15345)|
 |performance anxiety|shusonalsures|[L5285](elarin.md#L5285)|
+|performance assessment|motoninuraka|[L17363](elarin.md#L17363)|
+|performance bonus|motonikumusu|[L17935](elarin.md#L17935)|
+|performance evaluation|motoninunoshul|[L18026](elarin.md#L18026)|
+|performance feedback|motoninutota|[L18020](elarin.md#L18020)|
+|performance goal|motoninamirel|[L17981](elarin.md#L17981)|
+|performance manager|motonivesaku|[L16871](elarin.md#L16871)|
+|performance report|motonikinova|[L17548](elarin.md#L17548)|
+|performance standard|motonimatera|[L17798](elarin.md#L17798)|
+|performance target|motonilorote|[L17985](elarin.md#L17985)|
 |performer|thisonam|[L2228](elarin.md#L2228)|
+|period|varelu|[L16409](elarin.md#L16409)|
+|period (interval)|numoku|[L15950](elarin.md#L15950)|
+|period (lesson)|luneke|[L15146](elarin.md#L15146)|
 |periodical|niveke|[L6471](elarin.md#L6471)|
 |periodical index|nivekerisil|[L8385](elarin.md#L8385)|
 |permanent|soniken|[L1743](elarin.md#L1743)|
+|permanent contract|sonikenotaru|[L17731](elarin.md#L17731)|
+|permanent employee|sonikensavokun|[L16716](elarin.md#L16716)|
 |permanent marker|sonikensalulal|[L8334](elarin.md#L8334)|
 |permission|lithesham|[L1474](elarin.md#L1474)|
 |permit (document)|sanire|[L1463](elarin.md#L1463)|
+|permit appeal|sanirerovuki|[L18737](elarin.md#L18737)|
 |permit application|sanireshunori|[L2811](elarin.md#L2811)|
+|permit expiration|sanirenivero|[L18651](elarin.md#L18651)|
+|permit extension|saniretunolu|[L20168](elarin.md#L20168)|
 |permit fee|sanirelisheval|[L2812](elarin.md#L2812)|
+|permit number|sanireliriel|[L18650](elarin.md#L18650)|
+|permit office|saniresoral|[L18647](elarin.md#L18647)|
+|permit renewal|saniresoteve|[L18648](elarin.md#L18648)|
+|permit requirement|sanirenilavel|[L18649](elarin.md#L18649)|
+|permit violation|sanirenuravo|[L18736](elarin.md#L18736)|
 |persimmon|lemire|[L10288](elarin.md#L10288)|
+|persistence|kivuki|[L15047](elarin.md#L15047)|
 |person|ilan|[L155](elarin.md#L155)|
 |person (grammar)|setiser|[L6361](elarin.md#L6361)|
 |personal|lomane|[L2336](elarin.md#L2336)|
+|personal assistant|lomanenathate|[L16572](elarin.md#L16572)|
 |personal correspondence|lomaneselalon|[L8676](elarin.md#L8676)|
 |personal essay|lomaneniker|[L5063](elarin.md#L5063)|
+|personal reference|lomanemeseve|[L17807](elarin.md#L17807)|
+|personal secretary|lomaneomu|[L16684](elarin.md#L16684)|
+|personal tutor|lomaneshikutem|[L16547](elarin.md#L16547)|
 |personification (literature)|sisim|[L3944](elarin.md#L3944)|
+|personnel department|lusemekirolo|[L16952](elarin.md#L16952)|
+|personnel office|lusemesoral|[L17030](elarin.md#L17030)|
 |perspective (drawing)|nirom|[L3585](elarin.md#L3585)|
 |perspective (narrative)|sithas|[L3525](elarin.md#L3525)|
 |persuade|velusho|[L1735](elarin.md#L1735)|
 |pessimistic|suramon|[L2267](elarin.md#L2267)|
 |pest|mutheno|[L10254](elarin.md#L10254)|
+|pest inspection|muthenotutiki|[L19434](elarin.md#L19434)|
 |pestle|lethini|[L6149](elarin.md#L6149)|
 |pesto|lisuvu|[L6034](elarin.md#L6034)|
 |pesto pasta|lisuvuvilash|[L7060](elarin.md#L7060)|
@@ -9330,6 +13401,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |pet elegy|rukotasuthom|[L4973](elarin.md#L4973)|
 |petal|murir|[L3068](elarin.md#L3068)|
 |petition (noun)|vises|[L3862](elarin.md#L3862)|
+|petition deadline|viseslasirun|[L18540](elarin.md#L18540)|
+|petition drive|resena|[L15681](elarin.md#L15681)|
+|petition form|visesvasinol|[L18538](elarin.md#L18538)|
+|petition organizer|visesshikone|[L18539](elarin.md#L18539)|
 |petitions office|visessoral|[L5802](elarin.md#L5802)|
 |pharmacist|vukonam|[L1498](elarin.md#L1498)|
 |pharmacy|lemaserai|[L807](elarin.md#L807)|
@@ -9339,6 +13414,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |philosophy|situru|[L10390](elarin.md#L10390)|
 |philosophy book|situruteli|[L12497](elarin.md#L12497)|
 |philosophy class|sitururasose|[L12496](elarin.md#L12496)|
+|philosophy professor|siturukovela|[L16525](elarin.md#L16525)|
 |philosophy teacher|siturumaren|[L12495](elarin.md#L12495)|
 |phone|tinel|[L400](elarin.md#L400)|
 |phone account|tineltashum|[L2959](elarin.md#L2959)|
@@ -9377,12 +13453,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |phosphorus|kiluno|[L10020](elarin.md#L10020)|
 |phosphorus fertilizer|kilunoesite|[L12020](elarin.md#L12020)|
 |photo|kemoro|[L684](elarin.md#L684)|
+|photo agency|kemoronukuli|[L19751](elarin.md#L19751)|
+|photo archive|kemororeneto|[L19750](elarin.md#L19750)|
 |photo attachment|kemororikinal|[L8736](elarin.md#L8736)|
 |photo book|kemoroteli|[L1858](elarin.md#L1858)|
 |photo byline|kemoronurumor|[L8460](elarin.md#L8460)|
 |photo caption|kemorokenem|[L13405](elarin.md#L13405)|
 |photo collection|kemorososheral|[L13406](elarin.md#L13406)|
 |photo essay|kemoroniker|[L5060](elarin.md#L5060)|
+|photo exhibition|kemorokulase|[L19752](elarin.md#L19752)|
 |photo file|kemorovikusto|[L1993](elarin.md#L1993)|
 |photo folder|kemoromasher|[L1218](elarin.md#L1218)|
 |photo frame|kemorosokon|[L5150](elarin.md#L5150)|
@@ -9393,6 +13472,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |photo of the ruins|thasekkemoro|[L12549](elarin.md#L12549)|
 |photograph|kemoro|[L684](elarin.md#L684)|
 |photographer|thashekum|[L2217](elarin.md#L2217)|
+|photographer badge|thashekummosaru|[L19753](elarin.md#L19753)|
+|photographer interview|thashekumnuveve|[L19754](elarin.md#L19754)|
 |photographic diptych|kemoronoleti|[L8915](elarin.md#L8915)|
 |photographic frontispiece|kemororothamo|[L13703](elarin.md#L13703)|
 |photography|saromim|[L2360](elarin.md#L2360)|
@@ -9406,12 +13487,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |photography student|saromimselin|[L13719](elarin.md#L13719)|
 |photography studio|saromimnulisu|[L13451](elarin.md#L13451)|
 |photography workshop|saromimruvome|[L13470](elarin.md#L13470)|
+|photojournalist|naluse|[L15923](elarin.md#L15923)|
 |photomontage|kemoroshevir|[L5187](elarin.md#L5187)|
 |photomontage|kemorosuthosu|[L13205](elarin.md#L13205)|
 |phrasal modifier|shituthemnilisa|[L8076](elarin.md#L8076)|
 |phrase|shituthem|[L2042](elarin.md#L2042)|
 |phrase repetition|shituthemsuver|[L4942](elarin.md#L4942)|
 |phrase syntax|shituthemrurote|[L8140](elarin.md#L8140)|
+|physical education|marimi|[L15076](elarin.md#L15076)|
+|physical education teacher|marimimaren|[L16516](elarin.md#L16516)|
 |piano|kishaten|[L2389](elarin.md#L2389)|
 |piano accompaniment|kishatenshuvos|[L4854](elarin.md#L4854)|
 |piano chord|kishatentishevom|[L4731](elarin.md#L4731)|
@@ -9422,6 +13506,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |piano jazz|kishatenrakun|[L4784](elarin.md#L4784)|
 |piano key|kishatenselar|[L4698](elarin.md#L4698)|
 |piano lesson|kishatenlanel|[L4708](elarin.md#L4708)|
+|piano masterclass|kishatenlukuvi|[L17216](elarin.md#L17216)|
 |piano pedal|kishatenthuniso|[L4696](elarin.md#L4696)|
 |piano prelude|kishatennukes|[L4776](elarin.md#L4776)|
 |piano quartet|kishatenrikim|[L4844](elarin.md#L4844)|
@@ -9437,11 +13522,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |pickle (food)|kosuse|[L6038](elarin.md#L6038)|
 |pickle brine|kosusekosatu|[L12278](elarin.md#L12278)|
 |pickle jar|kosuserukeno|[L7538](elarin.md#L7538)|
+|pickup (passenger)|talivu|[L16161](elarin.md#L16161)|
+|pickup point|talivutasamu|[L20619](elarin.md#L20619)|
+|pickup time|talivuvel|[L20620](elarin.md#L20620)|
+|pickup zone|talivukasoru|[L20621](elarin.md#L20621)|
 |picnic|maseshun|[L2258](elarin.md#L2258)|
+|picnic area|maseshuntamevo|[L21134](elarin.md#L21134)|
 |picnic basket|maseshunmukelo|[L7665](elarin.md#L7665)|
 |picnic blanket|maseshunmilai|[L9318](elarin.md#L9318)|
 |picnic cooler|maseshunthikasi|[L9285](elarin.md#L9285)|
 |picnic groundsheet|maseshunthekute|[L9276](elarin.md#L9276)|
+|picnic lunch|maseshunlirun|[L21135](elarin.md#L21135)|
 |picnic rest area|maseshunvashamu|[L9144](elarin.md#L9144)|
 |picnic table|maseshuntelar|[L7657](elarin.md#L7657)|
 |pictogram|retolu|[L10683](elarin.md#L10683)|
@@ -9482,6 +13573,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |pilgrim shelter|nilisholareso|[L12465](elarin.md#L12465)|
 |pilgrim song|nilishomeral|[L12466](elarin.md#L12466)|
 |pilgrimage|romul|[L3606](elarin.md#L3606)|
+|pilgrimage site|vusamo|[L16346](elarin.md#L16346)|
+|pilgrimage site map|vusamotenai|[L21313](elarin.md#L21313)|
 |pill|rumaki|[L605](elarin.md#L605)|
 |pillbox|rumakisorna|[L7861](elarin.md#L7861)|
 |pillow|rani|[L219](elarin.md#L219)|
@@ -9566,9 +13659,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |pizza crust|lonarelemuva|[L7270](elarin.md#L7270)|
 |pizza dough|lonarekatemu|[L7264](elarin.md#L7264)|
 |pizza oven|lonarevakito|[L7638](elarin.md#L7638)|
+|placard|nirulo|[L15894](elarin.md#L15894)|
 |place card|sothimo|[L10566](elarin.md#L10566)|
 |place card holder|sothimosakeno|[L13063](elarin.md#L13063)|
 |placemat|musuro|[L6155](elarin.md#L6155)|
+|placement (training)|konulo|[L15103](elarin.md#L15103)|
+|placement coordinator|konulolokuvu|[L16585](elarin.md#L16585)|
+|placement site|konulosikoshe|[L17097](elarin.md#L17097)|
+|placement supervisor|konulokimono|[L16625](elarin.md#L16625)|
+|plagiarism|mavaro|[L15089](elarin.md#L15089)|
 |plain (land)|kethel|[L3108](elarin.md#L3108)|
 |plan|relan|[L377](elarin.md#L377)|
 |plan (verb)|tesusham|[L2127](elarin.md#L2127)|
@@ -9579,6 +13678,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |plank|sathine|[L1359](elarin.md#L1359)|
 |plank raft|sathinevimus|[L5370](elarin.md#L5370)|
 |plankton|luleti|[L10084](elarin.md#L10084)|
+|planning committee|tesushamturim|[L16904](elarin.md#L16904)|
+|planning meeting|tesushamtinal|[L17225](elarin.md#L17225)|
+|planning session|tesushammateme|[L17188](elarin.md#L17188)|
+|planning workshop|tesushamruvome|[L17150](elarin.md#L17150)|
 |plant (verb)|tavemo|[L1706](elarin.md#L1706)|
 |plant dye|vesikuver|[L4403](elarin.md#L4403)|
 |plantation|mimotu|[L10246](elarin.md#L10246)|
@@ -9626,7 +13729,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |plastic zipper pull|volrannokeme|[L12909](elarin.md#L12909)|
 |plate|varael|[L227](elarin.md#L227)|
 |plateau|lile|[L3107](elarin.md#L3107)|
+|platform (policy program)|senoma|[L15689](elarin.md#L15689)|
 |platform (station)|venturo|[L554](elarin.md#L554)|
+|platform edge|tunamo|[L16082](elarin.md#L16082)|
+|platform edge barrier|tunamotovavi|[L20272](elarin.md#L20272)|
+|platform edge marking|tunamovekane|[L20271](elarin.md#L20271)|
+|platform edge screen|tunamoniraun|[L20273](elarin.md#L20273)|
 |platinum|keseva|[L10316](elarin.md#L10316)|
 |platter|mimulo|[L6331](elarin.md#L6331)|
 |play|soria|[L516](elarin.md#L516)|
@@ -9651,6 +13759,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |pleasant|makothu|[L2290](elarin.md#L2290)|
 |please|lai|[L074](elarin.md#L074)|
 |pleat|ranar|[L3982](elarin.md#L3982)|
+|pledge (promise)|ronira|[L15691](elarin.md#L15691)|
 |pliers|kenoli|[L1343](elarin.md#L1343)|
 |plot (land)|thusate|[L6696](elarin.md#L6696)|
 |plot (story)|litetho|[L2371](elarin.md#L2371)|
@@ -9676,6 +13785,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |plumage|metheku|[L10227](elarin.md#L10227)|
 |plumber|sholavi|[L941](elarin.md#L941)|
 |plumbing|viruka|[L10849](elarin.md#L10849)|
+|plumbing apprenticeship|virukamevola|[L17396](elarin.md#L17396)|
 |plunger|lasare|[L6336](elarin.md#L6336)|
 |plural|suvathe|[L6359](elarin.md#L6359)|
 |plural determiner|suvathenusuthur|[L8022](elarin.md#L8022)|
@@ -9683,6 +13793,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |plural noun|suvathethoruma|[L8055](elarin.md#L8055)|
 |plural pronoun|suvathekemari|[L8054](elarin.md#L8054)|
 |plural suffix|suvatheronever|[L8053](elarin.md#L8053)|
+|plurality (votes)|rumutu|[L15700](elarin.md#L15700)|
 |plywood|losava|[L10328](elarin.md#L10328)|
 |plywood panel|losavalathara|[L12113](elarin.md#L12113)|
 |plywood sheet|losavakenomo|[L12074](elarin.md#L12074)|
@@ -9706,9 +13817,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |podcast guest|rivakonvaniar|[L13239](elarin.md#L13239)|
 |podcast host|rivakontiren|[L13237](elarin.md#L13237)|
 |podcast interview|rivakonnuveve|[L13238](elarin.md#L13238)|
+|podcast listener|rivakonithaku|[L19740](elarin.md#L19740)|
 |podcast producer|rivakonrathule|[L13219](elarin.md#L13219)|
 |podcast recording|rivakonverimu|[L13241](elarin.md#L13241)|
+|podcast studio|rivakonrusulo|[L19739](elarin.md#L19739)|
 |podcast transcript|rivakonethunol|[L3000](elarin.md#L3000)|
+|podium|mekuvi|[L15237](elarin.md#L15237)|
 |poem|noral|[L390](elarin.md#L390)|
 |poem title|noraltekani|[L13636](elarin.md#L13636)|
 |poem translation|noralkavoshi|[L13637](elarin.md#L13637)|
@@ -9734,6 +13848,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |poetry zine|nurivorelini|[L8402](elarin.md#L8402)|
 |point (argument)|natosim|[L2015](elarin.md#L2015)|
 |point (gesture)|sumeti|[L1579](elarin.md#L1579)|
+|point (location)|tasamu|[L16382](elarin.md#L16382)|
+|point (score)|kusono|[L15253](elarin.md#L15253)|
 |pointer (indicator)|thokishe|[L6702](elarin.md#L6702)|
 |points (rail)|timemu|[L6915](elarin.md#L6915)|
 |poker|rolothan|[L6538](elarin.md#L6538)|
@@ -9745,19 +13861,51 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |pole vault|relove|[L10423](elarin.md#L10423)|
 |pole vault coach|reloveravushin|[L12647](elarin.md#L12647)|
 |pole vault competition|relovemeshola|[L12646](elarin.md#L12646)|
+|police|tamavi|[L16452](elarin.md#L16452)|
 |police car|shulonaveri|[L2835](elarin.md#L2835)|
 |police officer|shulona|[L1506](elarin.md#L1506)|
 |police report|shulonakinova|[L2836](elarin.md#L2836)|
+|police roadblock|tamaviverumo|[L20766](elarin.md#L20766)|
 |police station|lakeshun|[L1523](elarin.md#L1523)|
+|policing|rumovu|[L15786](elarin.md#L15786)|
 |policy (rule)|shirotu|[L1476](elarin.md#L1476)|
+|policy change|shirotuvaira|[L18749](elarin.md#L18749)|
+|policy draft|shirotunekin|[L18752](elarin.md#L18752)|
+|policy handbook|shirotusakiror|[L17473](elarin.md#L17473)|
+|policy proposal|shirotumelete|[L18751](elarin.md#L18751)|
+|policy review|shiroturakura|[L18750](elarin.md#L18750)|
 |polish (verb)|vakirum|[L1273](elarin.md#L1273)|
 |polite|oshel|[L740](elarin.md#L740)|
+|political campaign commercial|satesusathero|[L18932](elarin.md#L18932)|
+|political campaign interview|satesunuveve|[L18931](elarin.md#L18931)|
+|poll (opinion survey)|sunasa|[L15664](elarin.md#L15664)|
+|poll data|sunasavomar|[L18919](elarin.md#L18919)|
+|poll question|sunasatoral|[L18916](elarin.md#L18916)|
+|poll report|sunasakinova|[L18918](elarin.md#L18918)|
+|poll result|sunasanasamo|[L18915](elarin.md#L18915)|
+|poll sample|sunasaroniru|[L18917](elarin.md#L18917)|
 |pollen|lali|[L3071](elarin.md#L3071)|
 |pollen allergy|lalioshenu|[L7788](elarin.md#L7788)|
 |pollen sample|lalirimavol|[L12338](elarin.md#L12338)|
 |pollination|lonovo|[L10078](elarin.md#L10078)|
 |pollinator|kashave|[L10079](elarin.md#L10079)|
 |pollinator habitat|kashavelakuva|[L11352](elarin.md#L11352)|
+|polling (election)|suvoro|[L15665](elarin.md#L15665)|
+|polling agent|suvoroshatose|[L18814](elarin.md#L18814)|
+|polling booth|suvoroimoro|[L18811](elarin.md#L18811)|
+|polling center|suvorosareli|[L18816](elarin.md#L18816)|
+|polling day|suvorosul|[L18810](elarin.md#L18810)|
+|polling district|suvoromuleshol|[L18817](elarin.md#L18817)|
+|polling observer|suvororomera|[L18815](elarin.md#L18815)|
+|polling officer|suvorosateve|[L18812](elarin.md#L18812)|
+|polling place|nomile|[L15707](elarin.md#L15707)|
+|polling place address|nomilelivar|[L19875](elarin.md#L19875)|
+|polling place closure|nomiletemuto|[L19877](elarin.md#L19877)|
+|polling place entrance|nomilevaroku|[L19876](elarin.md#L19876)|
+|polling place map|nomiletenai|[L19874](elarin.md#L19874)|
+|polling staff|suvoroluseme|[L18813](elarin.md#L18813)|
+|polling station|suvororelai|[L18809](elarin.md#L18809)|
+|pollster|nimosu|[L15666](elarin.md#L15666)|
 |pollution|mokisi|[L10099](elarin.md#L10099)|
 |pollution map|mokisitenai|[L11114](elarin.md#L11114)|
 |polycarbonate|thumuke|[L10712](elarin.md#L10712)|
@@ -9767,6 +13915,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |polyester resin|limarulosan|[L13841](elarin.md#L13841)|
 |polyethylene|vekule|[L10711](elarin.md#L10711)|
 |polymer|thasone|[L10707](elarin.md#L10707)|
+|polytechnic|letali|[L15128](elarin.md#L15128)|
 |pom-pom|suroke|[L10510](elarin.md#L10510)|
 |pom-pom fringe|suroketanam|[L12894](elarin.md#L12894)|
 |pom-pom hat|surokelorai|[L12893](elarin.md#L12893)|
@@ -9783,11 +13932,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |pool (natural)|muke|[L3099](elarin.md#L3099)|
 |pool (swimming)|othumin|[L970](elarin.md#L970)|
 |pool attendant|othumintirishe|[L9815](elarin.md#L9815)|
+|pool cabana|othumintukimu|[L21299](elarin.md#L21299)|
 |pool filter|othuminthosivu|[L14123](elarin.md#L14123)|
 |pool lifebuoy|othumintanini|[L9366](elarin.md#L9366)|
 |pool lifeguard|othuminthimumo|[L9819](elarin.md#L9819)|
 |pool locker|othuminurova|[L9888](elarin.md#L9888)|
 |pool pass|othuminkarel|[L1922](elarin.md#L1922)|
+|pool sunbed|othumintukuvo|[L21295](elarin.md#L21295)|
 |poplar|kikane|[L10272](elarin.md#L10272)|
 |poppy|lilen|[L3030](elarin.md#L3030)|
 |poppy seed|lilenluraiar|[L4066](elarin.md#L4066)|
@@ -9816,6 +13967,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |port running light|vusilimir|[L9418](elarin.md#L9418)|
 |port side|vusili|[L6786](elarin.md#L6786)|
 |portable|titini|[L10946](elarin.md#L10946)|
+|portable camp stove|titinitanemi|[L21142](elarin.md#L21142)|
 |portable charger|titinitasoro|[L14816](elarin.md#L14816)|
 |portable compressor|titinitinolu|[L14256](elarin.md#L14256)|
 |portable drill|titinishirevun|[L14342](elarin.md#L14342)|
@@ -9826,6 +13978,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |portable welder|titinithukuvi|[L14441](elarin.md#L14441)|
 |porter|evil|[L3710](elarin.md#L3710)|
 |portfolio|rumoman|[L6427](elarin.md#L6427)|
+|porthole|teleno|[L16237](elarin.md#L16237)|
+|porthole cover|telenotirevu|[L20902](elarin.md#L20902)|
 |portion|kovasun|[L1037](elarin.md#L1037)|
 |portrait|salothi|[L2354](elarin.md#L2354)|
 |portrait bust|salothirinolul|[L8923](elarin.md#L8923)|
@@ -9833,6 +13987,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |portrait frame|salothisokon|[L13473](elarin.md#L13473)|
 |portrait gallery|salothishavethim|[L5199](elarin.md#L5199)|
 |position (navigation)|tisoshe|[L6686](elarin.md#L6686)|
+|position (queue)|vasure|[L16437](elarin.md#L16437)|
 |possibility|vilutha|[L2036](elarin.md#L2036)|
 |possible|thasoshu|[L2331](elarin.md#L2331)|
 |post (online)|rireten|[L6585](elarin.md#L6585)|
@@ -9845,15 +14000,22 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |postcard|roteshi|[L6574](elarin.md#L6574)|
 |postcard collection|roteshisosheral|[L8683](elarin.md#L8683)|
 |postcard message|roteshivalen|[L8684](elarin.md#L8684)|
+|postcard rack|tavono|[L16323](elarin.md#L16323)|
 |poster|sumoki|[L10678](elarin.md#L10678)|
 |poster artist|sumokithimakel|[L13410](elarin.md#L13410)|
+|poster campaign|sumokisatesu|[L19642](elarin.md#L19642)|
 |poster collection|sumokisosheral|[L13497](elarin.md#L13497)|
 |poster competition|sumokimeshola|[L13687](elarin.md#L13687)|
 |poster design|sumokisukonil|[L13409](elarin.md#L13409)|
 |poster exhibition|sumokikulase|[L13493](elarin.md#L13493)|
 |poster paper|sumokisiral|[L13411](elarin.md#L13411)|
+|poster printer|sumokiamul|[L19643](elarin.md#L19643)|
+|postgraduate|kasoku|[L15115](elarin.md#L15115)|
+|postgraduate researcher|kasokumunuve|[L16647](elarin.md#L16647)|
+|postgraduate student|kasokuselin|[L16747](elarin.md#L16747)|
 |postmark|tevethe|[L6967](elarin.md#L6967)|
 |postpone|katishel|[L2128](elarin.md#L2128)|
+|postponement|nitoku|[L15897](elarin.md#L15897)|
 |postscript|sinushe|[L10662](elarin.md#L10662)|
 |postscript draft|sinushenekin|[L13457](elarin.md#L13457)|
 |pot (cooking)|shukel|[L629](elarin.md#L629)|
@@ -9883,8 +14045,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |potato storage|saliarmaruve|[L11907](elarin.md#L11907)|
 |potato tuber|saliarkikevi|[L11966](elarin.md#L11966)|
 |potato waffle|saliarkeneva|[L7357](elarin.md#L7357)|
+|potential|mukolu|[L15048](elarin.md#L15048)|
 |potion|ratule|[L6643](elarin.md#L6643)|
 |potion bottle|ratulenamiku|[L8890](elarin.md#L8890)|
+|potluck|reloku|[L15859](elarin.md#L15859)|
 |potter|lethal|[L3305](elarin.md#L3305)|
 |potter's wheel|lethalkasheli|[L5593](elarin.md#L5593)|
 |pottery|netim|[L3590](elarin.md#L3590)|
@@ -9908,6 +14072,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |poultry manure|mituvekekel|[L12024](elarin.md#L12024)|
 |poultry pen|mituveseli|[L11806](elarin.md#L11806)|
 |pour|shurek|[L712](elarin.md#L712)|
+|poverty|sirova|[L15796](elarin.md#L15796)|
 |powder|kisuve|[L10302](elarin.md#L10302)|
 |power|evora|[L10888](elarin.md#L10888)|
 |power (physics)|kakore|[L10038](elarin.md#L10038)|
@@ -9932,7 +14097,21 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |power switch|evoravokuse|[L14668](elarin.md#L14668)|
 |power tool|evorasonutam|[L14475](elarin.md#L14475)|
 |power transformer|evoratonire|[L14755](elarin.md#L14755)|
+|practical|mesivo|[L15156](elarin.md#L15156)|
+|practical assessment|mesivonuraka|[L17360](elarin.md#L17360)|
+|practical course|mesivorisate|[L17315](elarin.md#L17315)|
+|practical training|mesivokaviki|[L17301](elarin.md#L17301)|
+|practice (activity)|kisilu|[L15267](elarin.md#L15267)|
 |practice (verb)|kuthali|[L917](elarin.md#L917)|
+|practice assignment|kisilusekoru|[L17530](elarin.md#L17530)|
+|practice partner|kisilusaira|[L16780](elarin.md#L16780)|
+|practice quiz|kisilunutevul|[L17376](elarin.md#L17376)|
+|practice room|kisilutorin|[L17055](elarin.md#L17055)|
+|practice session|kisilumateme|[L17179](elarin.md#L17179)|
+|practice test|kisilutharuni|[L17370](elarin.md#L17370)|
+|practice workbook|kisilusolonu|[L17453](elarin.md#L17453)|
+|practice worksheet|kisilururesor|[L17484](elarin.md#L17484)|
+|practicum|murana|[L15102](elarin.md#L15102)|
 |praise (verb)|shimethu|[L2109](elarin.md#L2109)|
 |praise hymn|shimethusukar|[L4823](elarin.md#L4823)|
 |praise poem|shimethunoral|[L4957](elarin.md#L4957)|
@@ -9942,10 +14121,18 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |prayer scroll|rithalroshur|[L5074](elarin.md#L5074)|
 |prayer song|rithalmeral|[L4809](elarin.md#L4809)|
 |prayer vigil|rithalsakim|[L5248](elarin.md#L5248)|
+|precaution|merisi|[L15373](elarin.md#L15373)|
+|precinct (electoral)|netaru|[L15527](elarin.md#L15527)|
+|precinct boundary|netarusetane|[L18318](elarin.md#L18318)|
+|precinct map|netarutenai|[L18317](elarin.md#L18317)|
+|precinct official|netaruusor|[L18319](elarin.md#L18319)|
 |precipitation (weather)|torini|[L6828](elarin.md#L6828)|
 |predator|loshomo|[L10080](elarin.md#L10080)|
+|predecessor|matalu|[L15331](elarin.md#L15331)|
 |predicate|sirorol|[L6363](elarin.md#L6363)|
+|predict|lenema|[L15185](elarin.md#L15185)|
 |preface|suvem|[L3548](elarin.md#L3548)|
+|prefect (student)|movomi|[L15139](elarin.md#L15139)|
 |prefer|ruseshi|[L1720](elarin.md#L1720)|
 |preference|shumethi|[L2032](elarin.md#L2032)|
 |prefix|nurerur|[L6367](elarin.md#L6367)|
@@ -9956,26 +14143,67 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |premiere date|nushavevelir|[L13282](elarin.md#L13282)|
 |premiere ticket|nushavelirenai|[L13280](elarin.md#L13280)|
 |premise (story)|nanashil|[L6615](elarin.md#L6615)|
+|premises|nirini|[L15752](elarin.md#L15752)|
+|premium|tevari|[L16127](elarin.md#L16127)|
+|premium fare|tevarivara|[L20476](elarin.md#L20476)|
+|premium lounge|tevarivisari|[L20478](elarin.md#L20478)|
+|premium seat|tevarilokesh|[L20475](elarin.md#L20475)|
+|premium service|tevaritilesha|[L20477](elarin.md#L20477)|
+|prepaid|voliku|[L16140](elarin.md#L16140)|
+|prepaid booking|volikukoshem|[L20529](elarin.md#L20529)|
+|prepaid card|volikukarel|[L20527](elarin.md#L20527)|
+|prepaid fare|volikuvara|[L20528](elarin.md#L20528)|
+|prepaid ticket|volikulirenai|[L20530](elarin.md#L20530)|
 |prepare|shokitam|[L2126](elarin.md#L2126)|
 |preposition|ratusor|[L6343](elarin.md#L6343)|
 |preposition of movement|talratusor|[L8006](elarin.md#L8006)|
 |preposition of place|karatusor|[L8007](elarin.md#L8007)|
 |prequel|mokan|[L3953](elarin.md#L3953)|
+|prerequisite|liseti|[L15108](elarin.md#L15108)|
+|preschool|mekimo|[L15003](elarin.md#L15003)|
+|preschool curriculum|mekimoravile|[L17437](elarin.md#L17437)|
+|preschool playground|mekimoorshena|[L17085](elarin.md#L17085)|
+|preschool teacher|mekimomaren|[L16507](elarin.md#L16507)|
 |prescription|thutelin|[L1588](elarin.md#L1588)|
+|present (attending)|lumora|[L15164](elarin.md#L15164)|
+|present (show)|molumi|[L15469](elarin.md#L15469)|
 |present participle|velanruletal|[L8033](elarin.md#L8033)|
+|presentation (talk)|lenatu|[L15221](elarin.md#L15221)|
+|presentation coach|lenatunirelur|[L16550](elarin.md#L16550)|
+|presentation room|lenatutorin|[L17059](elarin.md#L17059)|
+|presentation rubric|lenatuneraku|[L17521](elarin.md#L17521)|
+|presentation session|lenatumateme|[L17186](elarin.md#L17186)|
+|presentation skill|lenatumotoli|[L17975](elarin.md#L17975)|
+|presentation topic|lenaturumival|[L18072](elarin.md#L18072)|
+|presentation workshop|lenaturuvome|[L17143](elarin.md#L17143)|
 |presenter|roveri|[L10592](elarin.md#L10592)|
 |presenter's voice|roverireshiku|[L13154](elarin.md#L13154)|
 |press (machine)|levane|[L10307](elarin.md#L10307)|
 |press (machine)|thevosi|[L10787](elarin.md#L10787)|
 |press (media)|sekoran|[L6569](elarin.md#L6569)|
+|press badge|sekoranmosaru|[L19688](elarin.md#L19688)|
 |press briefing|sekoranrunerel|[L8649](elarin.md#L8649)|
 |press card|sekorankarel|[L8668](elarin.md#L8668)|
+|press conference|nivomo|[L15929](elarin.md#L15929)|
+|press deadline|sekoranlasirun|[L19692](elarin.md#L19692)|
+|press event|sekoranlatushil|[L19690](elarin.md#L19690)|
+|press interview|sekorannuveve|[L19689](elarin.md#L19689)|
+|press invitation|sekorankaleshi|[L19691](elarin.md#L19691)|
 |press machine|thevosi|[L10787](elarin.md#L10787)|
 |press meeting|sekorantinal|[L8667](elarin.md#L8667)|
 |press office|sekoransoral|[L8669](elarin.md#L8669)|
+|press photographer|sekoranthashekum|[L19687](elarin.md#L19687)|
 |press release|nunera|[L6568](elarin.md#L6568)|
+|press release archive|nunerareneto|[L19807](elarin.md#L19807)|
+|press release copy|nunerathemason|[L19806](elarin.md#L19806)|
 |press release date|nuneravelir|[L8665](elarin.md#L8665)|
+|press release deadline|nuneralasirun|[L19945](elarin.md#L19945)|
 |press release draft|nuneranekin|[L8664](elarin.md#L8664)|
+|press release text|nunerasarimen|[L19805](elarin.md#L19805)|
+|press release title|nunerasunomi|[L19804](elarin.md#L19804)|
+|press room|sekorantorin|[L19684](elarin.md#L19684)|
+|press secretary|sekoranomu|[L19686](elarin.md#L19686)|
+|press statement|sekoranruleki|[L19685](elarin.md#L19685)|
 |pressure|mokivo|[L10039](elarin.md#L10039)|
 |pressure alarm|mokivoluthivol|[L14734](elarin.md#L14734)|
 |pressure controller|mokivoosoto|[L14740](elarin.md#L14740)|
@@ -9990,16 +14218,23 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |pressure tank|mokivoteviki|[L14145](elarin.md#L14145)|
 |pressure valve|mokivosunalo|[L14042](elarin.md#L14042)|
 |pretzel|lukathi|[L6074](elarin.md#L6074)|
+|prevention|leveso|[L15378](elarin.md#L15378)|
 |prey|mithuve|[L10081](elarin.md#L10081)|
 |price|mara|[L397](elarin.md#L397)|
 |price list|maralerai|[L1930](elarin.md#L1930)|
 |price of the book|telimara|[L13680](elarin.md#L13680)|
 |price tag|marakarel|[L1931](elarin.md#L1931)|
 |pride|rasas|[L3653](elarin.md#L3653)|
+|primary (election)|surota|[L15673](elarin.md#L15673)|
+|primary ballot|surotatemen|[L18906](elarin.md#L18906)|
+|primary date|surotavelir|[L18908](elarin.md#L18908)|
+|primary debate|surotavese|[L18909](elarin.md#L18909)|
+|primary result|surotanasamo|[L18907](elarin.md#L18907)|
 |primer (book)|nokeker|[L6466](elarin.md#L6466)|
 |primer paint|imule|[L10717](elarin.md#L10717)|
 |prince|vatok|[L3794](elarin.md#L3794)|
 |princess|thothik|[L3795](elarin.md#L3795)|
+|principle|lusoma|[L15085](elarin.md#L15085)|
 |print (artwork)|sivam|[L3588](elarin.md#L3588)|
 |print (verb)|niral|[L3566](elarin.md#L3566)|
 |print edition|niralnesis|[L13391](elarin.md#L13391)|
@@ -10015,55 +14250,164 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |printer's proof|amulravashor|[L8475](elarin.md#L8475)|
 |printing error|niralvoltek|[L5139](elarin.md#L5139)|
 |printing ink|niralnanem|[L5079](elarin.md#L5079)|
+|prioritize|mitava|[L15457](elarin.md#L15457)|
+|priority|maseme|[L15348](elarin.md#L15348)|
+|priority (passengers)|vakali|[L16364](elarin.md#L16364)|
+|priority boarding|vakalitetoto|[L21385](elarin.md#L21385)|
+|priority lane|vakalilurakon|[L21386](elarin.md#L21386)|
+|priority queue|vakalinulasho|[L21387](elarin.md#L21387)|
+|priority seat|vakalilokesh|[L21384](elarin.md#L21384)|
 |prism|kokavo|[L10028](elarin.md#L10028)|
 |prisoner|taro|[L3833](elarin.md#L3833)|
 |prisoner of war|ithaktaro|[L5736](elarin.md#L5736)|
 |prisoner register|tarolerai|[L5742](elarin.md#L5742)|
+|privacy|keroti|[L15371](elarin.md#L15371)|
+|privacy complaint|kerotilunavo|[L19091](elarin.md#L19091)|
+|privacy law|kerotitotim|[L18682](elarin.md#L18682)|
+|privacy notice|kerotisuvalu|[L18680](elarin.md#L18680)|
+|privacy policy|kerotishirotu|[L17750](elarin.md#L17750)|
+|privacy protection|kerotilerisa|[L19846](elarin.md#L19846)|
+|privacy rule|kerotituretho|[L18681](elarin.md#L18681)|
+|privacy violation|kerotinuravo|[L19092](elarin.md#L19092)|
 |private|rathol|[L738](elarin.md#L738)|
+|private airstrip|ratholtasavu|[L20003](elarin.md#L20003)|
+|private chauffeur|ratholvimani|[L20634](elarin.md#L20634)|
+|private college|ratholmetume|[L16995](elarin.md#L16995)|
+|private company|ratholkavama|[L16973](elarin.md#L16973)|
+|private compartment|ratholvinimo|[L20403](elarin.md#L20403)|
+|private employer|ratholmerathi|[L16825](elarin.md#L16825)|
+|private jet|ratholvelumo|[L20007](elarin.md#L20007)|
+|private jetty|ratholvuthel|[L20888](elarin.md#L20888)|
+|private lesson|rathollanel|[L17338](elarin.md#L17338)|
+|private sauna|ratholvukose|[L21306](elarin.md#L21306)|
+|private school|rathollarin|[L16975](elarin.md#L16975)|
+|private tutor|ratholshikutem|[L16537](elarin.md#L16537)|
+|private university|ratholshukamo|[L17000](elarin.md#L17000)|
+|private villa|ratholtoveru|[L20965](elarin.md#L20965)|
 |prize|nituthe|[L2415](elarin.md#L2415)|
+|prize ceremony|nituthetileko|[L19570](elarin.md#L19570)|
+|prize winner|nitutheserove|[L19569](elarin.md#L19569)|
+|probation (employment)|movese|[L15402](elarin.md#L15402)|
 |probe|thukeka|[L10920](elarin.md#L10920)|
 |problem|koshasem|[L2037](elarin.md#L2037)|
+|problem set|mirato|[L15246](elarin.md#L15246)|
+|procedure|kilatu|[L15374](elarin.md#L15374)|
+|process|vomoke|[L16408](elarin.md#L16408)|
+|processing (applications)|romiku|[L15637](elarin.md#L15637)|
 |processing (food)|kovoto|[L10310](elarin.md#L10310)|
+|processing delay|romikuoshan|[L18697](elarin.md#L18697)|
+|processing fee|romikulisheval|[L18695](elarin.md#L18695)|
+|processing time|romikuvel|[L18696](elarin.md#L18696)|
 |procession|nirur|[L3600](elarin.md#L3600)|
+|procession banner|nirurrukur|[L19481](elarin.md#L19481)|
+|procession leader|nirurvekaso|[L19480](elarin.md#L19480)|
+|procession route|nirurtukano|[L19479](elarin.md#L19479)|
 |processor|thukunu|[L10911](elarin.md#L10911)|
 |processor socket|thukunuvetilo|[L14666](elarin.md#L14666)|
+|proclamation|nolovu|[L15542](elarin.md#L15542)|
+|procurement|nirulu|[L15654](elarin.md#L15654)|
+|procurement contract|niruluotaru|[L18729](elarin.md#L18729)|
+|procurement office|nirulusoral|[L18728](elarin.md#L18728)|
+|procurement rule|niruluturetho|[L18730](elarin.md#L18730)|
 |producer (media)|rathule|[L10620](elarin.md#L10620)|
 |product|ruthasol|[L1392](elarin.md#L1392)|
 |product catalog|ruthasollerai|[L2885](elarin.md#L2885)|
+|product designer|ruthasolnaroki|[L16860](elarin.md#L16860)|
+|product knowledge|ruthasolsen|[L18015](elarin.md#L18015)|
 |product label|ruthasolthosashe|[L2882](elarin.md#L2882)|
+|product manager|ruthasolvesaku|[L16616](elarin.md#L16616)|
 |product number|ruthasolliriel|[L2884](elarin.md#L2884)|
 |product sample|ruthasolrimavol|[L2883](elarin.md#L2883)|
 |product warranty|ruthasolnemoral|[L2897](elarin.md#L2897)|
 |production|thumosu|[L10994](elarin.md#L10994)|
+|production engineer|thumosuletomo|[L16675](elarin.md#L16675)|
 |production line|thumosutalir|[L14850](elarin.md#L14850)|
+|production manager|thumosuvesaku|[L16873](elarin.md#L16873)|
+|production supervisor|thumosukimono|[L16629](elarin.md#L16629)|
+|production worker|thumosukamoti|[L16735](elarin.md#L16735)|
+|productive|kelira|[L15436](elarin.md#L15436)|
+|productivity|morama|[L15344](elarin.md#L15344)|
+|profession|kevoro|[L15281](elarin.md#L15281)|
+|professional (adjective)|kituse|[L15438](elarin.md#L15438)|
+|professional (person)|kilemo|[L15326](elarin.md#L15326)|
+|professional association|kituseotol|[L16963](elarin.md#L16963)|
+|professional caregiver|kitusethorashi|[L16809](elarin.md#L16809)|
+|professional certification|kitusekaveno|[L18148](elarin.md#L18148)|
+|professional conduct|kituselivari|[L18223](elarin.md#L18223)|
+|professional conference|kitusemisiri|[L17115](elarin.md#L17115)|
+|professional integrity|kituselimori|[L18220](elarin.md#L18220)|
+|professional license|kitusemashitul|[L18144](elarin.md#L18144)|
+|professional misconduct|kitusematene|[L18226](elarin.md#L18226)|
+|professional network|kituseetumo|[L18170](elarin.md#L18170)|
+|professional standard|kitusematera|[L17793](elarin.md#L17793)|
+|professional training|kitusekaviki|[L17303](elarin.md#L17303)|
+|professionalism|kalavo|[L15357](elarin.md#L15357)|
+|professor|kovela|[L15133](elarin.md#L15133)|
 |proficiency|nolorer|[L6447](elarin.md#L6447)|
 |proficiency assessment|nolorernuraka|[L8260](elarin.md#L8260)|
 |proficiency exam|nolorertharuni|[L8315](elarin.md#L8315)|
+|proficiency level|nolorerkuseto|[L17926](elarin.md#L17926)|
 |profile (online)|sulashi|[L6587](elarin.md#L6587)|
 |profile name|sulashinara|[L8722](elarin.md#L8722)|
 |profile page|sulashitarin|[L8721](elarin.md#L8721)|
 |profile photo|sulashikemoro|[L8720](elarin.md#L8720)|
 |program (broadcast)|noshemu|[L10677](elarin.md#L10677)|
+|program (membership)|tavuke|[L16439](elarin.md#L16439)|
 |program (performance)|nimite|[L10674](elarin.md#L10674)|
+|programmer|mekava|[L15315](elarin.md#L15315)|
 |progress|soluson|[L6448](elarin.md#L6448)|
+|progress chart|solusonsukivo|[L17870](elarin.md#L17870)|
 |progress record|solusonmotiven|[L8318](elarin.md#L8318)|
 |progress report|solusonkinova|[L8317](elarin.md#L8317)|
+|progression|malame|[L15269](elarin.md#L15269)|
 |progressive aspect|nururutul|[L8041](elarin.md#L8041)|
+|prohibited|tilumu|[L16362](elarin.md#L16362)|
+|prohibited area|tilumutamevo|[L21379](elarin.md#L21379)|
+|prohibited item|tilumuvetiri|[L21378](elarin.md#L21378)|
+|prohibited turn|tilumuvomoti|[L21380](elarin.md#L21380)|
+|prohibition|nokevi|[L15623](elarin.md#L15623)|
 |project|sunar|[L378](elarin.md#L378)|
+|project assistant|sunarnathate|[L16571](elarin.md#L16571)|
+|project briefing|sunarrunerel|[L17255](elarin.md#L17255)|
 |project budget|sunarleravom|[L2924](elarin.md#L2924)|
+|project calendar|sunarlotemi|[L17678](elarin.md#L17678)|
+|project checklist|sunarluvula|[L17514](elarin.md#L17514)|
+|project coordinator|sunarlokuvu|[L16579](elarin.md#L16579)|
 |project deadline|sunarlasirun|[L2923](elarin.md#L2923)|
+|project director|sunarlanera|[L16604](elarin.md#L16604)|
+|project discussion|sunarmakeni|[L17274](elarin.md#L17274)|
 |project document|sunarlavan|[L2925](elarin.md#L2925)|
+|project engineer|sunarletomo|[L16673](elarin.md#L16673)|
 |project evaluation|sunarnunoshul|[L8263](elarin.md#L8263)|
+|project file|sunarvikusto|[L17834](elarin.md#L17834)|
+|project folder|sunarmasher|[L17838](elarin.md#L17838)|
+|project leader|sunarvekaso|[L16693](elarin.md#L16693)|
+|project management|sunarkilevo|[L18190](elarin.md#L18190)|
 |project manager|sunarvesaku|[L1966](elarin.md#L1966)|
 |project meeting|sunartinal|[L1244](elarin.md#L1244)|
+|project mentor|sunarvoremum|[L16565](elarin.md#L16565)|
 |project objective|sunarnamirel|[L8324](elarin.md#L8324)|
+|project office|sunarsoral|[L17033](elarin.md#L17033)|
+|project partner|sunarsaira|[L16776](elarin.md#L16776)|
 |project plan|sunarrelan|[L1242](elarin.md#L1242)|
+|project portfolio|sunarrumoman|[L17828](elarin.md#L17828)|
+|project presentation|sunarlenatu|[L17260](elarin.md#L17260)|
+|project priority|sunarmaseme|[L17989](elarin.md#L17989)|
+|project progress|sunarsoluson|[L17997](elarin.md#L17997)|
+|project proposal|sunarmelete|[L17647](elarin.md#L17647)|
 |project report|sunarkinova|[L1243](elarin.md#L1243)|
+|project role|sunarkiruna|[L18105](elarin.md#L18105)|
+|project room|sunartorin|[L17057](elarin.md#L17057)|
 |project rubric|sunarneraku|[L8251](elarin.md#L8251)|
 |project schedule|sunarviloku|[L1967](elarin.md#L1967)|
+|project summary|sunarmukoma|[L17814](elarin.md#L17814)|
 |project supervisor|sunarnoromi|[L8214](elarin.md#L8214)|
+|project target|sunarlorote|[L17987](elarin.md#L17987)|
+|project task|sunarlisunu|[L18056](elarin.md#L18056)|
 |project team|sunarsorin|[L1241](elarin.md#L1241)|
+|project website|sunaraveshi|[L17859](elarin.md#L17859)|
 |projection (map)|vashuvi|[L6699](elarin.md#L6699)|
+|projector|likula|[L15236](elarin.md#L15236)|
 |prologue|sanil|[L3519](elarin.md#L3519)|
 |prom (dance)|nuvumo|[L10575](elarin.md#L10575)|
 |prom dress|nuvumoomesh|[L13085](elarin.md#L13085)|
@@ -10072,10 +14416,16 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |promenade|tothes|[L3748](elarin.md#L3748)|
 |promise (noun)|lusithe|[L2027](elarin.md#L2027)|
 |promise (verb)|nushalim|[L901](elarin.md#L901)|
+|promote (job)|kisitu|[L15450](elarin.md#L15450)|
+|promotion (job)|muramo|[L15399](elarin.md#L15399)|
+|promotion criterion|muramolisaku|[L17804](elarin.md#L17804)|
+|promotion decision|muramosekavim|[L18031](elarin.md#L18031)|
+|promotion letter|muramorima|[L17594](elarin.md#L17594)|
 |prompt (exercise)|ramiko|[L6435](elarin.md#L6435)|
 |pronoun|kemari|[L2056](elarin.md#L2056)|
 |pronounce|athiru|[L884](elarin.md#L884)|
 |pronunciation|vasiku|[L867](elarin.md#L867)|
+|pronunciation coach|vasikunirelur|[L16555](elarin.md#L16555)|
 |pronunciation drill|vasikurisikur|[L8271](elarin.md#L8271)|
 |pronunciation error|vasikuvoltek|[L2949](elarin.md#L2949)|
 |pronunciation lesson|vasikulanel|[L1978](elarin.md#L1978)|
@@ -10087,6 +14437,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |proof of an assertion|rovotakuriton|[L8765](elarin.md#L8765)|
 |proof of payment|rushelimkuriton|[L2824](elarin.md#L2824)|
 |proofread|nuvir|[L3964](elarin.md#L3964)|
+|proofreading|motemu|[L15094](elarin.md#L15094)|
 |prop (theater)|notor|[L3463](elarin.md#L3463)|
 |propaganda|risuko|[L6571](elarin.md#L6571)|
 |propaganda film|risukolishuso|[L8674](elarin.md#L8674)|
@@ -10098,9 +14449,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |propeller|vereme|[L10821](elarin.md#L10821)|
 |propeller blade|veremelumum|[L14365](elarin.md#L14365)|
 |propeller shaft|veremevitovu|[L14573](elarin.md#L14573)|
+|property|vanuse|[L16491](elarin.md#L16491)|
 |prophecy|nerinar|[L6647](elarin.md#L6647)|
 |prophecy scroll|nerinarroshur|[L8900](elarin.md#L8900)|
 |prophecy verse|nerinarmusekom|[L8901](elarin.md#L8901)|
+|proposal|melete|[L15496](elarin.md#L15496)|
+|propose|manoku|[L15470](elarin.md#L15470)|
 |proscenium|sutoshu|[L10643](elarin.md#L10643)|
 |proscenium arch|sutoshuvoshor|[L13290](elarin.md#L13290)|
 |proscenium curtain|sutoshuroniku|[L13291](elarin.md#L13291)|
@@ -10110,11 +14464,24 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |prosthesis|keshatho|[L6282](elarin.md#L6282)|
 |protagonist|shamos|[L3512](elarin.md#L3512)|
 |protect|tamole|[L2140](elarin.md#L2140)|
+|protection|lerisa|[L15379](elarin.md#L15379)|
+|protection law|lerisatotim|[L19090](elarin.md#L19090)|
+|protection order|lerisarikevu|[L19088](elarin.md#L19088)|
+|protection service|lerisatilesha|[L19089](elarin.md#L19089)|
 |protective amulet|tamolesaluko|[L8891](elarin.md#L8891)|
 |protest (event)|tarun|[L3881](elarin.md#L3881)|
+|protest (verb)|natelu|[L15979](elarin.md#L15979)|
+|protest letter|tarunrima|[L18939](elarin.md#L18939)|
+|protest march|tarunnumone|[L18933](elarin.md#L18933)|
 |protest meeting|taruntinal|[L5840](elarin.md#L5840)|
+|protest organizer|tarunshikone|[L18937](elarin.md#L18937)|
 |protest pamphlet|tarunnurite|[L8390](elarin.md#L8390)|
+|protest placard|tarunnirulo|[L18936](elarin.md#L18936)|
+|protest rally|tarunsuranu|[L18934](elarin.md#L18934)|
+|protest sign|tarunnekoto|[L18935](elarin.md#L18935)|
+|protest slogan|tarunritoko|[L18938](elarin.md#L18938)|
 |protest song|tarunmeral|[L5841](elarin.md#L5841)|
+|protocol (procedure)|mutani|[L15375](elarin.md#L15375)|
 |prototype|vokavi|[L10997](elarin.md#L10997)|
 |protractor|saluse|[L6456](elarin.md#L6456)|
 |protractor size|saluseteramu|[L8342](elarin.md#L8342)|
@@ -10126,18 +14493,70 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |provincial capital|evutashelim|[L5692](elarin.md#L5692)|
 |provision chest|thaminsorna|[L5491](elarin.md#L5491)|
 |provisions|thamin|[L3721](elarin.md#L3721)|
+|provost|movomo|[L15131](elarin.md#L15131)|
 |prune|kanota|[L6059](elarin.md#L6059)|
 |pruning shears|shovethikuleri|[L4551](elarin.md#L4551)|
 |pseudonym|somum|[L3956](elarin.md#L3956)|
+|psychology|masita|[L15066](elarin.md#L15066)|
+|psychology professor|masitakovela|[L16521](elarin.md#L16521)|
+|psychology student|masitaselin|[L16762](elarin.md#L16762)|
 |public|sivoku|[L739](elarin.md#L739)|
+|public access|sivokusitiku|[L18563](elarin.md#L18563)|
+|public advisory|sivokusumoti|[L19619](elarin.md#L19619)|
 |public announcement|sivokurasusar|[L8656](elarin.md#L8656)|
+|public archive|sivokureneto|[L19626](elarin.md#L19626)|
+|public bathhouse|sivokutemike|[L21311](elarin.md#L21311)|
+|public budget|sivokuleravom|[L18557](elarin.md#L18557)|
+|public building|sivokutukovi|[L18565](elarin.md#L18565)|
+|public bulletin|sivokunoruma|[L19618](elarin.md#L19618)|
+|public campaign|sivokusatesu|[L19624](elarin.md#L19624)|
+|public college|sivokumetume|[L16996](elarin.md#L16996)|
+|public comment|sivokunirola|[L18555](elarin.md#L18555)|
+|public consultation|sivokuritasu|[L18548](elarin.md#L18548)|
+|public debate|sivokumalove|[L17280](elarin.md#L17280)|
 |public denial|sivokuruneme|[L8788](elarin.md#L8788)|
+|public directory|sivokusorovu|[L19620](elarin.md#L19620)|
 |public disclosure|sivokunatula|[L8785](elarin.md#L8785)|
+|public event|sivokulatushil|[L18566](elarin.md#L18566)|
+|public forum|sivokuresevor|[L18549](elarin.md#L18549)|
+|public fountain|sivokutilen|[L19427](elarin.md#L19427)|
+|public funding|sivokurakore|[L18562](elarin.md#L18562)|
+|public garden|sivokusenuva|[L19426](elarin.md#L19426)|
+|public hearing|sivokunevere|[L18547](elarin.md#L18547)|
+|public hotline|sivokurikekun|[L19622](elarin.md#L19622)|
+|public housing|sivokurisevi|[L18560](elarin.md#L18560)|
+|public information|sivokusilesa|[L19621](elarin.md#L19621)|
+|public inquiry|sivokurevika|[L18553](elarin.md#L18553)|
+|public land|sivokuralare|[L18558](elarin.md#L18558)|
+|public lecture|sivokuravevo|[L17170](elarin.md#L17170)|
+|public library|sivokumuneko|[L17035](elarin.md#L17035)|
+|public meeting|sivokutinal|[L18550](elarin.md#L18550)|
+|public notice|sivokusuvalu|[L18568](elarin.md#L18568)|
+|public opinion|rumika|[L15933](elarin.md#L15933)|
+|public park|sivokuselaiar|[L18559](elarin.md#L18559)|
+|public petition|sivokuvises|[L18556](elarin.md#L18556)|
+|public pool|sivokuothumin|[L19428](elarin.md#L19428)|
+|public record|sivokumotiven|[L18552](elarin.md#L18552)|
+|public relations|seroku|[L15932](elarin.md#L15932)|
 |public retraction|sivokunonike|[L8791](elarin.md#L8791)|
+|public safety|sivokuiseme|[L18567](elarin.md#L18567)|
+|public school|sivokularin|[L16974](elarin.md#L16974)|
+|public service|sivokutilesha|[L18551](elarin.md#L18551)|
+|public shelter|sivokulareso|[L18561](elarin.md#L18561)|
+|public speech|sivokureruti|[L19627](elarin.md#L19627)|
+|public statement|sivokuruleki|[L18554](elarin.md#L18554)|
+|public survey|sivokureviror|[L19625](elarin.md#L19625)|
+|public toilet|sivokukushan|[L18564](elarin.md#L18564)|
+|public university|sivokushukamo|[L16999](elarin.md#L16999)|
+|public warning|sivokulemotha|[L19623](elarin.md#L19623)|
 |publicity|namoril|[L6570](elarin.md#L6570)|
+|publicity budget|namorilleravom|[L19802](elarin.md#L19802)|
+|publicity campaign|namorilsatesu|[L19801](elarin.md#L19801)|
 |publicity event|namorillatushil|[L8672](elarin.md#L8672)|
 |publicity image|namorilnirael|[L8671](elarin.md#L8671)|
 |publicity photo|namorilkemoro|[L8670](elarin.md#L8670)|
+|publicity poster|namorilsumoki|[L19803](elarin.md#L19803)|
+|publicize|niveko|[L15976](elarin.md#L15976)|
 |publish|novum|[L3567](elarin.md#L3567)|
 |publisher|novin|[L3560](elarin.md#L3560)|
 |publisher catalog|novinsotheto|[L13656](elarin.md#L13656)|
@@ -10178,10 +14597,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |pumpkin soup|kashutonsenae|[L1794](elarin.md#L1794)|
 |pun|sukes|[L3484](elarin.md#L3484)|
 |punch tool|tuveku|[L10767](elarin.md#L10767)|
+|punctual|lirota|[L15165](elarin.md#L15165)|
+|punctuality|letome|[L15358](elarin.md#L15358)|
 |punctuation|suthisha|[L2057](elarin.md#L2057)|
 |punctuation mistake|suthishavoltek|[L5138](elarin.md#L5138)|
 |punctuation rule|suthishaturetho|[L5135](elarin.md#L5135)|
 |puncture|teneni|[L6738](elarin.md#L6738)|
+|puncture kit|teneninukamo|[L20705](elarin.md#L20705)|
 |pupil (eye)|mithanu|[L6217](elarin.md#L6217)|
 |puppet|riton|[L3443](elarin.md#L3443)|
 |puppet show|ritonnutisham|[L4879](elarin.md#L4879)|
@@ -10191,6 +14613,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |puppeteer|shoshin|[L3445](elarin.md#L3445)|
 |puppy|koravul|[L2473](elarin.md#L2473)|
 |puppy|lininaku|[L2727](elarin.md#L2727)|
+|purchase|veresi|[L16410](elarin.md#L16410)|
 |purée|lathese|[L10300](elarin.md#L10300)|
 |push|nimuko|[L721](elarin.md#L721)|
 |push switch|nimukovokuse|[L14674](elarin.md#L14674)|
@@ -10205,10 +14628,23 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |quail|muthemu|[L10163](elarin.md#L10163)|
 |quail chick|muthemukalaru|[L11590](elarin.md#L11590)|
 |quail egg|muthemulenaun|[L11592](elarin.md#L11592)|
+|qualification|lanasa|[L15109](elarin.md#L15109)|
+|qualification exam|lanasatharuni|[L17357](elarin.md#L17357)|
+|qualified|loseno|[L15422](elarin.md#L15422)|
+|qualify|latoli|[L15202](elarin.md#L15202)|
 |qualifying round|sekani|[L10441](elarin.md#L10441)|
 |qualifying round result|sekaniramome|[L12682](elarin.md#L12682)|
 |qualifying round score|sekanisimenol|[L12683](elarin.md#L12683)|
 |qualifying round winner|sekaniserove|[L12684](elarin.md#L12684)|
+|quality|mevemo|[L15347](elarin.md#L15347)|
+|quality management|mevemokilevo|[L18195](elarin.md#L18195)|
+|quality manager|mevemovesaku|[L16872](elarin.md#L16872)|
+|quality standard|mevemomatera|[L17797](elarin.md#L17797)|
+|quarantine|tuvano|[L16064](elarin.md#L16064)|
+|quarantine hotel|tuvanoturan|[L20198](elarin.md#L20198)|
+|quarantine order|tuvanovuluro|[L20200](elarin.md#L20200)|
+|quarantine period|tuvanovarelu|[L20199](elarin.md#L20199)|
+|quarantine station|tuvanorelai|[L20201](elarin.md#L20201)|
 |quarry|vusur|[L3787](elarin.md#L3787)|
 |quarterfinal|nasulo|[L10439](elarin.md#L10439)|
 |quarterfinal match|nasuloshivare|[L12678](elarin.md#L12678)|
@@ -10221,7 +14657,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |quartz glass|mishamekeshiro|[L13836](elarin.md#L13836)|
 |quartz sand|mishamelishanul|[L11248](elarin.md#L11248)|
 |quartz tube|mishamelikosi|[L13765](elarin.md#L13765)|
+|quash (ruling)|sokito|[L15992](elarin.md#L15992)|
 |quay|eshen|[L3691](elarin.md#L3691)|
+|quay number|eshenliriel|[L20885](elarin.md#L20885)|
+|quay wall|eshentaren|[L20884](elarin.md#L20884)|
 |queen (ruler)|tharan|[L3793](elarin.md#L3793)|
 |queen's gambit|tharansumote|[L8609](elarin.md#L8609)|
 |queen's letter|tharanrima|[L5662](elarin.md#L5662)|
@@ -10232,8 +14671,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |question intonation|toralretika|[L8148](elarin.md#L8148)|
 |question mark|nelashe|[L10681](elarin.md#L10681)|
 |question particle|toralsamose|[L8011](elarin.md#L8011)|
+|questionnaire|kolese|[L15228](elarin.md#L15228)|
 |queue|nulasho|[L1388](elarin.md#L1388)|
 |quiet|sirael|[L461](elarin.md#L461)|
+|quiet carriage|siraeltaviro|[L20398](elarin.md#L20398)|
+|quiet compartment|siraelvinimo|[L20400](elarin.md#L20400)|
+|quiet zone|siraelkasoru|[L20399](elarin.md#L20399)|
 |quietly|silen|[L112](elarin.md#L112)|
 |quill|sukin|[L3540](elarin.md#L3540)|
 |quilt|mosur|[L3279](elarin.md#L3279)|
@@ -10252,8 +14695,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |quinoa porridge|lelonemiruli|[L7059](elarin.md#L7059)|
 |quinoa salad|lelonevarushi|[L7118](elarin.md#L7118)|
 |quiz|nutevul|[L6422](elarin.md#L6422)|
+|quiz answer|nutevulsivan|[L18046](elarin.md#L18046)|
 |quiz answer key|nutevulritemu|[L8248](elarin.md#L8248)|
 |quiz question|nutevultoral|[L8240](elarin.md#L8240)|
+|quiz score|nutevullasuta|[L17913](elarin.md#L17913)|
+|quorum|sukole|[L15545](elarin.md#L15545)|
 |quotation (passage)|lethes|[L3957](elarin.md#L3957)|
 |quote (verb)|shivekol|[L2087](elarin.md#L2087)|
 |rabbit|rivethun|[L2475](elarin.md#L2475)|
@@ -10292,49 +14738,72 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |radiator valve|theluransunalo|[L14047](elarin.md#L14047)|
 |radicchio|lamoshe|[L6013](elarin.md#L6013)|
 |radio|volesh|[L686](elarin.md#L686)|
+|radio advertisement|voleshrunesi|[L19707](elarin.md#L19707)|
+|radio alert|voleshnutamu|[L19925](elarin.md#L19925)|
 |radio amplifier|voleshnashoto|[L14761](elarin.md#L14761)|
+|radio announcer|voleshrumeto|[L19704](elarin.md#L19704)|
 |radio antenna|voleshthonos|[L5874](elarin.md#L5874)|
 |radio audience|voleshtomelu|[L13231](elarin.md#L13231)|
 |radio battery|voleshtevuko|[L14819](elarin.md#L14819)|
 |radio broadcast|voleshnikoko|[L8652](elarin.md#L8652)|
+|radio bulletin|voleshnoruma|[L19708](elarin.md#L19708)|
 |radio circuit|voleshvonan|[L5896](elarin.md#L5896)|
 |radio commentator|voleshrumesu|[L13159](elarin.md#L13159)|
 |radio commercial|voleshsathero|[L13190](elarin.md#L13190)|
 |radio concert|voleshvikole|[L13591](elarin.md#L13591)|
+|radio coverage|voleshraleti|[L19712](elarin.md#L19712)|
 |radio debate|voleshvese|[L13590](elarin.md#L13590)|
+|radio documentary|voleshkerushin|[L19711](elarin.md#L19711)|
 |radio drama|voleshroleni|[L13229](elarin.md#L13229)|
 |radio host|voleshtiren|[L13589](elarin.md#L13589)|
 |radio interview|voleshnuveve|[L8647](elarin.md#L8647)|
 |radio listener|voleshithaku|[L13592](elarin.md#L13592)|
+|radio microphone|voleshmetashu|[L19706](elarin.md#L19706)|
 |radio news|voleshshemur|[L1234](elarin.md#L1234)|
 |radio presenter|voleshroveri|[L13155](elarin.md#L13155)|
 |radio producer|voleshrathule|[L13216](elarin.md#L13216)|
 |radio program|voleshnoshemu|[L13230](elarin.md#L13230)|
 |radio receiver|voleshthureto|[L14829](elarin.md#L14829)|
+|radio recording|voleshverimu|[L19710](elarin.md#L19710)|
+|radio reporter|voleshnosata|[L19705](elarin.md#L19705)|
 |radio script|voleshshanar|[L4913](elarin.md#L4913)|
 |radio show|voleshnutisham|[L13228](elarin.md#L13228)|
+|radio signal|voleshshival|[L19709](elarin.md#L19709)|
 |radio simulcast|voleshrothire|[L13145](elarin.md#L13145)|
 |radio station|voleshrelai|[L14839](elarin.md#L14839)|
+|radio station manager|voleshrelaivesaku|[L19939](elarin.md#L19939)|
+|radio station website|voleshrelaiaveshi|[L19940](elarin.md#L19940)|
 |radio studio|voleshrusulo|[L13443](elarin.md#L13443)|
 |radio transmitter|voleshruketo|[L13227](elarin.md#L13227)|
 |radish|mishathu|[L6002](elarin.md#L6002)|
 |radish pickle|mishathukosuse|[L7209](elarin.md#L7209)|
 |radish salad|mishathuvarushi|[L7110](elarin.md#L7110)|
 |radius|vemovi|[L10977](elarin.md#L10977)|
+|raffle|nimiso|[L15857](elarin.md#L15857)|
+|raffle prize|nimisonituthe|[L19568](elarin.md#L19568)|
+|raffle ticket|nimisolirenai|[L19567](elarin.md#L19567)|
 |raft|vimus|[L3684](elarin.md#L3684)|
 |raft paddle|vimusthaleli|[L9363](elarin.md#L9363)|
 |rafter|lalul|[L3292](elarin.md#L3292)|
 |rag|rishole|[L1293](elarin.md#L1293)|
 |rage|shasum|[L3644](elarin.md#L3644)|
+|rail|vamine|[L16468](elarin.md#L16468)|
 |rail alignment|mikorelvulaso|[L9052](elarin.md#L9052)|
 |rail interchange|shumerimvukulo|[L9650](elarin.md#L9650)|
 |rail itinerary|tavinthanishi|[L9074](elarin.md#L9074)|
+|rail pass|vemeli|[L16103](elarin.md#L16103)|
+|rail pass holder|vemelitusime|[L20368](elarin.md#L20368)|
+|rail pass price|vemelimara|[L20369](elarin.md#L20369)|
+|railbed|turame|[L16107](elarin.md#L16107)|
+|railbed inspection|turametutiki|[L21403](elarin.md#L21403)|
 |railcar|vaneru|[L6910](elarin.md#L6910)|
+|railhead|verali|[L16105](elarin.md#L16105)|
 |railing|lomavo|[L6169](elarin.md#L6169)|
 |railway|shumerim|[L1540](elarin.md#L1540)|
 |railway atlas|shumerimthemusha|[L9057](elarin.md#L9057)|
 |railway barrier|shumerimtovavi|[L14278](elarin.md#L14278)|
 |railway bridge|shumerimnurin|[L2777](elarin.md#L2777)|
+|railway buffer stop|shumerimtavase|[L20394](elarin.md#L20394)|
 |railway culvert|shumerimetire|[L9942](elarin.md#L9942)|
 |railway depot|shumerimthunuko|[L9653](elarin.md#L9653)|
 |railway embankment|shumerimvukathe|[L9720](elarin.md#L9720)|
@@ -10343,6 +14812,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |railway museum|shumerimkethan|[L12538](elarin.md#L12538)|
 |railway operator|shumerimtoseri|[L9690](elarin.md#L9690)|
 |railway overpass|shumerimvasoso|[L9127](elarin.md#L9127)|
+|railway signal box|shumerimvusimo|[L20390](elarin.md#L20390)|
+|railway switchyard|shumerimtukire|[L20395](elarin.md#L20395)|
 |railway terminus|shumerimthosethu|[L9644](elarin.md#L9644)|
 |railway tunnel|tavinthunel|[L1187](elarin.md#L1187)|
 |railway underpass|shumerimtinishe|[L9125](elarin.md#L9125)|
@@ -10351,6 +14822,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |rain barrel|tiraenleni|[L4540](elarin.md#L4540)|
 |rain boot|tiraenthenuka|[L2644](elarin.md#L2644)|
 |rain cloud|tiraenvalai|[L1142](elarin.md#L1142)|
+|rain date|rovola|[L15898](elarin.md#L15898)|
 |rain forecast|tiraentelivu|[L9451](elarin.md#L9451)|
 |rain forest|tiraenloraen|[L11311](elarin.md#L11311)|
 |rain gauge|tiraenvumishu|[L9470](elarin.md#L9470)|
@@ -10366,6 +14838,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |raincoat|tiraenteliar|[L795](elarin.md#L795)|
 |raindrop|tiraensashiron|[L2741](elarin.md#L2741)|
 |rainfall map|tiraentenai|[L11107](elarin.md#L11107)|
+|rainfly|vekali|[L16299](elarin.md#L16299)|
 |rainstorm|tiraenmiraun|[L4229](elarin.md#L4229)|
 |rainwater|tiraentira|[L837](elarin.md#L837)|
 |rainwater cistern|tiraenthoreva|[L9865](elarin.md#L9865)|
@@ -10376,9 +14849,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |raisin cookie|musumulathen|[L7349](elarin.md#L7349)|
 |rake|monol|[L3249](elarin.md#L3249)|
 |rake handle|monolrukina|[L4500](elarin.md#L4500)|
+|rally (gathering)|suranu|[L15692](elarin.md#L15692)|
+|rally crowd|suranunilatu|[L18947](elarin.md#L18947)|
+|rally permit|suranusanire|[L18946](elarin.md#L18946)|
+|rally site|suranusikoshe|[L18944](elarin.md#L18944)|
+|rally speaker|suranumorashan|[L18948](elarin.md#L18948)|
+|rally speech|suranureruti|[L18945](elarin.md#L18945)|
+|rally stage|suranuloshate|[L18949](elarin.md#L18949)|
 |ramekin|latasha|[L6158](elarin.md#L6158)|
 |ramp|shithokul|[L1544](elarin.md#L1544)|
 |ranger|tasosho|[L6938](elarin.md#L6938)|
+|ranking|kunale|[L15250](elarin.md#L15250)|
 |rapids|uthavo|[L6803](elarin.md#L6803)|
 |rappel (descent)|vashiru|[L6754](elarin.md#L6754)|
 |rare|kashise|[L2325](elarin.md#L2325)|
@@ -10399,6 +14880,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |rat|laken|[L3148](elarin.md#L3148)|
 |ratchet|thikota|[L10811](elarin.md#L10811)|
 |ratchet screwdriver|thikotakumelom|[L14414](elarin.md#L14414)|
+|rate (price)|varile|[L16414](elarin.md#L16414)|
+|rate (proportion)|nikore|[L15806](elarin.md#L15806)|
+|ratification|sukesa|[L15555](elarin.md#L15555)|
+|ratify|sinota|[L15962](elarin.md#L15962)|
 |ration|vemus|[L3722](elarin.md#L3722)|
 |ration bag|vemusturi|[L5478](elarin.md#L5478)|
 |rattle (toy)|rolini|[L6521](elarin.md#L6521)|
@@ -10416,44 +14901,94 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |razor blade|netathulumum|[L14368](elarin.md#L14368)|
 |reach|mothei|[L731](elarin.md#L731)|
 |read|lena|[L088](elarin.md#L088)|
+|reader (device)|vorete|[L16421](elarin.md#L16421)|
 |reader (person)|thalirem|[L2229](elarin.md#L2229)|
 |reader (schoolbook)|revonin|[L6467](elarin.md#L6467)|
 |reader comment|thaliremnirola|[L8717](elarin.md#L8717)|
+|reader feedback|thaliremnutota|[L19822](elarin.md#L19822)|
 |reader for beginners|vikatulrevonin|[L8372](elarin.md#L8372)|
+|reader letter|thaliremrima|[L19821](elarin.md#L19821)|
+|reader survey|thaliremreviror|[L19820](elarin.md#L19820)|
 |reader's annotation|thaliremsikothen|[L8444](elarin.md#L8444)|
+|reading (activity)|malisa|[L15078](elarin.md#L15078)|
+|reading (measurement)|tolasi|[L16442](elarin.md#L16442)|
 |reading assessment|lenanuraka|[L8259](elarin.md#L8259)|
 |reading assignment|lenasekoru|[L8242](elarin.md#L8242)|
 |reading benchmark|lenanukarur|[L8265](elarin.md#L8265)|
 |reading chair|lenanavi|[L2688](elarin.md#L2688)|
+|reading class|malisarasose|[L17159](elarin.md#L17159)|
+|reading club|malisarisunon|[L16938](elarin.md#L16938)|
+|reading coach|malisanirelur|[L16554](elarin.md#L16554)|
 |reading comprehension|lenasevoku|[L8298](elarin.md#L8298)|
+|reading course|malisarisate|[L17323](elarin.md#L17323)|
+|reading curriculum|malisaravile|[L17443](elarin.md#L17443)|
 |reading diary|lenasoses|[L5055](elarin.md#L5055)|
+|reading flashcard|malisamuline|[L17506](elarin.md#L17506)|
 |reading fluency|lenaremoto|[L8151](elarin.md#L8151)|
 |reading glasses|lenalithimo|[L7858](elarin.md#L7858)|
 |reading group|lenasorin|[L2686](elarin.md#L2686)|
 |reading lamp|lenanorai|[L2687](elarin.md#L2687)|
+|reading lesson|malisalanel|[L17341](elarin.md#L17341)|
+|reading level|malisakuseto|[L17924](elarin.md#L17924)|
+|reading light|tekano|[L16123](elarin.md#L16123)|
+|reading light switch|tekanovokuse|[L20460](elarin.md#L20460)|
 |reading list|lenalerai|[L1983](elarin.md#L1983)|
+|reading material|malisakurumu|[L18156](elarin.md#L18156)|
+|reading partner|malisasaira|[L16779](elarin.md#L16779)|
 |reading primer|lenanokeker|[L8368](elarin.md#L8368)|
 |reading proficiency|lenanolorer|[L8314](elarin.md#L8314)|
+|reading quiz|malisanutevul|[L17381](elarin.md#L17381)|
 |reading room|lenatorin|[L1917](elarin.md#L1917)|
+|reading score|malisalasuta|[L17915](elarin.md#L17915)|
+|reading session|malisamateme|[L17195](elarin.md#L17195)|
+|reading skill|malisamotoli|[L17971](elarin.md#L17971)|
+|reading specialist|malisalosolu|[L16654](elarin.md#L16654)|
 |reading strategy|lenasanarul|[L8325](elarin.md#L8325)|
+|reading task|malisalisunu|[L18058](elarin.md#L18058)|
+|reading teacher|malisamaren|[L16513](elarin.md#L16513)|
+|reading test|malisatharuni|[L17371](elarin.md#L17371)|
 |reading time|lenavel|[L2689](elarin.md#L2689)|
+|reading tutor|malisashikutem|[L16539](elarin.md#L16539)|
+|reading tutorial|malisaruvuvun|[L17198](elarin.md#L17198)|
+|reading workbook|malisasolonu|[L17448](elarin.md#L17448)|
+|reading worksheet|malisaruresor|[L17487](elarin.md#L17487)|
+|reading workshop|malisaruvome|[L17134](elarin.md#L17134)|
 |ready|turel|[L449](elarin.md#L449)|
 |reality show|neshule|[L10599](elarin.md#L10599)|
 |reality show contestant|neshulenashite|[L13175](elarin.md#L13175)|
 |reality show episode|neshulelothuti|[L13177](elarin.md#L13177)|
 |reality show producer|neshulerathule|[L13176](elarin.md#L13176)|
 |realize|kulisen|[L2075](elarin.md#L2075)|
+|rear (vehicle)|taliru|[L16446](elarin.md#L16446)|
+|rear mudguard|talirueshile|[L20698](elarin.md#L20698)|
+|rear reflector|taliruvorane|[L20702](elarin.md#L20702)|
+|rearview|teralo|[L16232](elarin.md#L16232)|
+|rearview camera|teralonuvare|[L20876](elarin.md#L20876)|
+|rearview mirror|teraloumeko|[L20875](elarin.md#L20875)|
 |reason|karotul|[L2014](elarin.md#L2014)|
 |Reasoning|Elatal|[L018](elarin.md#L018)|
+|reassessment|mireku|[L15275](elarin.md#L15275)|
 |rebar|ireru|[L10702](elarin.md#L10702)|
+|rebate|setisi|[L15650](elarin.md#L15650)|
 |rebel leader|vusamvekaso|[L5750](elarin.md#L5750)|
 |rebel song|vusammeral|[L5749](elarin.md#L5749)|
 |rebellion|vusam|[L3837](elarin.md#L3837)|
+|rebooking|talino|[L16145](elarin.md#L16145)|
+|rebooking fee|talinolisheval|[L20545](elarin.md#L20545)|
+|rebooking option|talinoshitaro|[L20547](elarin.md#L20547)|
+|rebooking request|talinosevamo|[L20546](elarin.md#L20546)|
+|rebroadcast|nemenu|[L15951](elarin.md#L15951)|
 |rebuttal|susete|[L6604](elarin.md#L6604)|
 |rebuttal draft|susetenekin|[L8771](elarin.md#L8771)|
 |recall (memory)|susuthu|[L6443](elarin.md#L6443)|
+|recall (removal vote)|nimoka|[L15675](elarin.md#L15675)|
+|recall campaign|nimokasatesu|[L18926](elarin.md#L18926)|
+|recall election|nimokaaser|[L18925](elarin.md#L18925)|
+|recall petition|nimokavises|[L18924](elarin.md#L18924)|
 |recall test|susuthutharuni|[L8303](elarin.md#L8303)|
+|recall vote|nimokatumer|[L18927](elarin.md#L18927)|
 |receipt|reshanu|[L697](elarin.md#L697)|
+|receipt stub|valuri|[L16156](elarin.md#L16156)|
 |receive|liria|[L482](elarin.md#L482)|
 |receiver|thureto|[L10926](elarin.md#L10926)|
 |reception (party)|sineri|[L10563](elarin.md#L10563)|
@@ -10462,14 +14997,21 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |reception menu|sinerisevikon|[L13059](elarin.md#L13059)|
 |reception room|sineritorin|[L13060](elarin.md#L13060)|
 |receptionist|rimase|[L1487](elarin.md#L1487)|
+|recess (meeting)|solovi|[L15548](elarin.md#L15548)|
+|recess (school)|komuva|[L15145](elarin.md#L15145)|
 |recipe|lorushi|[L1035](elarin.md#L1035)|
 |recipient marker|ta|[L058](elarin.md#L058)|
 |recital|nesin|[L3428](elarin.md#L3428)|
 |recitation|retis|[L3490](elarin.md#L3490)|
 |recite|rumun|[L3491](elarin.md#L3491)|
+|reclaim (baggage)|tekeri|[L16049](elarin.md#L16049)|
+|reclaim counter|tekerishiveso|[L20123](elarin.md#L20123)|
 |recliner|lothale|[L6173](elarin.md#L6173)|
+|recognition (praise)|kutiki|[L15362](elarin.md#L15362)|
 |recognize|kushira|[L910](elarin.md#L910)|
 |recommend|niroshe|[L1721](elarin.md#L1721)|
+|recommendation|musera|[L15416](elarin.md#L15416)|
+|recommendation letter|muserarima|[L17587](elarin.md#L17587)|
 |record (audio)|veshirom|[L887](elarin.md#L887)|
 |record (official)|motiven|[L1468](elarin.md#L1468)|
 |recording (audio)|verimu|[L872](elarin.md#L872)|
@@ -10477,8 +15019,41 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |recording contract|verimuotaru|[L13605](elarin.md#L13605)|
 |recording for dubbing|nuthaluverimu|[L13198](elarin.md#L13198)|
 |recording studio|verimurusulo|[L13447](elarin.md#L13447)|
+|recount|nuvako|[L15668](elarin.md#L15668)|
+|recount deadline|nuvakolasirun|[L18923](elarin.md#L18923)|
+|recount procedure|nuvakokilatu|[L18921](elarin.md#L18921)|
+|recount request|nuvakosevamo|[L18920](elarin.md#L18920)|
+|recount result|nuvakonasamo|[L18922](elarin.md#L18922)|
+|recruit|kumato|[L15449](elarin.md#L15449)|
+|recruit (person)|kutanu|[L15322](elarin.md#L15322)|
+|recruiter|lamutu|[L15317](elarin.md#L15317)|
+|recruitment|karela|[L15405](elarin.md#L15405)|
+|recruitment agency|karelakiseka|[L16967](elarin.md#L16967)|
+|recruitment assistant|karelanathate|[L16575](elarin.md#L16575)|
+|recruitment consultant|karelalesuva|[L16658](elarin.md#L16658)|
+|recruitment coordinator|karelalokuvu|[L16580](elarin.md#L16580)|
+|recruitment department|karelakirolo|[L16953](elarin.md#L16953)|
+|recruitment event|karelalatushil|[L17427](elarin.md#L17427)|
+|recruitment fair|karelativol|[L17102](elarin.md#L17102)|
+|recruitment form|karelavasinol|[L17577](elarin.md#L17577)|
+|recruitment guideline|karelalutila|[L17772](elarin.md#L17772)|
+|recruitment interview|karelanuveve|[L17248](elarin.md#L17248)|
+|recruitment manager|karelavesaku|[L16606](elarin.md#L16606)|
+|recruitment meeting|karelatinal|[L17229](elarin.md#L17229)|
+|recruitment office|karelasoral|[L17031](elarin.md#L17031)|
+|recruitment plan|karelarelan|[L17657](elarin.md#L17657)|
+|recruitment policy|karelashirotu|[L17748](elarin.md#L17748)|
+|recruitment poster|karelasumoki|[L17866](elarin.md#L17866)|
+|recruitment procedure|karelakilatu|[L17759](elarin.md#L17759)|
+|recruitment service|karelatilesha|[L18169](elarin.md#L18169)|
+|recruitment specialist|karelalosolu|[L16648](elarin.md#L16648)|
+|recruitment strategy|karelasanarul|[L18081](elarin.md#L18081)|
+|recruitment team|karelathineru|[L16885](elarin.md#L16885)|
+|recruitment webinar|karelakuseli|[L17209](elarin.md#L17209)|
+|recruitment website|karelaaveshi|[L17861](elarin.md#L17861)|
 |rectifier|thisate|[L10915](elarin.md#L10915)|
 |rectifier diode|thisatethuroti|[L14788](elarin.md#L14788)|
+|recusal|roveso|[L15996](elarin.md#L15996)|
 |recycle (verb)|nuvesom|[L1277](elarin.md#L1277)|
 |recycling|soreku|[L1010](elarin.md#L1010)|
 |recycling bag|sorekuturi|[L2531](elarin.md#L2531)|
@@ -10486,6 +15061,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |recycling center|titute|[L6965](elarin.md#L6965)|
 |recycling collection|sorekuanima|[L9895](elarin.md#L9895)|
 |recycling counter|sorekushiveso|[L2829](elarin.md#L2829)|
+|recycling day|sorekusul|[L19402](elarin.md#L19402)|
+|recycling service|sorekutilesha|[L19403](elarin.md#L19403)|
 |recycling truck|sorekuvokita|[L2830](elarin.md#L2830)|
 |red|rila|[L455](elarin.md#L455)|
 |red ace|rilasotashol|[L8632](elarin.md#L8632)|
@@ -10494,6 +15071,21 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |red hue|rilasaveta|[L8972](elarin.md#L8972)|
 |red marker|rilasalulal|[L8335](elarin.md#L8335)|
 |red wine|rilavesumo|[L7456](elarin.md#L7456)|
+|redaction|ravemo|[L15631](elarin.md#L15631)|
+|redemption (rewards)|venoku|[L16148](elarin.md#L16148)|
+|redemption fee|venokulisheval|[L20564](elarin.md#L20564)|
+|redemption option|venokushitaro|[L20565](elarin.md#L20565)|
+|redemption rate|venokuvarile|[L20563](elarin.md#L20563)|
+|redevelopment|sovoro|[L15758](elarin.md#L15758)|
+|redevelopment agency|sovoronukuli|[L19348](elarin.md#L19348)|
+|redevelopment plan|sovororelan|[L19346](elarin.md#L19346)|
+|redevelopment project|sovorosunar|[L19347](elarin.md#L19347)|
+|redistricting|nomeka|[L15989](elarin.md#L15989)|
+|redistricting commission|nomekasanaso|[L19859](elarin.md#L19859)|
+|redistricting hearing|nomekanevere|[L19861](elarin.md#L19861)|
+|redistricting map|nomekatenai|[L19860](elarin.md#L19860)|
+|redistricting plan|nomekarelan|[L19858](elarin.md#L19858)|
+|redistricting proposal|nomekamelete|[L19862](elarin.md#L19862)|
 |redwood|katame|[L10274](elarin.md#L10274)|
 |redwood forest|katameloraen|[L11318](elarin.md#L11318)|
 |reed|lanu|[L3046](elarin.md#L3046)|
@@ -10513,11 +15105,38 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |reef survey|lishellesoko|[L11451](elarin.md#L11451)|
 |reel|themuru|[L10871](elarin.md#L10871)|
 |reel (fishing)|tothimi|[L6812](elarin.md#L6812)|
+|reentry|toveni|[L16055](elarin.md#L16055)|
+|reentry date|tovenivelir|[L20156](elarin.md#L20156)|
+|reentry permit|tovenisanire|[L20153](elarin.md#L20153)|
+|reentry stamp|tovenitavime|[L20155](elarin.md#L20155)|
+|reentry visa|toveniustari|[L20154](elarin.md#L20154)|
 |referee|shomarem|[L2225](elarin.md#L2225)|
+|referee (job reference)|loreli|[L15321](elarin.md#L15321)|
+|reference (recommendation)|meseve|[L15415](elarin.md#L15415)|
 |reference number|vusholem|[L1471](elarin.md#L1471)|
+|referendum|soneko|[L15671](elarin.md#L15671)|
+|referendum ballot|sonekotemen|[L18898](elarin.md#L18898)|
+|referendum campaign|sonekosatesu|[L18896](elarin.md#L18896)|
+|referendum date|sonekovelir|[L18895](elarin.md#L18895)|
+|referendum debate|sonekovese|[L18899](elarin.md#L18899)|
+|referendum guide|sonekonukonu|[L19888](elarin.md#L19888)|
+|referendum leaflet|sonekonemuthin|[L19886](elarin.md#L19886)|
+|referendum poster|sonekosumoki|[L19887](elarin.md#L19887)|
+|referendum question|sonekotoral|[L18893](elarin.md#L18893)|
+|referendum result|sonekonasamo|[L18897](elarin.md#L18897)|
+|referendum turnout|sonekosokuva|[L18900](elarin.md#L18900)|
+|referendum vote|sonekotumer|[L18894](elarin.md#L18894)|
 |referral (medical)|nashemu|[L1591](elarin.md#L1591)|
+|referral (social services)|satere|[L15639](elarin.md#L15639)|
+|reflection (thought)|lirino|[L15268](elarin.md#L15268)|
 |reflector|vorane|[L6739](elarin.md#L6739)|
+|reform|setele|[L15581](elarin.md#L15581)|
 |refrain|nikur|[L3422](elarin.md#L3422)|
+|refreshment|vaselo|[L16112](elarin.md#L16112)|
+|refreshment cart|vaseloinil|[L20416](elarin.md#L20416)|
+|refreshment kiosk|vaselomashurol|[L20417](elarin.md#L20417)|
+|refreshment service|vaselotilesha|[L20419](elarin.md#L20419)|
+|refreshment voucher|vaselosevota|[L20418](elarin.md#L20418)|
 |refrigerant|vutika|[L10845](elarin.md#L10845)|
 |refrigerant compressor|vutikatinolu|[L14252](elarin.md#L14252)|
 |refrigerator|tureko|[L628](elarin.md#L628)|
@@ -10526,29 +15145,67 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |refrigerator shelf|turekosovika|[L7592](elarin.md#L7592)|
 |refuge (safe place)|ushema|[L6875](elarin.md#L6875)|
 |refugee|emak|[L3834](elarin.md#L3834)|
+|refugee aid|emaktheshuk|[L18619](elarin.md#L18619)|
 |refugee camp|emakshikuva|[L5737](elarin.md#L5737)|
+|refugee center|emaksareli|[L19114](elarin.md#L19114)|
 |refugee family|emaksora|[L5738](elarin.md#L5738)|
+|refugee housing|emakrisevi|[L19115](elarin.md#L19115)|
+|refugee service|emaktilesha|[L19116](elarin.md#L19116)|
+|refugee shelter|emaklareso|[L18618](elarin.md#L18618)|
+|refugee support|emaknureso|[L19117](elarin.md#L19117)|
 |refund|lutevin|[L1409](elarin.md#L1409)|
 |refund (verb)|notulam|[L1446](elarin.md#L1446)|
 |refund amount|lutevinsheramo|[L2873](elarin.md#L2873)|
 |refund policy|lutevinshirotu|[L2871](elarin.md#L2871)|
 |refund request|lutevinsevamo|[L2872](elarin.md#L2872)|
+|refundable|viluru|[L16136](elarin.md#L16136)|
+|refundable booking|vilurukoshem|[L20510](elarin.md#L20510)|
+|refundable deposit|vilurunasoshi|[L20511](elarin.md#L20511)|
+|refundable fare|viluruvara|[L20509](elarin.md#L20509)|
+|refundable ticket|vilurulirenai|[L20508](elarin.md#L20508)|
 |refuse|rometha|[L900](elarin.md#L900)|
 |region|tokinul|[L2485](elarin.md#L2485)|
+|regional|vinumi|[L16427](elarin.md#L16427)|
 |regional accent|tokinultilusho|[L5305](elarin.md#L5305)|
+|regional rail pass|vinumivemeli|[L20370](elarin.md#L20370)|
 |register (language)|satutal|[L6395](elarin.md#L6395)|
+|register (official list)|ramaku|[L15587](elarin.md#L15587)|
 |register (sign up)|shimuvo|[L1458](elarin.md#L1458)|
 |register shift|satutalvaira|[L8162](elarin.md#L8162)|
+|registrar|risota|[L15567](elarin.md#L15567)|
+|registrar (academic)|kesuru|[L15132](elarin.md#L15132)|
+|registrar office|risotasoral|[L18577](elarin.md#L18577)|
+|registrar seal|risotarekisa|[L18578](elarin.md#L18578)|
+|registration|monomo|[L15016](elarin.md#L15016)|
+|registration confirmation|monomosumolo|[L18041](elarin.md#L18041)|
+|registration date|monomovelir|[L17880](elarin.md#L17880)|
+|registration deadline|monomolasirun|[L17872](elarin.md#L17872)|
+|registration fee|monomolisheval|[L17929](elarin.md#L17929)|
+|registration form|monomovasinol|[L17569](elarin.md#L17569)|
+|registration number|monomoliriel|[L17949](elarin.md#L17949)|
+|registration office|monomosoral|[L18662](elarin.md#L18662)|
+|registration procedure|monomokilatu|[L17757](elarin.md#L17757)|
+|registry|nirevu|[L15586](elarin.md#L15586)|
+|registry clerk|nirevumathoshu|[L18587](elarin.md#L18587)|
+|registry fee|nirevulisheval|[L18588](elarin.md#L18588)|
+|registry office|nirevusoral|[L18586](elarin.md#L18586)|
+|registry record|nirevumotiven|[L18589](elarin.md#L18589)|
 |regret (noun)|namem|[L3640](elarin.md#L3640)|
 |regret (verb)|neshothun|[L2070](elarin.md#L2070)|
 |regular (recurring)|rosena|[L1744](elarin.md#L1744)|
+|regulation|nokaru|[L15915](elarin.md#L15915)|
 |regulator|thirume|[L10916](elarin.md#L10916)|
+|rehabilitation|nemalo|[L15810](elarin.md#L15810)|
+|rehabilitation center|nemalosareli|[L19129](elarin.md#L19129)|
+|rehabilitation clinic|nemaloolerun|[L19131](elarin.md#L19131)|
+|rehabilitation service|nemalotilesha|[L19130](elarin.md#L19130)|
 |rehearsal|soras|[L3429](elarin.md#L3429)|
 |rehearsal room|sorastorin|[L13324](elarin.md#L13324)|
 |rehearsal schedule|sorasviloku|[L13325](elarin.md#L13325)|
 |rehearsal time|sorasvel|[L13326](elarin.md#L13326)|
 |rehearse|lunokan|[L2179](elarin.md#L2179)|
 |reign|ashes|[L3804](elarin.md#L3804)|
+|reimburse|levuso|[L15478](elarin.md#L15478)|
 |rein|tokan|[L3714](elarin.md#L3714)|
 |reindeer|luvuno|[L10134](elarin.md#L10134)|
 |reindeer antler|luvunomashur|[L11721](elarin.md#L11721)|
@@ -10557,6 +15214,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |reindeer herder|luvunotovati|[L11798](elarin.md#L11798)|
 |reindeer migration|luvunomakive|[L11407](elarin.md#L11407)|
 |reject (application)|voseku|[L1717](elarin.md#L1717)|
+|rejection|keneme|[L15411](elarin.md#L15411)|
+|rejection email|kenemesiram|[L17605](elarin.md#L17605)|
+|rejection letter|kenemerima|[L17590](elarin.md#L17590)|
 |relationship|votalu|[L2243](elarin.md#L2243)|
 |relative (family)|lovemun|[L2189](elarin.md#L2189)|
 |relative clause end|tau|[L1258](elarin.md#L1258)|
@@ -10574,6 +15234,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |relay station|tavusarelai|[L14840](elarin.md#L14840)|
 |relay switch|tavusavokuse|[L14681](elarin.md#L14681)|
 |relay team|vatherthineru|[L5912](elarin.md#L5912)|
+|release (publication)|soruti|[L15938](elarin.md#L15938)|
+|reliability|limala|[L15352](elarin.md#L15352)|
 |reliable|sashuthi|[L2310](elarin.md#L2310)|
 |relic|numoshi|[L10351](elarin.md#L10351)|
 |relic box|numoshisorna|[L12384](elarin.md#L12384)|
@@ -10584,32 +15246,113 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |relief group|theshuksorin|[L5827](elarin.md#L5827)|
 |relief package|theshukshosunil|[L5829](elarin.md#L5829)|
 |relieved|ineshu|[L1065](elarin.md#L1065)|
+|religious|vorimi|[L16488](elarin.md#L16488)|
+|religious pilgrimage site|vorimivusamo|[L21315](elarin.md#L21315)|
 |relish (condiment)|lelola|[L6039](elarin.md#L6039)|
+|relocate (someone)|ramete|[L15974](elarin.md#L15974)|
+|relocation|nivame|[L15762](elarin.md#L15762)|
+|relocation allowance|nivamerusonu|[L19344](elarin.md#L19344)|
+|relocation grant|nivamethikir|[L19341](elarin.md#L19341)|
+|relocation notice|nivamesuvalu|[L19345](elarin.md#L19345)|
+|relocation plan|nivamerelan|[L19342](elarin.md#L19342)|
+|relocation service|nivametilesha|[L19343](elarin.md#L19343)|
 |remain|sera|[L118](elarin.md#L118)|
 |remember|mesir|[L507](elarin.md#L507)|
+|remembrance|satuse|[L15868](elarin.md#L15868)|
 |remind|viramu|[L904](elarin.md#L904)|
 |reminder|limathul|[L1483](elarin.md#L1483)|
+|reminder email|limathulsiram|[L17603](elarin.md#L17603)|
+|remittance|volore|[L16073](elarin.md#L16073)|
+|remittance fee|volorelisheval|[L20236](elarin.md#L20236)|
+|remittance receipt|volorereshanu|[L20237](elarin.md#L20237)|
+|remittance service|voloretilesha|[L20238](elarin.md#L20238)|
 |remorse|neshen|[L3637](elarin.md#L3637)|
+|remote (work)|kivake|[L15429](elarin.md#L15429)|
+|remote employee|kivakesavokun|[L16722](elarin.md#L16722)|
+|remote worker|kivakekamoti|[L16731](elarin.md#L16731)|
 |removal (transport)|teshama|[L6949](elarin.md#L6949)|
 |remove|saverol|[L1363](elarin.md#L1363)|
 |renew|lethuko|[L1456](elarin.md#L1456)|
+|renewal|soteve|[L15617](elarin.md#L15617)|
+|renewal application|soteveshunori|[L20591](elarin.md#L20591)|
+|renewal fee|sotevelisheval|[L20589](elarin.md#L20589)|
+|renewal form|sotevevasinol|[L20590](elarin.md#L20590)|
+|renovate|sotoko|[L15975](elarin.md#L15975)|
+|renovation|resuni|[L15761](elarin.md#L15761)|
+|renovation grant|resunithikir|[L19331](elarin.md#L19331)|
+|renovation permit|resunisanire|[L19330](elarin.md#L19330)|
+|renovation plan|resunirelan|[L19332](elarin.md#L19332)|
+|renovation project|resunisunar|[L19333](elarin.md#L19333)|
+|renovation work|resunikela|[L19334](elarin.md#L19334)|
 |rent (as tenant)|nathira|[L707](elarin.md#L707)|
 |rent (payment)|rilutal|[L1429](elarin.md#L1429)|
+|rent agreement|rilutalshosanu|[L19249](elarin.md#L19249)|
+|rent arrears|rilutalnolanu|[L19248](elarin.md#L19248)|
+|rent bill|rilutalnukito|[L19253](elarin.md#L19253)|
+|rent control|sukene|[L15750](elarin.md#L15750)|
+|rent control board|sukeneresele|[L19899](elarin.md#L19899)|
+|rent control law|sukenetotim|[L19898](elarin.md#L19898)|
+|rent control ordinance|sukenerosivo|[L19900](elarin.md#L19900)|
+|rent dispute|rilutalronomi|[L19250](elarin.md#L19250)|
+|rent limit|rilutalnukola|[L19251](elarin.md#L19251)|
+|rent notice|rilutalsuvalu|[L19252](elarin.md#L19252)|
+|rent payment|rilutalrushelim|[L19245](elarin.md#L19245)|
+|rent receipt|rilutalreshanu|[L19246](elarin.md#L19246)|
+|rent subsidy|rilutalroseva|[L19247](elarin.md#L19247)|
+|rent voucher|rilutalsevota|[L19254](elarin.md#L19254)|
 |rental (service)|thulako|[L6947](elarin.md#L6947)|
+|rental agreement|vinore|[L16225](elarin.md#L16225)|
+|rental agreement copy|vinorethemason|[L20850](elarin.md#L20850)|
+|rental agreement number|vinoreliriel|[L20851](elarin.md#L20851)|
+|rental convertible|thulakotelune|[L20645](elarin.md#L20645)|
 |rental fee|thulakolisheval|[L9914](elarin.md#L9914)|
+|rental hatchback|thulakovukasi|[L20643](elarin.md#L20643)|
+|rental sedan|thulakotikasi|[L20641](elarin.md#L20641)|
+|reopening|ruteko|[L15900](elarin.md#L15900)|
+|reopening ceremony|rutekotileko|[L19937](elarin.md#L19937)|
+|reopening date|rutekovelir|[L19936](elarin.md#L19936)|
+|reopening notice|rutekosuvalu|[L19938](elarin.md#L19938)|
 |repair|savirun|[L522](elarin.md#L522)|
 |repair bench|savirunshiroman|[L14485](elarin.md#L14485)|
+|repair bill|savirunnukito|[L19358](elarin.md#L19358)|
+|repair fund|savirunvusu|[L19356](elarin.md#L19356)|
+|repair grant|savirunthikir|[L19360](elarin.md#L19360)|
 |repair mortar|savirunthishik|[L13803](elarin.md#L13803)|
+|repair request|savirunsevamo|[L19357](elarin.md#L19357)|
+|repair service|saviruntilesha|[L19359](elarin.md#L19359)|
 |repair shop|savirunserai|[L9919](elarin.md#L9919)|
 |repair tool|savirunsonutam|[L14482](elarin.md#L14482)|
+|repair work|savirunkela|[L19361](elarin.md#L19361)|
+|repatriation|vumile|[L16075](elarin.md#L16075)|
+|repatriation assistance|vumilevenamu|[L20247](elarin.md#L20247)|
+|repatriation cost|vumiletenaru|[L20246](elarin.md#L20246)|
+|repatriation flight|vumileaertal|[L20245](elarin.md#L20245)|
 |repay|shonure|[L1441](elarin.md#L1441)|
+|repeal|rasuku|[L15540](elarin.md#L15540)|
+|repeal (verb)|sinolo|[L15961](elarin.md#L15961)|
 |repeat|suvan|[L547](elarin.md#L547)|
 |repetition|suver|[L3479](elarin.md#L3479)|
 |rephrase|soshemi|[L2083](elarin.md#L2083)|
 |replace|sothushi|[L1362](elarin.md#L1362)|
+|replacement (person)|lisoru|[L15332](elarin.md#L15332)|
+|replacement (travel)|tavemu|[L16354](elarin.md#L16354)|
+|replacement boarding pass|tavemutaluso|[L20054](elarin.md#L20054)|
+|replacement bus|tavemunoka|[L21350](elarin.md#L21350)|
+|replacement claim tag|tavemutunali|[L20101](elarin.md#L20101)|
+|replacement flight|tavemuaertal|[L21352](elarin.md#L21352)|
+|replacement keycard|tavemuvumano|[L21083](elarin.md#L21083)|
+|replacement service|tavemutilesha|[L21353](elarin.md#L21353)|
+|replacement ticket|tavemulirenai|[L21351](elarin.md#L21351)|
 |replay|kurethim|[L889](elarin.md#L889)|
 |reply (noun)|soneshi|[L1481](elarin.md#L1481)|
 |report (noun)|kinova|[L689](elarin.md#L689)|
+|report (verb)|kameki|[L15465](elarin.md#L15465)|
+|report summary|kinovamukoma|[L17818](elarin.md#L17818)|
+|reporter|nosata|[L15920](elarin.md#L15920)|
+|reporter interview|nosatanuveve|[L19678](elarin.md#L19678)|
+|reporter question|nosatatoral|[L19679](elarin.md#L19679)|
+|representation (political)|nirolu|[L15717](elarin.md#L15717)|
+|representative (delegate)|karomo|[L15336](elarin.md#L15336)|
 |representative (elected)|vashul|[L3870](elarin.md#L3870)|
 |reprint (noun)|suvume|[L6483](elarin.md#L6483)|
 |reprint date|suvumevelir|[L8419](elarin.md#L8419)|
@@ -10621,8 +15364,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |request (noun)|sevamo|[L1480](elarin.md#L1480)|
 |request (verb)|lakosun|[L1713](elarin.md#L1713)|
 |request for clarification|neteresevamo|[L8773](elarin.md#L8773)|
+|request form|sevamovasinol|[L17578](elarin.md#L17578)|
 |require|rovatu|[L1718](elarin.md#L1718)|
 |requirement|nilavel|[L1473](elarin.md#L1473)|
+|rerouting|tenori|[L16350](elarin.md#L16350)|
+|rerouting notice|tenorimiseru|[L21339](elarin.md#L21339)|
+|rerouting request|tenorisevamo|[L21340](elarin.md#L21340)|
 |rerun|namashi|[L10603](elarin.md#L10603)|
 |rerun schedule|namashiviloku|[L13186](elarin.md#L13186)|
 |reschedule|thelatin|[L1460](elarin.md#L1460)|
@@ -10643,44 +15390,178 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |rescue tent|rushetiromusil|[L9307](elarin.md#L9307)|
 |rescue toboggan|rushetithatharu|[L9426](elarin.md#L9426)|
 |rescue winch|rushetivulose|[L9356](elarin.md#L9356)|
+|research|lutevi|[L15082](elarin.md#L15082)|
+|research analyst|lutevikarunu|[L16862](elarin.md#L16862)|
+|research assignment|lutevisekoru|[L17528](elarin.md#L17528)|
+|research assistant|lutevinathate|[L16566](elarin.md#L16566)|
+|research award|lutevirokusho|[L18141](elarin.md#L18141)|
+|research budget|lutevileravom|[L17944](elarin.md#L17944)|
+|research colleague|lutevithivolem|[L16823](elarin.md#L16823)|
+|research committee|luteviturim|[L16902](elarin.md#L16902)|
+|research conference|lutevimisiri|[L17111](elarin.md#L17111)|
+|research coordinator|lutevilokuvu|[L16590](elarin.md#L16590)|
+|research council|lutevithakel|[L16923](elarin.md#L16923)|
+|research department|lutevikirolo|[L16944](elarin.md#L16944)|
+|research director|lutevilanera|[L16599](elarin.md#L16599)|
+|research discussion|lutevimakeni|[L17276](elarin.md#L17276)|
+|research essay|luteviniker|[L17535](elarin.md#L17535)|
+|research exhibition|lutevikulase|[L17107](elarin.md#L17107)|
+|research experience|lutevimaveta|[L18011](elarin.md#L18011)|
+|research folder|lutevimasher|[L17840](elarin.md#L17840)|
+|research group|lutevisorin|[L16931](elarin.md#L16931)|
+|research institute|lutevilutere|[L17008](elarin.md#L17008)|
+|research intern|lutevinivotal|[L16829](elarin.md#L16829)|
+|research internship|lutevilimasi|[L17391](elarin.md#L17391)|
+|research interview|lutevinuveve|[L17246](elarin.md#L17246)|
+|research journal|lutevinenovur|[L17823](elarin.md#L17823)|
+|research laboratory|lutevikanusa|[L17044](elarin.md#L17044)|
+|research leader|lutevivekaso|[L16701](elarin.md#L16701)|
+|research librarian|luteviletisa|[L16636](elarin.md#L16636)|
+|research library|lutevimuneko|[L17038](elarin.md#L17038)|
+|research meeting|lutevitinal|[L17231](elarin.md#L17231)|
+|research mentor|lutevivoremum|[L16559](elarin.md#L16559)|
+|research method|lutevikavela|[L18076](elarin.md#L18076)|
+|research objective|lutevinamirel|[L17984](elarin.md#L17984)|
+|research opportunity|lutevimalata|[L17962](elarin.md#L17962)|
+|research partner|lutevisaira|[L16775](elarin.md#L16775)|
+|research plan|lutevirelan|[L17656](elarin.md#L17656)|
+|research portfolio|lutevirumoman|[L17827](elarin.md#L17827)|
+|research poster|lutevisumoki|[L17867](elarin.md#L17867)|
+|research presentation|lutevilenatu|[L17261](elarin.md#L17261)|
+|research problem|lutevikoshasem|[L18051](elarin.md#L18051)|
+|research professor|lutevikovela|[L16527](elarin.md#L16527)|
+|research progress|lutevisoluson|[L17998](elarin.md#L17998)|
+|research project|lutevisunar|[L18059](elarin.md#L18059)|
+|research proposal|lutevimelete|[L17646](elarin.md#L17646)|
+|research quality|lutevimevemo|[L18008](elarin.md#L18008)|
+|research question|lutevitoral|[L18044](elarin.md#L18044)|
+|research questionnaire|lutevikolese|[L17696](elarin.md#L17696)|
+|research report|lutevikinova|[L17541](elarin.md#L17541)|
+|research resource|lutevimelene|[L18152](elarin.md#L18152)|
+|research result|lutevilatoki|[L17911](elarin.md#L17911)|
+|research roundtable|lutevilatovu|[L17221](elarin.md#L17221)|
+|research scholarship|lutevithiram|[L18133](elarin.md#L18133)|
+|research seminar|lutevirusili|[L17121](elarin.md#L17121)|
+|research site|lutevisikoshe|[L17099](elarin.md#L17099)|
+|research skill|lutevimotoli|[L17973](elarin.md#L17973)|
+|research student|luteviselin|[L16756](elarin.md#L16756)|
+|research summary|lutevimukoma|[L17817](elarin.md#L17817)|
+|research supervisor|lutevikimono|[L16628](elarin.md#L16628)|
+|research symposium|lutevikotere|[L17203](elarin.md#L17203)|
+|research team|lutevithineru|[L16886](elarin.md#L16886)|
+|research technician|lutevikisome|[L16668](elarin.md#L16668)|
+|research topic|lutevirumival|[L18068](elarin.md#L18068)|
+|research university|lutevishukamo|[L17002](elarin.md#L17002)|
+|research webinar|lutevikuseli|[L17210](elarin.md#L17210)|
+|research workshop|luteviruvome|[L17135](elarin.md#L17135)|
+|researcher|munuve|[L15134](elarin.md#L15134)|
 |resentment|rethol|[L3643](elarin.md#L3643)|
 |reservation|koshem|[L570](elarin.md#L570)|
 |reservation cancellation|koshemateme|[L9701](elarin.md#L9701)|
 |reserve|shoven|[L703](elarin.md#L703)|
 |reserve (protected area)|lelaso|[L10096](elarin.md#L10096)|
 |reservoir|thilevo|[L6958](elarin.md#L6958)|
+|resettlement|satunu|[L15763](elarin.md#L15763)|
+|resettlement fund|satunuvusu|[L19351](elarin.md#L19351)|
+|resettlement policy|satunushirotu|[L19349](elarin.md#L19349)|
+|resettlement project|satunusunar|[L19350](elarin.md#L19350)|
+|residence (home)|rukuvu|[L15753](elarin.md#L15753)|
+|residency|saluni|[L15589](elarin.md#L15589)|
+|residency application|salunishunori|[L20176](elarin.md#L20176)|
+|residency card|salunikarel|[L20175](elarin.md#L20175)|
+|residency certificate|salunithumosham|[L18607](elarin.md#L18607)|
+|residency permit|salunisanire|[L18604](elarin.md#L18604)|
+|residency proof|salunikuriton|[L18606](elarin.md#L18606)|
+|residency requirement|saluninilavel|[L18605](elarin.md#L18605)|
 |resident|tithon|[L3840](elarin.md#L3840)|
+|resident complaint|tithonlunavo|[L18545](elarin.md#L18545)|
+|resident group|tithonsorin|[L18543](elarin.md#L18543)|
+|resident meeting|tithontinal|[L18542](elarin.md#L18542)|
+|resident petition|tithonvises|[L18544](elarin.md#L18544)|
+|resident survey|tithonreviror|[L18546](elarin.md#L18546)|
+|residential|vonosi|[L16482](elarin.md#L16482)|
+|residential suburb|vonositaron|[L21270](elarin.md#L21270)|
 |residents' association|tithonotol|[L5797](elarin.md#L5797)|
+|resign|likeve|[L15452](elarin.md#L15452)|
+|resignation|karisa|[L15395](elarin.md#L15395)|
+|resignation date|karisavelir|[L19868](elarin.md#L19868)|
+|resignation form|karisavasinol|[L17576](elarin.md#L17576)|
+|resignation letter|karisarima|[L17592](elarin.md#L17592)|
+|resignation speech|karisareruti|[L19867](elarin.md#L19867)|
 |resin|losan|[L3066](elarin.md#L3066)|
 |resistance meter|avoretikuto|[L14183](elarin.md#L14183)|
 |resistor|thoniri|[L10906](elarin.md#L10906)|
+|resolution (formal decision)|sivero|[L15543](elarin.md#L15543)|
 |resolution (story)|riluvul|[L6617](elarin.md#L6617)|
+|resolution draft|siveronekin|[L18515](elarin.md#L18515)|
 |resolution of a story conflict|rosherriluvul|[L8809](elarin.md#L8809)|
 |resolution scene|riluvultimevo|[L8811](elarin.md#L8811)|
+|resolution text|siverosarimen|[L18516](elarin.md#L18516)|
+|resolution vote|siverotumer|[L18517](elarin.md#L18517)|
+|resolve (dispute)|kimiso|[L15482](elarin.md#L15482)|
+|resort|vanaki|[L16249](elarin.md#L16249)|
+|resort hotel|vanakituran|[L20949](elarin.md#L20949)|
+|resort map|vanakitenai|[L20950](elarin.md#L20950)|
+|resort shuttle|vanakithokona|[L20951](elarin.md#L20951)|
+|resource|melene|[L15242](elarin.md#L15242)|
 |respect (verb)|masheko|[L2067](elarin.md#L2067)|
+|respite (caregiving break)|nekoma|[L15811](elarin.md#L15811)|
+|respite care|nekomanetile|[L19134](elarin.md#L19134)|
+|respite center|nekomasareli|[L19133](elarin.md#L19133)|
+|respite service|nekomatilesha|[L19132](elarin.md#L19132)|
+|respondent|sivosi|[L15934](elarin.md#L15934)|
+|response (survey)|sanamu|[L15935](elarin.md#L15935)|
+|responsibility|lovare|[L15339](elarin.md#L15339)|
 |responsible|serushi|[L2311](elarin.md#L2311)|
 |rest|sumi|[L206](elarin.md#L206)|
 |rest (music)|rurun|[L3374](elarin.md#L3374)|
 |rest area|vashamu|[L6721](elarin.md#L6721)|
+|rest area exit|vashamuoshita|[L20733](elarin.md#L20733)|
+|rest area map|vashamutenai|[L20734](elarin.md#L20734)|
+|rest area toilet|vashamukushan|[L20735](elarin.md#L20735)|
 |restart|likotum|[L2096](elarin.md#L2096)|
 |restaurant|temuro|[L576](elarin.md#L576)|
 |restaurant bill|temuronukito|[L1950](elarin.md#L1950)|
 |restaurant reservation|temurokoshem|[L1949](elarin.md#L1949)|
 |restoration (ecology)|kethate|[L10098](elarin.md#L10098)|
+|restricted|votelu|[L16363](elarin.md#L16363)|
+|restricted access|votelutamuvu|[L21382](elarin.md#L21382)|
+|restricted airspace|votelutanavo|[L19997](elarin.md#L19997)|
+|restricted area|votelutamevo|[L21381](elarin.md#L21381)|
+|restricted zone|votelukasoru|[L21383](elarin.md#L21383)|
+|restriction|selaki|[L15622](elarin.md#L15622)|
+|resubmit|matoni|[L15173](elarin.md#L15173)|
+|result|latoki|[L15249](elarin.md#L15249)|
+|result (outcome)|nasamo|[L15953](elarin.md#L15953)|
 |result (sport)|ramome|[L10458](elarin.md#L10458)|
 |resume|misalu|[L2094](elarin.md#L2094)|
+|resumption (service)|tavoli|[L16353](elarin.md#L16353)|
+|resumption date|tavolivelir|[L21348](elarin.md#L21348)|
+|retake (exam)|lamora|[L15174](elarin.md#L15174)|
+|retake (noun)|kotari|[L15276](elarin.md#L15276)|
 |retell|shenas|[L3535](elarin.md#L3535)|
 |retention (memory)|nimema|[L6444](elarin.md#L6444)|
 |retention test|nimematharuni|[L8306](elarin.md#L8306)|
+|retire|lonaku|[L15453](elarin.md#L15453)|
+|retiree|mavulo|[L15333](elarin.md#L15333)|
 |retirement|risashe|[L10578](elarin.md#L10578)|
+|retirement age|risashetekashu|[L19061](elarin.md#L19061)|
+|retirement benefit|risashemeveko|[L18088](elarin.md#L18088)|
+|retirement fund|risashevusu|[L19063](elarin.md#L19063)|
 |retirement gift|risashesakithu|[L13095](elarin.md#L13095)|
+|retirement home|risashelar|[L19062](elarin.md#L19062)|
+|retirement income|risashenokeli|[L19064](elarin.md#L19064)|
 |retirement party|risashetuvola|[L13094](elarin.md#L13094)|
 |retirement speech|risashereruti|[L13096](elarin.md#L13096)|
 |retraction|nonike|[L6611](elarin.md#L6611)|
 |retraction notice|nonikerasusar|[L8792](elarin.md#L8792)|
+|retraining|mivena|[L15215](elarin.md#L15215)|
 |return|renael|[L105](elarin.md#L105)|
 |return (goods)|vushane|[L1448](elarin.md#L1448)|
 |return course|renaelumane|[L9016](elarin.md#L9016)|
+|return leg|vaname|[L16130](elarin.md#L16130)|
+|return leg booking|vanamekoshem|[L20488](elarin.md#L20488)|
+|return leg ticket|vanamelirenai|[L20487](elarin.md#L20487)|
 |return route|renaeltukano|[L5519](elarin.md#L5519)|
 |return voyage|renaelthuril|[L5386](elarin.md#L5386)|
 |reunion|thavito|[L2257](elarin.md#L2257)|
@@ -10692,13 +15573,25 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |revelation|ronerar|[L6620](elarin.md#L6620)|
 |revelation chapter|ronerarvatiron|[L8820](elarin.md#L8820)|
 |revelation scene|ronerartimevo|[L8818](elarin.md#L8818)|
+|revenue|sukase|[L15642](elarin.md#L15642)|
+|revenue report|sukasekinova|[L18717](elarin.md#L18717)|
 |reverse (vehicle)|sherona|[L1567](elarin.md#L1567)|
 |review (critique)|sithare|[L10671](elarin.md#L10671)|
+|review (official examination)|rakura|[L15658](elarin.md#L15658)|
 |review (study)|shosuvam|[L2097](elarin.md#L2097)|
+|review committee|shosuvamturim|[L16905](elarin.md#L16905)|
+|review meeting|shosuvamtinal|[L17226](elarin.md#L17226)|
+|review panel|shosuvammavane|[L16913](elarin.md#L16913)|
+|review session|shosuvammateme|[L17189](elarin.md#L17189)|
+|revise (edit)|mirevi|[L15171](elarin.md#L15171)|
 |revision|nutum|[L3558](elarin.md#L3558)|
+|revocation|nomilu|[L15618](elarin.md#L15618)|
+|revoke|rotomo|[L15967](elarin.md#L15967)|
 |revue (show)|relathi|[L10636](elarin.md#L10636)|
 |revue costume|relathishetel|[L13276](elarin.md#L13276)|
 |revue song|relathimeral|[L13277](elarin.md#L13277)|
+|reward (verb)|malise|[L15479](elarin.md#L15479)|
+|rezoning|narutu|[L15759](elarin.md#L15759)|
 |rhetoric|nivele|[L10393](elarin.md#L10393)|
 |rhetoric exercise|nivelekomavem|[L12507](elarin.md#L12507)|
 |rhetoric lesson|nivelelanel|[L12505](elarin.md#L12505)|
@@ -10763,9 +15656,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |rice wine|selunvesumo|[L4651](elarin.md#L4651)|
 |rice yield|selunkevalo|[L11897](elarin.md#L11897)|
 |rickshaw|valeku|[L6888](elarin.md#L6888)|
+|rickshaw driver|valekurathelu|[L20656](elarin.md#L20656)|
+|rickshaw ride|valekulimuvan|[L20655](elarin.md#L20655)|
 |riddle|nethan|[L3486](elarin.md#L3486)|
 |ride (animal)|tethulin|[L2159](elarin.md#L2159)|
 |ride (noun)|limuvan|[L1553](elarin.md#L1553)|
+|rideshare|tisale|[L16157](elarin.md#L16157)|
+|rideshare app|tisalelitoku|[L20603](elarin.md#L20603)|
+|rideshare driver|tisalerathelu|[L20604](elarin.md#L20604)|
+|rideshare fare|tisalevara|[L20606](elarin.md#L20606)|
+|rideshare pickup|tisaletalivu|[L20607](elarin.md#L20607)|
+|rideshare service|tisaletilesha|[L20605](elarin.md#L20605)|
 |ridge|kevar|[L3102](elarin.md#L3102)|
 |ridge ascent|kevarthevosha|[L9159](elarin.md#L9159)|
 |ridge bivouac|kevarteshera|[L9262](elarin.md#L9262)|
@@ -10782,6 +15683,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |right alignment|torasukakur|[L8496](elarin.md#L8496)|
 |right parenthesis|torarithovi|[L13360](elarin.md#L13360)|
 |right to vote|tumeromor|[L5798](elarin.md#L5798)|
+|right turn signal|toravukori|[L20874](elarin.md#L20874)|
 |rigid|vireve|[L10956](elarin.md#L10956)|
 |rigid conduit|virevethuvuki|[L14264](elarin.md#L14264)|
 |rigid coupling|vireveotuva|[L14085](elarin.md#L14085)|
@@ -10795,6 +15697,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |ring (jewelry)|noshime|[L10556](elarin.md#L10556)|
 |ring bearer|nothalo|[L10565](elarin.md#L10565)|
 |ring bearer's pillow|nothalorani|[L13062](elarin.md#L13062)|
+|ring road|tilame|[L16191](elarin.md#L16191)|
+|ring road junction|tilametothum|[L20722](elarin.md#L20722)|
+|ring road traffic|tilamemavoti|[L20723](elarin.md#L20723)|
 |ringtone|nuseler|[L6581](elarin.md#L6581)|
 |ringtone melody|nuselerthalomi|[L8703](elarin.md#L8703)|
 |ringtone volume|nuselerlusavi|[L8704](elarin.md#L8704)|
@@ -10804,7 +15709,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |ripple|meren|[L3137](elarin.md#L3137)|
 |rise|tiria|[L472](elarin.md#L472)|
 |riser|ituro|[L10747](elarin.md#L10747)|
+|risk (noun)|melosi|[L15380](elarin.md#L15380)|
 |risk (verb)|suvetham|[L2150](elarin.md#L2150)|
+|risk assessment|melosinuraka|[L17366](elarin.md#L17366)|
+|risk management|melosikilevo|[L18194](elarin.md#L18194)|
 |risotto|lumashe|[L6082](elarin.md#L6082)|
 |rite|sasir|[L3599](elarin.md#L3599)|
 |ritual|retur|[L3598](elarin.md#L3598)|
@@ -10819,9 +15727,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |river barge|liraentuthar|[L5371](elarin.md#L5371)|
 |river basin|liraenesur|[L11299](elarin.md#L11299)|
 |river bed|liraensima|[L11290](elarin.md#L11290)|
+|river border crossing|liraentimolu|[L20261](elarin.md#L20261)|
 |river bridge|liraennurin|[L4139](elarin.md#L4139)|
 |river channel|liraenuvun|[L5418](elarin.md#L5418)|
 |river clay|liraenkumo|[L4188](elarin.md#L4188)|
+|river cruise|liraentukuro|[L20911](elarin.md#L20911)|
 |river current|liraenlunar|[L4196](elarin.md#L4196)|
 |river delta|liraenloshal|[L4136](elarin.md#L4136)|
 |river depth|liraenkunolo|[L11176](elarin.md#L11176)|
@@ -10829,6 +15739,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |river eddy|liraenthatoshe|[L9377](elarin.md#L9377)|
 |river embankment|liraenvukathe|[L9721](elarin.md#L9721)|
 |river erosion|liraentaveto|[L11545](elarin.md#L11545)|
+|river ferryman|liraentamake|[L20934](elarin.md#L20934)|
 |river fish|liraentori|[L1144](elarin.md#L1144)|
 |river flood|liraenletun|[L11541](elarin.md#L11541)|
 |river fog|liraenrumekan|[L4223](elarin.md#L4223)|
@@ -10857,10 +15768,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |river weir|liraenuniku|[L9935](elarin.md#L9935)|
 |river wetland|liraenkukivo|[L11323](elarin.md#L11323)|
 |riverbank erosion|kumirtaveto|[L9546](elarin.md#L9546)|
+|riverside|vumali|[L16331](elarin.md#L16331)|
 |riverside boardwalk|liraentinuro|[L9114](elarin.md#L9114)|
+|riverside cafe|vumalilatiko|[L21253](elarin.md#L21253)|
+|riverside park|vumaliselaiar|[L21252](elarin.md#L21252)|
 |riverside path|liraenvia|[L4122](elarin.md#L4122)|
 |riverside promenade|liraentothes|[L5550](elarin.md#L5550)|
 |riverside terrace|liraenthari|[L5580](elarin.md#L5580)|
+|riverside walk|vumalivutemi|[L21251](elarin.md#L21251)|
 |rivet|tesar|[L3999](elarin.md#L3999)|
 |road|via|[L060](elarin.md#L060)|
 |road alignment|viavulaso|[L9051](elarin.md#L9051)|
@@ -10876,6 +15791,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |road dust|viarisothu|[L11243](elarin.md#L11243)|
 |road embankment|viavukathe|[L9722](elarin.md#L9722)|
 |road freight|viatitura|[L14897](elarin.md#L14897)|
+|road gantry|viavukane|[L20750](elarin.md#L20750)|
 |road gradient|viavishotha|[L9037](elarin.md#L9037)|
 |road gravel|viamomen|[L11254](elarin.md#L11254)|
 |road guardrail|viavoshuno|[L9735](elarin.md#L9735)|
@@ -10887,6 +15803,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |road reflector|viavorane|[L9204](elarin.md#L9204)|
 |road runoff|viakeriva|[L11496](elarin.md#L11496)|
 |road shoulder|viatukenu|[L9725](elarin.md#L9725)|
+|road signpost|viavituku|[L20823](elarin.md#L20823)|
 |road slush|viauvethi|[L9509](elarin.md#L9509)|
 |road surface|vialesheva|[L11214](elarin.md#L11214)|
 |road tandem|viavaruke|[L9215](elarin.md#L9215)|
@@ -10894,12 +15811,22 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |road viaduct|viauthele|[L9718](elarin.md#L9718)|
 |road visibility|viatenure|[L9461](elarin.md#L9461)|
 |road width|viauvasa|[L14953](elarin.md#L14953)|
+|roadblock|verumo|[L16201](elarin.md#L16201)|
+|roadside|taliri|[L16187](elarin.md#L16187)|
+|roadside assistance|talirivenamu|[L20710](elarin.md#L20710)|
+|roadside cafe|talirilatiko|[L20712](elarin.md#L20712)|
 |roadside ditch|vialutur|[L4148](elarin.md#L4148)|
+|roadside hotel|talirituran|[L20711](elarin.md#L20711)|
 |roadside inn|viavule|[L5506](elarin.md#L5506)|
+|roadside lay-by|taliritakese|[L20739](elarin.md#L20739)|
+|roadside motel|taliritovame|[L20939](elarin.md#L20939)|
 |roadside rest area|viavashamu|[L9146](elarin.md#L9146)|
 |roadside shrine|viarothal|[L5251](elarin.md#L5251)|
 |roadside snowdrift|viaelashi|[L9499](elarin.md#L9499)|
 |roadworks|vitheri|[L6926](elarin.md#L6926)|
+|roadworks delay|vitherioshan|[L20764](elarin.md#L20764)|
+|roadworks sign|vitheriluretha|[L20763](elarin.md#L20763)|
+|roadworks zone|vitherikasoru|[L20765](elarin.md#L20765)|
 |roast|thumevil|[L1687](elarin.md#L1687)|
 |robe|linonu|[L6200](elarin.md#L6200)|
 |robin (bird)|kulil|[L3179](elarin.md#L3179)|
@@ -10935,13 +15862,19 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |rod diameter|kethuvethiluso|[L14930](elarin.md#L14930)|
 |rodent|laresu|[L10222](elarin.md#L10222)|
 |rodent population|laresumelosa|[L11398](elarin.md#L11398)|
+|role|kiruna|[L15338](elarin.md#L15338)|
 |role (theater)|rokul|[L3455](elarin.md#L3455)|
 |roll (material)|sakene|[L10483](elarin.md#L10483)|
 |roll (verb)|sishuten|[L2169](elarin.md#L2169)|
+|rollaway|tonivo|[L16293](elarin.md#L16293)|
+|rollaway bed|tonivosima|[L21113](elarin.md#L21113)|
+|rollaway cot|tonivokekasha|[L21114](elarin.md#L21114)|
 |rolling pin|molava|[L6152](elarin.md#L6152)|
 |romance|kolethu|[L2244](elarin.md#L2244)|
 |romance novel|kolethuroshulil|[L5016](elarin.md#L5016)|
+|romantic|vilime|[L16477](elarin.md#L16477)|
 |romantic fiction|kolethukuramil|[L5024](elarin.md#L5024)|
+|romantic getaway|vilimevenaso|[L21194](elarin.md#L21194)|
 |romantic jealousy|kolethusivar|[L5296](elarin.md#L5296)|
 |romantic subplot|liralalim|[L5956](elarin.md#L5956)|
 |roof|serin|[L214](elarin.md#L214)|
@@ -10953,6 +15886,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |roof garden|serinsenuva|[L11851](elarin.md#L11851)|
 |roof girder|serintholisu|[L13914](elarin.md#L13914)|
 |roof gutter|serinuruvu|[L9856](elarin.md#L9856)|
+|roof helipad|serintokimo|[L20025](elarin.md#L20025)|
 |roof insulation|serinlokome|[L13818](elarin.md#L13818)|
 |roof joist|serinarila|[L13918](elarin.md#L13918)|
 |roof ladder|serinrilame|[L14317](elarin.md#L14317)|
@@ -10968,7 +15902,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |roof vent|serintakuve|[L14213](elarin.md#L14213)|
 |roofing cement|serinlulomu|[L13804](elarin.md#L13804)|
 |roofing nail|serinshisutol|[L14522](elarin.md#L14522)|
+|rooftop|viluto|[L16260](elarin.md#L16260)|
+|rooftop bar|vilutothusholi|[L21001](elarin.md#L21001)|
 |rooftop cistern|serinthoreva|[L9867](elarin.md#L9867)|
+|rooftop pool|vilutoothumin|[L21003](elarin.md#L21003)|
+|rooftop restaurant|vilutotemuro|[L21002](elarin.md#L21002)|
 |rooftop terrace|serinthari|[L5548](elarin.md#L5548)|
 |rook (chess)|nasurol|[L6544](elarin.md#L6544)|
 |rook endgame|nasurolsuvivin|[L8597](elarin.md#L8597)|
@@ -10977,10 +15915,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |room|torin|[L209](elarin.md#L209)|
 |room heater|torinlithoke|[L7631](elarin.md#L7631)|
 |room key|torinselar|[L14995](elarin.md#L14995)|
+|room keycard|torinvumano|[L21082](elarin.md#L21082)|
 |room number|torinliriel|[L793](elarin.md#L793)|
 |room partition|torintilova|[L13962](elarin.md#L13962)|
+|room safe|torinvokase|[L21085](elarin.md#L21085)|
 |room service|torintilesha|[L14996](elarin.md#L14996)|
+|room service charge|torintileshatosome|[L21075](elarin.md#L21075)|
+|room service menu|torintileshasevikon|[L21074](elarin.md#L21074)|
 |room temperature|torinretami|[L11160](elarin.md#L11160)|
+|room upgrade|torinvatuse|[L20065](elarin.md#L20065)|
 |roommate|savulim|[L2200](elarin.md#L2200)|
 |roost|melera|[L10234](elarin.md#L10234)|
 |rooster|kethin|[L3163](elarin.md#L3163)|
@@ -11018,6 +15961,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |rosemary|konur|[L3035](elarin.md#L3035)|
 |rosemary oil|konurnarin|[L4078](elarin.md#L4078)|
 |rosemary sprig|konurlalur|[L4069](elarin.md#L4069)|
+|roster|musuka|[L15391](elarin.md#L15391)|
 |rotary|ititu|[L10947](elarin.md#L10947)|
 |rotary compressor|ititutinolu|[L14253](elarin.md#L14253)|
 |rotary cutter|itituolilu|[L14379](elarin.md#L14379)|
@@ -11037,9 +15981,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |roulette wheel|nashoshikasheli|[L12734](elarin.md#L12734)|
 |round|shanto|[L761](elarin.md#L761)|
 |round (game)|venora|[L2409](elarin.md#L2409)|
+|round (number)|mituvi|[L15190](elarin.md#L15190)|
 |round file|shantovishes|[L14395](elarin.md#L14395)|
 |round neckline|shantoruluthu|[L12902](elarin.md#L12902)|
+|round-trip|vasare|[L16129](elarin.md#L16129)|
+|round-trip fare|vasarevara|[L20484](elarin.md#L20484)|
+|round-trip flight|vasareaertal|[L20486](elarin.md#L20486)|
+|round-trip journey|vasarevotesal|[L20485](elarin.md#L20485)|
+|round-trip ticket|vasarelirenai|[L20483](elarin.md#L20483)|
 |roundabout|selathi|[L1547](elarin.md#L1547)|
+|roundtable|latovu|[L15224](elarin.md#L15224)|
+|roundtable (discussion)|romutu|[L15864](elarin.md#L15864)|
 |route|tukano|[L560](elarin.md#L560)|
 |route map|tukanotenai|[L9095](elarin.md#L9095)|
 |route marker|tukanoonir|[L9103](elarin.md#L9103)|
@@ -11050,6 +16002,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |router bit|tekusatitetu|[L14351](elarin.md#L14351)|
 |router tool|tekusa|[L10784](elarin.md#L10784)|
 |row (a boat)|rothale|[L2161](elarin.md#L2161)|
+|row (seating)|vulumi|[L16435](elarin.md#L16435)|
 |rowing (sport)|tokar|[L3939](elarin.md#L3939)|
 |rowing boat|tokarnava|[L12784](elarin.md#L12784)|
 |rowing club|tokarrisunon|[L12782](elarin.md#L12782)|
@@ -11070,6 +16023,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |rubber pipe|thusovumakure|[L14021](elarin.md#L14021)|
 |rubber seal|thusovutorolu|[L14106](elarin.md#L14106)|
 |rubber sheet|thusovuvilivu|[L13735](elarin.md#L13735)|
+|rubber speed bump|thusovutekimo|[L20758](elarin.md#L20758)|
 |rubber strip|thusovuvomeka|[L13752](elarin.md#L13752)|
 |rubber tile|thusovusholase|[L13794](elarin.md#L13794)|
 |rubber tread|thusovutokime|[L13982](elarin.md#L13982)|
@@ -11096,9 +16050,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |rule|turetho|[L1475](elarin.md#L1475)|
 |ruler (sovereign)|tatho|[L3797](elarin.md#L3797)|
 |ruler of the duchy|thiluktatho|[L5704](elarin.md#L5704)|
+|ruling (decision)|rituro|[L15566](elarin.md#L15566)|
 |rum|lisuva|[L6127](elarin.md#L6127)|
 |rum cocktail|lisuvamethuli|[L7464](elarin.md#L7464)|
 |rumor|shosithem|[L2017](elarin.md#L2017)|
+|rumor report|shosithemkinova|[L19842](elarin.md#L19842)|
+|rumor source|shosithemriluka|[L19841](elarin.md#L19841)|
 |run|suri|[L466](elarin.md#L466)|
 |rune|namili|[L10358](elarin.md#L10358)|
 |runestone|namilitaluar|[L12401](elarin.md#L12401)|
@@ -11112,6 +16069,23 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |running club|surisorin|[L2706](elarin.md#L2706)|
 |running shoe|surinisa|[L2647](elarin.md#L2647)|
 |runoff|keriva|[L10103](elarin.md#L10103)|
+|runoff (election)|rekera|[L15670](elarin.md#L15670)|
+|runoff ballot|rekeratemen|[L18902](elarin.md#L18902)|
+|runoff candidate|rekeraunon|[L18903](elarin.md#L18903)|
+|runoff debate|rekeravese|[L18905](elarin.md#L18905)|
+|runoff election|rekeraaser|[L18901](elarin.md#L18901)|
+|runoff result|rekeranasamo|[L18904](elarin.md#L18904)|
+|runway|vumari|[L16004](elarin.md#L16004)|
+|runway closure|vumaritemuto|[L19959](elarin.md#L19959)|
+|runway inspection|vumaritutiki|[L19960](elarin.md#L19960)|
+|runway length|vumarituteru|[L19957](elarin.md#L19957)|
+|runway light|vumarimir|[L19958](elarin.md#L19958)|
+|rural|talani|[L16475](elarin.md#L16475)|
+|rural tourism|talanitisoku|[L21176](elarin.md#L21176)|
+|rush hour|turase|[L16091](elarin.md#L16091)|
+|rush hour delay|turaseoshan|[L20307](elarin.md#L20307)|
+|rush hour gridlock|turasetosore|[L21407](elarin.md#L21407)|
+|rush hour route|turasetukano|[L20308](elarin.md#L20308)|
 |rustle|molor|[L3314](elarin.md#L3314)|
 |rye|limu|[L3052](elarin.md#L3052)|
 |rye bran|limukavuko|[L11929](elarin.md#L11929)|
@@ -11120,26 +16094,86 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |rye flour|limumeluko|[L4604](elarin.md#L4604)|
 |rye malt|limulashero|[L12277](elarin.md#L12277)|
 |rye sourdough|limumuveti|[L12282](elarin.md#L12282)|
+|résumé|letino|[L15418](elarin.md#L15418)|
 |sack|menel|[L3287](elarin.md#L3287)|
 |sad|norel|[L411](elarin.md#L411)|
 |saddle|lelan|[L3295](elarin.md#L3295)|
 |saddle blanket|lelanmilai|[L5462](elarin.md#L5462)|
 |saddlebag|lelanturi|[L5461](elarin.md#L5461)|
+|saddlebag strap|lelanturiritin|[L20691](elarin.md#L20691)|
 |sadness|sulirom|[L2294](elarin.md#L2294)|
+|safari|veloro|[L16338](elarin.md#L16338)|
+|safari guide|velorokethira|[L21281](elarin.md#L21281)|
+|safari park|veloroselaiar|[L21280](elarin.md#L21280)|
+|safari tour|velorokathetu|[L21282](elarin.md#L21282)|
 |safe|soralai|[L445](elarin.md#L445)|
+|safe (valuables)|vokase|[L16284](elarin.md#L16284)|
+|safe code|vokasetesule|[L21084](elarin.md#L21084)|
+|safeguarding|luraki|[L15030](elarin.md#L15030)|
 |safety|iseme|[L11000](elarin.md#L11000)|
 |safety alarm|isemeluthivol|[L14735](elarin.md#L14735)|
+|safety assessment|isemenuraka|[L17367](elarin.md#L17367)|
+|safety audit|isememutime|[L18245](elarin.md#L18245)|
+|safety auditor|isemekutili|[L16836](elarin.md#L16836)|
 |safety barrier|isemetovavi|[L14272](elarin.md#L14272)|
 |safety belt|isemesomaki|[L14593](elarin.md#L14593)|
+|safety briefing|isemerunerel|[L17253](elarin.md#L17253)|
+|safety bulletin|isemenoruma|[L17625](elarin.md#L17625)|
+|safety campaign|isemesatesu|[L19447](elarin.md#L19447)|
+|safety certificate|isemethumosham|[L17719](elarin.md#L17719)|
+|safety certification|isemekaveno|[L18149](elarin.md#L18149)|
 |safety chain|isememuvela|[L14553](elarin.md#L14553)|
+|safety check|isemenomula|[L19445](elarin.md#L19445)|
+|safety checklist|isemeluvula|[L17508](elarin.md#L17508)|
+|safety committee|isemeturim|[L16900](elarin.md#L16900)|
+|safety consultant|isemelesuva|[L16661](elarin.md#L16661)|
+|safety coordinator|isemelokuvu|[L16586](elarin.md#L16586)|
+|safety course|isemerisate|[L17326](elarin.md#L17326)|
+|safety department|isemekirolo|[L16954](elarin.md#L16954)|
+|safety engineer|isemeletomo|[L16674](elarin.md#L16674)|
 |safety glass|isemekeshiro|[L13834](elarin.md#L13834)|
+|safety guide|isemeinono|[L17483](elarin.md#L17483)|
+|safety guideline|isemelutila|[L17765](elarin.md#L17765)|
+|safety handbook|isemesakiror|[L17470](elarin.md#L17470)|
+|safety handout|isemekatovu|[L17502](elarin.md#L17502)|
 |safety hook|isemekesithal|[L14551](elarin.md#L14551)|
+|safety inspection|isemetutiki|[L18242](elarin.md#L18242)|
+|safety instruction|isemeremisu|[L17775](elarin.md#L17775)|
+|safety instructor|isemerusakun|[L16532](elarin.md#L16532)|
 |safety label|isemethosashe|[L14909](elarin.md#L14909)|
 |safety leaflet|soralainemuthin|[L8395](elarin.md#L8395)|
 |safety lock|isemesokethu|[L14009](elarin.md#L14009)|
+|safety management|isemekilevo|[L18193](elarin.md#L18193)|
+|safety manager|isemevesaku|[L16615](elarin.md#L16615)|
+|safety manual|isemeremuku|[L17457](elarin.md#L17457)|
+|safety meeting|isemetinal|[L17228](elarin.md#L17228)|
+|safety memo|isemeramushin|[L17608](elarin.md#L17608)|
+|safety notice|isememiseru|[L17613](elarin.md#L17613)|
+|safety officer|isemesateve|[L19446](elarin.md#L19446)|
+|safety plan|isemerelan|[L17655](elarin.md#L17655)|
+|safety policy|isemeshirotu|[L17745](elarin.md#L17745)|
+|safety poster|isemesumoki|[L17865](elarin.md#L17865)|
+|safety priority|isememaseme|[L17990](elarin.md#L17990)|
+|safety problem|isemekoshasem|[L18053](elarin.md#L18053)|
+|safety procedure|isemekilatu|[L17754](elarin.md#L17754)|
+|safety record|isememotiven|[L17565](elarin.md#L17565)|
 |safety relay|isemetavusa|[L14685](elarin.md#L14685)|
+|safety report|isemekinova|[L17543](elarin.md#L17543)|
+|safety requirement|isemenilavel|[L17790](elarin.md#L17790)|
+|safety rule|isemeturetho|[L17780](elarin.md#L17780)|
+|safety seminar|isemerusili|[L17129](elarin.md#L17129)|
+|safety specialist|isemelosolu|[L16650](elarin.md#L16650)|
+|safety standard|isemematera|[L17796](elarin.md#L17796)|
+|safety supervisor|isemekimono|[L16627](elarin.md#L16627)|
 |safety switch|isemevokuse|[L14669](elarin.md#L14669)|
+|safety team|isemethineru|[L16890](elarin.md#L16890)|
+|safety test|isemetharuni|[L17375](elarin.md#L17375)|
+|safety trainer|isemelumosu|[L16815](elarin.md#L16815)|
+|safety training|isemekaviki|[L17297](elarin.md#L17297)|
 |safety valve|isemesunalo|[L14043](elarin.md#L14043)|
+|safety warning|isemelemotha|[L18176](elarin.md#L18176)|
+|safety webinar|isemekuseli|[L17211](elarin.md#L17211)|
+|safety workshop|isemeruvome|[L17138](elarin.md#L17138)|
 |saffron|mushira|[L6027](elarin.md#L6027)|
 |saffron risotto|mushiralumashe|[L7050](elarin.md#L7050)|
 |saga|nemam|[L3506](elarin.md#L3506)|
@@ -11173,6 +16207,19 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |salami|likoso|[L6090](elarin.md#L6090)|
 |salami sandwich|likososukira|[L7127](elarin.md#L7127)|
 |salary|ikano|[L700](elarin.md#L700)|
+|salary discussion|ikanomakeni|[L17278](elarin.md#L17278)|
+|salary negotiation|ikanomivume|[L18235](elarin.md#L18235)|
+|salary payment|ikanorushelim|[L17946](elarin.md#L17946)|
+|salary record|ikanomotiven|[L17563](elarin.md#L17563)|
+|salary survey|ikanoreviror|[L17702](elarin.md#L17702)|
+|sales assistant|marianathate|[L16843](elarin.md#L16843)|
+|sales department|mariakirolo|[L16951](elarin.md#L16951)|
+|sales manager|mariavesaku|[L16612](elarin.md#L16612)|
+|sales presentation|marialenatu|[L17265](elarin.md#L17265)|
+|sales representative|mariakaromo|[L16692](elarin.md#L16692)|
+|sales target|marialorote|[L17986](elarin.md#L17986)|
+|sales team|mariathineru|[L16892](elarin.md#L16892)|
+|sales trainee|mariasituki|[L16740](elarin.md#L16740)|
 |salinity|masoki|[L10044](elarin.md#L10044)|
 |saliva|lisomo|[L6229](elarin.md#L6229)|
 |salmon|keshin|[L3189](elarin.md#L3189)|
@@ -11203,6 +16250,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |salty|sikushel|[L1683](elarin.md#L1683)|
 |same|nuiar|[L538](elarin.md#L538)|
 |sample|rimavol|[L1399](elarin.md#L1399)|
+|sample (survey group)|roniru|[L15936](elarin.md#L15936)|
 |sample page|rimavoltarin|[L13686](elarin.md#L13686)|
 |sanctuary (wildlife)|kemisu|[L10236](elarin.md#L10236)|
 |sand|lishanul|[L2460](elarin.md#L2460)|
@@ -11231,12 +16279,19 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sandy beach|lishanulkalen|[L4179](elarin.md#L4179)|
 |sandy riverbank|lishanulkumir|[L5424](elarin.md#L5424)|
 |sandy soil|lishanulteren|[L11259](elarin.md#L11259)|
+|sanitation|revato|[L15773](elarin.md#L15773)|
+|sanitation department|revatosomelu|[L19391](elarin.md#L19391)|
+|sanitation inspector|revatosilashun|[L19393](elarin.md#L19393)|
+|sanitation service|revatotilesha|[L19390](elarin.md#L19390)|
+|sanitation worker|revatonesome|[L19392](elarin.md#L19392)|
 |sap|miten|[L3065](elarin.md#L3065)|
 |sapling|mimiso|[L10248](elarin.md#L10248)|
 |sarcophagus|nisuku|[L10360](elarin.md#L10360)|
 |sarcophagus lid|nisukushetoki|[L12404](elarin.md#L12404)|
 |sarcophagus relief|nisukusirar|[L12405](elarin.md#L12405)|
 |sardine|lethimu|[L6093](elarin.md#L6093)|
+|satchel|velane|[L16046](elarin.md#L16046)|
+|satchel strap|velaneritin|[L20113](elarin.md#L20113)|
 |satellite (artificial)|vitak|[L3902](elarin.md#L3902)|
 |satellite antenna|vitakthonos|[L14826](elarin.md#L14826)|
 |satellite image|vitakkemoro|[L5895](elarin.md#L5895)|
@@ -11250,6 +16305,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |satin ribbon|lalashamenal|[L13027](elarin.md#L13027)|
 |satin skirt|lalashatikuro|[L7684](elarin.md#L7684)|
 |satire|noror|[L3449](elarin.md#L3449)|
+|satisfaction|lesove|[L15361](elarin.md#L15361)|
+|satisfaction survey|lesovereviror|[L17703](elarin.md#L17703)|
 |satisfied|silero|[L2268](elarin.md#L2268)|
 |saturation (color)|nevuvi|[L6672](elarin.md#L6672)|
 |saturation test|nevuvitharuni|[L8977](elarin.md#L8977)|
@@ -11257,6 +16314,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sauce bottle|lenokunamiku|[L7534](elarin.md#L7534)|
 |sauce ladle|lenokuvinasel|[L7518](elarin.md#L7518)|
 |saucer|kenilo|[L6137](elarin.md#L6137)|
+|sauna|vukose|[L16344](elarin.md#L16344)|
+|sauna room|vukosetorin|[L21304](elarin.md#L21304)|
 |sausage|ruveton|[L1060](elarin.md#L1060)|
 |sausage pizza|ruvetonlonare|[L7141](elarin.md#L7141)|
 |sausage stew|ruvetonkonera|[L7023](elarin.md#L7023)|
@@ -11281,40 +16340,97 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |scallion|lokaki|[L6017](elarin.md#L6017)|
 |scallop|mutoso|[L6096](elarin.md#L6096)|
 |scalp|liruru|[L6220](elarin.md#L6220)|
+|scanner|venire|[L16441](elarin.md#L16441)|
 |scar|shemiro|[L1605](elarin.md#L1605)|
 |scarecrow|lishar|[L3301](elarin.md#L3301)|
 |scarf|venathin|[L1027](elarin.md#L1027)|
 |scene (drama)|timevo|[L2375](elarin.md#L2375)|
+|scenic|tesiko|[L16326](elarin.md#L16326)|
+|scenic overlook|tesikovusalo|[L21235](elarin.md#L21235)|
+|scenic railway|tesikoshumerim|[L21233](elarin.md#L21233)|
+|scenic route|tesikotukano|[L21232](elarin.md#L21232)|
+|scenic view|tesikosolumin|[L21234](elarin.md#L21234)|
 |schedule|viloku|[L569](elarin.md#L569)|
+|schedule (verb)|losari|[L15458](elarin.md#L15458)|
+|schedule change|vilokuvaira|[L18112](elarin.md#L18112)|
+|schedule conflict|vilokukolomi|[L18099](elarin.md#L18099)|
+|scholar|kimisa|[L15135](elarin.md#L15135)|
 |scholarship|thiram|[L3879](elarin.md#L3879)|
+|scholarship applicant|thirammukumu|[L16712](elarin.md#L16712)|
 |scholarship application|thiramshunori|[L5831](elarin.md#L5831)|
+|scholarship committee|thiramturim|[L16899](elarin.md#L16899)|
+|scholarship deadline|thiramlasirun|[L17876](elarin.md#L17876)|
+|scholarship essay|thiramniker|[L17536](elarin.md#L17536)|
 |scholarship fund|thiramvusu|[L5830](elarin.md#L5830)|
+|scholarship interview|thiramnuveve|[L17250](elarin.md#L17250)|
+|scholarship offer|thirammuvemi|[L18038](elarin.md#L18038)|
+|scholarship requirement|thiramnilavel|[L17786](elarin.md#L17786)|
 |school|larin|[L281](elarin.md#L281)|
+|school accident|larinshiluthe|[L18093](elarin.md#L18093)|
+|school accreditation|larinlokimo|[L18145](elarin.md#L18145)|
 |school achievement|larinsirushin|[L8319](elarin.md#L8319)|
+|school address|larinlivar|[L17952](elarin.md#L17952)|
 |school administrator|larinsesushe|[L8759](elarin.md#L8759)|
+|school aide|larinmukesu|[L16845](elarin.md#L16845)|
 |school alumnus|larinrovase|[L8230](elarin.md#L8230)|
 |school anecdote|larinshatel|[L5067](elarin.md#L5067)|
 |school announcement|larinrasusar|[L8655](elarin.md#L8655)|
 |school anxiety|larinsures|[L5287](elarin.md#L5287)|
+|school assembly|larinkurane|[L17285](elarin.md#L17285)|
+|school assistant|larinnathate|[L16842](elarin.md#L16842)|
+|school attendance|larinkaramu|[L18212](elarin.md#L18212)|
+|school auditorium|larinsasiru|[L17060](elarin.md#L17060)|
+|school budget|larinleravom|[L17940](elarin.md#L17940)|
+|school building|larintukovi|[L17018](elarin.md#L17018)|
+|school bulletin|larinnoruma|[L17621](elarin.md#L17621)|
+|school bullying|larinlerosi|[L18228](elarin.md#L18228)|
 |school bus|larinnoka|[L770](elarin.md#L770)|
+|school cafeteria|larinlutuse|[L17064](elarin.md#L17064)|
+|school campus|larinlasevu|[L17016](elarin.md#L17016)|
 |school caretaker|larintokusha|[L9810](elarin.md#L9810)|
+|school certificate|larinthumosham|[L17716](elarin.md#L17716)|
 |school choir|larinkashuvim|[L4858](elarin.md#L4858)|
+|school cleaner|larinthoshaki|[L16852](elarin.md#L16852)|
+|school clinic|larinolerun|[L17090](elarin.md#L17090)|
 |school closure|larintemuto|[L9571](elarin.md#L9571)|
+|school club|larinrisunon|[L16935](elarin.md#L16935)|
 |school committee|larinturim|[L5809](elarin.md#L5809)|
 |school concert|larinvikole|[L13614](elarin.md#L13614)|
+|school council|larinthakel|[L16919](elarin.md#L16919)|
+|school counselor|larinlukivo|[L16593](elarin.md#L16593)|
 |school courtyard|larinthunim|[L5546](elarin.md#L5546)|
 |school curriculum|larinravile|[L8181](elarin.md#L8181)|
+|school day|larinsul|[L17892](elarin.md#L17892)|
 |school debate|larinvese|[L5845](elarin.md#L5845)|
 |school demonstration|larinsatilal|[L8280](elarin.md#L8280)|
 |school diary|larinsoses|[L5056](elarin.md#L5056)|
+|school diploma|larinlenuri|[L17721](elarin.md#L17721)|
+|school director|larinlanera|[L16597](elarin.md#L16597)|
+|school discipline|larinmelato|[L18227](elarin.md#L18227)|
+|school dormitory|larinmitena|[L17074](elarin.md#L17074)|
 |school edition|larinnesis|[L5098](elarin.md#L5098)|
+|school enrollment|larinlivoru|[L18125](elarin.md#L18125)|
+|school entrance|larinvaroku|[L17076](elarin.md#L17076)|
 |school evacuation|larinoluvi|[L9556](elarin.md#L9556)|
+|school event|larinlatushil|[L17432](elarin.md#L17432)|
+|school exchange|larinkotali|[L17399](elarin.md#L17399)|
+|school exhibition|larinkulase|[L17106](elarin.md#L17106)|
 |school fair|larinsomon|[L5244](elarin.md#L5244)|
+|school fee|larinlisheval|[L17931](elarin.md#L17931)|
 |school friend|larinrena|[L7919](elarin.md#L7919)|
 |school garden|larinsenuva|[L11850](elarin.md#L11850)|
 |school gate|larinalkivo|[L1986](elarin.md#L1986)|
 |school grant|larinthikir|[L5832](elarin.md#L5832)|
+|school guard|larinnutholi|[L16849](elarin.md#L16849)|
+|school gymnasium|larinlimoki|[L17088](elarin.md#L17088)|
 |school hallway|larinvesholim|[L2932](elarin.md#L2932)|
+|school handbook|larinsakiror|[L17463](elarin.md#L17463)|
+|school incident|larinmirume|[L18090](elarin.md#L18090)|
+|school interpreter|larinlethuna|[L16807](elarin.md#L16807)|
+|school laboratory|larinkanusa|[L17045](elarin.md#L17045)|
+|school leader|larinvekaso|[L16695](elarin.md#L16695)|
+|school leadership|larinmekoto|[L18186](elarin.md#L18186)|
+|school librarian|larinletisa|[L16633](elarin.md#L16633)|
 |school library|larinmuneko|[L1195](elarin.md#L1195)|
 |school locker|larinurova|[L9885](elarin.md#L9885)|
 |school lunch|larinlirun|[L1193](elarin.md#L1193)|
@@ -11322,23 +16438,42 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |school motto|larinnotul|[L5000](elarin.md#L5000)|
 |school newsletter|larinsesami|[L8387](elarin.md#L8387)|
 |school newspaper|larinvithashom|[L13665](elarin.md#L13665)|
+|school notice|larinmiseru|[L17610](elarin.md#L17610)|
 |school noticeboard|larinthuruko|[L9902](elarin.md#L9902)|
 |school nurse|larinlemi|[L7884](elarin.md#L7884)|
 |school of fish|torisorin|[L4278](elarin.md#L4278)|
+|school office|larinsoral|[L17027](elarin.md#L17027)|
 |school periodical|larinniveke|[L8383](elarin.md#L8383)|
 |school picnic|larinmaseshun|[L7935](elarin.md#L7935)|
 |school play|larinthekotum|[L13711](elarin.md#L13711)|
+|school policy|larinshirotu|[L17740](elarin.md#L17740)|
 |school portrait|larinsalothi|[L13475](elarin.md#L13475)|
 |school pride|larinrasas|[L5292](elarin.md#L5292)|
 |school principal|larinvesaku|[L1985](elarin.md#L1985)|
+|school project|larinsunar|[L18060](elarin.md#L18060)|
 |school reader|larinrevonin|[L8371](elarin.md#L8371)|
+|school receptionist|larinrimase|[L16850](elarin.md#L16850)|
+|school record|larinmotiven|[L17566](elarin.md#L17566)|
+|school report|larinkinova|[L17537](elarin.md#L17537)|
 |school reunion|larinthavito|[L7925](elarin.md#L7925)|
 |school rule|larinturetho|[L2933](elarin.md#L2933)|
+|school safety|lariniseme|[L18238](elarin.md#L18238)|
+|school secretary|larinomu|[L16679](elarin.md#L16679)|
 |school song|larinmeral|[L4803](elarin.md#L4803)|
+|school subject|larinratumo|[L18073](elarin.md#L18073)|
+|school survey|larinreviror|[L17705](elarin.md#L17705)|
 |school term|larinsamomar|[L8206](elarin.md#L8206)|
+|school therapist|larinkoturi|[L16846](elarin.md#L16846)|
 |school timetable|larinviloku|[L1194](elarin.md#L1194)|
+|school tour|larinkathetu|[L17407](elarin.md#L17407)|
+|school transcript|larinethunol|[L17708](elarin.md#L17708)|
 |school uniform|larinkaro|[L1196](elarin.md#L1196)|
+|school visit|larinlareni|[L17401](elarin.md#L17401)|
+|school volunteer|larintanithe|[L16741](elarin.md#L16741)|
+|school website|larinaveshi|[L17853](elarin.md#L17853)|
+|school week|larintevan|[L17896](elarin.md#L17896)|
 |school year|larinsoran|[L1192](elarin.md#L1192)|
+|school zebra crossing|larintuvike|[L20778](elarin.md#L20778)|
 |schoolbag|larinturi|[L816](elarin.md#L816)|
 |schoolteacher|larinmaren|[L817](elarin.md#L817)|
 |scissors|kuleri|[L1634](elarin.md#L1634)|
@@ -11347,8 +16482,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |scooter handlebar|varitevumosu|[L9174](elarin.md#L9174)|
 |scooter kickstand|varitethushoru|[L9194](elarin.md#L9194)|
 |scooter rental|varitethulako|[L9835](elarin.md#L9835)|
+|scooter share|vokiti|[L16160](elarin.md#L16160)|
+|scooter share app|vokitilitoku|[L20617](elarin.md#L20617)|
+|scooter share service|vokititilesha|[L20618](elarin.md#L20618)|
+|scooter share zone|vokitikasoru|[L20616](elarin.md#L20616)|
 |score (music)|nushom|[L3396](elarin.md#L3396)|
 |score (noun)|simenol|[L2410](elarin.md#L2410)|
+|score (test)|lasuta|[L15247](elarin.md#L15247)|
 |score (verb)|thushitem|[L2165](elarin.md#L2165)|
 |scoreboard|saroshu|[L10457](elarin.md#L10457)|
 |scoreboard clock|saroshutenar|[L12701](elarin.md#L12701)|
@@ -11365,12 +16505,19 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |scraper|ivaku|[L10769](elarin.md#L10769)|
 |scree|tirevo|[L6752](elarin.md#L6752)|
 |screen|niraun|[L402](elarin.md#L402)|
+|screen (applicants)|mateni|[L15476](elarin.md#L15476)|
 |screen font|niraunnikishal|[L8483](elarin.md#L8483)|
 |screen pixel|niraunnekutu|[L13375](elarin.md#L13375)|
 |screen printing|sutusa|[L6663](elarin.md#L6663)|
 |screen printing frame|sutusasokon|[L8949](elarin.md#L8949)|
 |screen printing ink|sutusananem|[L8948](elarin.md#L8948)|
 |screen printing workshop|sutusaruvome|[L8950](elarin.md#L8950)|
+|screening (applicants)|metivo|[L15408](elarin.md#L15408)|
+|screening (security)|vutoso|[L16063](elarin.md#L16063)|
+|screening area|vutosotamevo|[L20194](elarin.md#L20194)|
+|screening interview|metivonuveve|[L17244](elarin.md#L17244)|
+|screening officer|vutosotuvuno|[L20195](elarin.md#L20195)|
+|screening queue|vutosonulasho|[L20193](elarin.md#L20193)|
 |screenplay|soluse|[L10616](elarin.md#L10616)|
 |screenplay draft|solusenekin|[L13208](elarin.md#L13208)|
 |screenwriter|nokalo|[L10621](elarin.md#L10621)|
@@ -11436,8 +16583,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |seafood salad|vutenalvarushi|[L7103](elarin.md#L7103)|
 |seafood soup|vutenalsenae|[L7009](elarin.md#L7009)|
 |seafood stew|vutenalkonera|[L7018](elarin.md#L7018)|
+|seafront|tevomu|[L16328](elarin.md#L16328)|
+|seafront hotel|tevomuturan|[L21243](elarin.md#L21243)|
+|seafront restaurant|tevomutemuro|[L21244](elarin.md#L21244)|
+|seafront room|tevomutorin|[L21245](elarin.md#L21245)|
 |seahorse|mekolo|[L10199](elarin.md#L10199)|
 |seal (animal)|mumul|[L3198](elarin.md#L3198)|
+|seal (official stamp)|rekisa|[L15632](elarin.md#L15632)|
 |seal colony|mumulsorin|[L4275](elarin.md#L4275)|
 |seal flipper|mumulmelemi|[L11698](elarin.md#L11698)|
 |seal for machinery|torolu|[L10836](elarin.md#L10836)|
@@ -11449,21 +16601,57 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |seam ripper|soteli|[L10526](elarin.md#L10526)|
 |seam ripper blade|sotelilumum|[L12917](elarin.md#L12917)|
 |seam ripper handle|sotelirukina|[L12916](elarin.md#L12916)|
+|seaplane|varulo|[L16021](elarin.md#L16021)|
+|seaplane flight|varuloaertal|[L20026](elarin.md#L20026)|
+|seaplane pilot|varulolimokun|[L20029](elarin.md#L20029)|
+|seaplane terminal|varulovesetu|[L20027](elarin.md#L20027)|
+|seaplane tour|varulokathetu|[L20028](elarin.md#L20028)|
 |search for|savia|[L490](elarin.md#L490)|
+|seaside|vonulu|[L16481](elarin.md#L16481)|
+|seaside esplanade|vonuluusham|[L21242](elarin.md#L21242)|
 |seaside promenade|navetothes|[L5551](elarin.md#L5551)|
 |season|meshuva|[L1096](elarin.md#L1096)|
+|seasonal|letisi|[L15426](elarin.md#L15426)|
+|seasonal discount|letisivaskul|[L21338](elarin.md#L21338)|
+|seasonal employee|letisisavokun|[L16721](elarin.md#L16721)|
+|seasonal flight|letisiaertal|[L21337](elarin.md#L21337)|
+|seasonal route|letisitukano|[L21336](elarin.md#L21336)|
+|seasonal service|letisitilesha|[L21335](elarin.md#L21335)|
+|seasonal worker|letisikamoti|[L16726](elarin.md#L16726)|
 |seat|lokesh|[L566](elarin.md#L566)|
+|seat (elected office)|nokuta|[L15704](elarin.md#L15704)|
+|seat armrest|lokeshtevune|[L20432](elarin.md#L20432)|
 |seat belt|shitusam|[L1554](elarin.md#L1554)|
+|seat footrest|lokeshkinare|[L20436](elarin.md#L20436)|
 |seat number|lokeshliriel|[L1186](elarin.md#L1186)|
+|seat reading light|lokeshtekano|[L20461](elarin.md#L20461)|
 |seat reservation|lokeshkoshem|[L2772](elarin.md#L2772)|
+|seat supplement|lokeshtivami|[L20541](elarin.md#L20541)|
+|seat tray table|lokeshvikoru|[L20443](elarin.md#L20443)|
+|seat upgrade|lokeshvatuse|[L20064](elarin.md#L20064)|
+|seatback|tinere|[L16118](elarin.md#L16118)|
+|seatback cover|tineretirevu|[L20446](elarin.md#L20446)|
+|seatback pocket|tinereuloma|[L20444](elarin.md#L20444)|
+|seatback screen|tinereniraun|[L20445](elarin.md#L20445)|
 |seawater|navetira|[L838](elarin.md#L838)|
 |seaweed|mushe|[L3201](elarin.md#L3201)|
 |seaweed broth|musheshasothe|[L7029](elarin.md#L7029)|
 |second (time)|tilan|[L354](elarin.md#L354)|
 |second person|tusetiser|[L8060](elarin.md#L8060)|
+|secrecy|norona|[L15708](elarin.md#L15708)|
 |secret|tithokem|[L2018](elarin.md#L2018)|
 |secret accomplice|tithokemrurave|[L8836](elarin.md#L8836)|
+|secretariat|nukalo|[L15988](elarin.md#L15988)|
 |secretary (office)|omu|[L3868](elarin.md#L3868)|
+|security|tosene|[L16418](elarin.md#L16418)|
+|security advisory|tosenetonuvo|[L20251](elarin.md#L20251)|
+|security deposit|sevati|[L15728](elarin.md#L15728)|
+|security deposit dispute|sevatironomi|[L19902](elarin.md#L19902)|
+|security deposit payment|sevatirushelim|[L19903](elarin.md#L19903)|
+|security deposit receipt|sevatireshanu|[L19901](elarin.md#L19901)|
+|sedan|tikasi|[L16167](elarin.md#L16167)|
+|sedan door|tikasilenaer|[L20639](elarin.md#L20639)|
+|sedan trunk|tikasitakelon|[L20640](elarin.md#L20640)|
 |sediment|lekisa|[L10055](elarin.md#L10055)|
 |sediment core|lekisalikasa|[L11209](elarin.md#L11209)|
 |sediment layer|lekisakakova|[L11194](elarin.md#L11194)|
@@ -11487,11 +16675,29 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |seesaw|raseson|[L6524](elarin.md#L6524)|
 |seesaw handle|rasesonrukina|[L8542](elarin.md#L8542)|
 |seesaw seat|rasesonlokesh|[L8541](elarin.md#L8541)|
+|segment (broadcast)|noluna|[L15954](elarin.md#L15954)|
 |segment (route)|vokenu|[L6706](elarin.md#L6706)|
+|selection|komose|[L15410](elarin.md#L15410)|
+|selection committee|komoseturim|[L16903](elarin.md#L16903)|
+|selection criterion|komoselisaku|[L17800](elarin.md#L17800)|
+|selection panel|komosemavane|[L16912](elarin.md#L16912)|
+|self-catering|tavale|[L16270](elarin.md#L16270)|
+|self-catering accommodation|tavaleteviro|[L21038](elarin.md#L21038)|
+|self-catering apartment|tavalevomira|[L21036](elarin.md#L21036)|
+|self-catering cottage|tavaletonesi|[L21037](elarin.md#L21037)|
 |self-esteem|lukule|[L6302](elarin.md#L6302)|
+|self-government|netilo|[L15985](elarin.md#L15985)|
+|self-guided|vumole|[L16349](elarin.md#L16349)|
+|self-guided route|vumoletukano|[L21329](elarin.md#L21329)|
+|self-guided tour|vumolekathetu|[L21327](elarin.md#L21327)|
+|self-guided walk|vumolevutemi|[L21328](elarin.md#L21328)|
 |sell|maria|[L496](elarin.md#L496)|
 |semester|nakonul|[L6411](elarin.md#L6411)|
+|semester exam|nakonultharuni|[L17358](elarin.md#L17358)|
+|semester grade|nakonulushiko|[L17920](elarin.md#L17920)|
 |semester plan|nakonulrelan|[L8210](elarin.md#L8210)|
+|semester schedule|nakonulviloku|[L17666](elarin.md#L17666)|
+|semester syllabus|nakonulsureva|[L17434](elarin.md#L17434)|
 |semicolon|sutiro|[L6379](elarin.md#L6379)|
 |semicolon error|sutirovoltek|[L8114](elarin.md#L8114)|
 |semicolon usage rule|sutiroturetho|[L8113](elarin.md#L8113)|
@@ -11502,11 +16708,39 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |semifinal winner|noshatheserove|[L12674](elarin.md#L12674)|
 |seminar|rusili|[L6404](elarin.md#L6404)|
 |seminar abstract|rusilirenasha|[L8427](elarin.md#L8427)|
+|seminar agenda|rusililenero|[L17642](elarin.md#L17642)|
+|seminar handout|rusilikatovu|[L17496](elarin.md#L17496)|
+|seminar invitation|rusilikaleshi|[L17638](elarin.md#L17638)|
+|seminar presenter|rusiliroveri|[L16787](elarin.md#L16787)|
 |seminar room|rusilitorin|[L8189](elarin.md#L8189)|
+|seminar speaker|rusilimorashan|[L16784](elarin.md#L16784)|
 |semolina|luteshe|[L6067](elarin.md#L6067)|
 |semolina flour|luteshemeluko|[L7276](elarin.md#L7276)|
 |semolina porridge|luteshemiruli|[L7058](elarin.md#L7058)|
+|senate|rutesu|[L15577](elarin.md#L15577)|
+|senate committee|rutesuturim|[L18447](elarin.md#L18447)|
+|senate debate|rutesuvese|[L18445](elarin.md#L18445)|
+|senate election|rutesuaser|[L18444](elarin.md#L18444)|
+|senate hearing|rutesunevere|[L18448](elarin.md#L18448)|
+|senate majority|rutesurinimi|[L18450](elarin.md#L18450)|
+|senate seat|rutesunokuta|[L18446](elarin.md#L18446)|
+|senate vote|rutesutumer|[L18449](elarin.md#L18449)|
 |send|suriar|[L481](elarin.md#L481)|
+|senior|vulete|[L16424](elarin.md#L16424)|
+|senior (older adult)|nilaru|[L15816](elarin.md#L15816)|
+|senior (older adult)|vulete|[L16424](elarin.md#L16424)|
+|senior (rank)|liranu|[L15440](elarin.md#L15440)|
+|senior accountant|liranumeseku|[L16839](elarin.md#L16839)|
+|senior center|nilarusareli|[L19111](elarin.md#L19111)|
+|senior colleague|liranuthivolem|[L16820](elarin.md#L16820)|
+|senior concession|vuletetalasi|[L20297](elarin.md#L20297)|
+|senior discount|nilaruvaskul|[L19113](elarin.md#L19113)|
+|senior employee|liranusavokun|[L16723](elarin.md#L16723)|
+|senior engineer|liranuletomo|[L16677](elarin.md#L16677)|
+|senior housing|nilarurisevi|[L19112](elarin.md#L19112)|
+|senior manager|liranuvesaku|[L16618](elarin.md#L16618)|
+|senior researcher|liranumunuve|[L16642](elarin.md#L16642)|
+|seniority|laturu|[L15404](elarin.md#L15404)|
 |sensible|mosilul|[L2307](elarin.md#L2307)|
 |sensor|tevim|[L3898](elarin.md#L3898)|
 |sensor circuit|tevimvonan|[L14706](elarin.md#L14706)|
@@ -11536,9 +16770,22 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |server (computer)|eme|[L3912](elarin.md#L3912)|
 |server rack|emethushele|[L14882](elarin.md#L14882)|
 |service|tilesha|[L1386](elarin.md#L1386)|
+|service alert|tileshanutamu|[L19638](elarin.md#L19638)|
+|service announcement|tilesharasusar|[L19635](elarin.md#L19635)|
+|service area|tesilu|[L16193](elarin.md#L16193)|
+|service area entrance|tesiluvaroku|[L20736](elarin.md#L20736)|
+|service area restaurant|tesilutemuro|[L20737](elarin.md#L20737)|
+|service award|tilesharokusho|[L18142](elarin.md#L18142)|
+|service counter|tileshashiveso|[L18693](elarin.md#L18693)|
+|service disruption|tileshatavimo|[L21346](elarin.md#L21346)|
 |service door|tileshalenaer|[L13999](elarin.md#L13999)|
+|service notice|tileshasuvalu|[L19636](elarin.md#L19636)|
 |service panel|tileshalathara|[L13787](elarin.md#L13787)|
+|service request|tileshasevamo|[L18694](elarin.md#L18694)|
+|service resumption|tileshatavoli|[L21349](elarin.md#L21349)|
+|service suspension|tileshavomoni|[L21343](elarin.md#L21343)|
 |service tunnel|tileshathunel|[L14289](elarin.md#L14289)|
+|service update|tileshakereti|[L19637](elarin.md#L19637)|
 |serving bowl|motirusenaer|[L7500](elarin.md#L7500)|
 |serving platter|motirumimulo|[L7572](elarin.md#L7572)|
 |serving spoon|motirutisi|[L7477](elarin.md#L7477)|
@@ -11550,12 +16797,27 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sesame oil|mutenarin|[L7277](elarin.md#L7277)|
 |sesame paste|mutekathiri|[L12252](elarin.md#L12252)|
 |sesame seed|muteluraiar|[L11932](elarin.md#L11932)|
+|session|mateme|[L15222](elarin.md#L15222)|
+|session (appointment)|solivo|[L15797](elarin.md#L15797)|
+|session (deliberative meeting)|sirolu|[L15533](elarin.md#L15533)|
+|session agenda|sirolulenero|[L18525](elarin.md#L18525)|
+|session chair|matemelakoli|[L16706](elarin.md#L16706)|
+|session date|siroluvelir|[L18526](elarin.md#L18526)|
 |set (collection)|muthove|[L1401](elarin.md#L1401)|
 |setting (story)|ninir|[L3524](elarin.md#L3524)|
 |settlement|imun|[L3762](elarin.md#L3762)|
+|settlement (dispute)|rotire|[L15610](elarin.md#L15610)|
 |seven|nav|[L146](elarin.md#L146)|
+|severance pay|musire|[L15398](elarin.md#L15398)|
+|severe|tilori|[L16375](elarin.md#L16375)|
+|severe jet lag|tiloritemusi|[L20073](elarin.md#L20073)|
+|severe turbulence|tilorikisonu|[L20000](elarin.md#L20000)|
 |sew|komita|[L1710](elarin.md#L1710)|
+|sewage|rumuri|[L15774](elarin.md#L15774)|
+|sewage leak|rumuritukivo|[L19385](elarin.md#L19385)|
+|sewage pipe|rumurimakure|[L19386](elarin.md#L19386)|
 |sewer|tishoku|[L6952](elarin.md#L6952)|
+|sewer fee|tishokulisheval|[L19384](elarin.md#L19384)|
 |sewer pipe|tishokumakure|[L14011](elarin.md#L14011)|
 |sewer pump|tishokurasushom|[L14167](elarin.md#L14167)|
 |sewing basket|komitamukelo|[L7666](elarin.md#L7666)|
@@ -11589,6 +16851,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |shampoo|sariralin|[L1818](elarin.md#L1818)|
 |shampoo bottle|mituthonamiku|[L2617](elarin.md#L2617)|
 |share|luniko|[L1700](elarin.md#L1700)|
+|share (proportion)|rolesa|[L15702](elarin.md#L15702)|
+|shared (lodging)|tenemo|[L16269](elarin.md#L16269)|
+|shared bathroom|tenemolurai|[L21035](elarin.md#L21035)|
+|shared dormitory|tenemomitena|[L20982](elarin.md#L20982)|
+|shared kitchen|tenemomarenai|[L21034](elarin.md#L21034)|
+|shared room|tenemotorin|[L21033](elarin.md#L21033)|
 |shark|lotar|[L3199](elarin.md#L3199)|
 |shark egg|lotarlenaun|[L11603](elarin.md#L11603)|
 |shark fin|lotarlonel|[L11693](elarin.md#L11693)|
@@ -11629,8 +16897,23 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |shell (seashell)|themirol|[L2461](elarin.md#L2461)|
 |shell fossil|themirollukale|[L11236](elarin.md#L11236)|
 |shelter|lareso|[L1524](elarin.md#L1524)|
+|shelter bed|laresosima|[L19160](elarin.md#L19160)|
+|shelter capacity|laresothenuli|[L19165](elarin.md#L19165)|
+|shelter entrance|laresovaroku|[L19164](elarin.md#L19164)|
+|shelter kitchen|laresomarenai|[L19163](elarin.md#L19163)|
+|shelter manager|laresovesaku|[L19162](elarin.md#L19162)|
+|shelter resident|laresotithon|[L19166](elarin.md#L19166)|
+|shelter volunteer|laresotanithe|[L19161](elarin.md#L19161)|
 |shepherd|motil|[L3303](elarin.md#L3303)|
 |shield|irir|[L3827](elarin.md#L3827)|
+|shift (work)|lasevo|[L15390](elarin.md#L15390)|
+|shift change|lasevovaira|[L18111](elarin.md#L18111)|
+|shift leader|lasevovekaso|[L16697](elarin.md#L16697)|
+|shift manager|lasevovesaku|[L16613](elarin.md#L16613)|
+|shift roster|lasevomusuka|[L17680](elarin.md#L17680)|
+|shift schedule|lasevoviloku|[L17662](elarin.md#L17662)|
+|shift supervisor|lasevokimono|[L16619](elarin.md#L16619)|
+|shift worker|lasevokamoti|[L16725](elarin.md#L16725)|
 |shin|menusu|[L6246](elarin.md#L6246)|
 |shin guard|sikeshe|[L10461](elarin.md#L10461)|
 |shin guard strap|sikesheritin|[L12707](elarin.md#L12707)|
@@ -11641,8 +16924,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |ship captain|tetikamam|[L5375](elarin.md#L5375)|
 |ship deck|tetiktirim|[L5359](elarin.md#L5359)|
 |ship heading|tetikumisa|[L9012](elarin.md#L9012)|
+|ship lifeboat|tetikrushetinava|[L20898](elarin.md#L20898)|
 |ship lifebuoy|tetiktanini|[L9367](elarin.md#L9367)|
 |ship manifest|tetikaliro|[L14903](elarin.md#L14903)|
+|ship porthole|tetikteleno|[L20904](elarin.md#L20904)|
 |ship position|tetiktisoshe|[L9018](elarin.md#L9018)|
 |ship repair shop|tetikthetira|[L5396](elarin.md#L5396)|
 |ship's bell|tetiksisheko|[L5360](elarin.md#L5360)|
@@ -11650,6 +16935,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |ship's hull|tetiktotan|[L5367](elarin.md#L5367)|
 |ship's log|tetikteli|[L5383](elarin.md#L5383)|
 |ship's navigator|tetikvethu|[L5434](elarin.md#L5434)|
+|shipboard|tumule|[L16238](elarin.md#L16238)|
+|shipboard entertainment|tumuletolori|[L20907](elarin.md#L20907)|
+|shipboard meal|tumulenorae|[L20906](elarin.md#L20906)|
+|shipboard service|tumuletilesha|[L20905](elarin.md#L20905)|
 |shipment|vunase|[L10864](elarin.md#L10864)|
 |shipwreck|thikos|[L3680](elarin.md#L3680)|
 |shipyard|tetikthilove|[L9348](elarin.md#L9348)|
@@ -11684,8 +16973,22 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |shopping list|kiralerai|[L1927](elarin.md#L1927)|
 |shore|iruk|[L3700](elarin.md#L3700)|
 |short|litarun|[L430](elarin.md#L430)|
+|short break|litarunkuramo|[L17419](elarin.md#L17419)|
+|short course|litarunrisate|[L17321](elarin.md#L17321)|
+|short-haul|tusiro|[L16457](elarin.md#L16457)|
+|short-haul airline|tusirovumune|[L21414](elarin.md#L21414)|
+|short-haul flight|tusiroaertal|[L21412](elarin.md#L21412)|
+|short-haul passenger|tusiromishokun|[L21415](elarin.md#L21415)|
+|short-haul route|tusirotukano|[L21413](elarin.md#L21413)|
+|short-stay|valone|[L16277](elarin.md#L16277)|
+|short-stay parking lot|valoneishanu|[L21056](elarin.md#L21056)|
+|short-stay rate|valonevarile|[L21055](elarin.md#L21055)|
+|short-stay visa|valoneustari|[L21057](elarin.md#L21057)|
+|short-stay visitor|valoneshekiton|[L21054](elarin.md#L21054)|
 |shortcut|tathuthe|[L6708](elarin.md#L6708)|
 |shortcut on foot|telenatathuthe|[L9085](elarin.md#L9085)|
+|shortlist|kumiri|[L15409](elarin.md#L15409)|
+|shortlist (verb)|kimike|[L15474](elarin.md#L15474)|
 |shorts (clothing)|vashuki|[L1623](elarin.md#L1623)|
 |shot put|sothoki|[L10426](elarin.md#L10426)|
 |shot put coach|sothokiravushin|[L12652](elarin.md#L12652)|
@@ -11698,11 +17001,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |shoulder seam|rotikalamu|[L4444](elarin.md#L4444)|
 |shoulder strain|rotikakoviku|[L7764](elarin.md#L7764)|
 |shoulder strap|rotikaritin|[L5985](elarin.md#L5985)|
+|shoulder width|tukenuuvasa|[L20731](elarin.md#L20731)|
 |shout|vokana|[L883](elarin.md#L883)|
 |shovel|thetho|[L3718](elarin.md#L3718)|
 |show|kiria|[L503](elarin.md#L503)|
 |show (performance)|nutisham|[L2381](elarin.md#L2381)|
 |show host|nutishamtiren|[L13620](elarin.md#L13620)|
+|showcase (event)|suvari|[L15854](elarin.md#L15854)|
 |shower (fixture)|omaku|[L613](elarin.md#L613)|
 |shower (rain)|enele|[L6844](elarin.md#L6844)|
 |shower cap|omakulorai|[L2622](elarin.md#L2622)|
@@ -11743,10 +17048,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sibling jealousy|nelisivar|[L5295](elarin.md#L5295)|
 |sibling-in-law|nivusoneli|[L7912](elarin.md#L7912)|
 |sick|sama|[L202](elarin.md#L202)|
+|sick leave|samakevini|[L18114](elarin.md#L18114)|
 |sickle|kanil|[L3247](elarin.md#L3247)|
 |sidebar (print)|nanathu|[L10664](elarin.md#L10664)|
 |sidebar text|nanathusarimen|[L13352](elarin.md#L13352)|
 |sidebar title|nanathutekani|[L13353](elarin.md#L13353)|
+|sidecar|tinelo|[L16177](elarin.md#L16177)|
 |sidekick|sesolu|[L6625](elarin.md#L6625)|
 |sidewalk|ovaresh|[L559](elarin.md#L559)|
 |siding (rail)|iraso|[L6914](elarin.md#L6914)|
@@ -11754,11 +17061,25 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |siege engine|thenintulan|[L5734](elarin.md#L5734)|
 |siege tower|theninteten|[L5733](elarin.md#L5733)|
 |sieve|lovata|[L6150](elarin.md#L6150)|
+|sightseeing|tasomu|[L16307](elarin.md#L16307)|
 |sightseeing boat|kathetunava|[L9402](elarin.md#L9402)|
+|sightseeing bus|tasomunoka|[L21162](elarin.md#L21162)|
+|sightseeing pass|tasomuunoko|[L21164](elarin.md#L21164)|
+|sightseeing tour|tasomukathetu|[L21161](elarin.md#L21161)|
+|sightseeing trip|tasomuvotesal|[L21163](elarin.md#L21163)|
+|sign (display)|nekoto|[L15715](elarin.md#L15715)|
 |sign (document)|okirun|[L706](elarin.md#L706)|
 |sign (road)|luretha|[L957](elarin.md#L957)|
+|sign language|namosa|[L15844](elarin.md#L15844)|
+|sign language class|namosarasose|[L19168](elarin.md#L19168)|
+|sign language interpreter|namosalethuna|[L19167](elarin.md#L19167)|
+|sign language service|namosatilesha|[L19169](elarin.md#L19169)|
+|sign text|nekotosarimen|[L19641](elarin.md#L19641)|
+|signage|risume|[L15910](elarin.md#L15910)|
 |signal|shival|[L681](elarin.md#L681)|
 |signal amplifier|shivalnashoto|[L14759](elarin.md#L14759)|
+|signal box|vusimo|[L16106](elarin.md#L16106)|
+|signal box window|vusimoliren|[L20389](elarin.md#L20389)|
 |signal cable|shivalrokima|[L14643](elarin.md#L14643)|
 |signal connector|shivalthokosa|[L14657](elarin.md#L14657)|
 |signal converter|shivalthesuli|[L14768](elarin.md#L14768)|
@@ -11844,11 +17165,16 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |simulcast schedule|rothireviloku|[L13144](elarin.md#L13144)|
 |sincere|vosure|[L2321](elarin.md#L2321)|
 |sing|ralia|[L514](elarin.md#L514)|
+|singalong|ronire|[L15862](elarin.md#L15862)|
 |singer|sokeli|[L925](elarin.md#L925)|
 |singing|nothol|[L3425](elarin.md#L3425)|
 |singing lesson|ralialanel|[L1850](elarin.md#L1850)|
 |singing teacher|raliamaren|[L1851](elarin.md#L1851)|
 |singing voice|notholreshiku|[L5313](elarin.md#L5313)|
+|single (room)|vuraso|[L16266](elarin.md#L16266)|
+|single bed|vurasosima|[L21026](elarin.md#L21026)|
+|single occupancy|vurasoritino|[L21018](elarin.md#L21018)|
+|single room|vurasotorin|[L21025](elarin.md#L21025)|
 |singular|nesilol|[L6360](elarin.md#L6360)|
 |singular noun|nesilolthoruma|[L8058](elarin.md#L8058)|
 |singular pronoun|nesilolkemari|[L8056](elarin.md#L8056)|
@@ -11874,12 +17200,18 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sitcom script|ralameshanar|[L13171](elarin.md#L13171)|
 |sitcom writer|ralamerothikam|[L13169](elarin.md#L13169)|
 |site|sikoshe|[L10368](elarin.md#L10368)|
+|site coordinator|sikoshelokuvu|[L16587](elarin.md#L16587)|
+|site manager|sikoshevesaku|[L16609](elarin.md#L16609)|
 |site map|aveshitenai|[L2977](elarin.md#L2977)|
+|site supervisor|sikoshekimono|[L16620](elarin.md#L16620)|
+|site visit|sikoshelareni|[L17405](elarin.md#L17405)|
 |six|sil|[L145](elarin.md#L145)|
 |size|teramu|[L1395](elarin.md#L1395)|
 |size label|teramuthosashe|[L2886](elarin.md#L2886)|
 |skate (ice)|teshote|[L6820](elarin.md#L6820)|
 |skate park|sotasuselaiar|[L12612](elarin.md#L12612)|
+|skateboarder|tikavo|[L16179](elarin.md#L16179)|
+|skateboarder helmet|tikavotikamu|[L20677](elarin.md#L20677)|
 |skateboarding|sotasu|[L10413](elarin.md#L10413)|
 |skateboarding competition|sotasumeshola|[L12614](elarin.md#L12614)|
 |skateboarding ramp|sotasushithokul|[L12613](elarin.md#L12613)|
@@ -11892,16 +17224,22 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sketchbook|rumivonteli|[L2690](elarin.md#L2690)|
 |skewer (utensil)|kiviti|[L6140](elarin.md#L6140)|
 |ski|titote|[L6816](elarin.md#L6816)|
+|ski chalet|titotetenolu|[L20960](elarin.md#L20960)|
 |ski descent|titotealoli|[L9162](elarin.md#L9162)|
 |ski goggles|titoteoraki|[L9369](elarin.md#L9369)|
 |ski helmet|titotetikamu|[L9328](elarin.md#L9328)|
 |ski jacket|titotesetiko|[L9326](elarin.md#L9326)|
 |ski lift|titotetheritha|[L9431](elarin.md#L9431)|
+|ski lift pass|titotetherithaunoko|[L20358](elarin.md#L20358)|
+|ski lift queue|titotetherithanulasho|[L20360](elarin.md#L20360)|
+|ski lift ticket|titotetherithalirenai|[L20359](elarin.md#L20359)|
+|ski lodge|titotevesaro|[L20957](elarin.md#L20957)|
 |ski pass|titoteunoko|[L9676](elarin.md#L9676)|
 |ski pole|tisamonuthitho|[L12773](elarin.md#L12773)|
 |ski race|titotetheminum|[L9438](elarin.md#L9438)|
 |ski rack|titotethushele|[L9198](elarin.md#L9198)|
 |ski rental|titotethulako|[L9830](elarin.md#L9830)|
+|ski resort|titotevanaki|[L20952](elarin.md#L20952)|
 |ski school|titotelarin|[L9444](elarin.md#L9444)|
 |ski shuttle|titotethokona|[L9639](elarin.md#L9639)|
 |ski slalom|titoteeshuve|[L9435](elarin.md#L9435)|
@@ -11909,7 +17247,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |skiing|tisamo|[L2439](elarin.md#L2439)|
 |skiing instructor|tisamorusakun|[L12771](elarin.md#L12771)|
 |skiing lesson|tisamolanel|[L12772](elarin.md#L12772)|
+|skill|motoli|[L15050](elarin.md#L15050)|
+|skilled|kevula|[L15424](elarin.md#L15424)|
+|skilled worker|kevulakamoti|[L16730](elarin.md#L16730)|
 |skillet|kovuvi|[L6147](elarin.md#L6147)|
+|skills assessment|motolinuraka|[L17361](elarin.md#L17361)|
+|skills test|motolitharuni|[L17374](elarin.md#L17374)|
 |skin|vesa|[L196](elarin.md#L196)|
 |skin doctor|vesakiran|[L1154](elarin.md#L1154)|
 |skin examination|vesavosathem|[L7871](elarin.md#L7871)|
@@ -11925,6 +17268,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sky (standalone noun)|Aera|[L029](elarin.md#L029)|
 |sky map|aertenai|[L11098](elarin.md#L11098)|
 |skylight|serinliren|[L2511](elarin.md#L2511)|
+|skywalk|vuresu|[L16209](elarin.md#L16209)|
+|skywalk entrance|vuresuvaroku|[L20791](elarin.md#L20791)|
 |slab|memoto|[L10338](elarin.md#L10338)|
 |slab formwork|memotovitonu|[L14331](elarin.md#L14331)|
 |slab foundation|memotothiveve|[L13943](elarin.md#L13943)|
@@ -11949,8 +17294,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sleeper (rail carriage)|usamu|[L6911](elarin.md#L6911)|
 |sleeper berth|usamulokesh|[L9782](elarin.md#L9782)|
 |sleeper compartment|usamuvinimo|[L9713](elarin.md#L9713)|
+|sleeping|vinosu|[L16428](elarin.md#L16428)|
 |sleeping bag|ithesha|[L6764](elarin.md#L6764)|
 |sleeping bag sack|itheshaturi|[L9312](elarin.md#L9312)|
+|sleeping compartment|vinosuvinimo|[L20405](elarin.md#L20405)|
+|sleeping mat|vulinu|[L16301](elarin.md#L16301)|
 |sleeping pill|nimarumaki|[L7818](elarin.md#L7818)|
 |sleeping potion|nimaratule|[L8888](elarin.md#L8888)|
 |sleepy|sothelin|[L2280](elarin.md#L2280)|
@@ -11963,8 +17311,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |slide ladder|sanulorrilame|[L8548](elarin.md#L8548)|
 |sling (medical)|maveshu|[L6268](elarin.md#L6268)|
 |sling for lifting|totanu|[L10858](elarin.md#L10858)|
+|slip road|tikeme|[L16192](elarin.md#L16192)|
+|slip road entrance|tikemevaroku|[L20726](elarin.md#L20726)|
+|slipper|telose|[L16291](elarin.md#L16291)|
 |slippers|lusaku|[L6201](elarin.md#L6201)|
 |slipway|teshuvu|[L6782](elarin.md#L6782)|
+|slogan|ritoko|[L15893](elarin.md#L15893)|
 |slope|kethun|[L3104](elarin.md#L3104)|
 |slot|tinisu|[L10795](elarin.md#L10795)|
 |sloth|loreka|[L10154](elarin.md#L10154)|
@@ -11978,6 +17330,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |small|sali|[L095](elarin.md#L095)|
 |small caps|saluno|[L10673](elarin.md#L10673)|
 |small caps font|salunonikishal|[L13357](elarin.md#L13357)|
+|smartcard|viluso|[L16085](elarin.md#L16085)|
+|smartcard balance|vilusovuseka|[L20284](elarin.md#L20284)|
+|smartcard number|vilusoliriel|[L20286](elarin.md#L20286)|
+|smartcard reader|vilusovorete|[L20285](elarin.md#L20285)|
+|smartcard replacement|vilusotavemu|[L20287](elarin.md#L20287)|
 |smell (verb)|senushan|[L1703](elarin.md#L1703)|
 |smile|vesasho|[L1584](elarin.md#L1584)|
 |smith|mavul|[L3306](elarin.md#L3306)|
@@ -12013,6 +17370,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |snooker tournament|sumeshoritavu|[L12592](elarin.md#L12592)|
 |snore (verb)|kokite|[L6261](elarin.md#L6261)|
 |snorkel|tarishe|[L6798](elarin.md#L6798)|
+|snorkeling|vinere|[L16339](elarin.md#L16339)|
+|snorkeling gear|vineretinomo|[L21287](elarin.md#L21287)|
+|snorkeling mask|vineretemolo|[L21285](elarin.md#L21285)|
+|snorkeling tour|vinerekathetu|[L21284](elarin.md#L21284)|
+|snorkeling trip|vinerevotesal|[L21286](elarin.md#L21286)|
 |snow|sunal|[L320](elarin.md#L320)|
 |snow barricade|sunaltuthusi|[L9618](elarin.md#L9618)|
 |snow boot|sunalnisa|[L796](elarin.md#L796)|
@@ -12065,6 +17427,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |soccer shin guard|sulethinsikeshe|[L12708](elarin.md#L12708)|
 |soccer stadium|sulethinrilushu|[L12752](elarin.md#L12752)|
 |soccer tackle|sulethinsemothi|[L12697](elarin.md#L12697)|
+|social worker|nuromo|[L15822](elarin.md#L15822)|
+|social worker interview|nuromonuveve|[L19142](elarin.md#L19142)|
+|social worker report|nuromokinova|[L19141](elarin.md#L19141)|
+|sociology|kitore|[L15065](elarin.md#L15065)|
+|sociology professor|kitorekovela|[L16526](elarin.md#L16526)|
+|sociology student|kitoreselin|[L16761](elarin.md#L16761)|
 |sock|shulin|[L641](elarin.md#L641)|
 |sock drawer|shulinkunemo|[L2637](elarin.md#L2637)|
 |socket|vetilo|[L10898](elarin.md#L10898)|
@@ -12086,6 +17454,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |softball glove|nathetukamuri|[L12579](elarin.md#L12579)|
 |softball team|nathetuthineru|[L12581](elarin.md#L12581)|
 |software|thike|[L3913](elarin.md#L3913)|
+|software company|thikekavama|[L16971](elarin.md#L16971)|
+|software designer|thikenaroki|[L16859](elarin.md#L16859)|
+|software developer|thikemukine|[L16867](elarin.md#L16867)|
+|software engineer|thikeletomo|[L16670](elarin.md#L16670)|
 |soil|teren|[L325](elarin.md#L325)|
 |soil acidity|terenkatuse|[L11171](elarin.md#L11171)|
 |soil conservation|terenkevoka|[L11461](elarin.md#L11461)|
@@ -12135,11 +17507,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |solitaire app|nulevolitoku|[L8583](elarin.md#L8583)|
 |solitaire rule|nulevoturetho|[L8584](elarin.md#L8584)|
 |solo|sanin|[L3409](elarin.md#L3409)|
+|solo (travel)|tolevu|[L16497](elarin.md#L16497)|
+|solo backpacker|tolevuvimeso|[L21186](elarin.md#L21186)|
 |solo exhibition|saninkulase|[L5206](elarin.md#L5206)|
 |solo recitation|saninretis|[L4977](elarin.md#L4977)|
+|solo traveler|tolevutalar|[L21334](elarin.md#L21334)|
 |soloist|nuthos|[L3416](elarin.md#L3416)|
 |solution|theshovi|[L2038](elarin.md#L2038)|
 |solution (liquid)|lathevu|[L10009](elarin.md#L10009)|
+|solve|kosiri|[L15187](elarin.md#L15187)|
 |solvent|kushini|[L10010](elarin.md#L10010)|
 |solvent vapor|kushinimarosu|[L11044](elarin.md#L11044)|
 |someone|naiur|[L535](elarin.md#L535)|
@@ -12192,11 +17568,16 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sound poetry|virelnurivo|[L4962](elarin.md#L4962)|
 |sound repetition|virelsuver|[L4940](elarin.md#L4940)|
 |sound sensor|vireltevim|[L14716](elarin.md#L14716)|
+|sound technician|virelkisome|[L16667](elarin.md#L16667)|
 |soundtrack|renate|[L10611](elarin.md#L10611)|
 |soundtrack album|renatesekanom|[L13199](elarin.md#L13199)|
 |soup|senae|[L069](elarin.md#L069)|
 |soup bowl|senaesenaer|[L783](elarin.md#L783)|
 |soup dumpling|senaekuvasho|[L7077](elarin.md#L7077)|
+|soup kitchen|ramiso|[L15842](elarin.md#L15842)|
+|soup kitchen meal|ramisonorae|[L19154](elarin.md#L19154)|
+|soup kitchen queue|ramisonulasho|[L19155](elarin.md#L19155)|
+|soup kitchen volunteer|ramisotanithe|[L19153](elarin.md#L19153)|
 |soup ladle|senaevinasel|[L7517](elarin.md#L7517)|
 |soup plate|senaevarael|[L7491](elarin.md#L7491)|
 |soup pot|senaeshukel|[L2554](elarin.md#L2554)|
@@ -12204,12 +17585,19 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |soup tureen|senaemamoto|[L7569](elarin.md#L7569)|
 |sour|malen|[L267](elarin.md#L267)|
 |sour cream|malenkenuro|[L12226](elarin.md#L12226)|
+|source (informant)|setomo|[L15926](elarin.md#L15926)|
+|source (information)|lanoti|[L15088](elarin.md#L15088)|
+|source (origin)|riluka|[L15905](elarin.md#L15905)|
 |sourdough|muveti|[L10303](elarin.md#L10303)|
 |sourdough bread|muvetiran|[L12330](elarin.md#L12330)|
 |south|nesi|[L301](elarin.md#L301)|
 |south shore|nesiiruk|[L5523](elarin.md#L5523)|
 |south wind|nesiliriun|[L1136](elarin.md#L1136)|
 |souvenir|seshanul|[L2261](elarin.md#L2261)|
+|souvenir photo|seshanulkemoro|[L21221](elarin.md#L21221)|
+|souvenir postcard|seshanulroteshi|[L21222](elarin.md#L21222)|
+|souvenir shop|seshanulserai|[L21219](elarin.md#L21219)|
+|souvenir stand|seshanulvuteru|[L21220](elarin.md#L21220)|
 |sow|luthol|[L3324](elarin.md#L3324)|
 |soy allergy|luthitaoshenu|[L7793](elarin.md#L7793)|
 |soy flour|luthitameluko|[L7275](elarin.md#L7275)|
@@ -12219,6 +17607,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |soybean crop|luthitakokami|[L11879](elarin.md#L11879)|
 |soybean field|luthitasivalu|[L11865](elarin.md#L11865)|
 |soybean oil|luthitanarin|[L7283](elarin.md#L7283)|
+|spa (resort)|valoti|[L16343](elarin.md#L16343)|
+|spa hotel|valotituran|[L21301](elarin.md#L21301)|
+|spa package|valotivanari|[L21303](elarin.md#L21303)|
+|spa treatment|valotimiketho|[L21302](elarin.md#L21302)|
+|space (parking)|votuso|[L16443](elarin.md#L16443)|
 |spade|katu|[L3251](elarin.md#L3251)|
 |spade handle|katurukina|[L4502](elarin.md#L4502)|
 |spam (messages)|rokure|[L6595](elarin.md#L6595)|
@@ -12229,6 +17622,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |spandex fabric|suthathuvenuta|[L12873](elarin.md#L12873)|
 |spandex shorts|suthathuvashuki|[L12874](elarin.md#L12874)|
 |spanner|nutaso|[L1340](elarin.md#L1340)|
+|spare tire|vosiri|[L16185](elarin.md#L16185)|
+|spare tire cover|vosiritirevu|[L20706](elarin.md#L20706)|
+|spare tire rack|vosirithushele|[L20707](elarin.md#L20707)|
 |spark|sauren|[L132](elarin.md#L132)|
 |sparrow|mimir|[L3175](elarin.md#L3175)|
 |sparrow chick|mimirkalaru|[L11585](elarin.md#L11585)|
@@ -12243,6 +17639,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |spear|toses|[L3826](elarin.md#L3826)|
 |spearhead|tosestalaen|[L5728](elarin.md#L5728)|
 |special|romithum|[L2323](elarin.md#L2323)|
+|specialist|losolu|[L15325](elarin.md#L15325)|
+|specialize|kusolu|[L15203](elarin.md#L15203)|
+|specialty|mavosu|[L15283](elarin.md#L15283)|
 |species|matoke|[L10074](elarin.md#L10074)|
 |specification|tamuki|[L10999](elarin.md#L10999)|
 |specimen|lonumo|[L10026](elarin.md#L10026)|
@@ -12252,22 +17651,41 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |speech excerpt|vaniravilil|[L8426](elarin.md#L8426)|
 |speech rhythm|vanimuthalin|[L4744](elarin.md#L4744)|
 |speed|kesithu|[L1548](elarin.md#L1548)|
+|speed bump|tekimo|[L16199](elarin.md#L16199)|
+|speed bump sign|tekimoluretha|[L20757](elarin.md#L20757)|
+|speed camera|vatilu|[L16200](elarin.md#L16200)|
+|speed camera location|vatiluvilemo|[L20761](elarin.md#L20761)|
+|speed camera warning|vatilulemotha|[L20760](elarin.md#L20760)|
 |speed controller|kesithuosoto|[L14738](elarin.md#L14738)|
 |speed display|kesithuveloni|[L14800](elarin.md#L14800)|
 |speed indicator|kesithuthotaro|[L14808](elarin.md#L14808)|
+|speed limit|vuloru|[L16198](elarin.md#L16198)|
+|speed limit sign|vuloruluretha|[L20753](elarin.md#L20753)|
 |speed sensor|kesithutevim|[L5867](elarin.md#L5867)|
 |speed skate|theminumteshote|[L9428](elarin.md#L9428)|
 |speed up|kunevi|[L1569](elarin.md#L1569)|
+|speedboat|tusoru|[L16242](elarin.md#L16242)|
+|speedboat rental|tusoruthulako|[L20924](elarin.md#L20924)|
+|speedboat ride|tusorulimuvan|[L20923](elarin.md#L20923)|
+|speedboat tour|tusorukathetu|[L20922](elarin.md#L20922)|
 |spell (a word)|kimula|[L885](elarin.md#L885)|
 |spell (magic)|rasake|[L6641](elarin.md#L6641)|
 |spellbook|rasaketeli|[L8884](elarin.md#L8884)|
 |spelling|eshavon|[L868](elarin.md#L868)|
+|spelling flashcard|eshavonmuline|[L17505](elarin.md#L17505)|
+|spelling lesson|eshavonlanel|[L17344](elarin.md#L17344)|
 |spelling mistake|eshavonvoltek|[L1979](elarin.md#L1979)|
 |spelling mnemonic|eshavonrerokon|[L8274](elarin.md#L8274)|
+|spelling quiz|eshavonnutevul|[L17378](elarin.md#L17378)|
 |spelling rule|eshavonturetho|[L5134](elarin.md#L5134)|
 |spelling test|eshavontharuni|[L2950](elarin.md#L2950)|
+|spelling workbook|eshavonsolonu|[L17447](elarin.md#L17447)|
 |spelling worksheet|eshavonruresor|[L8244](elarin.md#L8244)|
 |spend (money)|semavi|[L1438](elarin.md#L1438)|
+|spending|nivese|[L15607](elarin.md#L15607)|
+|spending limit|nivesenukola|[L18718](elarin.md#L18718)|
+|spending plan|niveserelan|[L18719](elarin.md#L18719)|
+|spending report|nivesekinova|[L18720](elarin.md#L18720)|
 |spicy|okoresh|[L671](elarin.md#L671)|
 |spider|melar|[L3213](elarin.md#L3213)|
 |spider egg|melarlenaun|[L11607](elarin.md#L11607)|
@@ -12303,9 +17721,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |splinter|sinotel|[L1609](elarin.md#L1609)|
 |spoke (wheel)|thuvenu|[L6729](elarin.md#L6729)|
 |spoke reflector|thuvenuvorane|[L9202](elarin.md#L9202)|
+|spokesperson|natona|[L15570](elarin.md#L15570)|
 |sponge|ethakun|[L1013](elarin.md#L1013)|
 |sponge (animal)|kithaku|[L10210](elarin.md#L10210)|
 |sponsor (person)|tuluk|[L3876](elarin.md#L3876)|
+|sponsor banner|tulukrukur|[L19022](elarin.md#L19022)|
+|sponsor logo|tulukrevoki|[L19021](elarin.md#L19021)|
+|sponsorship|kimolu|[L15010](elarin.md#L15010)|
+|sponsorship agreement|kimolushosanu|[L19023](elarin.md#L19023)|
 |spool|sosim|[L3976](elarin.md#L3976)|
 |spool of thread|mukotensosim|[L5988](elarin.md#L5988)|
 |spoon|tisi|[L228](elarin.md#L228)|
@@ -12324,6 +17747,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sprayer|thitari|[L6989](elarin.md#L6989)|
 |spread (butter)|votusam|[L1697](elarin.md#L1697)|
 |sprig|kivemo|[L6322](elarin.md#L6322)|
+|spring (mechanical)|vekeso|[L16447](elarin.md#L16447)|
 |spring (season)|ukethil|[L1097](elarin.md#L1097)|
 |spring (water)|kema|[L3096](elarin.md#L3096)|
 |spring blizzard|ukethilumive|[L9504](elarin.md#L9504)|
@@ -12343,6 +17767,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |spring snow|ukethilsunal|[L4220](elarin.md#L4220)|
 |spring song|ukethilmeral|[L4805](elarin.md#L4805)|
 |spring storm|ukethilmiraun|[L4233](elarin.md#L4233)|
+|spring term|ukethilsamomar|[L17904](elarin.md#L17904)|
 |spring thaw|ukethiltonavi|[L9510](elarin.md#L9510)|
 |spring washer|vomukivuneri|[L14510](elarin.md#L14510)|
 |spring water|kematira|[L4191](elarin.md#L4191)|
@@ -12385,9 +17810,57 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |stadium seat|rilushulokesh|[L12806](elarin.md#L12806)|
 |stadium ticket|rilushulirenai|[L12809](elarin.md#L12809)|
 |stadium turnstile|rilushuthinola|[L9660](elarin.md#L9660)|
+|staff|tenamo|[L16431](elarin.md#L16431)|
+|staff (personnel)|luseme|[L15286](elarin.md#L15286)|
+|staff (personnel)|tenamo|[L16431](elarin.md#L16431)|
+|staff announcement|lusemerasusar|[L17618](elarin.md#L17618)|
+|staff association|lusemeotol|[L16965](elarin.md#L16965)|
+|staff attendance|lusemekaramu|[L18215](elarin.md#L18215)|
+|staff badge|lusememosaru|[L17845](elarin.md#L17845)|
+|staff briefing|lusemerunerel|[L17254](elarin.md#L17254)|
+|staff bulletin|lusemenoruma|[L17624](elarin.md#L17624)|
+|staff cafeteria|lusemelutuse|[L17067](elarin.md#L17067)|
+|staff card|lusemekarel|[L17841](elarin.md#L17841)|
+|staff change|lusemevaira|[L18113](elarin.md#L18113)|
+|staff clinic|lusemeolerun|[L17093](elarin.md#L17093)|
+|staff committee|lusemeturim|[L16909](elarin.md#L16909)|
+|staff conference|lusememisiri|[L17118](elarin.md#L17118)|
+|staff council|lusemethakel|[L16921](elarin.md#L16921)|
+|staff discussion|lusememakeni|[L17275](elarin.md#L17275)|
+|staff email|lusemesiram|[L17599](elarin.md#L17599)|
+|staff entrance|lusemevaroku|[L17078](elarin.md#L17078)|
+|staff event|lusemelatushil|[L17430](elarin.md#L17430)|
+|staff file|lusemevikusto|[L17832](elarin.md#L17832)|
+|staff gate|lusemealkivo|[L17083](elarin.md#L17083)|
+|staff handbook|lusemesakiror|[L17467](elarin.md#L17467)|
+|staff interpreter|lusemelethuna|[L16808](elarin.md#L16808)|
+|staff interview|lusemenuveve|[L17251](elarin.md#L17251)|
 |staff list|savokunlerai|[L1960](elarin.md#L1960)|
+|staff locker|lusemeurova|[L18159](elarin.md#L18159)|
+|staff lunch|lusemelirun|[L18165](elarin.md#L18165)|
+|staff management|lusemekilevo|[L18191](elarin.md#L18191)|
+|staff manager|lusemevesaku|[L16614](elarin.md#L16614)|
+|staff manual|lusemeremuku|[L17455](elarin.md#L17455)|
 |staff meeting|savokuntinal|[L1961](elarin.md#L1961)|
+|staff memo|lusemeramushin|[L17607](elarin.md#L17607)|
+|staff newsletter|lusemesesami|[L17629](elarin.md#L17629)|
+|staff notice|lusememiseru|[L17614](elarin.md#L17614)|
+|staff orientation|lusemeloraka|[L17288](elarin.md#L17288)|
+|staff password|lusemeunavo|[L17957](elarin.md#L17957)|
+|staff policy|lusemeshirotu|[L17752](elarin.md#L17752)|
+|staff questionnaire|lusemekolese|[L17693](elarin.md#L17693)|
+|staff record|lusememotiven|[L17562](elarin.md#L17562)|
+|staff report|lusemekinova|[L17552](elarin.md#L17552)|
+|staff room|lusemetorin|[L17054](elarin.md#L17054)|
+|staff roster|lusememusuka|[L17679](elarin.md#L17679)|
+|staff schedule|lusemeviloku|[L17663](elarin.md#L17663)|
+|staff seminar|lusemerusili|[L17124](elarin.md#L17124)|
 |staff service desk|savokunshiveso|[L2918](elarin.md#L2918)|
+|staff survey|lusemereviror|[L17701](elarin.md#L17701)|
+|staff trainer|lusemelumosu|[L16816](elarin.md#L16816)|
+|staff training|lusemekaviki|[L17293](elarin.md#L17293)|
+|staff uniform|lusemetishavu|[L18161](elarin.md#L18161)|
+|staff union|lusemevoris|[L16927](elarin.md#L16927)|
 |stage (theater)|loshate|[L2384](elarin.md#L2384)|
 |stage actor|loshateranimu|[L4928](elarin.md#L4928)|
 |stage adaptation|loshateloran|[L5959](elarin.md#L5959)|
@@ -12404,6 +17877,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |stage makeup|loshateronun|[L13318](elarin.md#L13318)|
 |stage manager|neshuse|[L10648](elarin.md#L10648)|
 |stage manager's assistant|neshusenathate|[L13295](elarin.md#L13295)|
+|stage microphone|loshatemetashu|[L19581](elarin.md#L19581)|
 |stage rehearsal|loshatesoras|[L4862](elarin.md#L4862)|
 |stage whisper|loshateshusari|[L5316](elarin.md#L5316)|
 |stage wig|loshaterikar|[L4902](elarin.md#L4902)|
@@ -12412,6 +17886,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |stair railing|keshunlomavo|[L13985](elarin.md#L13985)|
 |stair tread|keshuntokime|[L13981](elarin.md#L13981)|
 |stairs|keshun|[L573](elarin.md#L573)|
+|stairs handrail|keshunvoriko|[L20799](elarin.md#L20799)|
+|stairwell|tiloni|[L16211](elarin.md#L16211)|
+|stairwell door|tilonilenaer|[L20796](elarin.md#L20796)|
+|stairwell light|tilonimir|[L20797](elarin.md#L20797)|
 |stale|mulisha|[L1685](elarin.md#L1685)|
 |stalemate|sitanul|[L6547](elarin.md#L6547)|
 |stalemate pattern|sitanulsamiko|[L8606](elarin.md#L8606)|
@@ -12419,14 +17897,25 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |stalemate rule|sitanulturetho|[L8608](elarin.md#L8608)|
 |stall (market)|thoru|[L3756](elarin.md#L3756)|
 |stamen|kiteri|[L10290](elarin.md#L10290)|
+|stamp (official mark)|tavime|[L16398](elarin.md#L16398)|
 |stamp (postage)|vitura|[L1404](elarin.md#L1404)|
 |stamp collection|viturasosheral|[L13495](elarin.md#L13495)|
 |stand|alen|[L124](elarin.md#L124)|
+|stand (stall)|vuteru|[L16498](elarin.md#L16498)|
 |stand-up comedy|nutelu|[L10633](elarin.md#L10633)|
 |stand-up comedy show|nutelunutisham|[L13270](elarin.md#L13270)|
+|standard|vukasu|[L16396](elarin.md#L16396)|
+|standard (quality)|matera|[L15255](elarin.md#L15255)|
+|standard luggage allowance|vukasutamoke|[L20125](elarin.md#L20125)|
+|standby (travel)|tulavi|[L16028](elarin.md#L16028)|
+|standby fare|tulavivara|[L20056](elarin.md#L20056)|
+|standby list|tulavilerai|[L20057](elarin.md#L20057)|
+|standby passenger|tulavimishokun|[L20058](elarin.md#L20058)|
+|standby ticket|tulavilirenai|[L20055](elarin.md#L20055)|
 |standing easel|merasiman|[L5208](elarin.md#L5208)|
 |stanza|runin|[L3470](elarin.md#L3470)|
 |staple (fastener)|masem|[L3970](elarin.md#L3970)|
+|stapler|lakuru|[L15235](elarin.md#L15235)|
 |Star|Sol|[L001](elarin.md#L001)|
 |star atlas|solrolivol|[L8359](elarin.md#L8359)|
 |star cluster|solsorin|[L2750](elarin.md#L2750)|
@@ -12441,20 +17930,43 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |starling flock|kotosokamu|[L11628](elarin.md#L11628)|
 |starling roost|kotosomelera|[L11655](elarin.md#L11655)|
 |start|teliun|[L517](elarin.md#L517)|
+|start date|teliunvelir|[L17881](elarin.md#L17881)|
+|stateless|vataku|[L16061](elarin.md#L16061)|
+|stateless child|vatakumira|[L20182](elarin.md#L20182)|
+|stateless person|vatakuilan|[L20180](elarin.md#L20180)|
+|stateless traveler|vatakutalar|[L20181](elarin.md#L20181)|
+|statement (public)|ruleki|[L15928](elarin.md#L15928)|
+|statement copy|rulekithemason|[L19758](elarin.md#L19758)|
+|statement date|rulekivelir|[L19760](elarin.md#L19760)|
+|statement draft|rulekinekin|[L19757](elarin.md#L19757)|
+|statement release|rulekisoruti|[L19759](elarin.md#L19759)|
+|statement text|rulekisarimen|[L19756](elarin.md#L19756)|
 |station|relai|[L280](elarin.md#L280)|
 |station attendant|relaitirishe|[L9814](elarin.md#L9814)|
+|station bike pump|relaitekine|[L20690](elarin.md#L20690)|
+|station bike rack|relaivelisi|[L20682](elarin.md#L20682)|
+|station buffer stop|relaitavase|[L20393](elarin.md#L20393)|
 |station canopy|relaiterove|[L13968](elarin.md#L13968)|
 |station concourse|relaithomevu|[L9657](elarin.md#L9657)|
 |station elevation|relaitukaso|[L9036](elarin.md#L9036)|
 |station escalator|relaivinale|[L9663](elarin.md#L9663)|
 |station locker|relaiurova|[L9884](elarin.md#L9884)|
+|station moving walkway|relaitesolo|[L20795](elarin.md#L20795)|
 |station noticeboard|relaithuruko|[L9903](elarin.md#L9903)|
 |station parcel pickup|relaitemaki|[L9891](elarin.md#L9891)|
 |station shuttle|relaithokona|[L9638](elarin.md#L9638)|
+|station skywalk|relaivuresu|[L20793](elarin.md#L20793)|
 |station square|relaithuseran|[L5570](elarin.md#L5570)|
+|station trolley|relaitonuli|[L20423](elarin.md#L20423)|
+|station turnstile|relaithinola|[L20269](elarin.md#L20269)|
+|statistic|sevata|[L15937](elarin.md#L15937)|
+|statistics|lanaro|[L15061](elarin.md#L15061)|
 |stator|evonu|[L10819](elarin.md#L10819)|
 |statue|kinetam|[L2357](elarin.md#L2357)|
 |statue of the emperor|ovonkinetam|[L5663](elarin.md#L5663)|
+|status|tavero|[L16440](elarin.md#L16440)|
+|status (administrative)|rasemu|[L15595](elarin.md#L15595)|
+|stay|talimu|[L16436](elarin.md#L16436)|
 |stay overnight|rinomu|[L1574](elarin.md#L1574)|
 |steak|lothive|[L6329](elarin.md#L6329)|
 |steak knife|lothivekiri|[L7469](elarin.md#L7469)|
@@ -12546,6 +18058,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |stem (plant)|lerin|[L3070](elarin.md#L3070)|
 |stem cutting|lerinmatelu|[L11954](elarin.md#L11954)|
 |stencil|nitis|[L3969](elarin.md#L3969)|
+|step-free|tunovi|[L16214](elarin.md#L16214)|
+|step-free access|tunovitamuvu|[L20806](elarin.md#L20806)|
+|step-free entrance|tunovivaroku|[L20807](elarin.md#L20807)|
+|step-free route|tunovitukano|[L20808](elarin.md#L20808)|
+|step-free station|tunovirelai|[L20809](elarin.md#L20809)|
 |steppe|likevo|[L10068](elarin.md#L10068)|
 |stepping stone|thukite|[L6718](elarin.md#L6718)|
 |stereotype|sarolun|[L6623](elarin.md#L6623)|
@@ -12557,6 +18074,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |stile|vusheno|[L6713](elarin.md#L6713)|
 |still (continuing)|sirai|[L371](elarin.md#L371)|
 |sting (insect)|mitevo|[L1610](elarin.md#L1610)|
+|stipend|lovusa|[L15011](elarin.md#L15011)|
 |stir|keluvo|[L713](elarin.md#L713)|
 |stitch (noun)|konil|[L3275](elarin.md#L3275)|
 |stock (inventory)|nashuto|[L1398](elarin.md#L1398)|
@@ -12581,6 +18099,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |stone cladding|taluarthitemu|[L13954](elarin.md#L13954)|
 |stone colonnade|taluarvurar|[L5554](elarin.md#L5554)|
 |stone column|taluartovur|[L13910](elarin.md#L13910)|
+|stone cottage|taluartonesi|[L20972](elarin.md#L20972)|
 |stone facade|taluartameva|[L13970](elarin.md#L13970)|
 |stone fire pit|taluarthesheki|[L9297](elarin.md#L9297)|
 |stone floor|taluarmera|[L12165](elarin.md#L12165)|
@@ -12608,6 +18127,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |stone trail marker|taluaronir|[L5489](elarin.md#L5489)|
 |stone urn|taluarrithuku|[L13103](elarin.md#L13103)|
 |stone vault|taluarrilishe|[L12435](elarin.md#L12435)|
+|stone viaduct|taluaruthele|[L20392](elarin.md#L20392)|
 |stone wall|taluartaren|[L4175](elarin.md#L4175)|
 |stone-tipped arrow|taluartelel|[L5730](elarin.md#L5730)|
 |stonemason|taluartosum|[L5591](elarin.md#L5591)|
@@ -12620,11 +18140,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |stop|tariar|[L479](elarin.md#L479)|
 |stop (transit)|akuron|[L961](elarin.md#L961)|
 |stopover|vumeme|[L6907](elarin.md#L6907)|
+|stopover booking|vumemekoshem|[L19983](elarin.md#L19983)|
+|stopover city|vumemevalin|[L19981](elarin.md#L19981)|
+|stopover visa|vumemeustari|[L19982](elarin.md#L19982)|
 |stopwatch|rithethi|[L10466](elarin.md#L10466)|
 |stopwatch button|rithethisenure|[L12718](elarin.md#L12718)|
 |storage|maruve|[L10309](elarin.md#L10309)|
 |storage (service)|ekori|[L6948](elarin.md#L6948)|
 |storage fee|ekorilisheval|[L9913](elarin.md#L9913)|
+|storage room|maruvetorin|[L17056](elarin.md#L17056)|
 |storage temperature|maruveretami|[L11162](elarin.md#L11162)|
 |store card|seraikarel|[L2854](elarin.md#L2854)|
 |store directory|serailerai|[L2860](elarin.md#L2860)|
@@ -12642,6 +18166,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |storm|miraun|[L322](elarin.md#L322)|
 |storm anchor|miraunthesas|[L5399](elarin.md#L5399)|
 |storm at sea|navemiraun|[L1870](elarin.md#L1870)|
+|storm cleanup|miraunsekuna|[L19897](elarin.md#L19897)|
 |storm cloud|miraunvalai|[L2742](elarin.md#L2742)|
 |storm debris|mirauntakama|[L9876](elarin.md#L9876)|
 |storm drain|mirauntasevu|[L11547](elarin.md#L11547)|
@@ -12660,6 +18185,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |storm warning|miraunlemotha|[L9597](elarin.md#L9597)|
 |storm wave|miraunkolisan|[L4207](elarin.md#L4207)|
 |storm wind|miraunliriun|[L11503](elarin.md#L11503)|
+|stormwater|sitika|[L15776](elarin.md#L15776)|
+|stormwater drain|sitikatasevu|[L19389](elarin.md#L19389)|
 |story|lirael|[L389](elarin.md#L389)|
 |story antagonist|liraelsoneku|[L8830](elarin.md#L8830)|
 |story anthology|liraelnutur|[L5106](elarin.md#L5106)|
@@ -12688,6 +18215,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |strain (liquid)|selavu|[L1696](elarin.md#L1696)|
 |strainer|thesoti|[L1675](elarin.md#L1675)|
 |strait|lovil|[L3089](elarin.md#L3089)|
+|stranded|tulako|[L16367](elarin.md#L16367)|
+|stranded passenger|tulakomishokun|[L21394](elarin.md#L21394)|
+|stranded tourist|tulakonotashi|[L21396](elarin.md#L21396)|
+|stranded traveler|tulakotalar|[L21395](elarin.md#L21395)|
 |strange|shavuti|[L1079](elarin.md#L1079)|
 |stranger|nari|[L174](elarin.md#L174)|
 |strap|ritin|[L3985](elarin.md#L3985)|
@@ -12718,23 +18249,37 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |stream crossing stone|natitholthukite|[L9132](elarin.md#L9132)|
 |stream pool|natitholmuke|[L4146](elarin.md#L4146)|
 |stream water|natitholtira|[L4194](elarin.md#L4194)|
+|streamer (decoration)|rivisi|[L15891](elarin.md#L15891)|
 |street|siran|[L278](elarin.md#L278)|
+|street address|siranlivar|[L19415](elarin.md#L19415)|
+|street closure|sirantemuto|[L19411](elarin.md#L19411)|
 |street dancer|siranthamoru|[L4923](elarin.md#L4923)|
 |street drain|sirantasevu|[L14200](elarin.md#L14200)|
 |street fair|siransomon|[L5243](elarin.md#L5243)|
+|street festival|siransireshun|[L19413](elarin.md#L19413)|
 |street fountain|sirantilen|[L5573](elarin.md#L5573)|
 |street gutter|siranuruvu|[L9857](elarin.md#L9857)|
 |street hydrant|siranthushuthe|[L9860](elarin.md#L9860)|
+|street light|siransevumi|[L19409](elarin.md#L19409)|
 |street map|sirantenai|[L1901](elarin.md#L1901)|
+|street market|siranmar|[L19414](elarin.md#L19414)|
 |street name|sirannara|[L769](elarin.md#L769)|
 |street name plaque|siranthirere|[L9067](elarin.md#L9067)|
 |street parade|siranrokun|[L5231](elarin.md#L5231)|
 |street protest|sirantarun|[L5838](elarin.md#L5838)|
+|street repair|siransavirun|[L19412](elarin.md#L19412)|
 |street show|sirannutisham|[L4882](elarin.md#L4882)|
+|street sign|sirannekoto|[L19410](elarin.md#L19410)|
 |street storyteller|siransutham|[L5064](elarin.md#L5064)|
 |street sweeper|siranvethashe|[L9822](elarin.md#L9822)|
 |street theater|sirantovashil|[L4885](elarin.md#L4885)|
+|streetcar|viniko|[L16097](elarin.md#L16097)|
+|streetcar line|vinikovuniso|[L20340](elarin.md#L20340)|
+|streetcar ride|vinikolimuvan|[L20343](elarin.md#L20343)|
+|streetcar stop|vinikoakuron|[L20341](elarin.md#L20341)|
+|streetcar track|vinikomikorel|[L20342](elarin.md#L20342)|
 |streetlamp|sirannorai|[L1229](elarin.md#L1229)|
+|strength (ability)|kemeti|[L15262](elarin.md#L15262)|
 |stress|tilomo|[L10965](elarin.md#L10965)|
 |stress (emotional)|shosuma|[L2298](elarin.md#L2298)|
 |stress (pronunciation)|shakori|[L865](elarin.md#L865)|
@@ -12756,6 +18301,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |strip (material)|mosoti|[L10343](elarin.md#L10343)|
 |strip footing|vomekathasenu|[L13936](elarin.md#L13936)|
 |strip of material|vomeka|[L10723](elarin.md#L10723)|
+|stroller|terivi|[L16047](elarin.md#L16047)|
+|stroller rental|terivithulako|[L20117](elarin.md#L20117)|
+|stroller wheel|terivikasheli|[L20118](elarin.md#L20118)|
 |strong|keliar|[L437](elarin.md#L437)|
 |structural|velimu|[L10962](elarin.md#L10962)|
 |structural beam|velimuvetane|[L13907](elarin.md#L13907)|
@@ -12766,44 +18314,143 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |stubborn|mikathu|[L1072](elarin.md#L1072)|
 |stud in a wall|vinate|[L10729](elarin.md#L10729)|
 |student|selin|[L171](elarin.md#L171)|
+|student accommodation|selinteviro|[L21011](elarin.md#L21011)|
+|student account|selintashum|[L18172](elarin.md#L18172)|
 |student achievement|selinsirushin|[L8320](elarin.md#L8320)|
+|student assembly|selinkurane|[L17286](elarin.md#L17286)|
+|student assessment|selinnuraka|[L17364](elarin.md#L17364)|
+|student assistant|selinnathate|[L16578](elarin.md#L16578)|
+|student association|selinotol|[L16960](elarin.md#L16960)|
+|student attendance|selinkaramu|[L18214](elarin.md#L18214)|
+|student badge|selinmosaru|[L17844](elarin.md#L17844)|
+|student bulletin|selinnoruma|[L17622](elarin.md#L17622)|
+|student clinic|selinolerun|[L17092](elarin.md#L17092)|
+|student committee|selinturim|[L16910](elarin.md#L16910)|
+|student complaint|selinlunavo|[L18095](elarin.md#L18095)|
+|student concession|selintalasi|[L20296](elarin.md#L20296)|
+|student conduct|selinlivari|[L18221](elarin.md#L18221)|
+|student conference|selinmisiri|[L17113](elarin.md#L17113)|
+|student council|selinthakel|[L16920](elarin.md#L16920)|
+|student counselor|selinlukivo|[L16595](elarin.md#L16595)|
+|student debate|selinmalove|[L17281](elarin.md#L17281)|
+|student delegate|selinveshun|[L16870](elarin.md#L16870)|
 |student discount|selinvaskul|[L1200](elarin.md#L1200)|
+|student dormitory|selinmitena|[L17070](elarin.md#L17070)|
 |student edition|selinnesis|[L5100](elarin.md#L5100)|
+|student editor|selinshenar|[L16855](elarin.md#L16855)|
+|student email|selinsiram|[L17600](elarin.md#L17600)|
+|student essay|selinniker|[L17532](elarin.md#L17532)|
+|student evaluation|selinnunoshul|[L18024](elarin.md#L18024)|
+|student event|selinlatushil|[L17431](elarin.md#L17431)|
+|student exchange|selinkotali|[L17398](elarin.md#L17398)|
+|student exhibition|selinkulase|[L17105](elarin.md#L17105)|
 |student experiment|selinrorovun|[L8287](elarin.md#L8287)|
 |student fare|selinvara|[L9785](elarin.md#L9785)|
 |student feedback|selinnutota|[L8257](elarin.md#L8257)|
+|student file|selinvikusto|[L17830](elarin.md#L17830)|
+|student folder|selinmasher|[L17837](elarin.md#L17837)|
 |student forum|selinresevor|[L8711](elarin.md#L8711)|
 |student group|selinsorin|[L1984](elarin.md#L1984)|
+|student guide|selininono|[L17481](elarin.md#L17481)|
 |student handbook|selinsakiror|[L8365](elarin.md#L8365)|
+|student handout|selinkatovu|[L17500](elarin.md#L17500)|
 |student ID card|selinkarel|[L1199](elarin.md#L1199)|
+|student internship|selinlimasi|[L17393](elarin.md#L17393)|
+|student journal|selinnenovur|[L17821](elarin.md#L17821)|
+|student leader|selinvekaso|[L16696](elarin.md#L16696)|
+|student leadership|selinmekoto|[L18188](elarin.md#L18188)|
+|student locker|selinurova|[L18158](elarin.md#L18158)|
+|student meeting|selintinal|[L17232](elarin.md#L17232)|
+|student mentor|selinvoremum|[L16558](elarin.md#L16558)|
+|student motivation|selinlunami|[L18204](elarin.md#L18204)|
+|student newsletter|selinsesami|[L17628](elarin.md#L17628)|
 |student number|selinliriel|[L2938](elarin.md#L2938)|
+|student nurse|selinlemi|[L16847](elarin.md#L16847)|
 |student office|selinsoral|[L2939](elarin.md#L2939)|
+|student organizer|selinshikone|[L16800](elarin.md#L16800)|
+|student orientation|selinloraka|[L17287](elarin.md#L17287)|
+|student participation|selinkotiva|[L18210](elarin.md#L18210)|
 |student pass|selinunoko|[L9675](elarin.md#L9675)|
+|student password|selinunavo|[L17956](elarin.md#L17956)|
+|student performance|selinmotoni|[L18000](elarin.md#L18000)|
 |student portfolio|selinrumoman|[L8253](elarin.md#L8253)|
+|student presentation|selinlenatu|[L17259](elarin.md#L17259)|
 |student progress|selinsoluson|[L8316](elarin.md#L8316)|
+|student project|selinsunar|[L18063](elarin.md#L18063)|
 |student protest|selintarun|[L5839](elarin.md#L5839)|
+|student questionnaire|selinkolese|[L17691](elarin.md#L17691)|
+|student record|selinmotiven|[L17557](elarin.md#L17557)|
+|student recruitment|selinkarela|[L18196](elarin.md#L18196)|
+|student registration|selinmonomo|[L18121](elarin.md#L18121)|
+|student report|selinkinova|[L17538](elarin.md#L17538)|
+|student representative|selinkaromo|[L16685](elarin.md#L16685)|
 |student retention|selinnimema|[L8305](elarin.md#L8305)|
+|student roster|selinmusuka|[L17682](elarin.md#L17682)|
+|student roundtable|selinlatovu|[L17220](elarin.md#L17220)|
+|student satisfaction|selinlesove|[L18207](elarin.md#L18207)|
+|student scholarship|selinthiram|[L18131](elarin.md#L18131)|
+|student selection|selinkomose|[L18202](elarin.md#L18202)|
+|student service|selintilesha|[L18166](elarin.md#L18166)|
+|student support|selinthivumem|[L18083](elarin.md#L18083)|
 |student survey|selinreviror|[L8295](elarin.md#L8295)|
+|student symposium|selinkotere|[L17206](elarin.md#L17206)|
+|student transcript|selinethunol|[L17707](elarin.md#L17707)|
+|student uniform|selintishavu|[L18160](elarin.md#L18160)|
+|student union|selinvoris|[L16926](elarin.md#L16926)|
+|student volunteer|selintanithe|[L16743](elarin.md#L16743)|
 |student workbook|selinsolonu|[L8374](elarin.md#L8374)|
+|student worker|selinkamoti|[L16733](elarin.md#L16733)|
+|student workload|selinkotoli|[L17991](elarin.md#L17991)|
+|student worksheet|selinruresor|[L17485](elarin.md#L17485)|
+|student workshop|selinruvome|[L17139](elarin.md#L17139)|
 |studio (art)|nulisu|[L10539](elarin.md#L10539)|
 |studio (broadcasting)|rusulo|[L10613](elarin.md#L10613)|
+|studio apartment|nirate|[L15743](elarin.md#L15743)|
 |studio guest|nulisuvaniar|[L13712](elarin.md#L13712)|
+|study advice|senaelkilavum|[L18178](elarin.md#L18178)|
+|study break|senaelkuramo|[L17416](elarin.md#L17416)|
+|study group|senaelsorin|[L16928](elarin.md#L16928)|
+|study guide|senaelinono|[L17475](elarin.md#L17475)|
+|study leave|senaelkevini|[L18118](elarin.md#L18118)|
+|study method|senaelkavela|[L18077](elarin.md#L18077)|
+|study participant|senaelrolashum|[L16790](elarin.md#L16790)|
+|study partner|senaelsaira|[L16774](elarin.md#L16774)|
+|study plan|senaelrelan|[L17652](elarin.md#L17652)|
+|study room|senaeltorin|[L17053](elarin.md#L17053)|
+|study session|senaelmateme|[L17178](elarin.md#L17178)|
+|study time|senaelvel|[L17890](elarin.md#L17890)|
 |stump|moshan|[L3064](elarin.md#L3064)|
 |style (design)|satathi|[L10670](elarin.md#L10670)|
+|subcontractor|mosoka|[L15306](elarin.md#L15306)|
 |subheading|rimote|[L10666](elarin.md#L10666)|
 |subheading style|rimotesatathi|[L13355](elarin.md#L13355)|
 |subject (grammar)|kimero|[L2004](elarin.md#L2004)|
 |subject (study)|ratumo|[L693](elarin.md#L693)|
 |subject case|kimerorisokol|[L8047](elarin.md#L8047)|
 |subject complement|kimerororothel|[L8071](elarin.md#L8071)|
+|subject knowledge|ratumosen|[L18013](elarin.md#L18013)|
+|sublease|nikare|[L15723](elarin.md#L15723)|
+|sublease agreement|nikareshosanu|[L19242](elarin.md#L19242)|
+|sublease application|nikareshunori|[L19243](elarin.md#L19243)|
+|sublease consent|nikareremole|[L19244](elarin.md#L19244)|
+|submit|lutina|[L15172](elarin.md#L15172)|
+|submit (document)|lutina|[L15172](elarin.md#L15172)|
+|submit (document)|rovuti|[L15965](elarin.md#L15965)|
 |subplot|lalim|[L3947](elarin.md#L3947)|
+|subpoena|namoko|[L15998](elarin.md#L15998)|
 |subscribe|thesutil|[L1455](elarin.md#L1455)|
 |subscriber|rolushan|[L6597](elarin.md#L6597)|
 |subscriber fee|rolushanlisheval|[L8752](elarin.md#L8752)|
 |subscriber list|rolushanlerai|[L8750](elarin.md#L8750)|
 |subscriber number|rolushanliriel|[L8751](elarin.md#L8751)|
 |subscription|mashive|[L1433](elarin.md#L1433)|
+|subsidiary (company)|ketike|[L15293](elarin.md#L15293)|
+|subsidy|roseva|[L15646](elarin.md#L15646)|
+|subsidy application|rosevashunori|[L18727](elarin.md#L18727)|
+|subsidy payment|rosevarushelim|[L18726](elarin.md#L18726)|
 |substitute (player)|onil|[L3934](elarin.md#L3934)|
+|substitute (teacher)|kisumi|[L15141](elarin.md#L15141)|
+|substitute teacher|kisumimaren|[L16508](elarin.md#L16508)|
 |subtitle|suletan|[L878](elarin.md#L878)|
 |subtract|shuletom|[L1699](elarin.md#L1699)|
 |suburb|taron|[L3760](elarin.md#L3760)|
@@ -12825,11 +18472,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |subway tunnel|shomaithunel|[L2778](elarin.md#L2778)|
 |subway turnstile|shomaithinola|[L9659](elarin.md#L9659)|
 |succeed|mokishun|[L2099](elarin.md#L2099)|
+|successor|maniri|[L15330](elarin.md#L15330)|
 |suede|komavi|[L6187](elarin.md#L6187)|
 |suede bag|komavituri|[L13031](elarin.md#L13031)|
 |suede jacket|komavisetiko|[L7674](elarin.md#L7674)|
 |suede shoe|komavinisa|[L13030](elarin.md#L13030)|
 |suffix|ronever|[L6368](elarin.md#L6368)|
+|suffrage|romano|[L15718](elarin.md#L15718)|
 |sugar|saiarun|[L256](elarin.md#L256)|
 |sugar bowl|saiarunsenaer|[L2563](elarin.md#L2563)|
 |sugar concentration|saiarunmovite|[L11183](elarin.md#L11183)|
@@ -12849,12 +18498,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |suitcase|urikel|[L565](elarin.md#L565)|
 |suitcase key|urikelselar|[L7625](elarin.md#L7625)|
 |suitcase lock|urikelsokethu|[L7617](elarin.md#L7617)|
+|suite (hotel)|takuso|[L16256](elarin.md#L16256)|
+|suite door|takusolenaer|[L20983](elarin.md#L20983)|
+|suite number|takusoliriel|[L20984](elarin.md#L20984)|
 |sulfur|masero|[L10018](elarin.md#L10018)|
 |sulfur atom|maseromunile|[L11007](elarin.md#L11007)|
 |sulfur compound|maseroketuso|[L11026](elarin.md#L11026)|
 |summarize|shonilun|[L2084](elarin.md#L2084)|
+|summary|mukoma|[L15498](elarin.md#L15498)|
 |summer|lonathu|[L1098](elarin.md#L1098)|
 |summer concert|lonathuvikole|[L13615](elarin.md#L13615)|
+|summer course|lonathurisate|[L17320](elarin.md#L17320)|
 |summer crop|lonathukokami|[L11877](elarin.md#L11877)|
 |summer downpour|lonathutathola|[L9493](elarin.md#L9493)|
 |summer dress|lonathuomesh|[L2640](elarin.md#L2640)|
@@ -12863,11 +18517,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |summer harvest|lonathumoleri|[L11894](elarin.md#L11894)|
 |summer heat|lonathuamotu|[L9520](elarin.md#L9520)|
 |summer heat wave|lonathuosate|[L9512](elarin.md#L9512)|
+|summer holidaymaker|lonathuvitose|[L21187](elarin.md#L21187)|
 |summer intern|lonathunivotal|[L8225](elarin.md#L8225)|
+|summer internship|lonathulimasi|[L17388](elarin.md#L17388)|
 |summer monsoon|lonathutosima|[L9491](elarin.md#L9491)|
 |summer pasture|lonathukokan|[L11800](elarin.md#L11800)|
 |summer plumage|lonathumetheku|[L11681](elarin.md#L11681)|
 |summer rain|lonathutiraen|[L2746](elarin.md#L2746)|
+|summer school|lonathularin|[L16978](elarin.md#L16978)|
+|summer semester|lonathunakonul|[L17906](elarin.md#L17906)|
 |summer shower|lonathuenele|[L9497](elarin.md#L9497)|
 |summer sky|lonathuaer|[L11536](elarin.md#L11536)|
 |summer sleeping bag|lonathuithesha|[L9278](elarin.md#L9278)|
@@ -12876,6 +18534,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |summer term|lonathusamomar|[L8205](elarin.md#L8205)|
 |summer theater|lonathutovashil|[L4886](elarin.md#L4886)|
 |summer tournament|lonathuritavu|[L5949](elarin.md#L5949)|
+|summer training|lonathukaviki|[L17310](elarin.md#L17310)|
 |summit|ishom|[L3726](elarin.md#L3726)|
 |summit ascent|ishomthevosha|[L9157](elarin.md#L9157)|
 |summit bivouac|ishomteshera|[L9260](elarin.md#L9260)|
@@ -12886,6 +18545,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |summit signpost|ishomvituku|[L9064](elarin.md#L9064)|
 |summit trailhead|ishomethatu|[L9137](elarin.md#L9137)|
 |summit waypoint|ishomthithive|[L9008](elarin.md#L9008)|
+|summons|nemale|[L15605](elarin.md#L15605)|
 |sun|miraiar|[L317](elarin.md#L317)|
 |sun deity|miraiarnisheri|[L12474](elarin.md#L12474)|
 |sun drying|miraiarkitala|[L12294](elarin.md#L12294)|
@@ -12894,6 +18554,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sun myth|miraiarshuson|[L5035](elarin.md#L5035)|
 |sun shelter|miraiarlareso|[L11525](elarin.md#L11525)|
 |sun symbol|miraiarremal|[L4989](elarin.md#L4989)|
+|sunbed|tukuvo|[L16341](elarin.md#L16341)|
+|sunbed rental|tukuvothulako|[L21293](elarin.md#L21293)|
 |sunburn|miraiarshumavi|[L7801](elarin.md#L7801)|
 |sunflower|miraiarlonae|[L2722](elarin.md#L2722)|
 |sunflower oil|miraiarlonaenarin|[L7278](elarin.md#L7278)|
@@ -12903,20 +18565,30 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |sunny|vaterom|[L2469](elarin.md#L2469)|
 |sunrise|thilova|[L2462](elarin.md#L2462)|
 |sunscreen|turoka|[L1617](elarin.md#L1617)|
+|sunscreen bottle|turokanamiku|[L21291](elarin.md#L21291)|
 |sunset|miranai|[L358](elarin.md#L358)|
 |sunset afterglow|miranaitivethe|[L9535](elarin.md#L9535)|
 |sunshine|vuthoshe|[L6858](elarin.md#L6858)|
+|superintendent (schools)|kusalo|[L15143](elarin.md#L15143)|
+|supermajority|ruvaka|[L15997](elarin.md#L15997)|
 |supermarket|runami|[L1513](elarin.md#L1513)|
 |supermarket aisle|runamikumalo|[L2863](elarin.md#L2863)|
 |supermarket cart|runamitithuva|[L2862](elarin.md#L2862)|
 |supermarket checkout|runamimutiva|[L2864](elarin.md#L2864)|
+|supervise|lonomi|[L15198](elarin.md#L15198)|
+|supervised|movutu|[L15159](elarin.md#L15159)|
 |supervisor (academic)|noromi|[L6413](elarin.md#L6413)|
+|supervisor (work)|kimono|[L15301](elarin.md#L15301)|
+|supervisor training|kimonokaviki|[L17312](elarin.md#L17312)|
 |supervisor's report|noromikinova|[L8215](elarin.md#L8215)|
 |supervisor's signature|noromiamuki|[L8216](elarin.md#L8216)|
+|supplement (fare)|tivami|[L16144](elarin.md#L16144)|
+|support (assistance)|nureso|[L15830](elarin.md#L15830)|
 |support (verb)|thivumem|[L2112](elarin.md#L2112)|
 |support group|thivumemsorin|[L7953](elarin.md#L7953)|
 |supporting frame (instrument)|sokon|[L3586](elarin.md#L3586)|
 |suppose|shokithe|[L2076](elarin.md#L2076)|
+|surcharge|tovalu|[L16143](elarin.md#L16143)|
 |surf (waves)|olusho|[L6802](elarin.md#L6802)|
 |surf undertow|olushothirore|[L9379](elarin.md#L9379)|
 |surface|lesheva|[L10052](elarin.md#L10052)|
@@ -12933,6 +18605,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |surgery|runavin|[L994](elarin.md#L994)|
 |surgery appointment|runavinshalon|[L7866](elarin.md#L7866)|
 |surgical scar|runavinshemiro|[L7806](elarin.md#L7806)|
+|surname|sovosu|[L15593](elarin.md#L15593)|
+|surplus|samaru|[L15644](elarin.md#L15644)|
 |surprise (noun)|nerukil|[L2260](elarin.md#L2260)|
 |surprise ending|nerukilshulom|[L5049](elarin.md#L5049)|
 |surprise party|nerukiltuvola|[L7932](elarin.md#L7932)|
@@ -12940,17 +18614,30 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |survey (field study)|lesoko|[L10095](elarin.md#L10095)|
 |survey (land)|thikeno|[L6694](elarin.md#L6694)|
 |survey (research)|reviror|[L6441](elarin.md#L6441)|
+|survey data|revirorvomar|[L19763](elarin.md#L19763)|
+|survey form|revirorvasinol|[L19762](elarin.md#L19762)|
 |survey grid|thikenothusuvi|[L9027](elarin.md#L9027)|
 |survey marker|thikenoonir|[L9102](elarin.md#L9102)|
+|survey participant|revirorrolashum|[L16793](elarin.md#L16793)|
 |survey question|revirortoral|[L8297](elarin.md#L8297)|
+|survey report|revirorkinova|[L19765](elarin.md#L19765)|
+|survey response|revirorsanamu|[L19761](elarin.md#L19761)|
+|survey result|revirorlatoki|[L17910](elarin.md#L17910)|
+|survey sample|revirorroniru|[L19764](elarin.md#L19764)|
+|surveyor|nivanu|[L15765](elarin.md#L15765)|
 |survival story|vorethimlirael|[L5011](elarin.md#L5011)|
 |survive|vorethim|[L2136](elarin.md#L2136)|
+|survivor|rukera|[L15814](elarin.md#L15814)|
 |survivor’s guilt|vorethimrethom|[L5297](elarin.md#L5297)|
 |sushi|kemivo|[L6080](elarin.md#L6080)|
 |sushi platter|kemivomimulo|[L7188](elarin.md#L7188)|
 |suspense|shumir|[L3516](elarin.md#L3516)|
 |suspension|tinako|[L10875](elarin.md#L10875)|
+|suspension (school)|kivolu|[L15024](elarin.md#L15024)|
+|suspension (service)|vomoni|[L16351](elarin.md#L16351)|
+|suspension (temporary ban)|sevuma|[L15621](elarin.md#L15621)|
 |suspension bridge|tinakonurin|[L14283](elarin.md#L14283)|
+|suspension notice|vomonimiseru|[L21342](elarin.md#L21342)|
 |swallow (bird)|letal|[L3176](elarin.md#L3176)|
 |swallow (verb)|mokilu|[L1702](elarin.md#L1702)|
 |swallow nest|letallimun|[L4351](elarin.md#L4351)|
@@ -12983,6 +18670,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |swimming lesson|naliarlanel|[L1852](elarin.md#L1852)|
 |swimming school|vashenularin|[L9446](elarin.md#L9446)|
 |swing (seat)|nativu|[L6525](elarin.md#L6525)|
+|swing district|sileru|[L16000](elarin.md#L16000)|
+|swing district map|silerutenai|[L19885](elarin.md#L19885)|
+|swing district voter|silerurikeno|[L19884](elarin.md#L19884)|
 |swing seat|nativulokesh|[L8545](elarin.md#L8545)|
 |switch (device)|vokuse|[L1324](elarin.md#L1324)|
 |switch off|shureva|[L1372](elarin.md#L1372)|
@@ -12990,6 +18680,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |switchback (road)|tesono|[L6714](elarin.md#L6714)|
 |switchboard|sasavu|[L6579](elarin.md#L6579)|
 |switchboard operator|sasavusavokun|[L8699](elarin.md#L8699)|
+|switchyard|tukire|[L16109](elarin.md#L16109)|
+|switchyard entrance|tukirevaroku|[L20396](elarin.md#L20396)|
+|switchyard signal|tukireshival|[L20397](elarin.md#L20397)|
 |sword|voshal|[L3825](elarin.md#L3825)|
 |sword hilt|voshalrukina|[L5727](elarin.md#L5727)|
 |swordsmith|voshalmavul|[L5585](elarin.md#L5585)|
@@ -13004,6 +18697,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |symmetry|sulevi|[L6675](elarin.md#L6675)|
 |sympathy|sunul|[L3658](elarin.md#L3658)|
 |symphony|somor|[L3385](elarin.md#L3385)|
+|symposium|kotere|[L15219](elarin.md#L15219)|
 |symptom|shukisa|[L1586](elarin.md#L1586)|
 |synagogue|semoshu|[L10377](elarin.md#L10377)|
 |synagogue courtyard|semoshuthunim|[L12463](elarin.md#L12463)|
@@ -13018,6 +18712,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |synthesizer|nanen|[L3353](elarin.md#L3353)|
 |syringe|matheri|[L6275](elarin.md#L6275)|
 |syrup|maketo|[L1642](elarin.md#L1642)|
+|system|visoto|[L16384](elarin.md#L16384)|
 |table|telar|[L215](elarin.md#L215)|
 |table fan|telarlemothul|[L7630](elarin.md#L7630)|
 |table lamp|telarnorai|[L1104](elarin.md#L1104)|
@@ -13039,6 +18734,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |tackle (fishing)|thovune|[L6811](elarin.md#L6811)|
 |tackle (sport)|semothi|[L10453](elarin.md#L10453)|
 |tackling technique|semothisekuno|[L12695](elarin.md#L12695)|
+|tactile|tukanu|[L16213](elarin.md#L16213)|
+|tactile map|tukanutenai|[L20803](elarin.md#L20803)|
+|tactile paving|tukanuvosuko|[L20804](elarin.md#L20804)|
+|tactile sign|tukanuluretha|[L20805](elarin.md#L20805)|
 |tadpole|makali|[L10195](elarin.md#L10195)|
 |taekwondo|ramuro|[L10420](elarin.md#L10420)|
 |taekwondo class|ramurorasose|[L12639](elarin.md#L12639)|
@@ -13055,10 +18754,18 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |tahini|lushusho|[L6043](elarin.md#L6043)|
 |tail|mitur|[L3219](elarin.md#L3219)|
 |tail fin|miturlonel|[L11696](elarin.md#L11696)|
+|taillight|tevuse|[L16230](elarin.md#L16230)|
+|taillight bulb|tevusekilote|[L20870](elarin.md#L20870)|
 |tailor|risevom|[L1495](elarin.md#L1495)|
 |tailor shop|risevomserai|[L9918](elarin.md#L9918)|
 |take|toma|[L106](elarin.md#L106)|
+|takeoff|tomovu|[L16008](elarin.md#L16008)|
+|takeoff clearance|tomovuvunamo|[L19973](elarin.md#L19973)|
+|takeoff delay|tomovuoshan|[L19971](elarin.md#L19971)|
+|takeoff speed|tomovukesithu|[L19972](elarin.md#L19972)|
+|takeoff time|tomovuvel|[L19970](elarin.md#L19970)|
 |tale of enchantment|reseshunlirael|[L8908](elarin.md#L8908)|
+|talent|lerina|[L15049](elarin.md#L15049)|
 |talented|noresa|[L2303](elarin.md#L2303)|
 |talisman|retorun|[L6645](elarin.md#L6645)|
 |talisman bag|retorunturi|[L8895](elarin.md#L8895)|
@@ -13068,9 +18775,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |talk show producer|navashurathule|[L13164](elarin.md#L13164)|
 |talkative|ronelu|[L2318](elarin.md#L2318)|
 |tall|kalar|[L431](elarin.md#L431)|
+|tally|ritola|[L15669](elarin.md#L15669)|
 |Talo|Talo|[L104](elarin.md#L104)|
 |tambourine|shovin|[L3348](elarin.md#L3348)|
 |tandem (bicycle)|varuke|[L6743](elarin.md#L6743)|
+|tandem rental|varukethulako|[L20667](elarin.md#L20667)|
+|tandem ride|varukelimuvan|[L20669](elarin.md#L20669)|
+|tandem seat|varukelokesh|[L20668](elarin.md#L20668)|
 |tango|rothar|[L3435](elarin.md#L3435)|
 |tango dancer|rotharthamoru|[L4924](elarin.md#L4924)|
 |tango step|rotharshatis|[L4919](elarin.md#L4919)|
@@ -13090,23 +18801,38 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |tapestry needle|shutormaloshun|[L13009](elarin.md#L13009)|
 |tapestry workshop|shutorruvome|[L13008](elarin.md#L13008)|
 |tar|kosete|[L10329](elarin.md#L10329)|
+|target (goal)|lorote|[L15256](elarin.md#L15256)|
 |target bow|thosithali|[L5939](elarin.md#L5939)|
+|tariff (charges)|nikase|[L15648](elarin.md#L15648)|
 |taro|mutola|[L10285](elarin.md#L10285)|
 |tarpaulin|thamuthe|[L6760](elarin.md#L6760)|
 |tarragon|luthito|[L10293](elarin.md#L10293)|
 |tart (pastry)|mishoke|[L6121](elarin.md#L6121)|
 |tart crust|mishokelemuva|[L7272](elarin.md#L7272)|
+|task|lisunu|[L15244](elarin.md#L15244)|
+|task list|lisunulerai|[L17690](elarin.md#L17690)|
 |tassel|kokum|[L3987](elarin.md#L3987)|
 |taste|muna|[L274](elarin.md#L274)|
 |tax|thorek|[L701](elarin.md#L701)|
+|tax accountant|thorekmeseku|[L16841](elarin.md#L16841)|
+|tax arrears|thoreknolanu|[L18715](elarin.md#L18715)|
+|tax assessment|thoreksarati|[L18713](elarin.md#L18713)|
 |tax bill|thoreknukito|[L1911](elarin.md#L1911)|
+|tax code|thorekrikate|[L18714](elarin.md#L18714)|
 |tax deadline|thoreklasirun|[L2821](elarin.md#L2821)|
+|tax deduction|thoreksimulu|[L18716](elarin.md#L18716)|
+|tax exemption|thorekkulusu|[L18709](elarin.md#L18709)|
 |tax form|thorekvasinol|[L2818](elarin.md#L2818)|
 |tax identification number|thorekliriel|[L2819](elarin.md#L2819)|
 |tax law|thorektotim|[L5783](elarin.md#L5783)|
 |tax office|thoreksoral|[L1910](elarin.md#L1910)|
+|tax payment|thorekrushelim|[L18711](elarin.md#L18711)|
+|tax rate|thoreknikore|[L18708](elarin.md#L18708)|
+|tax rebate|thoreksetisi|[L18710](elarin.md#L18710)|
 |tax record|thorekmotiven|[L2822](elarin.md#L2822)|
 |tax refund|thoreklutevin|[L2820](elarin.md#L2820)|
+|tax revenue|thoreksukase|[L18712](elarin.md#L18712)|
+|taxation|remeru|[L15652](elarin.md#L15652)|
 |taxi|kustel|[L552](elarin.md#L552)|
 |taxi depot|kustelthunuko|[L9654](elarin.md#L9654)|
 |taxi dispatcher|kustelthirula|[L9684](elarin.md#L9684)|
@@ -13115,6 +18841,16 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |taxi lane|kustellurakon|[L9786](elarin.md#L9786)|
 |taxi service|kusteltilesha|[L9908](elarin.md#L9908)|
 |taxi stand|kustelrelai|[L1893](elarin.md#L1893)|
+|taximeter|velomi|[L16163](elarin.md#L16163)|
+|taximeter display|velomiveloni|[L20628](elarin.md#L20628)|
+|taximeter reading|velomitolasi|[L20627](elarin.md#L20627)|
+|taxiway|tomuki|[L16005](elarin.md#L16005)|
+|taxiway bridge|tomukinurin|[L19963](elarin.md#L19963)|
+|taxiway lighting|tomukivinoti|[L19962](elarin.md#L19962)|
+|taxiway sign|tomukiluretha|[L19961](elarin.md#L19961)|
+|taxpayer|nulana|[L15585](elarin.md#L15585)|
+|taxpayer association|nulanaotol|[L18569](elarin.md#L18569)|
+|taxpayer complaint|nulanalunavo|[L18570](elarin.md#L18570)|
 |tea|tavi|[L245](elarin.md#L245)|
 |tea bag|tavituri|[L12031](elarin.md#L12031)|
 |tea bud|tavileshol|[L11960](elarin.md#L11960)|
@@ -13130,37 +18866,88 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |tea tray|tavithelanu|[L7502](elarin.md#L7502)|
 |teach|leria|[L497](elarin.md#L497)|
 |teacher|maren|[L170](elarin.md#L170)|
+|teacher absence|marenmevike|[L18216](elarin.md#L18216)|
+|teacher assessment|marennuraka|[L17365](elarin.md#L17365)|
+|teacher association|marenotol|[L16964](elarin.md#L16964)|
+|teacher award|marenrokusho|[L18138](elarin.md#L18138)|
+|teacher certification|marenkaveno|[L18147](elarin.md#L18147)|
+|teacher evaluation|marennunoshul|[L18023](elarin.md#L18023)|
 |teacher feedback|marennutota|[L8256](elarin.md#L8256)|
 |teacher handbook|marensakiror|[L8366](elarin.md#L8366)|
+|teacher list|marenlerai|[L17686](elarin.md#L17686)|
+|teacher manual|marenremuku|[L17460](elarin.md#L17460)|
+|teacher mentor|marenvoremum|[L16564](elarin.md#L16564)|
+|teacher recruitment|marenkarela|[L18197](elarin.md#L18197)|
+|teacher representative|marenkaromo|[L16688](elarin.md#L16688)|
+|teacher survey|marenreviror|[L17699](elarin.md#L17699)|
+|teacher training|marenkaviki|[L17294](elarin.md#L17294)|
+|teacher workbook|marensolonu|[L17446](elarin.md#L17446)|
+|teacher workload|marenkotoli|[L17992](elarin.md#L17992)|
+|teacher workshop|marenruvome|[L17140](elarin.md#L17140)|
 |teachers' union|marenvoris|[L5815](elarin.md#L5815)|
+|teaching assistant|lerianathate|[L16568](elarin.md#L16568)|
+|teaching certificate|leriathumosham|[L17720](elarin.md#L17720)|
+|teaching contract|leriaotaru|[L17727](elarin.md#L17727)|
+|teaching degree|leriamevisu|[L18137](elarin.md#L18137)|
+|teaching experience|leriamaveta|[L18010](elarin.md#L18010)|
+|teaching guideline|lerialutila|[L17766](elarin.md#L17766)|
+|teaching journal|lerianenovur|[L17824](elarin.md#L17824)|
+|teaching laboratory|leriakanusa|[L17046](elarin.md#L17046)|
+|teaching license|leriamashitul|[L18143](elarin.md#L18143)|
+|teaching material|leriakurumu|[L18153](elarin.md#L18153)|
+|teaching method|leriakavela|[L18075](elarin.md#L18075)|
+|teaching placement|leriakonulo|[L17387](elarin.md#L17387)|
+|teaching portfolio|leriarumoman|[L17825](elarin.md#L17825)|
+|teaching qualification|lerialanasa|[L17967](elarin.md#L17967)|
+|teaching quality|leriamevemo|[L18005](elarin.md#L18005)|
+|teaching resource|leriamelene|[L18150](elarin.md#L18150)|
+|teaching role|leriakiruna|[L18106](elarin.md#L18106)|
+|teaching skill|leriamotoli|[L17979](elarin.md#L17979)|
+|teaching standard|leriamatera|[L17794](elarin.md#L17794)|
 |teaching strategy|leriasanarul|[L8327](elarin.md#L8327)|
+|teaching team|leriathineru|[L16883](elarin.md#L16883)|
+|teaching vacancy|leriakosinu|[L17958](elarin.md#L17958)|
 |teacup|tavilomi|[L780](elarin.md#L780)|
 |teak|kikisu|[L10276](elarin.md#L10276)|
 |teak timber|kikisumuvulo|[L12177](elarin.md#L12177)|
 |teak veneer|kikisurakal|[L12183](elarin.md#L12183)|
 |team|thineru|[L2405](elarin.md#L2405)|
 |team anthem|thinerushuren|[L4816](elarin.md#L4816)|
+|team assignment|thinerusekoru|[L17527](elarin.md#L17527)|
 |team briefing|thinerurunerel|[L8650](elarin.md#L8650)|
 |team bus|thinerunoka|[L12801](elarin.md#L12801)|
 |team captain|thineruvekaso|[L5942](elarin.md#L5942)|
+|team discussion|thinerumakeni|[L17272](elarin.md#L17272)|
 |team doctor|thinerukiran|[L12802](elarin.md#L12802)|
+|team leadership|thinerumekoto|[L18187](elarin.md#L18187)|
 |team logo|thinerurevoki|[L13366](elarin.md#L13366)|
 |team manager|sorinvesaku|[L2929](elarin.md#L2929)|
+|team meeting|thinerutinal|[L17223](elarin.md#L17223)|
 |team of pallbearers|salelothineru|[L13106](elarin.md#L13106)|
 |team of stagehands|nakemothineru|[L13294](elarin.md#L13294)|
+|team performance|thinerumotoni|[L18002](elarin.md#L18002)|
 |team photo|thinerukemoro|[L12799](elarin.md#L12799)|
 |team practice|thinerumovisu|[L5948](elarin.md#L5948)|
+|team presentation|thinerulenatu|[L17268](elarin.md#L17268)|
 |team quiz|thinerunutevul|[L8239](elarin.md#L8239)|
+|team responsibility|thinerulovare|[L18101](elarin.md#L18101)|
+|team role|thinerukiruna|[L18104](elarin.md#L18104)|
 |team roster|thinerulerai|[L5947](elarin.md#L5947)|
+|team supervisor|thinerukimono|[L16626](elarin.md#L16626)|
 |team tag game|thinerusunerur|[L8560](elarin.md#L8560)|
+|team task|thinerulisunu|[L18055](elarin.md#L18055)|
 |team trophy|thineruvilir|[L5919](elarin.md#L5919)|
 |team uniform|thinerutishavu|[L12800](elarin.md#L12800)|
 |teammate|thikeval|[L2208](elarin.md#L2208)|
+|teamwork|lukete|[L15359](elarin.md#L15359)|
+|teamwork workshop|luketeruvome|[L17142](elarin.md#L17142)|
 |teapot|nathukel|[L1671](elarin.md#L1671)|
 |tear (eye)|lulota|[L6231](elarin.md#L6231)|
 |tear (rip)|litutha|[L1379](elarin.md#L1379)|
 |tease|shetosu|[L2114](elarin.md#L2114)|
 |teaspoon|tavitisi|[L2552](elarin.md#L2552)|
+|technician|kisome|[L15309](elarin.md#L15309)|
+|technician trainee|kisomesituki|[L16738](elarin.md#L16738)|
 |technique|sekuno|[L10475](elarin.md#L10475)|
 |teddy bear|nanorin|[L6514](elarin.md#L6514)|
 |teddy bear costume|nanorinshetel|[L8511](elarin.md#L8511)|
@@ -13170,10 +18957,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |teenager|limuron|[L2186](elarin.md#L2186)|
 |telecast|sitasho|[L10600](elarin.md#L10600)|
 |telecast schedule|sitashoviloku|[L13178](elarin.md#L13178)|
+|teleconference|kamera|[L15509](elarin.md#L15509)|
 |telegram|natetu|[L6573](elarin.md#L6573)|
 |telegram copy|natetuthemason|[L8681](elarin.md#L8681)|
 |telegram fee|natetulisheval|[L8680](elarin.md#L8680)|
 |telegram form|natetuvasinol|[L8679](elarin.md#L8679)|
+|telephone interpreter|tinellethuna|[L20227](elarin.md#L20227)|
+|telephone interview|tinelnuveve|[L17240](elarin.md#L17240)|
 |teleprompter|nosotu|[L10625](elarin.md#L10625)|
 |teleprompter screen|nosotuniraun|[L13225](elarin.md#L13225)|
 |teleprompter text|nosotusarimen|[L13226](elarin.md#L13226)|
@@ -13182,24 +18972,32 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |telescope mirror|vosilumeko|[L11085](elarin.md#L11085)|
 |televised debate|rukavovese|[L5847](elarin.md#L5847)|
 |television|rukavo|[L687](elarin.md#L687)|
+|television advertisement|rukavorunesi|[L19716](elarin.md#L19716)|
 |television antenna|rukavothonos|[L14825](elarin.md#L14825)|
 |television audience|rukavotomelu|[L13235](elarin.md#L13235)|
 |television broadcast|rukavonikoko|[L13261](elarin.md#L13261)|
+|television bulletin|rukavonoruma|[L19717](elarin.md#L19717)|
 |television camera|rukavonuvare|[L13234](elarin.md#L13234)|
 |television channel|rukavonituse|[L8762](elarin.md#L8762)|
 |television commercial|rukavosathero|[L13191](elarin.md#L13191)|
+|television coverage|rukavoraleti|[L19718](elarin.md#L19718)|
 |television documentary|rukavokerushin|[L13595](elarin.md#L13595)|
 |television host|rukavotiren|[L13593](elarin.md#L13593)|
 |television interview|rukavonuveve|[L13233](elarin.md#L13233)|
 |television news|rukavoshemur|[L1235](elarin.md#L1235)|
 |television presenter|rukavoroveri|[L13156](elarin.md#L13156)|
 |television producer|rukavorathule|[L13217](elarin.md#L13217)|
+|television program|rukavonoshemu|[L19714](elarin.md#L19714)|
 |television receiver|rukavothureto|[L14831](elarin.md#L14831)|
+|television reporter|rukavonosata|[L19715](elarin.md#L19715)|
 |television schedule|rukavoviloku|[L13594](elarin.md#L13594)|
+|television screen|rukavoniraun|[L19719](elarin.md#L19719)|
 |television show|rukavonutisham|[L13232](elarin.md#L13232)|
+|television station|rukavorelai|[L19713](elarin.md#L19713)|
 |television studio|rukavorusulo|[L13444](elarin.md#L13444)|
 |television transmitter|rukavotesasu|[L14834](elarin.md#L14834)|
 |tell|toria|[L501](elarin.md#L501)|
+|temp (worker)|muvotu|[L15329](elarin.md#L15329)|
 |temperature|retami|[L1595](elarin.md#L1595)|
 |temperature alarm|retamiluthivol|[L14733](elarin.md#L14733)|
 |temperature controller|retamiosoto|[L14739](elarin.md#L14739)|
@@ -13226,10 +19024,41 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |temporal conjunction|velretushi|[L8008](elarin.md#L8008)|
 |temporal preposition|velratusor|[L8005](elarin.md#L8005)|
 |temporary|sikevun|[L1742](elarin.md#L1742)|
+|temporary accommodation|sikevunteviro|[L21010](elarin.md#L21010)|
+|temporary contract|sikevunotaru|[L17730](elarin.md#L17730)|
+|temporary employee|sikevunsavokun|[L16715](elarin.md#L16715)|
+|temporary roadblock|sikevunverumo|[L20767](elarin.md#L20767)|
+|temporary speed limit|sikevunvuloru|[L20755](elarin.md#L20755)|
+|temporary suspension|sikevunvomoni|[L21344](elarin.md#L21344)|
+|temporary workplace|sikevunmilavi|[L17095](elarin.md#L17095)|
 |ten|ten|[L149](elarin.md#L149)|
+|tenancy|salusa|[L15721](elarin.md#L15721)|
+|tenancy agreement|salusashosanu|[L19231](elarin.md#L19231)|
+|tenancy deposit|salusanasoshi|[L19232](elarin.md#L19232)|
+|tenancy dispute|salusaronomi|[L19233](elarin.md#L19233)|
+|tenancy renewal|salusasoteve|[L19234](elarin.md#L19234)|
 |tenant|luvanim|[L1502](elarin.md#L1502)|
+|tenant advocate|luvanimrutere|[L19223](elarin.md#L19223)|
+|tenant agreement|luvanimshosanu|[L19220](elarin.md#L19220)|
+|tenant association|luvanimotol|[L19214](elarin.md#L19214)|
+|tenant complaint|luvanimlunavo|[L19219](elarin.md#L19219)|
+|tenant group|luvanimsorin|[L19216](elarin.md#L19216)|
+|tenant insurance|luvanimmuvesho|[L19224](elarin.md#L19224)|
+|tenant meeting|luvanimtinal|[L19215](elarin.md#L19215)|
+|tenant notice|luvanimsuvalu|[L19221](elarin.md#L19221)|
+|tenant protection|luvanimlerisa|[L19222](elarin.md#L19222)|
+|tenant right|luvanimomor|[L19217](elarin.md#L19217)|
+|tenant union|luvanimvoris|[L19218](elarin.md#L19218)|
+|tender (bid)|nitoke|[L15655](elarin.md#L15655)|
+|tender deadline|nitokelasirun|[L18732](elarin.md#L18732)|
+|tender document|nitokelavan|[L18733](elarin.md#L18733)|
+|tender notice|nitokesuvalu|[L18731](elarin.md#L18731)|
 |tenderness|sikin|[L3656](elarin.md#L3656)|
 |tendon|lomelo|[L6248](elarin.md#L6248)|
+|tenement|rivuke|[L15745](elarin.md#L15745)|
+|tenement building|rivuketukovi|[L19311](elarin.md#L19311)|
+|tenement owner|rivukethunorem|[L19312](elarin.md#L19312)|
+|tenement resident|rivuketithon|[L19313](elarin.md#L19313)|
 |tennis|vutola|[L2425](elarin.md#L2425)|
 |tennis bag|vutolaturi|[L12749](elarin.md#L12749)|
 |tennis club|vutolarisunon|[L5904](elarin.md#L5904)|
@@ -13252,14 +19081,28 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |tent bag|romusilturi|[L9310](elarin.md#L9310)|
 |tent groundsheet|romusilthekute|[L9275](elarin.md#L9275)|
 |tent guy line|romusilthishosi|[L9270](elarin.md#L9270)|
+|tent mosquito net|romusilteseki|[L21149](elarin.md#L21149)|
 |tent peg|uroli|[L6762](elarin.md#L6762)|
+|tent rainfly|romusilvekali|[L21139](elarin.md#L21139)|
 |tent rental|romusilthulako|[L9831](elarin.md#L9831)|
 |tent rope|romusilmevori|[L9321](elarin.md#L9321)|
 |tent tarpaulin|romusilthamuthe|[L9269](elarin.md#L9269)|
+|tenure (position)|kutomo|[L15403](elarin.md#L15403)|
 |term (school)|samomar|[L6410](elarin.md#L6410)|
+|term of office|rukila|[L15557](elarin.md#L15557)|
 |term report|samomarkinova|[L8207](elarin.md#L8207)|
 |terminal|voloki|[L10901](elarin.md#L10901)|
+|terminal (passenger)|vesetu|[L16499](elarin.md#L16499)|
+|terminal building|vesetutukovi|[L21436](elarin.md#L21436)|
+|terminal entrance|vesetuvaroku|[L21437](elarin.md#L21437)|
+|terminal exit|vesetuoshita|[L21438](elarin.md#L21438)|
+|terminal map|vesetutenai|[L21435](elarin.md#L21435)|
+|terminal number|vesetuliriel|[L21439](elarin.md#L21439)|
+|terminal parking lot|vesetuishanu|[L21442](elarin.md#L21442)|
+|terminal shuttle|vesetuthokona|[L21441](elarin.md#L21441)|
+|terminal transfer|vesetusemuno|[L21440](elarin.md#L21440)|
 |terminus|thosethu|[L6891](elarin.md#L6891)|
+|terminus map|thosethutenai|[L20329](elarin.md#L20329)|
 |tern|leluni|[L10173](elarin.md#L10173)|
 |tern colony|lelunikirevo|[L11429](elarin.md#L11429)|
 |terrace|thari|[L3745](elarin.md#L3745)|
@@ -13274,6 +19117,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |test (school)|tharuni|[L690](elarin.md#L690)|
 |test anxiety|tharunisures|[L5284](elarin.md#L5284)|
 |test result|rinelum|[L1592](elarin.md#L1592)|
+|testimony|numile|[L15604](elarin.md#L15604)|
 |text (passage)|sarimen|[L2060](elarin.md#L2060)|
 |text alignment|sarimensukakur|[L8497](elarin.md#L8497)|
 |text color|sarimenlanai|[L13403](elarin.md#L13403)|
@@ -13311,6 +19155,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |theology library|nosukomuneko|[L12511](elarin.md#L12511)|
 |theology school|nosukolarin|[L12510](elarin.md#L12510)|
 |theology student|nosukoselin|[L12509](elarin.md#L12509)|
+|theoretical|karenu|[L15157](elarin.md#L15157)|
+|theory|kasina|[L15084](elarin.md#L15084)|
 |therapist|koturi|[L1499](elarin.md#L1499)|
 |there|toiur|[L308](elarin.md#L308)|
 |thermal|ukiso|[L10942](elarin.md#L10942)|
@@ -13321,6 +19167,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |thermometer|naveshu|[L1000](elarin.md#L1000)|
 |thermostat|monore|[L6339](elarin.md#L6339)|
 |thesaurus|nolosurinaiteli|[L8122](elarin.md#L8122)|
+|thesis (argument)|kenuvi|[L15097](elarin.md#L15097)|
 |they (group)|si|[L048](elarin.md#L048)|
 |they (one person)|sa|[L047](elarin.md#L047)|
 |thick|ushal|[L755](elarin.md#L755)|
@@ -13356,6 +19203,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |throat lozenge|toraenlikotu|[L7827](elarin.md#L7827)|
 |throne|velik|[L3799](elarin.md#L3799)|
 |throne room|veliktorin|[L5656](elarin.md#L5656)|
+|through (travel)|tavolu|[L16134](elarin.md#L16134)|
+|through service|tavolutilesha|[L20503](elarin.md#L20503)|
+|through ticket|tavolulirenai|[L20501](elarin.md#L20501)|
+|through train|tavolutavin|[L20502](elarin.md#L20502)|
 |throw|noshavu|[L725](elarin.md#L725)|
 |throw away|kothimen|[L1276](elarin.md#L1276)|
 |throw-in|nuruthe|[L10449](elarin.md#L10449)|
@@ -13380,8 +19231,19 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |thyme tea|miluntavi|[L4090](elarin.md#L4090)|
 |tiara|solesi|[L10561](elarin.md#L10561)|
 |ticket|lirenai|[L299](elarin.md#L299)|
+|ticket barcode|lirenaivethoshu|[L20601](elarin.md#L20601)|
 |ticket booth|lirenaiimoro|[L9900](elarin.md#L9900)|
+|ticket counter|lirenaishiveso|[L19555](elarin.md#L19555)|
+|ticket expiry|lirenaiverunu|[L20588](elarin.md#L20588)|
 |ticket machine|tovetho|[L6899](elarin.md#L6899)|
+|ticket number|lirenailiriel|[L19554](elarin.md#L19554)|
+|ticket office|lirenaisoral|[L19552](elarin.md#L19552)|
+|ticket price|lirenaimara|[L19553](elarin.md#L19553)|
+|ticket queue|lirenainulasho|[L19556](elarin.md#L19556)|
+|ticket receipt stub|lirenaivaluri|[L20598](elarin.md#L20598)|
+|ticket validation|lirenaivasulo|[L20596](elarin.md#L20596)|
+|ticket validator|lirenaitoriki|[L20279](elarin.md#L20279)|
+|ticket validity|lirenaivemoru|[L20583](elarin.md#L20583)|
 |tidal causeway|runevolinuthe|[L9131](elarin.md#L9131)|
 |tidal current|runevollunar|[L4197](elarin.md#L4197)|
 |tidal eddy|runevolthatoshe|[L9376](elarin.md#L9376)|
@@ -13428,7 +19290,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |timbre|novem|[L3380](elarin.md#L3380)|
 |Time|Vel|[L009](elarin.md#L009)|
 |time clause|velrikitil|[L8070](elarin.md#L8070)|
+|time management|velkilevo|[L18189](elarin.md#L18189)|
 |time metaphor|velnusis|[L4984](elarin.md#L4984)|
+|time slot|livutu|[L15516](elarin.md#L15516)|
+|timesheet|kalusa|[L15392](elarin.md#L15392)|
 |timetable|viloku|[L569](elarin.md#L569)|
 |timetable interval|oshushi|[L6903](elarin.md#L6903)|
 |tin (container)|nemusi|[L1667](elarin.md#L1667)|
@@ -13438,6 +19303,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |tin plate|thushevarael|[L5645](elarin.md#L5645)|
 |tinder|uvuke|[L6771](elarin.md#L6771)|
 |tip (gratuity)|maneru|[L1417](elarin.md#L1417)|
+|tip (news lead)|neteka|[L15925](elarin.md#L15925)|
 |tire (vehicle)|shenoru|[L946](elarin.md#L946)|
 |tire pressure|shenorumokivo|[L11137](elarin.md#L11137)|
 |tire pressure gauge|shenoruvumishu|[L14189](elarin.md#L14189)|
@@ -13454,7 +19320,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |titanium rod|meshulakethuve|[L13745](elarin.md#L13745)|
 |titanium wire|meshulakevishu|[L13730](elarin.md#L13730)|
 |title|tekani|[L2059](elarin.md#L2059)|
+|title (ownership)|sunomi|[L15755](elarin.md#L15755)|
+|title deed|sunomisivoso|[L19284](elarin.md#L19284)|
 |title page|tekanitarin|[L5090](elarin.md#L5090)|
+|title register|sunomiramaku|[L19285](elarin.md#L19285)|
 |to|ta|[L058](elarin.md#L058)|
 |toad|kathe|[L3185](elarin.md#L3185)|
 |toast (bread)|nolati|[L1636](elarin.md#L1636)|
@@ -13475,9 +19344,19 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |toilet brush|kushanveshko|[L2633](elarin.md#L2633)|
 |toilet paper|kushansiral|[L2632](elarin.md#L2632)|
 |toilet seat|kushanlokesh|[L2634](elarin.md#L2634)|
+|toiletries|tavame|[L16289](elarin.md#L16289)|
+|toiletries bag|tavameturi|[L21099](elarin.md#L21099)|
+|toiletries kit|tavamenukamo|[L21100](elarin.md#L21100)|
 |token (game piece)|simoshu|[L6552](elarin.md#L6552)|
 |tolerance|thatasu|[L10984](elarin.md#L10984)|
 |toll|shisema|[L1543](elarin.md#L1543)|
+|toll gantry|shisemavukane|[L20749](elarin.md#L20749)|
+|toll plaza|velasu|[L16196](elarin.md#L16196)|
+|toll plaza lane|velasulurakon|[L20745](elarin.md#L20745)|
+|toll plaza queue|velasunulasho|[L20746](elarin.md#L20746)|
+|tollbooth|tuvoku|[L16195](elarin.md#L16195)|
+|tollbooth operator|tuvokutoseri|[L20742](elarin.md#L20742)|
+|tollbooth window|tuvokuliren|[L20743](elarin.md#L20743)|
 |tomato|meli|[L261](elarin.md#L261)|
 |tomato blight|melikashoka|[L12014](elarin.md#L12014)|
 |tomato chutney|melikikema|[L7204](elarin.md#L7204)|
@@ -13526,6 +19405,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |toothbrush holder|novaluoketha|[L2630](elarin.md#L2630)|
 |toothpaste|siramun|[L1612](elarin.md#L1612)|
 |toothpaste cap|siramunshetoki|[L2631](elarin.md#L2631)|
+|top-up|vinese|[L16086](elarin.md#L16086)|
+|top-up amount|vinesesheramo|[L20290](elarin.md#L20290)|
+|top-up limit|vinesetosimi|[L20291](elarin.md#L20291)|
+|top-up machine|vinesetulan|[L20288](elarin.md#L20288)|
+|top-up receipt|vinesereshanu|[L20289](elarin.md#L20289)|
 |topic|rumival|[L2003](elarin.md#L2003)|
 |topping (food)|konuli|[L6315](elarin.md#L6315)|
 |torch (electric)|tarishu|[L1353](elarin.md#L1353)|
@@ -13534,6 +19418,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |torchlight|tetalmir|[L5472](elarin.md#L5472)|
 |torchlight procession|tetalnirur|[L5837](elarin.md#L5837)|
 |tornado|tivalo|[L6837](elarin.md#L6837)|
+|tornado alert|tivalonutamu|[L19926](elarin.md#L19926)|
 |tornado shelter|tivalolareso|[L9615](elarin.md#L9615)|
 |tornado siren|tivalotuthevo|[L9561](elarin.md#L9561)|
 |tornado warning|tivalolemotha|[L9587](elarin.md#L9587)|
@@ -13542,14 +19427,29 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |tortilla|komotha|[L6075](elarin.md#L6075)|
 |tortoise|mosuko|[L10192](elarin.md#L10192)|
 |total (sum)|thukosi|[L1414](elarin.md#L1414)|
+|touchdown|talumo|[L16032](elarin.md#L16032)|
+|touchdown point|talumotasamu|[L20071](elarin.md#L20071)|
+|touchdown time|talumovel|[L20070](elarin.md#L20070)|
+|touchdown zone|talumokasoru|[L20069](elarin.md#L20069)|
 |tour|kathetu|[L2499](elarin.md#L2499)|
 |tour (performance)|rethumi|[L10653](elarin.md#L10653)|
+|tour brochure|kathetusosirun|[L21218](elarin.md#L21218)|
 |tour bus|kathetunoka|[L9795](elarin.md#L9795)|
+|tour guide|telomo|[L16321](elarin.md#L16321)|
+|tour guide badge|telomomosaru|[L21210](elarin.md#L21210)|
+|tour guide fee|telomolisheval|[L21209](elarin.md#L21209)|
 |tour itinerary|kathetuthanishi|[L9072](elarin.md#L9072)|
 |tour operator|kathetutoseri|[L9691](elarin.md#L9691)|
+|tour operator license|kathetutoserimashitul|[L21206](elarin.md#L21206)|
 |tour schedule|rethumiviloku|[L13299](elarin.md#L13299)|
+|tour waitlist|kathetuteluve|[L20555](elarin.md#L20555)|
 |touring tandem|kathetuvaruke|[L9216](elarin.md#L9216)|
+|tourism|tisoku|[L16310](elarin.md#L16310)|
+|tourism industry|tisokuveroki|[L21174](elarin.md#L21174)|
+|tourism office|tisokusoral|[L21173](elarin.md#L21173)|
 |tourist|notashi|[L2501](elarin.md#L2501)|
+|tourist attraction|notashitovini|[L21167](elarin.md#L21167)|
+|tourist coupon|notashikinevum|[L20562](elarin.md#L20562)|
 |tournament|ritavu|[L2407](elarin.md#L2407)|
 |tournament final|ritavutulon|[L5923](elarin.md#L5923)|
 |tournament prize|ritavunituthe|[L12804](elarin.md#L12804)|
@@ -13559,12 +19459,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |tow line|tesethetalir|[L9413](elarin.md#L9413)|
 |tow rope|tesethemevori|[L9322](elarin.md#L9322)|
 |tow truck|tesethevokita|[L9922](elarin.md#L9922)|
+|towaway|vuneli|[L16222](elarin.md#L16222)|
+|towaway fee|vunelilisheval|[L20845](elarin.md#L20845)|
+|towaway sign|vuneliluretha|[L20844](elarin.md#L20844)|
+|towaway zone|vunelikasoru|[L20843](elarin.md#L20843)|
 |towel|meri|[L232](elarin.md#L232)|
 |towel hook|merikesithal|[L2538](elarin.md#L2538)|
 |tower|teten|[L3739](elarin.md#L3739)|
 |tower clock|tetentenar|[L5538](elarin.md#L5538)|
 |tower crane|tetenarana|[L14292](elarin.md#L14292)|
 |tower height|tetentovata|[L14952](elarin.md#L14952)|
+|tower observation deck|tetentusamo|[L21228](elarin.md#L21228)|
 |town|sotelil|[L2483](elarin.md#L2483)|
 |town assembly|sotelilvove|[L5762](elarin.md#L5762)|
 |town clock|soteliltenar|[L5575](elarin.md#L5575)|
@@ -13576,10 +19481,20 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |town land register|soteliluthene|[L9071](elarin.md#L9071)|
 |town library|sotelilmuneko|[L13654](elarin.md#L13654)|
 |town newspaper|sotelilvithashom|[L13666](elarin.md#L13666)|
+|town outskirts|soteliltikel|[L21269](elarin.md#L21269)|
 |town square fountain|thuserantilen|[L5544](elarin.md#L5544)|
 |town wall|soteliltaren|[L5567](elarin.md#L5567)|
 |town well|sotelillithal|[L5500](elarin.md#L5500)|
 |town's founder|sotelilesuk|[L5699](elarin.md#L5699)|
+|township|nalivo|[L15525](elarin.md#L15525)|
+|township board|nalivoresele|[L18301](elarin.md#L18301)|
+|township budget|nalivoleravom|[L18306](elarin.md#L18306)|
+|township clerk|nalivomathoshu|[L18303](elarin.md#L18303)|
+|township election|nalivoaser|[L18302](elarin.md#L18302)|
+|township map|nalivotenai|[L18305](elarin.md#L18305)|
+|township meeting|nalivotinal|[L18308](elarin.md#L18308)|
+|township office|nalivosoral|[L18307](elarin.md#L18307)|
+|township road|nalivovia|[L18304](elarin.md#L18304)|
 |towpath|kilivia|[L5406](elarin.md#L5406)|
 |toy|nimamu|[L6512](elarin.md#L6512)|
 |toy box|nimamusorna|[L8506](elarin.md#L8506)|
@@ -13597,23 +19512,32 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |tractor shed|thushutokemeku|[L11819](elarin.md#L11819)|
 |tractor sprayer|thushutothitari|[L9968](elarin.md#L9968)|
 |tractor trailer|thushutothakasho|[L14865](elarin.md#L14865)|
+|trade (commerce)|tomivo|[L16417](elarin.md#L16417)|
+|trade embargo|tomivovikolo|[L20249](elarin.md#L20249)|
 |trade envoy|thorertames|[L5851](elarin.md#L5851)|
 |tradition|lunesho|[L2251](elarin.md#L2251)|
 |traditional|volisu|[L2340](elarin.md#L2340)|
+|traditional bathhouse|volisutemike|[L21312](elarin.md#L21312)|
 |traditional proverb|volisushoken|[L4978](elarin.md#L4978)|
 |traffic|mavoti|[L954](elarin.md#L954)|
 |traffic accident|mavotishiluthe|[L2801](elarin.md#L2801)|
 |traffic barrier|mavotitovavi|[L14271](elarin.md#L14271)|
 |traffic bollard|mavotivolati|[L9732](elarin.md#L9732)|
 |traffic congestion|mavotithushoso|[L9740](elarin.md#L9740)|
+|traffic disruption|mavotitavimo|[L21347](elarin.md#L21347)|
+|traffic island|vasulu|[L16204](elarin.md#L16204)|
 |traffic light|enushi|[L955](elarin.md#L955)|
 |traffic report|mavotikinova|[L1900](elarin.md#L1900)|
 |traffic warden|mavotivamive|[L9820](elarin.md#L9820)|
 |tragedy|nilin|[L3447](elarin.md#L3447)|
 |tragic ending|nilinshulom|[L5052](elarin.md#L5052)|
 |trail (animal)|lanun|[L3236](elarin.md#L3236)|
+|trail (walking)|vakone|[L16461](elarin.md#L16461)|
 |trail marker|onir|[L3724](elarin.md#L3724)|
 |trail marker key|onirvakitha|[L9031](elarin.md#L9031)|
+|trail mix|tasumu|[L16305](elarin.md#L16305)|
+|trail mix bag|tasumuturi|[L21157](elarin.md#L21157)|
+|trail signpost|vakonevituku|[L20824](elarin.md#L20824)|
 |trailer (film)|salishe|[L10604](elarin.md#L10604)|
 |trailer (vehicle)|thakasho|[L6741](elarin.md#L6741)|
 |trailer brake|thakashootharan|[L9224](elarin.md#L9224)|
@@ -13629,6 +19553,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |trailhead map|ethatutenai|[L9099](elarin.md#L9099)|
 |trailhead signpost|ethatuvituku|[L9061](elarin.md#L9061)|
 |train|tavin|[L287](elarin.md#L287)|
+|train (teach)|lekero|[L15204](elarin.md#L15204)|
+|train aisle|tavinkumalo|[L21405](elarin.md#L21405)|
 |train arrival|tavinrakuni|[L2775](elarin.md#L2775)|
 |train boarding|tavintetoto|[L9708](elarin.md#L9708)|
 |train brake|tavinotharan|[L14607](elarin.md#L14607)|
@@ -13636,12 +19562,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |train collision|tavinterotha|[L9744](elarin.md#L9744)|
 |train compartment|tavinvinimo|[L9712](elarin.md#L9712)|
 |train conductor|tavintasisi|[L9683](elarin.md#L9683)|
+|train coupling|tavinotuva|[L20382](elarin.md#L20382)|
 |train delay|tavinoshan|[L1180](elarin.md#L1180)|
 |train departure|tavinkathivo|[L1885](elarin.md#L1885)|
 |train depot|tavinthunuko|[L14890](elarin.md#L14890)|
 |train dispatcher|tavinthirula|[L9686](elarin.md#L9686)|
 |train driver|tavinrathelu|[L2773](elarin.md#L2773)|
 |train fare|tavinmara|[L1894](elarin.md#L1894)|
+|train lavatory|tavintusave|[L20456](elarin.md#L20456)|
 |train pass|tavinunoko|[L9670](elarin.md#L9670)|
 |train platform|tavinventuro|[L1882](elarin.md#L1882)|
 |train reservation|tavinkoshem|[L1883](elarin.md#L1883)|
@@ -13657,7 +19585,78 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |trainee nurse|lemisituki|[L8224](elarin.md#L8224)|
 |trainee pilot|limokunsituki|[L8223](elarin.md#L8223)|
 |trainee teacher|marensituki|[L8222](elarin.md#L8222)|
+|trainer (instructor)|lumosu|[L15323](elarin.md#L15323)|
+|training (instruction)|kaviki|[L15209](elarin.md#L15209)|
 |training (sports)|movisu|[L2433](elarin.md#L2433)|
+|training agency|kavikikiseka|[L16969](elarin.md#L16969)|
+|training agenda|kavikilenero|[L17640](elarin.md#L17640)|
+|training agreement|kavikishosanu|[L17736](elarin.md#L17736)|
+|training allowance|kavikikeroma|[L17938](elarin.md#L17938)|
+|training application|kavikishunori|[L17582](elarin.md#L17582)|
+|training assignment|kavikisekoru|[L17531](elarin.md#L17531)|
+|training audit|kavikimutime|[L18246](elarin.md#L18246)|
+|training briefing|kavikirunerel|[L17258](elarin.md#L17258)|
+|training budget|kavikileravom|[L17942](elarin.md#L17942)|
+|training calendar|kavikilotemi|[L17676](elarin.md#L17676)|
+|training certificate|kavikithumosham|[L17712](elarin.md#L17712)|
+|training checklist|kavikiluvula|[L17510](elarin.md#L17510)|
+|training class|kavikirasose|[L17167](elarin.md#L17167)|
+|training clinic|kavikiolerun|[L17094](elarin.md#L17094)|
+|training company|kavikikavama|[L16970](elarin.md#L16970)|
+|training conference|kavikimisiri|[L17117](elarin.md#L17117)|
+|training consultant|kavikilesuva|[L16660](elarin.md#L16660)|
+|training contract|kavikiotaru|[L17726](elarin.md#L17726)|
+|training course|kavikirisate|[L17317](elarin.md#L17317)|
+|training date|kavikivelir|[L17883](elarin.md#L17883)|
+|training day|kavikisul|[L17893](elarin.md#L17893)|
+|training department|kavikikirolo|[L16943](elarin.md#L16943)|
+|training designer|kavikinaroki|[L16858](elarin.md#L16858)|
+|training director|kavikilanera|[L16600](elarin.md#L16600)|
+|training evaluation|kavikinunoshul|[L18027](elarin.md#L18027)|
+|training event|kavikilatushil|[L17429](elarin.md#L17429)|
+|training facilitator|kavikimutivu|[L16804](elarin.md#L16804)|
+|training fee|kavikilisheval|[L17930](elarin.md#L17930)|
+|training feedback|kavikinutota|[L18017](elarin.md#L18017)|
+|training file|kavikivikusto|[L17835](elarin.md#L17835)|
+|training group|kavikisorin|[L16932](elarin.md#L16932)|
+|training guide|kavikiinono|[L17480](elarin.md#L17480)|
+|training handbook|kavikisakiror|[L17471](elarin.md#L17471)|
+|training handout|kavikikatovu|[L17499](elarin.md#L17499)|
+|training institute|kavikilutere|[L17009](elarin.md#L17009)|
+|training instruction|kavikiremisu|[L17777](elarin.md#L17777)|
+|training manager|kavikivesaku|[L16607](elarin.md#L16607)|
+|training manual|kavikiremuku|[L17454](elarin.md#L17454)|
+|training material|kavikikurumu|[L18155](elarin.md#L18155)|
+|training meeting|kavikitinal|[L17227](elarin.md#L17227)|
+|training method|kavikikavela|[L18078](elarin.md#L18078)|
+|training objective|kavikinamirel|[L17983](elarin.md#L17983)|
+|training participant|kavikirolashum|[L16791](elarin.md#L16791)|
+|training partner|kavikisaira|[L16777](elarin.md#L16777)|
+|training plan|kavikirelan|[L17653](elarin.md#L17653)|
+|training progress|kavikisoluson|[L17999](elarin.md#L17999)|
+|training proposal|kavikimelete|[L17648](elarin.md#L17648)|
+|training questionnaire|kavikikolese|[L17698](elarin.md#L17698)|
+|training recommendation|kavikimusera|[L17809](elarin.md#L17809)|
+|training record|kavikimotiven|[L17560](elarin.md#L17560)|
+|training report|kavikikinova|[L17549](elarin.md#L17549)|
+|training request|kavikisevamo|[L18032](elarin.md#L18032)|
+|training requirement|kavikinilavel|[L17787](elarin.md#L17787)|
+|training resource|kavikimelene|[L18151](elarin.md#L18151)|
+|training room|kavikitorin|[L17050](elarin.md#L17050)|
+|training schedule|kavikiviloku|[L17661](elarin.md#L17661)|
+|training seminar|kavikirusili|[L17123](elarin.md#L17123)|
+|training service|kavikitilesha|[L18168](elarin.md#L18168)|
+|training session|kavikimateme|[L17177](elarin.md#L17177)|
+|training site|kavikisikoshe|[L17096](elarin.md#L17096)|
+|training specialist|kavikilosolu|[L16649](elarin.md#L16649)|
+|training standard|kavikimatera|[L17795](elarin.md#L17795)|
+|training supervisor|kavikikimono|[L16621](elarin.md#L16621)|
+|training support|kavikithivumem|[L18085](elarin.md#L18085)|
+|training team|kavikithineru|[L16887](elarin.md#L16887)|
+|training time|kavikivel|[L17889](elarin.md#L17889)|
+|training webinar|kavikikuseli|[L17207](elarin.md#L17207)|
+|training week|kavikitevan|[L17898](elarin.md#L17898)|
+|training workshop|kavikiruvome|[L17075](elarin.md#L17075)|
 |tram|sivure|[L1537](elarin.md#L1537)|
 |tram bell|sivuresisheko|[L9226](elarin.md#L9226)|
 |tram conductor|sivuretasisi|[L9681](elarin.md#L9681)|
@@ -13676,9 +19675,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |trampoline competition|ranitirmeshola|[L8551](elarin.md#L8551)|
 |trampoline frame|ranitirsokon|[L8550](elarin.md#L8550)|
 |trampoline net|ranitirnarushol|[L8549](elarin.md#L8549)|
+|tramway|toriko|[L16098](elarin.md#L16098)|
+|tramway bridge|torikonurin|[L20344](elarin.md#L20344)|
+|tramway extension|torikotivime|[L20346](elarin.md#L20346)|
+|tramway tunnel|torikothunel|[L20345](elarin.md#L20345)|
 |transcript|ethunol|[L879](elarin.md#L879)|
 |transcription (linguistics)|nisomi|[L6401](elarin.md#L6401)|
 |transcription symbol|nisomiremal|[L8180](elarin.md#L8180)|
+|transfer (job)|kimuto|[L15401](elarin.md#L15401)|
 |transfer (money between accounts)|thuvime|[L1445](elarin.md#L1445)|
 |transfer (money)|rokule|[L1420](elarin.md#L1420)|
 |transfer (transit)|semuno|[L960](elarin.md#L960)|
@@ -13686,6 +19690,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |transformer coil|tonirethovono|[L14778](elarin.md#L14778)|
 |transformer station|tonirerelai|[L14841](elarin.md#L14841)|
 |transistor|tuseva|[L10909](elarin.md#L10909)|
+|transit|tiveso|[L16056](elarin.md#L16056)|
+|transit area|tivesotamevo|[L20161](elarin.md#L20161)|
+|transit hotel|tivesoturan|[L20159](elarin.md#L20159)|
+|transit lounge|tivesovisari|[L20160](elarin.md#L20160)|
+|transit passenger|tivesomishokun|[L20158](elarin.md#L20158)|
+|transit permit|tivesosanire|[L20162](elarin.md#L20162)|
+|transit visa|tivesoustari|[L20157](elarin.md#L20157)|
+|transit zone|tivesokasoru|[L20163](elarin.md#L20163)|
 |translate|lanukon|[L886](elarin.md#L886)|
 |translation|kavoshi|[L880](elarin.md#L880)|
 |translation draft|kavoshinekin|[L5118](elarin.md#L5118)|
@@ -13694,30 +19706,52 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |translation software|kavoshithike|[L5887](elarin.md#L5887)|
 |translation workshop|kavoshiruvome|[L8196](elarin.md#L8196)|
 |translator|seval|[L3561](elarin.md#L3561)|
+|translator fee|sevallisheval|[L20223](elarin.md#L20223)|
 |translator's foreword|sevalnikano|[L8438](elarin.md#L8438)|
 |transliteration|ninoki|[L6400](elarin.md#L6400)|
 |transliteration error|ninokivoltek|[L8177](elarin.md#L8177)|
 |transliteration rule|ninokituretho|[L8176](elarin.md#L8176)|
 |transmitter|tesasu|[L10927](elarin.md#L10927)|
 |transmitter (radio)|ruketo|[L10626](elarin.md#L10626)|
+|transparency (openness)|retovu|[L15629](elarin.md#L15629)|
 |trash|nuthevi|[L1009](elarin.md#L1009)|
 |trash bag|nuthevituri|[L1756](elarin.md#L1756)|
+|travel|tasulo|[L16392](elarin.md#L16392)|
+|travel agency|vokoti|[L16319](elarin.md#L16319)|
+|travel agency fee|vokotilisheval|[L21201](elarin.md#L21201)|
+|travel agency office|vokotisoral|[L21200](elarin.md#L21200)|
+|travel agency website|vokotiaveshi|[L21202](elarin.md#L21202)|
+|travel agent|tonemu|[L16320](elarin.md#L16320)|
+|travel agent fee|tonemulisheval|[L21203](elarin.md#L21203)|
 |travel anxiety|votesalsures|[L5286](elarin.md#L5286)|
 |travel brochure|talarsosirun|[L8394](elarin.md#L8394)|
+|travel crib|tasulolinisima|[L21116](elarin.md#L21116)|
 |travel diary|votesalsoses|[L5053](elarin.md#L5053)|
 |travel essay|votesalniker|[L5061](elarin.md#L5061)|
+|travel insurance|tireve|[L16074](elarin.md#L16074)|
+|travel insurance certificate|tirevethumosham|[L20241](elarin.md#L20241)|
+|travel insurance claim|tirevevituso|[L20240](elarin.md#L20240)|
+|travel insurance cost|tirevetenaru|[L20242](elarin.md#L20242)|
+|travel insurance policy|tireveshirotu|[L20239](elarin.md#L20239)|
+|travel itinerary|tasulothanishi|[L20185](elarin.md#L20185)|
 |travel memoir|votesalrushol|[L5058](elarin.md#L5058)|
+|travel mosquito net|tasuloteseki|[L21150](elarin.md#L21150)|
 |travel mug|votesalkavuthi|[L7553](elarin.md#L7553)|
+|travel satchel|tasulovelane|[L20115](elarin.md#L20115)|
 |travel story|votesallirael|[L5004](elarin.md#L5004)|
+|travel voucher|tasulosevota|[L20558](elarin.md#L20558)|
 |traveler|talar|[L177](elarin.md#L177)|
 |traverse (crossing)|titavo|[L6726](elarin.md#L6726)|
 |tray|thelanu|[L1021](elarin.md#L1021)|
+|tray table|vikoru|[L16117](elarin.md#L16117)|
+|tray table latch|vikorulether|[L20441](elarin.md#L20441)|
 |tread|tokime|[L10746](elarin.md#L10746)|
 |tread depth|tokimekunolo|[L14946](elarin.md#L14946)|
 |treadle|neveto|[L10482](elarin.md#L10482)|
 |treadmill|sashamo|[L10465](elarin.md#L10465)|
 |treadmill speed|sashamokesithu|[L12717](elarin.md#L12717)|
 |treasurer|urir|[L3869](elarin.md#L3869)|
+|treasury|nateki|[L15660](elarin.md#L15660)|
 |treatment|miketho|[L1589](elarin.md#L1589)|
 |treaty|oka|[L3836](elarin.md#L3836)|
 |tree|milu|[L327](elarin.md#L327)|
@@ -13739,6 +19773,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |tree windbreak|milutuvuve|[L9947](elarin.md#L9947)|
 |tree-lined avenue|milutithim|[L5549](elarin.md#L5549)|
 |trek|tiseti|[L6723](elarin.md#L6723)|
+|trekking pole|verutu|[L16303](elarin.md#L16303)|
+|trekking pole strap|veruturitin|[L21153](elarin.md#L21153)|
 |trekking route|tisetitukano|[L9171](elarin.md#L9171)|
 |trellis|muse|[L3299](elarin.md#L3299)|
 |tremor (ground)|terana|[L6870](elarin.md#L6870)|
@@ -13755,6 +19791,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |triathlon route|sanothitukano|[L12622](elarin.md#L12622)|
 |triathlon team|sanothithineru|[L12624](elarin.md#L12624)|
 |triathlon training|sanothimovisu|[L12623](elarin.md#L12623)|
+|tribunal|ruseto|[L15583](elarin.md#L15583)|
+|tribunal chairperson|rusetothitam|[L18475](elarin.md#L18475)|
+|tribunal decision|rusetosekavim|[L18473](elarin.md#L18473)|
+|tribunal hearing|rusetonevere|[L18472](elarin.md#L18472)|
+|tribunal member|rusetokenathum|[L18474](elarin.md#L18474)|
+|tribunal ruling|rusetorituro|[L18476](elarin.md#L18476)|
+|tribute|setoma|[L15867](elarin.md#L15867)|
 |trickster|ririthan|[L6627](elarin.md#L6627)|
 |trickster archetype|ririthanrurelo|[L8826](elarin.md#L8826)|
 |trickster story|ririthanlirael|[L8840](elarin.md#L8840)|
@@ -13777,7 +19820,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |troll (myth)|rovure|[L6636](elarin.md#L6636)|
 |troll cave|rovureshotina|[L8868](elarin.md#L8868)|
 |troll story|rovurelirael|[L8869](elarin.md#L8869)|
+|trolley (luggage)|tonuli|[L16113](elarin.md#L16113)|
 |trolley (shopping)|tithuva|[L1390](elarin.md#L1390)|
+|trolley handle|tonulirukina|[L20421](elarin.md#L20421)|
+|trolley wheel|tonulikasheli|[L20420](elarin.md#L20420)|
 |trolleybus|vomeshu|[L6883](elarin.md#L6883)|
 |trolleybus depot|vomeshuthunuko|[L9655](elarin.md#L9655)|
 |trolleybus route|vomeshutukano|[L9776](elarin.md#L9776)|
@@ -13799,6 +19845,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |trout lure|losathutami|[L9386](elarin.md#L9386)|
 |trout population|losamelosa|[L11392](elarin.md#L11392)|
 |trout soup|losasenae|[L4628](elarin.md#L4628)|
+|truancy|lariku|[L15022](elarin.md#L15022)|
 |truce|tukim|[L3835](elarin.md#L3835)|
 |truce agreement|tukimshosanu|[L5746](elarin.md#L5746)|
 |truck|vokita|[L944](elarin.md#L944)|
@@ -13810,6 +19857,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |truck driver|vokitarathelu|[L1899](elarin.md#L1899)|
 |truck engine|vokitamothikal|[L14617](elarin.md#L14617)|
 |truck jack|vokitathakemu|[L14308](elarin.md#L14308)|
+|truck lay-by|vokitatakese|[L20741](elarin.md#L20741)|
 |truck manifest|vokitaaliro|[L14904](elarin.md#L14904)|
 |truck rental|vokitathulako|[L9832](elarin.md#L9832)|
 |truck tow|vokitatesethe|[L9751](elarin.md#L9751)|
@@ -13827,6 +19875,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |trunk (car)|takelon|[L1556](elarin.md#L1556)|
 |trunk (tree)|mule|[L3063](elarin.md#L3063)|
 |truss|ukono|[L10728](elarin.md#L10728)|
+|trust (fund arrangement)|ronuvu|[L15829](elarin.md#L15829)|
 |trust (noun)|lamuva|[L6301](elarin.md#L6301)|
 |trust (verb)|rivetu|[L1724](elarin.md#L1724)|
 |truth|murashim|[L2019](elarin.md#L2019)|
@@ -13841,6 +19890,12 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |tube cutter|likosiolilu|[L14371](elarin.md#L14371)|
 |tube diameter|likosithiluso|[L14929](elarin.md#L14929)|
 |tuber|kikevi|[L10250](elarin.md#L10250)|
+|tuition (fees)|mitona|[L15006](elarin.md#L15006)|
+|tuition payment|mitonarushelim|[L17945](elarin.md#L17945)|
+|tuk-tuk|tasone|[L16173](elarin.md#L16173)|
+|tuk-tuk driver|tasonerathelu|[L20657](elarin.md#L20657)|
+|tuk-tuk fare|tasonevara|[L20658](elarin.md#L20658)|
+|tuk-tuk ride|tasonelimuvan|[L20659](elarin.md#L20659)|
 |tulip|lurimu|[L10255](elarin.md#L10255)|
 |tulip bulb|lurimukumun|[L11961](elarin.md#L11961)|
 |tulip petal|lurimumurir|[L12009](elarin.md#L12009)|
@@ -13872,6 +19927,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |turbine generator|takemosos|[L14627](elarin.md#L14627)|
 |turbine shaft|takemvitovu|[L14574](elarin.md#L14574)|
 |turbulence|kisonu|[L10111](elarin.md#L10111)|
+|turbulence report|kisonukinova|[L19999](elarin.md#L19999)|
+|turbulence warning|kisonulemotha|[L19998](elarin.md#L19998)|
 |tureen|mamoto|[L6334](elarin.md#L6334)|
 |turkey (bird)|leshimo|[L10176](elarin.md#L10176)|
 |turkey (meat)|rikashe|[L1649](elarin.md#L1649)|
@@ -13885,14 +19942,19 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |turmeric|metheshi|[L6025](elarin.md#L6025)|
 |turn|kala|[L063](elarin.md#L063)|
 |turn (game)|nirila|[L6559](elarin.md#L6559)|
+|turn (road)|vomoti|[L16500](elarin.md#L16500)|
 |turn lane|kalalurakon|[L9787](elarin.md#L9787)|
 |turn limit|nirilalasirun|[L8638](elarin.md#L8638)|
 |turn list|nirilalerai|[L8637](elarin.md#L8637)|
 |turn off|shureva|[L1372](elarin.md#L1372)|
 |turn on|terashum|[L1371](elarin.md#L1371)|
+|turn signal|vukori|[L16231](elarin.md#L16231)|
 |turn timer|nirilatenar|[L8639](elarin.md#L8639)|
+|turndown|tekovi|[L16288](elarin.md#L16288)|
+|turndown service|tekovitilesha|[L21097](elarin.md#L21097)|
 |turning point on a route|kalathithive|[L9006](elarin.md#L9006)|
 |turnip|makumi|[L6004](elarin.md#L6004)|
+|turnout (voters)|sokuva|[L15667](elarin.md#L15667)|
 |turnstile|thinola|[L6895](elarin.md#L6895)|
 |turtle|metan|[L3188](elarin.md#L3188)|
 |turtle egg|metanlenaun|[L4356](elarin.md#L4356)|
@@ -13904,7 +19966,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |turtle shell|metannimaen|[L4344](elarin.md#L4344)|
 |tusk|manomu|[L10225](elarin.md#L10225)|
 |tutor|shikutem|[L2230](elarin.md#L2230)|
+|tutor (verb)|masute|[L15196](elarin.md#L15196)|
 |tutorial|ruvuvun|[L6405](elarin.md#L6405)|
+|tutoring|kemuvu|[L15214](elarin.md#L15214)|
+|tutoring session|kemuvumateme|[L17183](elarin.md#L17183)|
 |TV|rukavo|[L687](elarin.md#L687)|
 |tweed|sothuvu|[L10493](elarin.md#L10493)|
 |tweed jacket|sothuvusetiko|[L12846](elarin.md#L12846)|
@@ -13914,8 +19979,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |twig kindling|lalurithatha|[L9293](elarin.md#L9293)|
 |twilight|vuvike|[L6861](elarin.md#L6861)|
 |twin|shaloke|[L2188](elarin.md#L2188)|
+|twin (room)|tulami|[L16264](elarin.md#L16264)|
+|twin bed|tulamisima|[L21022](elarin.md#L21022)|
 |twin brother|shalokenaro|[L7916](elarin.md#L7916)|
 |twin flute|shalokemerovun|[L4663](elarin.md#L4663)|
+|twin room|tulamitorin|[L21021](elarin.md#L21021)|
 |twin sibling|shalokeneli|[L7913](elarin.md#L7913)|
 |twin sister|shalokekeli|[L7914](elarin.md#L7914)|
 |twist (plot)|renar|[L3521](elarin.md#L3521)|
@@ -13937,16 +20005,38 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |umpire|relutho|[L10432](elarin.md#L10432)|
 |umpire's chair|reluthonavi|[L12657](elarin.md#L12657)|
 |umpire's decision|reluthosekavim|[L12658](elarin.md#L12658)|
+|unaccompanied|vusite|[L16366](elarin.md#L16366)|
+|unaccompanied child|vusitemira|[L21392](elarin.md#L21392)|
+|unaccompanied luggage|vusitekovena|[L21393](elarin.md#L21393)|
+|unaccompanied minor|vusiteturome|[L21391](elarin.md#L21391)|
+|unattended|vetuso|[L16360](elarin.md#L16360)|
+|unattended bag|vetusoturi|[L21372](elarin.md#L21372)|
+|unattended baggage|vetusokovena|[L21373](elarin.md#L21373)|
+|unattended vehicle|vetusovekini|[L21374](elarin.md#L21374)|
+|unavailable|kalima|[L15425](elarin.md#L15425)|
 |unblock (drain)|tokuvam|[L1377](elarin.md#L1377)|
+|unclaimed|vanumo|[L16361](elarin.md#L16361)|
+|unclaimed bag|vanumoturi|[L21376](elarin.md#L21376)|
+|unclaimed luggage|vanumokovena|[L21375](elarin.md#L21375)|
+|unclaimed property|vanumovanuse|[L21377](elarin.md#L21377)|
 |uncle|thoshasen|[L2191](elarin.md#L2191)|
 |uncle's child|thoshasenmira|[L7910](elarin.md#L7910)|
 |unclear (speech)|thulavi|[L1081](elarin.md#L1081)|
+|undergraduate|kusetu|[L15114](elarin.md#L15114)|
+|undergraduate student|kusetuselin|[L16748](elarin.md#L16748)|
+|underline|kurana|[L15178](elarin.md#L15178)|
 |underpass|tinishe|[L6715](elarin.md#L6715)|
 |understand|sena|[L038](elarin.md#L038)|
+|understanding|mokavo|[L15053](elarin.md#L15053)|
 |understudy|neman|[L3457](elarin.md#L3457)|
 |undertow|thirore|[L6805](elarin.md#L6805)|
 |underwear|tishunal|[L1622](elarin.md#L1622)|
 |underwear drawer|tishunalkunemo|[L2636](elarin.md#L2636)|
+|unemployment|lemovu|[L15280](elarin.md#L15280)|
+|unemployment benefit|lemovurimelo|[L19065](elarin.md#L19065)|
+|unemployment insurance|lemovumuvesho|[L18250](elarin.md#L18250)|
+|unemployment office|lemovusoral|[L19067](elarin.md#L19067)|
+|unemployment rate|lemovunikore|[L19066](elarin.md#L19066)|
 |unfair|loruthin|[L2313](elarin.md#L2313)|
 |unfold|mathuvo|[L1283](elarin.md#L1283)|
 |unicorn|sekaki|[L6640](elarin.md#L6640)|
@@ -13955,37 +20045,98 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |unicorn picture|sekakinirael|[L8880](elarin.md#L8880)|
 |uniform|tishavu|[L1635](elarin.md#L1635)|
 |union (workers)|voris|[L3865](elarin.md#L3865)|
+|union agreement|vorisshosanu|[L17739](elarin.md#L17739)|
+|union contract|vorisotaru|[L17734](elarin.md#L17734)|
+|union delegate|vorisveshun|[L16868](elarin.md#L16868)|
+|union election|vorisaser|[L18957](elarin.md#L18957)|
+|union grievance|vorismerama|[L18234](elarin.md#L18234)|
 |union leader|vorisvekaso|[L5816](elarin.md#L5816)|
+|union mediator|vorismetemo|[L16819](elarin.md#L16819)|
 |union meeting|voristinal|[L5817](elarin.md#L5817)|
+|union member|voriskenathum|[L18958](elarin.md#L18958)|
 |union office|vorissoral|[L5818](elarin.md#L5818)|
+|union organizer|vorisshikone|[L16798](elarin.md#L16798)|
 |union representative|vorisvashul|[L5820](elarin.md#L5820)|
 |union rule|voristuretho|[L5819](elarin.md#L5819)|
+|union secretary|vorisomu|[L16682](elarin.md#L16682)|
+|union strike|vorisvurur|[L18237](elarin.md#L18237)|
+|union vote|voristumer|[L18956](elarin.md#L18956)|
 |unison|ronom|[L3371](elarin.md#L3371)|
+|unit (dwelling)|rukaru|[L15747](elarin.md#L15747)|
 |unit of money|liraun|[L546](elarin.md#L546)|
 |universe|vaelora|[L110](elarin.md#L110)|
 |university|shukamo|[L1526](elarin.md#L1526)|
+|university accreditation|shukamolokimo|[L18146](elarin.md#L18146)|
+|university address|shukamolivar|[L17955](elarin.md#L17955)|
+|university admission|shukamomolako|[L18129](elarin.md#L18129)|
 |university alumnus|shukamorovase|[L8231](elarin.md#L8231)|
 |university application|shukamoshunori|[L2936](elarin.md#L2936)|
+|university auditorium|shukamosasiru|[L17062](elarin.md#L17062)|
+|university building|shukamotukovi|[L17019](elarin.md#L17019)|
+|university campus|shukamolasevu|[L17014](elarin.md#L17014)|
+|university conference|shukamomisiri|[L17119](elarin.md#L17119)|
+|university course|shukamorisate|[L17335](elarin.md#L17335)|
+|university curriculum|shukamoravile|[L17439](elarin.md#L17439)|
+|university debate|shukamomalove|[L17282](elarin.md#L17282)|
+|university diploma|shukamolenuri|[L17723](elarin.md#L17723)|
+|university dormitory|shukamomitena|[L17073](elarin.md#L17073)|
+|university education|shukamomolova|[L18185](elarin.md#L18185)|
+|university enrollment|shukamolivoru|[L18126](elarin.md#L18126)|
+|university exam|shukamotharuni|[L17355](elarin.md#L17355)|
+|university exchange|shukamokotali|[L17400](elarin.md#L17400)|
+|university gate|shukamoalkivo|[L17084](elarin.md#L17084)|
+|university graduate|shukamomevusu|[L16770](elarin.md#L16770)|
+|university graduation|shukamonuromu|[L17386](elarin.md#L17386)|
 |university journal|shukamonenovur|[L8380](elarin.md#L8380)|
+|university laboratory|shukamokanusa|[L17048](elarin.md#L17048)|
+|university lecture|shukamoravevo|[L17171](elarin.md#L17171)|
 |university lecturer|shukamosikimor|[L8220](elarin.md#L8220)|
+|university librarian|shukamoletisa|[L16635](elarin.md#L16635)|
 |university library|shukamomuneko|[L2935](elarin.md#L2935)|
+|university map|shukamotenai|[L17850](elarin.md#L17850)|
+|university researcher|shukamomunuve|[L16643](elarin.md#L16643)|
+|university scholarship|shukamothiram|[L18132](elarin.md#L18132)|
 |university seminar|shukamorusili|[L8187](elarin.md#L8187)|
 |university student|shukamoselin|[L2934](elarin.md#L2934)|
+|university timetable|shukamoviloku|[L17670](elarin.md#L17670)|
+|university tour|shukamokathetu|[L17410](elarin.md#L17410)|
+|university transcript|shukamoethunol|[L17710](elarin.md#L17710)|
+|university website|shukamoaveshi|[L17855](elarin.md#L17855)|
 |unlock|ovashi|[L720](elarin.md#L720)|
 |unpack|sukemi|[L1577](elarin.md#L1577)|
+|unpaid|mivisi|[L15432](elarin.md#L15432)|
+|unpaid intern|mivisinivotal|[L16831](elarin.md#L16831)|
+|unpaid internship|mivisilimasi|[L17390](elarin.md#L17390)|
+|unpaid leave|mivisikevini|[L18116](elarin.md#L18116)|
 |unpleasant|thotavu|[L2291](elarin.md#L2291)|
 |unplug|suriva|[L1370](elarin.md#L1370)|
+|unscheduled|tuvuki|[L16355](elarin.md#L16355)|
+|unscheduled departure|tuvukikathivo|[L21356](elarin.md#L21356)|
+|unscheduled landing|tuvukitivire|[L21355](elarin.md#L21355)|
+|unscheduled stop|tuvukiakuron|[L21354](elarin.md#L21354)|
 |untie|lusatho|[L1382](elarin.md#L1382)|
 |unusual|thiluvo|[L2328](elarin.md#L2328)|
 |unwrap|mukera|[L1384](elarin.md#L1384)|
+|update (inform)|mesene|[L15467](elarin.md#L15467)|
+|update (news)|kereti|[L15497](elarin.md#L15497)|
 |updraft|theluvo|[L6842](elarin.md#L6842)|
+|upgrade (travel)|vatuse|[L16030](elarin.md#L16030)|
+|upgrade fee|vatuselisheval|[L20062](elarin.md#L20062)|
+|upgrade request|vatusesevamo|[L20063](elarin.md#L20063)|
 |upholstery|thasiro|[L6945](elarin.md#L6945)|
+|upper|vukuri|[L16429](elarin.md#L16429)|
+|upper bunk|vukurimuvose|[L20408](elarin.md#L20408)|
 |upset|shevasin|[L2272](elarin.md#L2272)|
+|uptown|volise|[L16335](elarin.md#L16335)|
+|uptown bus|volisenoka|[L21266](elarin.md#L21266)|
+|uptown station|voliserelai|[L21267](elarin.md#L21267)|
+|uptown train|volisetavin|[L21265](elarin.md#L21265)|
 |urban climate|valinthuthule|[L9480](elarin.md#L9480)|
 |urban congestion|valinthushoso|[L9741](elarin.md#L9741)|
 |urban heat wave|valinosate|[L9513](elarin.md#L9513)|
 |urban legend|sotelilnashal|[L5029](elarin.md#L5029)|
 |urchin (sea animal)|musoro|[L10212](elarin.md#L10212)|
+|urgency|kesalo|[L15349](elarin.md#L15349)|
 |urgent|shethuni|[L1736](elarin.md#L1736)|
 |urn (ashes)|rithuku|[L10582](elarin.md#L10582)|
 |us|Vi|[L026](elarin.md#L026)|
@@ -14001,14 +20152,43 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |usual|shalitu|[L2326](elarin.md#L2326)|
 |uterus|matimu|[L6258](elarin.md#L6258)|
 |utility (public service)|thisome|[L6951](elarin.md#L6951)|
+|utility account|thisometashum|[L19368](elarin.md#L19368)|
+|utility bill|thisomenukito|[L19362](elarin.md#L19362)|
+|utility fee|thisomelisheval|[L19367](elarin.md#L19367)|
+|utility meter|thisomenovani|[L19365](elarin.md#L19365)|
+|utility outage|thisomeseleka|[L19366](elarin.md#L19366)|
+|utility payment|thisomerushelim|[L19363](elarin.md#L19363)|
+|utility service|thisometilesha|[L19364](elarin.md#L19364)|
 |utility trench|thisomethimosi|[L14268](elarin.md#L14268)|
+|vacancy|kosinu|[L15337](elarin.md#L15337)|
+|vacancy (lodging)|vumeni|[L16263](elarin.md#L16263)|
+|vacancy rate|vumenivarile|[L21015](elarin.md#L21015)|
+|vacancy sign|vumeniluretha|[L21014](elarin.md#L21014)|
+|vacant|nosulu|[L15730](elarin.md#L15730)|
 |vacation|thelitan|[L2345](elarin.md#L2345)|
+|vaccination|vomete|[L16078](elarin.md#L16078)|
 |vaccination appointment|mikorashalon|[L7867](elarin.md#L7867)|
+|vaccination certificate|vometethumosham|[L20253](elarin.md#L20253)|
+|vaccination date|vometevelir|[L20254](elarin.md#L20254)|
+|vaccination record|vometemotiven|[L20252](elarin.md#L20252)|
+|vaccination requirement|vometenilavel|[L20255](elarin.md#L20255)|
 |vaccine|mikora|[L995](elarin.md#L995)|
 |vacuum (verb)|mulero|[L1272](elarin.md#L1272)|
 |vacuum cleaner|vulori|[L1295](elarin.md#L1295)|
 |vacuum cleaner hose|vulorinuthotal|[L7644](elarin.md#L7644)|
+|valet|verumi|[L16042](elarin.md#L16042)|
+|valet parking|verumitokuvo|[L20103](elarin.md#L20103)|
+|valet service|verumitilesha|[L20102](elarin.md#L20102)|
+|valet tip|verumimaneru|[L20104](elarin.md#L20104)|
 |valid|nuvashim|[L1740](elarin.md#L1740)|
+|validation (tickets)|vasulo|[L16155](elarin.md#L16155)|
+|validation stamp|vasulotavime|[L20594](elarin.md#L20594)|
+|validation time|vasulovel|[L20595](elarin.md#L20595)|
+|validator (tickets)|toriki|[L16083](elarin.md#L16083)|
+|validator light|torikimir|[L20277](elarin.md#L20277)|
+|validator screen|torikiniraun|[L20278](elarin.md#L20278)|
+|validity|vemoru|[L16153](elarin.md#L16153)|
+|validity period|vemoruvarelu|[L20582](elarin.md#L20582)|
 |valley|lekasom|[L2448](elarin.md#L2448)|
 |valley bridge|lekasomnurin|[L5528](elarin.md#L5528)|
 |valley floor|lekasommera|[L11277](elarin.md#L11277)|
@@ -14023,6 +20203,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |valve spring|sunalovomuki|[L14560](elarin.md#L14560)|
 |van|serathul|[L1536](elarin.md#L1536)|
 |van rental|serathulthulako|[L9834](elarin.md#L9834)|
+|vandalism|rakunu|[L15782](elarin.md#L15782)|
 |vanilla|lonusa|[L6030](elarin.md#L6030)|
 |vanilla coffee|lonusakavi|[L7451](elarin.md#L7451)|
 |vanilla custard|lonusakathelo|[L7373](elarin.md#L7373)|
@@ -14060,6 +20241,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |vegetable sandwich|lasisukira|[L2607](elarin.md#L2607)|
 |vegetable soup|lasisenae|[L1793](elarin.md#L1793)|
 |vegetable stew|lasikonera|[L2596](elarin.md#L2596)|
+|vehicle|vekini|[L16387](elarin.md#L16387)|
 |vehicle maintenance|verithiloro|[L9849](elarin.md#L9849)|
 |veil (clothing)|suvono|[L10560](elarin.md#L10560)|
 |veil pin|suvonolosim|[L13051](elarin.md#L13051)|
@@ -14076,6 +20258,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |velvet ribbon|lenemumenal|[L13023](elarin.md#L13023)|
 |velvet scarf|lenemuvenathin|[L7697](elarin.md#L7697)|
 |velvet skirt|lenemutikuro|[L7683](elarin.md#L7683)|
+|vendor|seteno|[L15872](elarin.md#L15872)|
 |veneer (wood)|rakal|[L3994](elarin.md#L3994)|
 |venison|kakirkara|[L4392](elarin.md#L4392)|
 |venison stew|kakirkarakonera|[L7020](elarin.md#L7020)|
@@ -14090,6 +20273,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |ventriloquist's dummy|nesuvesirakul|[L13268](elarin.md#L13268)|
 |ventriloquist's show|nesuvenutisham|[L13269](elarin.md#L13269)|
 |venue|sinatum|[L2487](elarin.md#L2487)|
+|venue address|sinatumlivar|[L19546](elarin.md#L19546)|
+|venue booking|sinatumkoshem|[L19544](elarin.md#L19544)|
+|venue capacity|sinatumthenuli|[L19540](elarin.md#L19540)|
+|venue entrance|sinatumvaroku|[L19541](elarin.md#L19541)|
+|venue fee|sinatumlisheval|[L19545](elarin.md#L19545)|
+|venue manager|sinatumvesaku|[L19543](elarin.md#L19543)|
+|venue map|sinatumtenai|[L19542](elarin.md#L19542)|
+|veranda|vikine|[L16259](elarin.md#L16259)|
+|veranda chair|vikinenavi|[L20998](elarin.md#L20998)|
 |verb|shatithu|[L2053](elarin.md#L2053)|
 |verb complement|shatithurorothel|[L8073](elarin.md#L8073)|
 |verb stem|shatithusuroter|[L8084](elarin.md#L8084)|
@@ -14098,6 +20290,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |verbal predicate|shatithusirorol|[L8067](elarin.md#L8067)|
 |verbal prefix|shatithunurerur|[L8078](elarin.md#L8078)|
 |verdict|vulan|[L3857](elarin.md#L3857)|
+|verification|remonu|[L15614](elarin.md#L15614)|
 |verse|musekom|[L2400](elarin.md#L2400)|
 |verse meter|musekomnerom|[L4947](elarin.md#L4947)|
 |verse paraphrase|musekomnivuko|[L8166](elarin.md#L8166)|
@@ -14105,7 +20298,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |very|saiul|[L531](elarin.md#L531)|
 |vest|kovashi|[L6196](elarin.md#L6196)|
 |veterinarian|kaliakiran|[L805](elarin.md#L805)|
+|veto|rutuvu|[L15554](elarin.md#L15554)|
+|veto (verb)|rasuka|[L15959](elarin.md#L15959)|
+|veto message|rutuvuvalen|[L19863](elarin.md#L19863)|
 |viaduct|uthele|[L6917](elarin.md#L6917)|
+|viaduct arch|uthelevoshor|[L20391](elarin.md#L20391)|
 |vibration|virive|[L10971](elarin.md#L10971)|
 |vibration sensor|virivetevim|[L14717](elarin.md#L14717)|
 |vibrato|notun|[L3379](elarin.md#L3379)|
@@ -14116,36 +20313,59 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |victory dance|nutekanalis|[L4917](elarin.md#L4917)|
 |victory parade|nutekarokun|[L5230](elarin.md#L5230)|
 |video|athiko|[L685](elarin.md#L685)|
+|video broadcast|athikonikoko|[L19747](elarin.md#L19747)|
 |video cable|athikorokima|[L14645](elarin.md#L14645)|
 |video call|athikolakumo|[L1996](elarin.md#L1996)|
 |video camera|athikonuvare|[L2997](elarin.md#L2997)|
+|video channel|athikonituse|[L19748](elarin.md#L19748)|
 |video chat|athikosarunel|[L8706](elarin.md#L8706)|
 |video conference|athikotinal|[L2995](elarin.md#L2995)|
 |video editor|athikoshenar|[L13257](elarin.md#L13257)|
 |video file|athikovikusto|[L1216](elarin.md#L1216)|
+|video footage|athikorasethi|[L19746](elarin.md#L19746)|
 |video installation|athikosirenun|[L8929](elarin.md#L8929)|
+|video interview|athikonuveve|[L17241](elarin.md#L17241)|
 |video lesson|athikolanel|[L2996](elarin.md#L2996)|
 |video message|athikovalen|[L1217](elarin.md#L1217)|
 |video montage|athikosuthosu|[L13206](elarin.md#L13206)|
+|video presentation|athikolenatu|[L17269](elarin.md#L17269)|
 |video processor|athikothukunu|[L14794](elarin.md#L14794)|
+|video recording|athikoverimu|[L19745](elarin.md#L19745)|
+|video report|athikokinova|[L19749](elarin.md#L19749)|
 |video software|athikothike|[L5888](elarin.md#L5888)|
 |video thumbnail|athikoseshelo|[L13372](elarin.md#L13372)|
 |video tutorial|athikoruvuvun|[L8190](elarin.md#L8190)|
+|videoconference|kureso|[L15510](elarin.md#L15510)|
 |view (scenery)|solumin|[L2498](elarin.md#L2498)|
+|viewership|rinitu|[L15949](elarin.md#L15949)|
 |vigil|sakim|[L3607](elarin.md#L3607)|
+|villa|toveru|[L16252](elarin.md#L16252)|
+|villa garden|toverusenuva|[L20963](elarin.md#L20963)|
+|villa rental|toveruthulako|[L20962](elarin.md#L20962)|
 |village|lona|[L276](elarin.md#L276)|
 |village apiary|lonaterike|[L9987](elarin.md#L9987)|
+|village assembly|lonavove|[L18332](elarin.md#L18332)|
+|village bed and breakfast|lonavetine|[L20978](elarin.md#L20978)|
+|village boundary|lonasetane|[L18333](elarin.md#L18333)|
 |village bypass|lonathishuko|[L9728](elarin.md#L9728)|
+|village charter|lonatetar|[L18335](elarin.md#L18335)|
 |village chronicle|lonavunus|[L5685](elarin.md#L5685)|
+|village clerk|lonamathoshu|[L18334](elarin.md#L18334)|
 |village council|lonathakel|[L5756](elarin.md#L5756)|
+|village crossroads|lonatuname|[L20773](elarin.md#L20773)|
+|village elder|lonathusul|[L18331](elarin.md#L18331)|
 |village evacuation|lonaoluvi|[L9553](elarin.md#L9553)|
 |village fair|lonasomon|[L5245](elarin.md#L5245)|
 |village feast|lonanorus|[L5235](elarin.md#L5235)|
+|village festival|lonasireshun|[L18337](elarin.md#L18337)|
 |village footpath|lonatelena|[L9107](elarin.md#L9107)|
+|village fund|lonavusu|[L18336](elarin.md#L18336)|
 |village gazetteer|lonanuvike|[L8362](elarin.md#L8362)|
 |village granary|lonathotheta|[L9975](elarin.md#L9975)|
 |village hero|lonasiton|[L5044](elarin.md#L5044)|
+|village homestay|lonavamotu|[L20948](elarin.md#L20948)|
 |village inn|lonavule|[L5507](elarin.md#L5507)|
+|village innkeeper|lonavulethunorem|[L20940](elarin.md#L20940)|
 |village land register|lonauthene|[L9070](elarin.md#L9070)|
 |village legend|lonanashal|[L5032](elarin.md#L5032)|
 |village level crossing|lonavomoshi|[L9716](elarin.md#L9716)|
@@ -14159,9 +20379,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |village recycling center|lonatitute|[L9883](elarin.md#L9883)|
 |village shortcut|lonatathuthe|[L9084](elarin.md#L9084)|
 |village signpost|lonavituku|[L9063](elarin.md#L9063)|
+|village square|lonathuseran|[L18339](elarin.md#L18339)|
 |village storyteller|lonasutham|[L5065](elarin.md#L5065)|
 |village theater|lonatovashil|[L4887](elarin.md#L4887)|
 |village waterworks|lonathitheli|[L9872](elarin.md#L9872)|
+|village well|lonalithal|[L18338](elarin.md#L18338)|
 |villain|rilem|[L3511](elarin.md#L3511)|
 |vinaigrette|kevutho|[L6314](elarin.md#L6314)|
 |vine|kekar|[L3056](elarin.md#L3056)|
@@ -14177,6 +20399,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |vinyl tile|thovutasholase|[L13793](elarin.md#L13793)|
 |viola|nukas|[L3336](elarin.md#L3336)|
 |viola bow|nukasrushor|[L4685](elarin.md#L4685)|
+|violation|nuravo|[L15624](elarin.md#L15624)|
+|violation notice|nuravosuvalu|[L18744](elarin.md#L18744)|
+|violation penalty|nuravonokomi|[L18745](elarin.md#L18745)|
+|violation report|nuravokinova|[L18743](elarin.md#L18743)|
 |violet|kulul|[L3028](elarin.md#L3028)|
 |violin|kimushal|[L2390](elarin.md#L2390)|
 |violin bow|kimushalrushor|[L4684](elarin.md#L4684)|
@@ -14184,6 +20410,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |violin concert|kimushalvikole|[L13619](elarin.md#L13619)|
 |violin concerto|kimushalrashas|[L4769](elarin.md#L4769)|
 |violin lesson|kimushallanel|[L4709](elarin.md#L4709)|
+|violin masterclass|kimushallukuvi|[L17217](elarin.md#L17217)|
 |violin melody|kimushalthalomi|[L4751](elarin.md#L4751)|
 |violin recital|kimushalnesin|[L4860](elarin.md#L4860)|
 |violin serenade|kimushalrivum|[L4825](elarin.md#L4825)|
@@ -14195,20 +20422,37 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |visa (travel)|ustari|[L563](elarin.md#L563)|
 |visa application|ustarishunori|[L2802](elarin.md#L2802)|
 |visa appointment|ustarishalon|[L1909](elarin.md#L1909)|
+|visa extension|ustaritunolu|[L20167](elarin.md#L20167)|
 |visa fee|ustarilisheval|[L2803](elarin.md#L2803)|
 |visa number|ustariliriel|[L2805](elarin.md#L2805)|
 |visa office|ustarisoral|[L2804](elarin.md#L2804)|
+|visa renewal|ustarisoteve|[L20593](elarin.md#L20593)|
+|visa validity|ustarivemoru|[L20584](elarin.md#L20584)|
+|visa waiver|ustarilorise|[L20188](elarin.md#L20188)|
 |vise|torol|[L3767](elarin.md#L3767)|
 |visibility (weather)|tenure|[L6826](elarin.md#L6826)|
 |visibility at sea|navetenure|[L9463](elarin.md#L9463)|
 |visit|lareni|[L1573](elarin.md#L1573)|
 |visitor|shekiton|[L2203](elarin.md#L2203)|
+|visitor badge|shekitonmosaru|[L17847](elarin.md#L17847)|
+|visitor book|shekitonteli|[L19560](elarin.md#L19560)|
+|visitor center|tonolu|[L16309](elarin.md#L16309)|
+|visitor center entrance|tonoluvaroku|[L21171](elarin.md#L21171)|
+|visitor center map|tonolutenai|[L21170](elarin.md#L21170)|
+|visitor count|shekitonnevatu|[L19561](elarin.md#L19561)|
+|visitor entrance|shekitonvaroku|[L17080](elarin.md#L17080)|
+|visitor guide|shekitonnukonu|[L19558](elarin.md#L19558)|
+|visitor map|shekitontenai|[L19559](elarin.md#L19559)|
 |visual poetry|niraelnurivo|[L4963](elarin.md#L4963)|
 |vocabulary|riluno|[L6396](elarin.md#L6396)|
 |vocabulary card|rinaikarel|[L1988](elarin.md#L1988)|
+|vocabulary flashcard|rilunomuline|[L17503](elarin.md#L17503)|
 |vocabulary for travelers|talarriluno|[L8164](elarin.md#L8164)|
+|vocabulary quiz|rilunonutevul|[L17379](elarin.md#L17379)|
 |vocabulary retention|rilunonimema|[L8304](elarin.md#L8304)|
 |vocabulary test|rilunotharuni|[L8165](elarin.md#L8165)|
+|vocabulary workbook|rilunosolonu|[L17451](elarin.md#L17451)|
+|vocabulary worksheet|rilunoruresor|[L17489](elarin.md#L17489)|
 |vocal audition|reshikunikus|[L4866](elarin.md#L4866)|
 |vocal counterpoint|reshikuseken|[L4756](elarin.md#L4756)|
 |vocal duet|reshikushatom|[L4830](elarin.md#L4830)|
@@ -14216,6 +20460,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |vocal melody|reshikuthalomi|[L4752](elarin.md#L4752)|
 |vocal quartet|reshikurikim|[L4843](elarin.md#L4843)|
 |vocal scale|reshikusenam|[L4721](elarin.md#L4721)|
+|vocational|lovuku|[L15155](elarin.md#L15155)|
+|vocational college|lovukumetume|[L16990](elarin.md#L16990)|
+|vocational course|lovukurisate|[L17316](elarin.md#L17316)|
+|vocational curriculum|lovukuravile|[L17445](elarin.md#L17445)|
+|vocational diploma|lovukulenuri|[L17725](elarin.md#L17725)|
+|vocational education|lovukumolova|[L18181](elarin.md#L18181)|
+|vocational instructor|lovukurusakun|[L16810](elarin.md#L16810)|
+|vocational qualification|lovukulanasa|[L17969](elarin.md#L17969)|
+|vocational school|lovukularin|[L16976](elarin.md#L16976)|
+|vocational student|lovukuselin|[L16766](elarin.md#L16766)|
+|vocational training|lovukukaviki|[L17302](elarin.md#L17302)|
 |vodka|menemo|[L6130](elarin.md#L6130)|
 |vodka cocktail|menemomethuli|[L7466](elarin.md#L7466)|
 |voice|reshiku|[L852](elarin.md#L852)|
@@ -14262,13 +20517,56 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |volume (space)|luthera|[L10042](elarin.md#L10042)|
 |volume change|lusavivaira|[L4739](elarin.md#L4739)|
 |volume number|shelosliriel|[L5095](elarin.md#L5095)|
+|voluntary|mevemi|[L15433](elarin.md#L15433)|
 |volunteer|tanithe|[L1509](elarin.md#L1509)|
+|volunteer (verb)|muliki|[L15490](elarin.md#L15490)|
+|volunteer application|tanitheshunori|[L18978](elarin.md#L18978)|
+|volunteer badge|tanithemosaru|[L18984](elarin.md#L18984)|
+|volunteer briefing|tanitherunerel|[L19587](elarin.md#L19587)|
+|volunteer center|tanithesareli|[L18976](elarin.md#L18976)|
+|volunteer coordinator|tanithelokuvu|[L16582](elarin.md#L16582)|
 |volunteer group|tanithesorin|[L5826](elarin.md#L5826)|
+|volunteer handbook|tanithesakiror|[L17468](elarin.md#L17468)|
+|volunteer list|tanithelerai|[L18981](elarin.md#L18981)|
+|volunteer meeting|tanithetinal|[L18980](elarin.md#L18980)|
+|volunteer mentor|tanithevoremum|[L16563](elarin.md#L16563)|
+|volunteer network|tanitheetumo|[L18982](elarin.md#L18982)|
+|volunteer roster|tanithemusuka|[L17683](elarin.md#L17683)|
+|volunteer schedule|tanitheviloku|[L18983](elarin.md#L18983)|
+|volunteer station|tanitherelai|[L19586](elarin.md#L19586)|
+|volunteer team|tanithethineru|[L18977](elarin.md#L18977)|
+|volunteer training|tanithekaviki|[L18979](elarin.md#L18979)|
+|volunteering|sovelu|[L15831](elarin.md#L15831)|
 |vomit (verb)|noseka|[L1599](elarin.md#L1599)|
 |vortex|kikoru|[L10112](elarin.md#L10112)|
+|vote (cast ballot)|reteka|[L15956](elarin.md#L15956)|
 |vote (noun)|tumer|[L3846](elarin.md#L3846)|
+|vote count|tumernevatu|[L18827](elarin.md#L18827)|
+|vote share|tumerrolesa|[L18828](elarin.md#L18828)|
 |vote tally|tumerthukosi|[L5775](elarin.md#L5775)|
+|voter|rikeno|[L15661](elarin.md#L15661)|
+|voter card|rikenokarel|[L18794](elarin.md#L18794)|
+|voter education|rikenorevano|[L18796](elarin.md#L18796)|
+|voter eligibility|rikenosotasi|[L18800](elarin.md#L18800)|
+|voter guide|rikenonukonu|[L18795](elarin.md#L18795)|
+|voter hotline|rikenorikekun|[L18799](elarin.md#L18799)|
+|voter information|rikenosilesa|[L18801](elarin.md#L18801)|
+|voter outreach|rikenorasuni|[L18798](elarin.md#L18798)|
+|voter register|rikenoramaku|[L18792](elarin.md#L18792)|
+|voter registration|rikenomonomo|[L18791](elarin.md#L18791)|
+|voter survey|rikenoreviror|[L18797](elarin.md#L18797)|
+|voter turnout|rikenosokuva|[L18793](elarin.md#L18793)|
+|voting|silevo|[L15663](elarin.md#L15663)|
+|voting age|silevotekashu|[L18802](elarin.md#L18802)|
+|voting deadline|silevolasirun|[L18806](elarin.md#L18806)|
+|voting guide|silevonukonu|[L18807](elarin.md#L18807)|
+|voting instruction|silevoremisu|[L18808](elarin.md#L18808)|
+|voting machine|silevotulan|[L18804](elarin.md#L18804)|
+|voting period|silevonumoku|[L18803](elarin.md#L18803)|
 |voting record|tumermotiven|[L5774](elarin.md#L5774)|
+|voting rule|silevoturetho|[L18805](elarin.md#L18805)|
+|voucher|sevota|[L15839](elarin.md#L15839)|
+|voucher code|sevotatesule|[L20556](elarin.md#L20556)|
 |vow (noun)|shoner|[L3616](elarin.md#L3616)|
 |vow of silence|okelamshoner|[L5266](elarin.md#L5266)|
 |vowel|kemuta|[L863](elarin.md#L863)|
@@ -14281,6 +20579,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |wader (boot)|thuvemo|[L6813](elarin.md#L6813)|
 |waffle|keneva|[L6115](elarin.md#L6115)|
 |waffle batter|kenevakosovi|[L7261](elarin.md#L7261)|
+|wage|kamesu|[L15383](elarin.md#L15383)|
 |wagon|uvor|[L3713](elarin.md#L3713)|
 |wagon spoke|uvorthuvenu|[L9176](elarin.md#L9176)|
 |wagon trail|uvorvia|[L5517](elarin.md#L5517)|
@@ -14293,11 +20592,21 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |waiter|elushin|[L930](elarin.md#L930)|
 |waiting list|vathusho|[L6904](elarin.md#L6904)|
 |waiting room|naraetorin|[L1905](elarin.md#L1905)|
+|waitlist|teluve|[L16147](elarin.md#L16147)|
+|waitlist number|teluveliriel|[L20553](elarin.md#L20553)|
+|waitlist position|teluvevasure|[L20552](elarin.md#L20552)|
+|waiver|lorise|[L15013](elarin.md#L15013)|
+|waiver form|lorisevasinol|[L20187](elarin.md#L20187)|
 |wake up|muria|[L524](elarin.md#L524)|
 |wake-up alarm|nimaluthivol|[L2518](elarin.md#L2518)|
+|wake-up call|voloti|[L16285](elarin.md#L16285)|
+|wake-up call request|volotisevamo|[L21088](elarin.md#L21088)|
+|wake-up call time|volotivel|[L21087](elarin.md#L21087)|
 |walk|lari|[L465](elarin.md#L465)|
+|walk (outing)|vutemi|[L16501](elarin.md#L16501)|
 |walking group|larisorin|[L2707](elarin.md#L2707)|
 |walking shoe|larinisa|[L2646](elarin.md#L2646)|
+|walkway|vulasi|[L16208](elarin.md#L16208)|
 |wall|taren|[L212](elarin.md#L212)|
 |wall bracket|tarenamito|[L14536](elarin.md#L14536)|
 |wall cladding|tarenthitemu|[L13952](elarin.md#L13952)|
@@ -14356,6 +20665,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |war refugee|ithakemak|[L5739](elarin.md#L5739)|
 |war story|ithaklirael|[L5705](elarin.md#L5705)|
 |war tax|ithakthorek|[L5748](elarin.md#L5748)|
+|ward (district)|salura|[L15526](elarin.md#L15526)|
+|ward boundary|salurasetane|[L18310](elarin.md#L18310)|
+|ward committee|saluraturim|[L18316](elarin.md#L18316)|
+|ward council|salurathakel|[L18311](elarin.md#L18311)|
+|ward election|saluraaser|[L18313](elarin.md#L18313)|
+|ward map|saluratenai|[L18309](elarin.md#L18309)|
+|ward meeting|saluratinal|[L18312](elarin.md#L18312)|
+|ward office|salurasoral|[L18314](elarin.md#L18314)|
+|ward representative|saluravashul|[L18315](elarin.md#L18315)|
 |warden|vamive|[L6940](elarin.md#L6940)|
 |wardrobe|karolavetu|[L1758](elarin.md#L1758)|
 |wardrobe (furniture)|lavetu|[L621](elarin.md#L621)|
@@ -14372,6 +20690,11 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |warning beacon|lemothatiser|[L5412](elarin.md#L5412)|
 |warning flag|lemothaokur|[L9414](elarin.md#L9414)|
 |warning label|lemothathosashe|[L14908](elarin.md#L14908)|
+|warning letter|lemotharima|[L17595](elarin.md#L17595)|
+|warning message|lemothavalen|[L19604](elarin.md#L19604)|
+|warning notice|lemothasuvalu|[L19602](elarin.md#L19602)|
+|warning sign|lemothanekoto|[L19603](elarin.md#L19603)|
+|warning signal|lemothashival|[L19605](elarin.md#L19605)|
 |warning siren|lemothatuthevo|[L9558](elarin.md#L9558)|
 |warp (weaving)|sovuthi|[L10479](elarin.md#L10479)|
 |warp beam|sovuthililir|[L12813](elarin.md#L12813)|
@@ -14392,9 +20715,13 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |wasp sting|kelemitevo|[L7804](elarin.md#L7804)|
 |wasp swarm|kelelenal|[L11632](elarin.md#L11632)|
 |waste|mevuru|[L10102](elarin.md#L10102)|
+|waste bin|mevuruuvute|[L19401](elarin.md#L19401)|
+|waste collection|mevuruanima|[L19399](elarin.md#L19399)|
 |waste incinerator|nuthevivushore|[L9874](elarin.md#L9874)|
 |waste removal|nutheviteshama|[L9843](elarin.md#L9843)|
+|waste service|mevurutilesha|[L19400](elarin.md#L19400)|
 |wastepaper basket|siralkelamu|[L2530](elarin.md#L2530)|
+|wastewater|rinumu|[L15775](elarin.md#L15775)|
 |watch (observe)|morekan|[L2172](elarin.md#L2172)|
 |watchtower|nutholiteten|[L5535](elarin.md#L5535)|
 |water|tira|[L066](elarin.md#L066)|
@@ -14419,6 +20746,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |water drain|tiratasevu|[L11548](elarin.md#L11548)|
 |water drum|tiraverilum|[L4656](elarin.md#L4656)|
 |water erosion|tirataveto|[L11546](elarin.md#L11546)|
+|water fee|tiralisheval|[L19370](elarin.md#L19370)|
 |water filter|tirathosivu|[L14115](elarin.md#L14115)|
 |water filter cartridge|tiravekuva|[L14136](elarin.md#L14136)|
 |water filtration|tiramuthame|[L12311](elarin.md#L12311)|
@@ -14429,12 +20757,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |water heater|tiralithoke|[L2519](elarin.md#L2519)|
 |water hose|tiranuthotal|[L14023](elarin.md#L14023)|
 |water jug|tiraleshivu|[L4476](elarin.md#L4476)|
+|water leak|tiratukivo|[L19372](elarin.md#L19372)|
 |water level gauge|tiravumishu|[L9473](elarin.md#L9473)|
 |water line|tiratalir|[L14846](elarin.md#L14846)|
 |water metaphor|tiranusis|[L4987](elarin.md#L4987)|
 |water meter|tiratikuto|[L14176](elarin.md#L14176)|
 |water molecule|tiralekunu|[L11011](elarin.md#L11011)|
 |water nozzle|tiraarusa|[L14151](elarin.md#L14151)|
+|water outage|tiraseleka|[L19374](elarin.md#L19374)|
 |water pipe|tiramakure|[L2828](elarin.md#L2828)|
 |water pipeline|tiratholoki|[L9864](elarin.md#L9864)|
 |water pollution|tiramokisi|[L11472](elarin.md#L11472)|
@@ -14448,15 +20778,18 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |water pump|tirarasushom|[L2827](elarin.md#L2827)|
 |water ration|tiravemus|[L5477](elarin.md#L5477)|
 |water reservoir|tirathilevo|[L9868](elarin.md#L9868)|
+|water restriction|tiraselaki|[L19373](elarin.md#L19373)|
 |water ripple|tirameren|[L4210](elarin.md#L4210)|
 |water salinity|tiramasoki|[L11169](elarin.md#L11169)|
 |water sample|tirarimavol|[L12332](elarin.md#L12332)|
 |water sensor|tiratevim|[L14715](elarin.md#L14715)|
+|water service|tiratilesha|[L19369](elarin.md#L19369)|
 |water ski|tiratitote|[L9422](elarin.md#L9422)|
 |water slide|tirasanulor|[L8546](elarin.md#L8546)|
 |water storage|tiramaruve|[L11909](elarin.md#L11909)|
 |water surface|tiralesheva|[L11211](elarin.md#L11211)|
 |water tank|tirateviki|[L14137](elarin.md#L14137)|
+|water tax|tirathorek|[L19371](elarin.md#L19371)|
 |water taxi|tirakustel|[L9797](elarin.md#L9797)|
 |water temperature|tiraretami|[L11153](elarin.md#L11153)|
 |water tower|tirateten|[L5536](elarin.md#L5536)|
@@ -14468,6 +20801,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |water valve|tirasunalo|[L14037](elarin.md#L14037)|
 |water vapor|tiramarosu|[L11043](elarin.md#L11043)|
 |water volume|tiraluthera|[L11149](elarin.md#L11149)|
+|waterbus|tusomi|[L16244](elarin.md#L16244)|
+|waterbus route|tusomitukano|[L20932](elarin.md#L20932)|
+|waterbus stop|tusomiakuron|[L20931](elarin.md#L20931)|
+|waterbus ticket|tusomilirenai|[L20933](elarin.md#L20933)|
 |watercolor (paint)|shevos|[L3574](elarin.md#L3574)|
 |watercolor brush|shevosveshko|[L5145](elarin.md#L5145)|
 |watercolor class|shevosrasose|[L13503](elarin.md#L13503)|
@@ -14478,12 +20815,24 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |waterfall|lasunol|[L2459](elarin.md#L2459)|
 |waterfall lookout|lasunoltevive|[L9140](elarin.md#L9140)|
 |waterfall pool|lasunolmuke|[L4134](elarin.md#L4134)|
+|waterfall trail|toniki|[L16337](elarin.md#L16337)|
+|waterfall trail entrance|tonikivaroku|[L21277](elarin.md#L21277)|
+|waterfall trail map|tonikitenai|[L21278](elarin.md#L21278)|
+|waterfront|tonavo|[L16327](elarin.md#L16327)|
+|waterfront hotel|tonavoturan|[L21236](elarin.md#L21236)|
+|waterfront park|tonavoselaiar|[L21238](elarin.md#L21238)|
+|waterfront restaurant|tonavotemuro|[L21237](elarin.md#L21237)|
+|waterfront walk|tonavovutemi|[L21239](elarin.md#L21239)|
 |watering can|tishulaleshivu|[L4552](elarin.md#L4552)|
 |watermark (paper)|vovom|[L3967](elarin.md#L3967)|
 |watermelon|mishuso|[L6054](elarin.md#L6054)|
 |watermelon juice|mishusomaliun|[L7419](elarin.md#L7419)|
 |watermelon seed|mishusoluraiar|[L11936](elarin.md#L11936)|
 |watermill|tiramanar|[L4521](elarin.md#L4521)|
+|waterproof|vorune|[L16472](elarin.md#L16472)|
+|waterproof groundsheet|vorunethekute|[L21138](elarin.md#L21138)|
+|waterproof rainfly|vorunevekali|[L21140](elarin.md#L21140)|
+|waterproof sunscreen|voruneturoka|[L21292](elarin.md#L21292)|
 |waterworks|thitheli|[L6959](elarin.md#L6959)|
 |wave (gesture)|kilomun|[L1582](elarin.md#L1582)|
 |wave (water)|kolisan|[L2455](elarin.md#L2455)|
@@ -14496,19 +20845,29 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |wax crayon|kanaromilir|[L8337](elarin.md#L8337)|
 |wax statue|kanakinetam|[L5647](elarin.md#L5647)|
 |wax tablet|kanaroseku|[L12395](elarin.md#L12395)|
+|wayfinding|vuramu|[L16217](elarin.md#L16217)|
+|wayfinding map|vuramutenai|[L20820](elarin.md#L20820)|
+|wayfinding sign|vuramuluretha|[L20819](elarin.md#L20819)|
+|wayfinding system|vuramuvisoto|[L20821](elarin.md#L20821)|
 |waypoint|thithive|[L6682](elarin.md#L6682)|
 |waypoint coordinate|thithivetotiku|[L9024](elarin.md#L9024)|
+|waypoint name|thithivenara|[L20828](elarin.md#L20828)|
+|waypoint number|thithiveliriel|[L20827](elarin.md#L20827)|
 |we|Vi|[L026](elarin.md#L026)|
 |weak|saliun|[L438](elarin.md#L438)|
+|weakness|kelevo|[L15261](elarin.md#L15261)|
 |wear|ikuve|[L10988](elarin.md#L10988)|
 |weasel|lesime|[L10142](elarin.md#L10142)|
 |weather|surenai|[L339](elarin.md#L339)|
+|weather advisory|surenaisumoti|[L19927](elarin.md#L19927)|
+|weather alert|surenainutamu|[L19929](elarin.md#L19929)|
 |weather bulletin|surenainoruma|[L8661](elarin.md#L8661)|
 |weather map|surenaitenai|[L11105](elarin.md#L11105)|
 |weather report|surenaikinova|[L1236](elarin.md#L1236)|
 |weather satellite|surenaivitak|[L5872](elarin.md#L5872)|
 |weather station|surenairelai|[L9611](elarin.md#L9611)|
 |weather symbol key|surenaivakitha|[L9032](elarin.md#L9032)|
+|weather warning|surenailemotha|[L19928](elarin.md#L19928)|
 |weave|mevol|[L3326](elarin.md#L3326)|
 |weaver|mito|[L3304](elarin.md#L3304)|
 |weavers' guild|mitothukal|[L5607](elarin.md#L5607)|
@@ -14523,6 +20882,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |weaving thread|koshumukoten|[L5595](elarin.md#L5595)|
 |weaving workshop|selesruvome|[L12969](elarin.md#L12969)|
 |web (spider)|mekur|[L3232](elarin.md#L3232)|
+|web developer|teraimukine|[L16866](elarin.md#L16866)|
 |web page|aveshitarin|[L1215](elarin.md#L1215)|
 |web typography|terairatikor|[L8481](elarin.md#L8481)|
 |webcam|renainuvare|[L2958](elarin.md#L2958)|
@@ -14530,12 +20890,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |webcast host|notoletiren|[L13182](elarin.md#L13182)|
 |webcast link|notolekurota|[L13180](elarin.md#L13180)|
 |webcast schedule|notoleviloku|[L13181](elarin.md#L13181)|
+|webinar|kuseli|[L15216](elarin.md#L15216)|
 |website|aveshi|[L676](elarin.md#L676)|
 |website account|aveshitashum|[L2975](elarin.md#L2975)|
 |website address|aveshilivar|[L1214](elarin.md#L1214)|
+|website editor|aveshishenar|[L19793](elarin.md#L19793)|
+|website link|aveshikurota|[L19791](elarin.md#L19791)|
 |website name|aveshinara|[L2978](elarin.md#L2978)|
 |website password|aveshiunavo|[L2976](elarin.md#L2976)|
 |website post|aveshirireten|[L8714](elarin.md#L8714)|
+|website update|aveshikereti|[L19792](elarin.md#L19792)|
+|website visitor|aveshishekiton|[L19794](elarin.md#L19794)|
 |wedding|shesuno|[L2240](elarin.md#L2240)|
 |wedding album|shesunonemose|[L13112](elarin.md#L13112)|
 |wedding banquet|shesunonekis|[L7944](elarin.md#L7944)|
@@ -14583,15 +20948,29 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |weed|kare|[L3058](elarin.md#L3058)|
 |week|tevan|[L349](elarin.md#L349)|
 |weekend|sinovu|[L1094](elarin.md#L1094)|
+|weekend class|sinovurasose|[L17153](elarin.md#L17153)|
+|weekend getaway|sinovuvenaso|[L21193](elarin.md#L21193)|
 |weekend market|sinovumar|[L1945](elarin.md#L1945)|
+|weekend shift|sinovulasevo|[L17423](elarin.md#L17423)|
+|weekly|kinavu|[L15444](elarin.md#L15444)|
+|weekly assembly|kinavukurane|[L17284](elarin.md#L17284)|
+|weekly bulletin|kinavunoruma|[L17626](elarin.md#L17626)|
+|weekly fare cap|kinavuvaleko|[L20293](elarin.md#L20293)|
 |weekly forecast|tevantelivu|[L9459](elarin.md#L9459)|
+|weekly meeting|kinavutinal|[L17235](elarin.md#L17235)|
 |weekly pass|tevanunoko|[L9673](elarin.md#L9673)|
+|weekly quiz|kinavunutevul|[L17383](elarin.md#L17383)|
+|weekly rate|kinavuvarile|[L21421](elarin.md#L21421)|
+|weekly rental|kinavuthulako|[L21423](elarin.md#L21423)|
 |weekly report|tevankinova|[L1972](elarin.md#L1972)|
+|weekly schedule|kinavuviloku|[L17667](elarin.md#L17667)|
+|weekly ticket|kinavulirenai|[L21422](elarin.md#L21422)|
 |weft|rethane|[L10480](elarin.md#L10480)|
 |weft color|rethanelanai|[L12817](elarin.md#L12817)|
 |weft pattern|rethanesamiko|[L12816](elarin.md#L12816)|
 |weft thread|rethanemukoten|[L12815](elarin.md#L12815)|
 |weigh (verb)|shurakol|[L916](elarin.md#L916)|
+|weight|vukire|[L16385](elarin.md#L16385)|
 |weightlifting|seshelu|[L10417](elarin.md#L10417)|
 |weightlifting belt|seshelusomaki|[L12626](elarin.md#L12626)|
 |weightlifting coach|sesheluravushin|[L12628](elarin.md#L12628)|
@@ -14605,6 +20984,14 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |welder|thukuvi|[L10785](elarin.md#L10785)|
 |welding jig|esirothonuka|[L14471](elarin.md#L14471)|
 |welding rod|esirokethuve|[L13748](elarin.md#L13748)|
+|welfare (public assistance)|nuroso|[L15791](elarin.md#L15791)|
+|welfare application|nurososhunori|[L19041](elarin.md#L19041)|
+|welfare benefit|nurosorimelo|[L19037](elarin.md#L19037)|
+|welfare eligibility|nurososotasi|[L19040](elarin.md#L19040)|
+|welfare office|nurososoral|[L19036](elarin.md#L19036)|
+|welfare payment|nurosorushelim|[L19038](elarin.md#L19038)|
+|welfare policy|nurososhirotu|[L19039](elarin.md#L19039)|
+|welfare worker|nurosonesome|[L19042](elarin.md#L19042)|
 |well|sila|[L046](elarin.md#L046)|
 |well (water)|lithal|[L3285](elarin.md#L3285)|
 |well pump|silarasushom|[L9999](elarin.md#L9999)|
@@ -14632,6 +21019,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |whale song|kilurmeral|[L11670](elarin.md#L11670)|
 |whale species|kilurmatoke|[L11376](elarin.md#L11376)|
 |whale tail|kilurmitur|[L11687](elarin.md#L11687)|
+|wharf|tisori|[L16234](elarin.md#L16234)|
 |what|mae|[L045](elarin.md#L045)|
 |wheat|oshari|[L653](elarin.md#L653)|
 |wheat allergy|osharioshenu|[L7785](elarin.md#L7785)|
@@ -14657,14 +21045,20 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |wheel axle|kasheliusik|[L5856](elarin.md#L5856)|
 |wheel bearing|kashelitileka|[L14581](elarin.md#L14581)|
 |wheel bolt|kashelivivuku|[L14497](elarin.md#L14497)|
+|wheel clamp|vekoni|[L16223](elarin.md#L16223)|
+|wheel clamp key|vekoniselar|[L20846](elarin.md#L20846)|
 |wheel diameter|kashelithiluso|[L14935](elarin.md#L14935)|
 |wheel hub|kashelithivote|[L9181](elarin.md#L9181)|
 |wheel nut|kashelioteru|[L14500](elarin.md#L14500)|
+|wheel reflector|kashelivorane|[L20701](elarin.md#L20701)|
 |wheel rim|kasheliashushu|[L9178](elarin.md#L9178)|
 |wheel spoke|kashelithuvenu|[L9177](elarin.md#L9177)|
 |wheelbarrow|lithu|[L3294](elarin.md#L3294)|
 |wheelchair|tavushi|[L997](elarin.md#L997)|
+|wheelchair access|tavushisitiku|[L19175](elarin.md#L19175)|
+|wheelchair lift|tavushiravuto|[L19176](elarin.md#L19176)|
 |wheelchair ramp|tavushishithokul|[L9803](elarin.md#L9803)|
+|wheelchair rental|tavushithulako|[L19177](elarin.md#L19177)|
 |wheeze (verb)|lushanu|[L6262](elarin.md#L6262)|
 |when|meka|[L140](elarin.md#L140)|
 |where|Ka|[L040](elarin.md#L040)|
@@ -14711,6 +21105,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |wildlife conservation|takuvikevoka|[L11463](elarin.md#L11463)|
 |wildlife habitat|takuvilakuva|[L11342](elarin.md#L11342)|
 |wildlife reserve|takuvilelaso|[L11455](elarin.md#L11455)|
+|wildlife safari|takuviveloro|[L21283](elarin.md#L21283)|
 |wildlife sanctuary|takuvikemisu|[L11751](elarin.md#L11751)|
 |wildlife survey|takuvilesoko|[L11448](elarin.md#L11448)|
 |will (future)|lu|[L080](elarin.md#L080)|
@@ -14764,6 +21159,10 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |windowsill|lirensovika|[L2509](elarin.md#L2509)|
 |windscreen|tanevi|[L1558](elarin.md#L1558)|
 |windshield|tanevi|[L1558](elarin.md#L1558)|
+|windshield wiper|toliso|[L16233](elarin.md#L16233)|
+|windshield wiper blade|tolisolumum|[L20877](elarin.md#L20877)|
+|windshield wiper motor|tolisoasan|[L20878](elarin.md#L20878)|
+|windshield wiper switch|tolisovokuse|[L20879](elarin.md#L20879)|
 |windstorm|liriunmiraun|[L2744](elarin.md#L2744)|
 |windsurfing|sashotu|[L10411](elarin.md#L10411)|
 |windsurfing board|sashoturokiru|[L12605](elarin.md#L12605)|
@@ -14816,6 +21215,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |winter snowpack|resukiikuso|[L9502](elarin.md#L9502)|
 |winter storm|resukimiraun|[L2745](elarin.md#L2745)|
 |winter sunshine|resukivuthoshe|[L9530](elarin.md#L9530)|
+|winter term|resukisamomar|[L17903](elarin.md#L17903)|
 |winter trek|resukitiseti|[L9156](elarin.md#L9156)|
 |winter wind|resukiliriun|[L4202](elarin.md#L4202)|
 |wipe|nareti|[L1264](elarin.md#L1264)|
@@ -14915,7 +21315,9 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |wooden bench|ashorshiroman|[L14486](elarin.md#L14486)|
 |wooden bridge|ashornurin|[L4142](elarin.md#L4142)|
 |wooden button|ashortiseshon|[L13019](elarin.md#L13019)|
+|wooden carport|ashortosile|[L20839](elarin.md#L20839)|
 |wooden ceiling|ashorishen|[L13901](elarin.md#L13901)|
+|wooden chalet|ashortenolu|[L20961](elarin.md#L20961)|
 |wooden chopstick|ashorkukuri|[L7562](elarin.md#L7562)|
 |wooden coffin|ashorniviko|[L13102](elarin.md#L13102)|
 |wooden crate|ashorumusi|[L14873](elarin.md#L14873)|
@@ -14926,6 +21328,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |wooden game token|ashorsimoshu|[L8621](elarin.md#L8621)|
 |wooden gate|ashoralkivo|[L4178](elarin.md#L4178)|
 |wooden handle|ashorrukina|[L14006](elarin.md#L14006)|
+|wooden handrail|ashorvoriko|[L20801](elarin.md#L20801)|
+|wooden jetty|ashorvuthel|[L20886](elarin.md#L20886)|
 |wooden jigsaw puzzle|ashorsavuthi|[L12731](elarin.md#L12731)|
 |wooden ladder|ashorrilame|[L4503](elarin.md#L4503)|
 |wooden mallet|ashorshitonel|[L4519](elarin.md#L4519)|
@@ -14938,6 +21342,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |wooden railing|ashorlomavo|[L13990](elarin.md#L13990)|
 |wooden shield|ashoririr|[L5724](elarin.md#L5724)|
 |wooden shuttle|ashorsatume|[L12811](elarin.md#L12811)|
+|wooden signpost|ashorvituku|[L20822](elarin.md#L20822)|
 |wooden sill|ashorumoru|[L13951](elarin.md#L13951)|
 |wooden snowshoe|ashorviriva|[L9423](elarin.md#L9423)|
 |wooden spinning top|ashorrinival|[L8516](elarin.md#L8516)|
@@ -14949,6 +21354,8 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |wooden toy|ashornimamu|[L8504](elarin.md#L8504)|
 |wooden tread|ashortokime|[L13983](elarin.md#L13983)|
 |wooden triptych|ashorsonashir|[L8913](elarin.md#L8913)|
+|wooden veranda|ashorvikine|[L21000](elarin.md#L21000)|
+|wooden walkway|ashorvulasi|[L20790](elarin.md#L20790)|
 |wooden wand|ashorsirothan|[L8899](elarin.md#L8899)|
 |woodland|kumeva|[L10071](elarin.md#L10071)|
 |woodland habitat|kumevalakuva|[L11332](elarin.md#L11332)|
@@ -14998,11 +21405,15 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |work bag|kelarturi|[L1954](elarin.md#L1954)|
 |work clothes|kelarkaro|[L1955](elarin.md#L1955)|
 |work email|kelarsiram|[L2909](elarin.md#L2909)|
+|work experience|kelamaveta|[L18009](elarin.md#L18009)|
 |work glove|kelarkamuri|[L1956](elarin.md#L1956)|
 |work group|kelarsorin|[L1952](elarin.md#L1952)|
 |work helmet|kelartikamu|[L1957](elarin.md#L1957)|
+|work instruction|kelaremisu|[L17776](elarin.md#L17776)|
 |work permit|kelarsanire|[L2907](elarin.md#L2907)|
 |work plan|kelarrelan|[L1953](elarin.md#L1953)|
+|work priority|kelamaseme|[L17988](elarin.md#L17988)|
+|work quality|kelamevemo|[L18007](elarin.md#L18007)|
 |work rule|kelaturetho|[L2912](elarin.md#L2912)|
 |work schedule|kelarviloku|[L1238](elarin.md#L1238)|
 |work shoe|kelarnisa|[L1958](elarin.md#L1958)|
@@ -15013,13 +21424,52 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |workbook|solonu|[L6468](elarin.md#L6468)|
 |workbook page|solonutarin|[L8376](elarin.md#L8376)|
 |workday|kelarsul|[L1239](elarin.md#L1239)|
+|worker|kamoti|[L15327](elarin.md#L15327)|
+|worker (person providing a service)|nesome|[L15824](elarin.md#L15824)|
+|workforce|lesolo|[L15285](elarin.md#L15285)|
 |working hour|kelartirael|[L1240](elarin.md#L1240)|
+|workload|kotoli|[L15342](elarin.md#L15342)|
+|workplace|milavi|[L15284](elarin.md#L15284)|
+|workplace accident|milavishiluthe|[L18092](elarin.md#L18092)|
+|workplace assessment|milavinuraka|[L17362](elarin.md#L17362)|
+|workplace bullying|milavilerosi|[L18229](elarin.md#L18229)|
+|workplace complaint|milavilunavo|[L18097](elarin.md#L18097)|
+|workplace conflict|milavikolomi|[L18098](elarin.md#L18098)|
+|workplace discrimination|milavimetuko|[L18232](elarin.md#L18232)|
+|workplace emergency|milavisurenal|[L18248](elarin.md#L18248)|
+|workplace guideline|milavilutila|[L17771](elarin.md#L17771)|
+|workplace harassment|milavilareva|[L18230](elarin.md#L18230)|
+|workplace incident|milavimirume|[L18091](elarin.md#L18091)|
+|workplace inspection|milavitutiki|[L18243](elarin.md#L18243)|
+|workplace mediator|milavimetemo|[L16817](elarin.md#L16817)|
+|workplace mentor|milavivoremum|[L16556](elarin.md#L16556)|
+|workplace policy|milavishirotu|[L17746](elarin.md#L17746)|
+|workplace problem|milavikoshasem|[L18052](elarin.md#L18052)|
+|workplace risk|milavimelosi|[L18089](elarin.md#L18089)|
+|workplace rule|milavituretho|[L17778](elarin.md#L17778)|
+|workplace safety|milaviiseme|[L18240](elarin.md#L18240)|
+|workplace supervisor|milavikimono|[L16622](elarin.md#L16622)|
+|workplace support|milavithivumem|[L18086](elarin.md#L18086)|
+|workplace survey|milavireviror|[L17704](elarin.md#L17704)|
+|workplace trainer|milavilumosu|[L16814](elarin.md#L16814)|
+|workplace training|milavikaviki|[L17304](elarin.md#L17304)|
 |workroom|kelatorin|[L2913](elarin.md#L2913)|
 |worksheet|ruresor|[L6424](elarin.md#L6424)|
 |worksheet answer|ruresorsivan|[L8246](elarin.md#L8246)|
 |worksheet answer key|ruresorritemu|[L8249](elarin.md#L8249)|
 |workshop|thetira|[L1517](elarin.md#L1517)|
 |workshop (class)|ruvome|[L6407](elarin.md#L6407)|
+|workshop agenda|ruvomelenero|[L17641](elarin.md#L17641)|
+|workshop facilitator|ruvomemutivu|[L16801](elarin.md#L16801)|
+|workshop handout|ruvomekatovu|[L17498](elarin.md#L17498)|
+|workshop instructor|ruvomerusakun|[L16812](elarin.md#L16812)|
+|workshop invitation|ruvomekaleshi|[L17636](elarin.md#L17636)|
+|workshop leader|ruvomevekaso|[L16698](elarin.md#L16698)|
+|workshop organizer|ruvomeshikone|[L16797](elarin.md#L16797)|
+|workshop participant|ruvomerolashum|[L16792](elarin.md#L16792)|
+|workshop presenter|ruvomeroveri|[L16786](elarin.md#L16786)|
+|workshop speaker|ruvomemorashan|[L16783](elarin.md#L16783)|
+|workstation|lunoma|[L15520](elarin.md#L15520)|
 |world atlas|terrolivol|[L8357](elarin.md#L8357)|
 |worm|kinil|[L3214](elarin.md#L3214)|
 |worm bait|kinilvutivo|[L9384](elarin.md#L9384)|
@@ -15043,17 +21493,48 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |wrist pincushion|vaskensututhe|[L12914](elarin.md#L12914)|
 |wrist splint|vaskenkoruri|[L7830](elarin.md#L7830)|
 |wrist sprain|vaskenretano|[L7758](elarin.md#L7758)|
+|wristband|nusale|[L15884](elarin.md#L15884)|
 |write|sira|[L089](elarin.md#L089)|
 |write down|silia|[L526](elarin.md#L526)|
+|writing (activity)|leveni|[L15079](elarin.md#L15079)|
 |writing assignment|sirasekoru|[L8241](elarin.md#L8241)|
+|writing class|levenirasose|[L17160](elarin.md#L17160)|
+|writing club|levenirisunon|[L16939](elarin.md#L16939)|
+|writing coach|leveninirelur|[L16552](elarin.md#L16552)|
+|writing course|levenirisate|[L17322](elarin.md#L17322)|
+|writing curriculum|leveniravile|[L17444](elarin.md#L17444)|
 |writing desk|siratelar|[L2547](elarin.md#L2547)|
+|writing group|levenisorin|[L16930](elarin.md#L16930)|
+|writing guideline|levenilutila|[L17768](elarin.md#L17768)|
+|writing lesson|levenilanel|[L17342](elarin.md#L17342)|
+|writing level|levenikuseto|[L17925](elarin.md#L17925)|
+|writing masterclass|levenilukuvi|[L17213](elarin.md#L17213)|
+|writing partner|levenisaira|[L16778](elarin.md#L16778)|
+|writing portfolio|levenirumoman|[L17826](elarin.md#L17826)|
+|writing project|levenisunar|[L18065](elarin.md#L18065)|
 |writing prompt|siraramiko|[L8277](elarin.md#L8277)|
+|writing rubric|levenineraku|[L17519](elarin.md#L17519)|
+|writing score|levenilasuta|[L17916](elarin.md#L17916)|
+|writing seminar|levenirusili|[L17127](elarin.md#L17127)|
+|writing skill|levenimotoli|[L17972](elarin.md#L17972)|
+|writing task|levenilisunu|[L18057](elarin.md#L18057)|
+|writing teacher|levenimaren|[L16512](elarin.md#L16512)|
+|writing test|levenitharuni|[L17372](elarin.md#L17372)|
+|writing tutor|levenishikutem|[L16540](elarin.md#L16540)|
+|writing tutorial|leveniruvuvun|[L17197](elarin.md#L17197)|
+|writing workbook|levenisolonu|[L17449](elarin.md#L17449)|
+|writing worksheet|leveniruresor|[L17488](elarin.md#L17488)|
 |writing workshop|siraruvome|[L8197](elarin.md#L8197)|
+|written|torovi|[L16402](elarin.md#L16402)|
+|written declaration|torovitoveki|[L20144](elarin.md#L20144)|
 |written message|siravalen|[L830](elarin.md#L830)|
 |wrong|vurin|[L454](elarin.md#L454)|
 |xylophone|samar|[L3349](elarin.md#L3349)|
 |xylophone mallet|samarsevar|[L4694](elarin.md#L4694)|
 |yacht|vashina|[L6778](elarin.md#L6778)|
+|yacht charter|vashinavineru|[L20929](elarin.md#L20929)|
+|yacht club|vashinarisunon|[L20928](elarin.md#L20928)|
+|yacht harbor|vashinakothani|[L20930](elarin.md#L20930)|
 |yacht marina|vashinatisoti|[L9341](elarin.md#L9341)|
 |yam|masake|[L10284](elarin.md#L10284)|
 |yam tuber|masakekikevi|[L11967](elarin.md#L11967)|
@@ -15073,6 +21554,7 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |yo-yo string|relavikirune|[L8519](elarin.md#L8519)|
 |yo-yo trick|relavinorolol|[L8521](elarin.md#L8521)|
 |yoga|voshathun|[L2434](elarin.md#L2434)|
+|yoga instructor|voshathunrusakun|[L16530](elarin.md#L16530)|
 |yoga mat|voshathunthoshusa|[L7668](elarin.md#L7668)|
 |yoghurt|usalo|[L648](elarin.md#L648)|
 |yogurt|usalo|[L648](elarin.md#L648)|
@@ -15087,8 +21569,18 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |young|nurai|[L428](elarin.md#L428)|
 |your (one listener, after the noun)|na ti|[L044](elarin.md#L044)|
 |youth (life stage)|shemakun|[L2235](elarin.md#L2235)|
+|youth (young people)|suvisi|[L15817](elarin.md#L15817)|
+|youth center|suvisisareli|[L19104](elarin.md#L19104)|
+|youth club|suvisirisunon|[L19105](elarin.md#L19105)|
+|youth council|suvisithakel|[L19107](elarin.md#L19107)|
+|youth group|suvisisorin|[L19106](elarin.md#L19106)|
+|youth leader|suvisivekaso|[L19108](elarin.md#L19108)|
+|youth service|suvisitilesha|[L19109](elarin.md#L19109)|
+|youth shelter|suvisilareso|[L19110](elarin.md#L19110)|
 |you’re welcome|nema|[L548](elarin.md#L548)|
 |zebra|motunu|[L10120](elarin.md#L10120)|
+|zebra crossing|tuvike|[L16205](elarin.md#L16205)|
+|zebra crossing sign|tuvikeluretha|[L20777](elarin.md#L20777)|
 |zebra herd|motunulamor|[L11623](elarin.md#L11623)|
 |zero|nil|[L142](elarin.md#L142)|
 |zest (citrus)|mitura|[L6318](elarin.md#L6318)|
@@ -15103,5 +21595,17 @@ Look up words regardless of case. Source capitals are preserved. In sentences, c
 |zipper|sholatu|[L1630](elarin.md#L1630)|
 |zipper pull|nokeme|[L10521](elarin.md#L10521)|
 |zone|kasoru|[L10094](elarin.md#L10094)|
+|zoning|sevumu|[L15757](elarin.md#L15757)|
+|zoning appeal|sevumurovuki|[L18492](elarin.md#L18492)|
+|zoning board|sevumuresele|[L18486](elarin.md#L18486)|
+|zoning change|sevumuvaira|[L18493](elarin.md#L18493)|
+|zoning code|sevumurikate|[L18490](elarin.md#L18490)|
+|zoning commission|sevumusanaso|[L18496](elarin.md#L18496)|
+|zoning district|sevumumuleshol|[L18494](elarin.md#L18494)|
+|zoning hearing|sevumunevere|[L18487](elarin.md#L18487)|
+|zoning map|sevumutenai|[L18488](elarin.md#L18488)|
+|zoning ordinance|sevumurosivo|[L18489](elarin.md#L18489)|
+|zoning permit|sevumusanire|[L18495](elarin.md#L18495)|
+|zoning rule|sevumuturetho|[L18491](elarin.md#L18491)|
 |zoo|tivuson|[L2490](elarin.md#L2490)|
 |zucchini|vokemi|[L1660](elarin.md#L1660)|

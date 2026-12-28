@@ -16,12 +16,14 @@ What should you do before taking a book?
 - B. Pay the teacher
 - C. Write your address
 
+**Your turn** · Ask whether you may submit the form today.
+
 ## F02 · Exam update
 
 Education · Notice
 
 > Lunae laneltorin es navir.<br>
-> Tharuni es en tinaltorin.<br>
+> Lunae tharuni es en tinaltorin.<br>
 > Tirael nel saren san ten tharuni lu teliun.<br>
 
 Where and when is the exam now?
@@ -29,6 +31,8 @@ Where and when is the exam now?
 - A. Classroom at 09:00
 - B. Library at 09:30
 - C. Meeting room at 09:30
+
+**Your turn** · Ask the teacher when registration begins.
 
 ## F03 · After class
 
@@ -45,19 +49,23 @@ Why does the student practice with a friend?
 - B. The friend speaks slowly
 - C. The teacher is absent
 
+**Your turn** · Ask which skill your partner practices.
+
 ## F04 · Submitting a request
 
 Civic life · Instructions
 
 > Sira nara na ti e livar na ti en shunorivasinol.<br>
 > Okirun shunorivasinol.<br>
-> Lai tava shunorivasinol ta savokun en soral.<br>
+> Lai tava shunorivasinol ta soralsavokun.<br>
 
 Who receives the form?
 
 - A. A passenger
 - B. The office employee
 - C. A teacher
+
+**Your turn** · Ask where you can find information.
 
 ## F05 · Council meeting
 
@@ -74,6 +82,8 @@ What changed?
 - B. The place and time
 - C. The place only
 
+**Your turn** · Request the agenda before the meeting starts.
+
 ## F06 · A volunteer speaks
 
 Civic life · Interview
@@ -89,6 +99,8 @@ Who helps the children?
 - B. A doctor
 - C. A bus driver
 
+**Your turn** · Ask whom the councilor helps.
+
 ## F07 · A new assignment
 
 Work · Instructions
@@ -103,12 +115,14 @@ What do you send if the printer is broken?
 - B. A key
 - C. An email
 
+**Your turn** · Ask when your shift starts.
+
 ## F08 · Opening the office
 
 Work · Notice
 
 > Lunae tirael oru ri savokun lu kela.<br>
-> Tirael nel ri narokun mai kelia soral.<br>
+> Lunae tirael nel ri narokun mai kelia soral.<br>
 > Lai tavai kelarviloku na ti.<br>
 
 When can customers enter?
@@ -116,6 +130,8 @@ When can customers enter?
 - A. 08:00
 - B. 09:00
 - C. 10:00
+
+**Your turn** · Ask the staff to open the door.
 
 ## F09 · Hiring a guide
 
@@ -132,6 +148,8 @@ What can the candidate do?
 - B. Read maps and speak Elarin
 - C. Teach music and dance
 
+**Your turn** · Ask a colleague why the applicant wants the job.
+
 ## F10 · Crossing town
 
 Travel · Instructions
@@ -145,6 +163,8 @@ Which way should you turn after crossing?
 - A. Right
 - B. Left
 - C. Turn back
+
+**Your turn** · Ask where the passenger terminal is.
 
 ## F11 · An airport connection
 
@@ -160,6 +180,8 @@ When will the bus arrive?
 - B. 07:06
 - C. 07:16
 
+**Your turn** · Ask a passenger to show a boarding pass.
+
 ## F12 · A missing bag
 
 Travel · Interview
@@ -174,3 +196,5 @@ Where did the traveler see the bag?
 - A. In the taxi
 - B. At the library
 - C. On the train
+
+**Your turn** · Say that you lost a boarding pass.

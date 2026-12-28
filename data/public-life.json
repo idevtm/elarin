@@ -16,7 +16,9 @@
       "D10236",
       "D10237",
       "D10238"
-    ]
+    ],
+    "extend": "D15277",
+    "cue": "Ask whether you may submit the form today."
   },
   {
     "id": "F02",
@@ -35,7 +37,9 @@
       "D10239",
       "D10240",
       "D10241"
-    ]
+    ],
+    "extend": "D15278",
+    "cue": "Ask the teacher when registration begins."
   },
   {
     "id": "F03",
@@ -55,7 +59,9 @@
       "D10243",
       "D10244",
       "D10245"
-    ]
+    ],
+    "extend": "D15279",
+    "cue": "Ask which skill your partner practices."
   },
   {
     "id": "F04",
@@ -74,7 +80,9 @@
       "D10246",
       "D10247",
       "D10248"
-    ]
+    ],
+    "extend": "D15280",
+    "cue": "Ask where you can find information."
   },
   {
     "id": "F05",
@@ -94,7 +102,9 @@
       "D10250",
       "D10251",
       "D10252"
-    ]
+    ],
+    "extend": "D15281",
+    "cue": "Request the agenda before the meeting starts."
   },
   {
     "id": "F06",
@@ -114,7 +124,9 @@
       "D10254",
       "D10255",
       "D10256"
-    ]
+    ],
+    "extend": "D15282",
+    "cue": "Ask whom the councilor helps."
   },
   {
     "id": "F07",
@@ -133,7 +145,9 @@
       "D10257",
       "D10258",
       "D10259"
-    ]
+    ],
+    "extend": "D15283",
+    "cue": "Ask when your shift starts."
   },
   {
     "id": "F08",
@@ -152,7 +166,9 @@
       "D10260",
       "D10261",
       "D10262"
-    ]
+    ],
+    "extend": "D15284",
+    "cue": "Ask the staff to open the door."
   },
   {
     "id": "F09",
@@ -172,7 +188,9 @@
       "D10264",
       "D10265",
       "D10266"
-    ]
+    ],
+    "extend": "D15285",
+    "cue": "Ask a colleague why the applicant wants the job."
   },
   {
     "id": "F10",
@@ -191,7 +209,9 @@
       "D10267",
       "D10268",
       "D10269"
-    ]
+    ],
+    "extend": "D15286",
+    "cue": "Ask where the passenger terminal is."
   },
   {
     "id": "F11",
@@ -205,12 +225,14 @@
       "07:16"
     ],
     "correct": 1,
-    "clue": "Use nav for seven, sil for six. The departure and arrival use different verbs.",
+    "clue": "Listen slowly for nav at the end of the first time and the v that begins varinnoka. The second sentence gives the departure. The last gives the arrival.",
     "lines": [
       "D10270",
       "D10271",
       "D10272"
-    ]
+    ],
+    "extend": "D15287",
+    "cue": "Ask a passenger to show a boarding pass."
   },
   {
     "id": "F12",
@@ -224,12 +246,14 @@
       "On the train"
     ],
     "correct": 2,
-    "clue": "Separate the place where someone is searching from the place they last saw the item.",
+    "clue": "Separate the place where someone is searching from the place they saw the bag.",
     "lines": [
       "D10273",
       "D10274",
       "D10275",
       "D10276"
-    ]
+    ],
+    "extend": "D15288",
+    "cue": "Say that you lost a boarding pass."
   }
 ]

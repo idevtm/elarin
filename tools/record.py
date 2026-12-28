@@ -77,7 +77,7 @@ if __name__ == "__main__":
     for rid in sorted({turn.split()[1] for scene in scenes for turn in scene["turns"]}):
         render(rid, corpus[rid])
     for scene in json.loads(Path("data/public-life.json").read_text(encoding="utf8")):
-        for rid in scene["lines"]:
+        for rid in [*scene["lines"],scene["extend"]]:
             render(rid, corpus[rid])
     story = json.loads(Path("data/listening.json").read_text())["story"]
     pause = bytes(int(rate*.16)*2)

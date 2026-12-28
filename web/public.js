@@ -50,6 +50,9 @@ function publicLife(){
      answers.forEach(option=>option.disabled=true);b.classList.add("selected");
      feedback.innerHTML='<p>Correct. '+safe(s.clue)+'</p><details><summary>Check the translation</summary>'+
        s.lines.map(id=>example(records.get(id))).join("")+'</details>';
+     const extra=records.get(s.extend);
+     feedback.insertAdjacentHTML("beforeend",'<p><b>Your turn</b> · '+safe(s.cue)+'</p><details class="model"><summary>Hear one possible reply</summary>'+example(extra)+listen(extra.id)+
+       '<small>Word list</small>'+familyLinks([...new Set(extra.words)])+'</details>');
      const next=$("#nextField");
      next.hidden=false;
      next.textContent=scenes.every(x=>state.field[x.id])?"Review another passage":"Next unfinished passage";

@@ -41,7 +41,12 @@ def public_pages(records):
             key.append(f'- [{rid}](examples.md#{rid.lower()}--new) {line["english"]}')
         packet.extend(["",scene["question"],""])
         packet.extend(f'- {k}. {s}' for k,s in zip("ABC",options))
-        packet.append("")
+        extra=records[scene["extend"]]
+        if extra["id"] in lines or not extra["rules"] or not extra["words"]:
+            raise ValueError(f"{sid} invalid production exercise")
+        lines.add(extra["id"])
+        packet.extend(["","**Your turn** · "+scene["cue"],""])
+        key.extend(["", f'**Model** · [{extra["id"]}](examples.md#{extra["id"].lower()}--new) {extra["text"]} — {extra["english"]}'])
         key.append("")
     if expected:
         raise ValueError(f"Missing exercise {expected}")

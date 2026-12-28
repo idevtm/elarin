@@ -13,7 +13,7 @@ const expected = [
 assert.equal(data.publicLife.length,expected.length);
 for (const [i,task] of data.publicLife.entries()){
   assert.equal(task.options[task.correct],expected[i],task.id);
-  for(const id of task.lines){
+  for(const id of [...task.lines,task.extend]){
     const row=records.get(id);
     assert.equal(audio[id][0],row.text,id);
     assert.ok(row.status==="proposed"&&row.origin==="new",id);

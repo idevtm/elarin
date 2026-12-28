@@ -4,8 +4,8 @@ Each active ID counts once. Context means a linked, analyzed corpus example. A s
 
 |Family|Accepted|Proposed|Unresolved|With context|
 |---|---:|---:|---:|---:|
-|core|5000|0|0|770|
-|compound|10000|0|0|10000|
+|core|5000|1500|0|794|
+|compound|10000|5000|0|15000|
 |unresolved|0|0|1|0|
 
 ## Competing boundaries
@@ -17,12 +17,26 @@ The analysis in the dictionary controls the reading. Other possible splits are l
 |[elarin](elarin.md#L019)|Ela + Rin|e + larin|
 |[serimelosa](elarin.md#L11393)|seri + melosa|serime + losa|
 |[sorarena](elarin.md#L1172)|sora + rena|sorar + ena|
+|[torikitala](elarin.md#L12293)|tori + kitala|toriki + tala|
 |[netimmaren](elarin.md#L12999)|netim + maren|netimmar + en|
 |[rinaitelishenar](elarin.md#L13427)|rinaiteli + shenar|rinai + telishenar|
+|[kesitikuro](elarin.md#L13537)|kesi + tikuro|kesiti + kuro|
 |[rokunmurelsorin](elarin.md#L13588)|rokun + murelsorin|rokunmurel + sorin|
+|[melatorin](elarin.md#L1762)|mela + torin|melato + Rin|
 |[sakuroran](elarin.md#L1785)|sakuro + ran|sa + kuroran|
+|[kavikivel](elarin.md#L17889)|kaviki + Vel|kavi + kivel|
+|[lonathusul](elarin.md#L18331)|lona + thusul|lonathu + sul|
+|[miratorin](elarin.md#L1840)|mira + torin|mirato + Rin|
+|[kelarrelan](elarin.md#L1953)|kelar + relan|Ke + larrelan|
+|[kumalomir](elarin.md#L20426)|kumalo + Mir|kuma + lomir|
+|[lelanturiritin](elarin.md#L20691)|lelanturi + ritin|lelan + turiritin|
+|[lokilelanturi](elarin.md#L20692)|loki + lelanturi|lokilelan + turi|
+|[lonavulethunorem](elarin.md#L20940)|lona + vulethunorem|lonavule + thunorem|
+|[linimeri](elarin.md#L2675)|lini + meri|linime + ri|
 |[menithukaro](elarin.md#L4318)|meni + thukaro|menithu + karo|
 |[limuran](elarin.md#L4611)|limu + ran|Li + muran|
+|[torikiri](elarin.md#L7471)|tori + kiri|toriki + ri|
+|[tirakurala](elarin.md#L7567)|tira + kurala|tiraku + rala|
 
 ## Shared English senses
 
@@ -36,6 +50,7 @@ The analysis in the dictionary controls the reading. Other possible splits are l
 - kitten — [linimiau](elarin.md#L2726), [rumoti](elarin.md#L2474)
 - lead (metal) — [tuveni](elarin.md#L10693), [ukul](elarin.md#L3783)
 - marble (stone) — [nuvar](elarin.md#L3594), [unuva](elarin.md#L10701)
+- minor (child) — [nulaka](elarin.md#L15815), [turome](elarin.md#L16493)
 - mold (casting) — [rumilu](elarin.md#L10545), [tilive](elarin.md#L10778)
 - pet — [larkalia](elarin.md#L2725), [rukota](elarin.md#L2472)
 - pharmacy — [lemaserai](elarin.md#L807), [voshil](elarin.md#L579)
@@ -43,10 +58,13 @@ The analysis in the dictionary controls the reading. Other possible splits are l
 - press (machine) — [levane](elarin.md#L10307), [thevosi](elarin.md#L10787)
 - puppy — [koravul](elarin.md#L2473), [lininaku](elarin.md#L2727)
 - rasp (tool) — [nolere](elarin.md#L10541), [tetito](elarin.md#L10768)
+- senior (older adult) — [nilaru](elarin.md#L15816), [vulete](elarin.md#L16424)
 - shampoo — [mitutho](elarin.md#L1611), [sariralin](elarin.md#L1818)
 - sheet (material) — [kenomo](elarin.md#L10335), [vilivu](elarin.md#L10722)
 - socket (electrical) — [shusinam](elarin.md#L1322), [vetilo](elarin.md#L10898)
 - solder (metal) — [surolo](elarin.md#L10546), [tevali](elarin.md#L10714)
+- staff (personnel) — [luseme](elarin.md#L15286), [tenamo](elarin.md#L16431)
+- submit (document) — [lutina](elarin.md#L15172), [rovuti](elarin.md#L15965)
 - toothbrush — [novalu](elarin.md#L1613), [taniveshko](elarin.md#L1817)
 
 ## Shared readings

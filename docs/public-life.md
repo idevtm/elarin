@@ -17,3 +17,7 @@ For a second pass, speak without the options. Ask a partner to repeat the detail
 - *Ne* can cancel one detail while the rest of a notice still holds. Repeat the replacement detail aloud. Check G03 and G15.
 - *Ti lunaer vai?* asks whom you help. *Vai lunaer ti?* asks who helps you. Check G22.
 - *Saren* separates the hour from the minutes. Write both numbers before converting the time. Check G25.
+
+## Speak after each passage
+
+After a correct choice, try **Your turn** before opening the model. The same prompts are included in the packet. Say the sentence aloud, listen to the model and compare the action and audience. Try another word for the time, role or place. The model gives one possible response. The studio does not record you.

@@ -17,3 +17,5 @@ For the anthology, place new lines and their analyses in `data/corpus.json`. Ref
 Run `python3 tests/editorial.py` to check dictionary spellings, sound boundaries, synonym links, clause order and compound usage before a checkpoint. Publication instructions are in [the release guide](docs/releasing.md). A private release includes reviewed and accepted records only. Leave later additions proposed until separately approved.
 
 Public-life passages use original corpus IDs. Keep the four topics and three formats in `data/public-life.json` aligned with [the exercises](docs/public-life.md). When a line changes, rebuild the prompt packet, studio and sentence audio. Ask a reader to answer from the Elarin before showing choices or translations. The v1.0 learner tag is frozen. To reproduce it, check out its [M16 authoring revision](https://github.com/idevtm/elarin/tree/46bf539d36da2f4d2009f3f2a6233ebef2545c2b) in a separate directory.
+
+Run `node tests/public.cjs` to verify question keys and the model audio references. Public-life examples after M16 belong to the development edition. The release tag stays unchanged.

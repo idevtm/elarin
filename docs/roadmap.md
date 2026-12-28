@@ -4,6 +4,10 @@ The long-term goal is **10,000 core words plus 30,000–50,000 derived words and
 
 At M8 the [working lexicon](../data/lexicon.json) contained 551 entries, including 10 proposed compounds. One analysis remained unresolved. The first vocabulary task is to classify the existing entries before counting progress toward the core.
 
+## Current position
+
+The [private v1.0 learner edition](https://github.com/idevtm/elarin/releases/tag/v1.0.0) is frozen at M16. M17 is available on main for review. The [coverage report](../generated/coverage.md) separates accepted, proposed and unresolved counts. Human completion of both extended M15 tasks remains open. See [the trial log](trials.md).
+
 ## M9–M16 · First release
 
 | Milestone | Core | Derived and compound | What to deliver and test |
