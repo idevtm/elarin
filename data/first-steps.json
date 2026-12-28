@@ -1,0 +1,8 @@
+[
+  {"id":"L034","cue":"A friend waves. Say Selai! back.","options":["Hello!","Thank you!"],"correct":0,"hint":"This is a greeting. You can answer with the very same word."},
+  {"id":"L036","cue":"Someone brings you tea. You say Merai!","options":["Hello!","Thank you!"],"correct":1,"hint":"You’ve already said hello. Now you’re thanking them."},
+  {"id":"L037","cue":"They offer you another cup. You say Ai!","options":["Yes!","No!"],"correct":0,"hint":"You would like another cup."},
+  {"id":"D104","cue":"Tavi is tea. Kavi is coffee. What did your friend offer?","options":["Tea or water","Tea or coffee"],"correct":1,"hint":"Listen for the change from t to k."},
+  {"id":"D105","cue":"Mi means I. Vela means want. What did you choose?","options":["I want coffee.","I want tea."],"correct":1,"hint":"The last word is tavi, tea."},
+  {"id":"L035","cue":"Time to head home. You say Vaelen!","options":["Goodbye!","Hello!"],"correct":0,"hint":"You’re leaving. Selai is the greeting."}
+]

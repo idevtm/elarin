@@ -14,6 +14,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[avurol](elarin.md#L723)|/a.ˈvu.ɾol/|lift (raise)|
 |[elaen](elarin.md#L506)|/e.ˈla.en/|think|
 |[emeshi](elarin.md#L907)|/e.ˈme.ʃi/|compare|
+|[isasutariar](elarin.md#L9769)|/i.sa.su.ta.ˈɾi.aɾ/|minibus stop|
 |[istano](elarin.md#L724)|/is.ˈta.no/|drop (let fall)|
 |[kalishem](elarin.md#L2093)|/ka.ˈli.ʃem/|pause (verb)|
 |[kanin](elarin.md#L3316)|/ˈka.nin/|melt|
@@ -155,6 +156,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[munisa](elarin.md#L1439)|/mu.ˈni.sa/|save (money)|
 |[muria](elarin.md#L524)|/mu.ˈɾi.a/|wake up|
 |[mutethim](elarin.md#L2063)|/mu.ˈte.θim/|dislike|
+|[nakosetamivo](elarin.md#L8754)|/na.ko.se.ta.ˈmi.vo/|follower count|
 |[naliar](elarin.md#L467)|/na.ˈli.aɾ/|swim|
 |[nalis](elarin.md#L515)|/ˈna.lis/|dance|
 |[narae](elarin.md#L476)|/na.ˈɾa.e/|wait · wait for|
@@ -213,8 +215,10 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[renaer](elarin.md#L488)|/ɾe.ˈna.eɾ/|find|
 |[reni](elarin.md#L477)|/ˈɾe.ni/|meet · meet each other|
 |[rethasi](elarin.md#L1279)|/ɾe.ˈθa.si/|fill|
+|[retilinsavia](elarin.md#L8734)|/ɾe.ti.lin.sa.ˈvi.a/|hashtag search|
 |[returnalis](elarin.md#L4915)|/ɾe.tuɾ.ˈna.lis/|ritual dance|
 |[revako](elarin.md#L729)|/ɾe.ˈva.ko/|fall|
+|[rikekunlakumo](elarin.md#L8696)|/ɾi.ke.kun.la.ˈku.mo/|hotline call|
 |[rilokan](elarin.md#L912)|/ɾi.ˈlo.kan/|check (verify)|
 |[rimusa](elarin.md#L2176)|/ɾi.ˈmu.sa/|compose (music)|
 |[rinethan](elarin.md#L2125)|/ɾi.ˈne.θan/|arrange (in order)|
@@ -369,6 +373,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[thishusam](elarin.md#L2160)|/θi.ˈʃu.sam/|sail (verb)|
 |[thisute](elarin.md#L1443)|/θi.ˈsu.te/|deposit (money)|
 |[thivumem](elarin.md#L2112)|/θi.ˈvu.mem/|support (verb)|
+|[thokonatariar](elarin.md#L9767)|/θo.ko.na.ta.ˈɾi.aɾ/|shuttle stop|
 |[tholisem](elarin.md#L2163)|/θo.ˈli.sem/|win|
 |[thomaru](elarin.md#L1708)|/θo.ˈma.ɾu/|mow|
 |[thorushim](elarin.md#L2117)|/θo.ˈɾu.ʃim/|marry|
@@ -385,6 +390,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[tiria](elarin.md#L472)|/ti.ˈɾi.a/|rise|
 |[tishula](elarin.md#L1705)|/ti.ˈʃu.la/|water (plants)|
 |[tisonu](elarin.md#L2139)|/ti.ˈso.nu/|care for (look after)|
+|[tisunatariar](elarin.md#L9770)|/ti.su.na.ta.ˈɾi.aɾ/|coach stop|
 |[tithesum](elarin.md#L1583)|/ti.ˈθe.sum/|nod|
 |[tokire](elarin.md#L1690)|/to.ˈki.ɾe/|heat (verb)|
 |[tokusen](elarin.md#L2178)|/to.ˈku.sen/|act (on stage)|
@@ -424,6 +430,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[vithomam](elarin.md#L2078)|/vi.ˈθo.mam/|intend|
 |[vithuko](elarin.md#L1375)|/vi.ˈθu.ko/|leak (verb)|
 |[vokana](elarin.md#L883)|/vo.ˈka.na/|shout|
+|[vomeshutariar](elarin.md#L9768)|/vo.me.ʃu.ta.ˈɾi.aɾ/|trolleybus stop|
 |[vorethim](elarin.md#L2136)|/vo.ˈɾe.θim/|survive|
 |[vorumi](elarin.md#L1570)|/vo.ˈɾu.mi/|pass by|
 |[voseku](elarin.md#L1717)|/vo.ˈse.ku/|reject (application)|
@@ -516,18 +523,28 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[nalisloshate](elarin.md#L4891)|/na.lis.lo.ˈʃa.te/|dance stage|
 |[nalisverilum](elarin.md#L4659)|/na.lis.ve.ˈɾi.lum/|dance drum|
 |[nanemkethimum](elarin.md#L5164)|/na.nem.ke.ˈθi.mum/|ink drawing|
+|[nanulukethimum](elarin.md#L8328)|/na.nu.lu.ke.ˈθi.mum/|chalkboard drawing|
+|[narelertimevo](elarin.md#L8806)|/na.ɾe.leɾ.ti.ˈme.vo/|exposition scene|
 |[narinsalothi](elarin.md#L5156)|/na.ɾin.sa.ˈlo.θi/|oil portrait|
 |[narinvemoshan](elarin.md#L5167)|/na.ɾin.ve.ˈmo.ʃan/|oil painting|
 |[nashamkethimum](elarin.md#L5165)|/na.ʃam.ke.ˈθi.mum/|pastel drawing|
 |[nasimerovun](elarin.md#L4662)|/na.si.me.ˈɾo.vun/|nose flute|
 |[navekuramil](elarin.md#L5025)|/na.ve.ku.ˈɾa.mil/|nautical fiction|
+|[nerinarmusekom](elarin.md#L8901)|/ne.ɾi.naɾ.mu.ˈse.kom/|prophecy verse|
 |[neshuvoreshomi](elarin.md#L4728)|/ne.ʃu.vo.ɾe.ˈʃo.mi/|low note|
 |[nevuthakashuvim](elarin.md#L4859)|/ne.vu.θa.ka.ˈʃu.vim/|community choir|
+|[nikisusamiko](elarin.md#L8559)|/ni.ki.su.sa.ˈmi.ko/|hopscotch pattern|
+|[nimiminsalothi](elarin.md#L8918)|/ni.mi.min.sa.ˈlo.θi/|miniature portrait|
+|[nimiminvemoshan](elarin.md#L8919)|/ni.mi.min.ve.ˈmo.ʃan/|miniature painting|
 |[niraelnurivo](elarin.md#L4963)|/ni.ɾa.el.nu.ˈɾi.vo/|visual poetry|
 |[niraelroshulil](elarin.md#L5017)|/ni.ɾa.el.ɾo.ˈʃu.lil/|graphic novel|
 |[nirermelirun](elarin.md#L4666)|/ni.ɾeɾ.me.ˈli.ɾun/|stringed instrument|
 |[nisathum](elarin.md#L2395)|/ni.ˈsa.θum/|lyrics|
 |[nisersamiko](elarin.md#L4943)|/ni.seɾ.sa.ˈmi.ko/|rhyme scheme|
+|[nonenerushakel](elarin.md#L8932)|/no.ne.ne.ɾu.ˈʃa.kel/|assemblage sculpture|
+|[noresilsukonil](elarin.md#L8941)|/no.ɾe.sil.su.ˈko.nil/|hanging sculpture design|
+|[noruthonsukonil](elarin.md#L8103)|/no.ɾu.θon.su.ˈko.nil/|ligature design|
+|[numoshesamiko](elarin.md#L8503)|/nu.mo.ʃe.sa.ˈmi.ko/|layout pattern|
 |[nurivo](elarin.md#L2365)|/nu.ˈɾi.vo/|poetry|
 |[nutisham](elarin.md#L2381)|/nu.ˈti.ʃam/|show (performance)|
 |[nuvarkinetam](elarin.md#L5179)|/nu.vaɾ.ki.ˈne.tam/|marble statue|
@@ -543,17 +560,33 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[ranilokishaten](elarin.md#L4672)|/ɾa.ni.lo.ki.ˈʃa.ten/|electric piano|
 |[ranilolavuthim](elarin.md#L4669)|/ɾa.ni.lo.la.ˈvu.θim/|electric guitar|
 |[ranilomelirun](elarin.md#L4667)|/ɾa.ni.lo.me.ˈli.ɾun/|electric instrument|
+|[rarumontimevo](elarin.md#L8812)|/ɾa.ɾu.mon.ti.ˈme.vo/|flashforward scene|
+|[rasirisukonil](elarin.md#L8727)|/ɾa.si.ɾi.su.ˈko.nil/|avatar design|
+|[ravilesukonil](elarin.md#L8183)|/ɾa.vi.le.su.ˈko.nil/|curriculum design|
 |[reshikukiruvo](elarin.md#L4753)|/ɾe.ʃi.ku.ki.ˈɾu.vo/|vocal harmony|
 |[reshomi](elarin.md#L2398)|/ɾe.ˈʃo.mi/|note (music)|
+|[resolultimevo](elarin.md#L8911)|/ɾe.so.lul.ti.ˈme.vo/|apparition scene|
+|[retikasamiko](elarin.md#L8149)|/ɾe.ti.ka.sa.ˈmi.ko/|intonation pattern|
+|[retothesamiko](elarin.md#L8530)|/ɾe.to.θe.sa.ˈmi.ko/|bubble pattern|
 |[revisha](elarin.md#L2346)|/ɾe.ˈvi.ʃa/|adventure|
 |[revishakuramil](elarin.md#L5020)|/ɾe.vi.ʃa.ku.ˈɾa.mil/|adventure fiction|
 |[revisharoshulil](elarin.md#L5012)|/ɾe.vi.ʃa.ɾo.ˈʃu.lil/|adventure novel|
+|[revomensamiko](elarin.md#L8593)|/ɾe.vo.men.sa.ˈmi.ko/|pawn pattern|
+|[riluvultimevo](elarin.md#L8811)|/ɾi.lu.vul.ti.ˈme.vo/|resolution scene|
 |[rimaroshulil](elarin.md#L5018)|/ɾi.ma.ɾo.ˈʃu.lil/|epistolary novel|
 |[rinosam](elarin.md#L2366)|/ɾi.ˈno.sam/|comic (publication)|
+|[risirekethimum](elarin.md#L8333)|/ɾi.si.ɾe.ke.ˈθi.mum/|whiteboard drawing|
+|[risukolishuso](elarin.md#L8674)|/ɾi.su.ko.li.ˈʃu.so/|propaganda film|
 |[ritonloshate](elarin.md#L4890)|/ɾi.ton.lo.ˈʃa.te/|puppet stage|
 |[ritonnutisham](elarin.md#L4879)|/ɾi.ton.nu.ˈti.ʃam/|puppet show|
 |[roleni](elarin.md#L2377)|/ɾo.ˈle.ni/|drama|
+|[romilirkethimum](elarin.md#L8338)|/ɾo.mi.liɾ.ke.ˈθi.mum/|crayon drawing|
+|[ronerartimevo](elarin.md#L8818)|/ɾo.ne.ɾaɾ.ti.ˈme.vo/|revelation scene|
+|[ronerarvatiron](elarin.md#L8820)|/ɾo.ne.ɾaɾ.va.ˈti.ɾon/|revelation chapter|
+|[rorurilsamiko](elarin.md#L9001)|/ɾo.ɾu.ɾil.sa.ˈmi.ko/|background pattern|
 |[roshulil](elarin.md#L2362)|/ɾo.ˈʃu.lil/|novel|
+|[roteshisosheral](elarin.md#L8683)|/ɾo.te.ʃi.so.ˈʃe.ɾal/|postcard collection|
+|[ruketholkethimum](elarin.md#L8991)|/ɾu.ke.θol.ke.ˈθi.mum/|contour drawing|
 |[rulolmusekom](elarin.md#L4965)|/ɾu.lol.mu.ˈse.kom/|rhymed verse|
 |[rushakel](elarin.md#L2356)|/ɾu.ˈʃa.kel/|sculpture|
 |[rushakelshavethim](elarin.md#L5200)|/ɾu.ʃa.kel.ʃa.ˈve.θim/|sculpture gallery|
@@ -562,16 +595,23 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[salothi](elarin.md#L2354)|/sa.ˈlo.θi/|portrait|
 |[salothishavethim](elarin.md#L5199)|/sa.lo.θi.ʃa.ˈve.θim/|portrait gallery|
 |[samiko](elarin.md#L2361)|/sa.ˈmi.ko/|pattern|
+|[saninersamiko](elarin.md#L8024)|/sa.ni.neɾ.sa.ˈmi.ko/|numeral pattern|
 |[saninkulase](elarin.md#L5206)|/sa.nin.ku.ˈla.se/|solo exhibition|
+|[sanisotimevo](elarin.md#L8802)|/sa.ni.so.ti.ˈme.vo/|backstory scene|
 |[saraenrushakel](elarin.md#L5176)|/sa.ɾa.en.ɾu.ˈʃa.kel/|ice sculpture|
 |[saromim](elarin.md#L2360)|/sa.ˈɾo.mim/|photography|
 |[saromimkulase](elarin.md#L5202)|/sa.ɾo.mim.ku.ˈla.se/|photography exhibition|
 |[savirreshomi](elarin.md#L4730)|/sa.viɾ.ɾe.ˈʃo.mi/|long note|
 |[sekanom](elarin.md#L2394)|/se.ˈka.nom/|album (music)|
+|[semamonkuramil](elarin.md#L8796)|/se.ma.mon.ku.ˈɾa.mil/|genre fiction|
 |[senuvakinetam](elarin.md#L5180)|/se.nu.va.ki.ˈne.tam/|garden statue|
+|[setemisalothi](elarin.md#L8964)|/se.te.mi.sa.ˈlo.θi/|gouache portrait|
+|[setemivemoshan](elarin.md#L8963)|/se.te.mi.ve.ˈmo.ʃan/|gouache painting|
 |[sethoshul](elarin.md#L2401)|/se.ˈθo.ʃul/|dance (noun)|
 |[setilkuramil](elarin.md#L5022)|/se.til.ku.ˈɾa.mil/|fantasy fiction|
 |[setilroshulil](elarin.md#L5013)|/se.til.ɾo.ˈʃu.lil/|fantasy novel|
+|[sevamersamiko](elarin.md#L8958)|/se.va.meɾ.sa.ˈmi.ko/|batik pattern|
+|[severuvemoshan](elarin.md#L8966)|/se.ve.ɾu.ve.ˈmo.ʃan/|acrylic painting|
 |[shakorisamiko](elarin.md#L4944)|/ʃa.ko.ɾi.sa.ˈmi.ko/|stress pattern|
 |[shalokemerovun](elarin.md#L4663)|/ʃa.lo.ke.me.ˈɾo.vun/|twin flute|
 |[sharotimlavuthim](elarin.md#L4671)|/ʃa.ɾo.tim.la.ˈvu.θim/|slide guitar|
@@ -584,25 +624,32 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[shevosvemoshan](elarin.md#L5168)|/ʃe.vos.ve.ˈmo.ʃan/|watercolor painting|
 |[sholaskethimum](elarin.md#L5166)|/ʃo.las.ke.ˈθi.mum/|pencil drawing|
 |[shusonal](elarin.md#L2383)|/ʃu.ˈso.nal/|performance|
+|[silothosamiko](elarin.md#L8603)|/si.lo.θo.sa.ˈmi.ko/|checkmate pattern|
 |[silukon](elarin.md#L2376)|/si.ˈlu.kon/|comedy|
 |[silukonnutisham](elarin.md#L4881)|/si.lu.kon.nu.ˈti.ʃam/|comedy show|
+|[simirarsukonil](elarin.md#L8953)|/si.mi.ɾaɾ.su.ˈko.nil/|linocut design|
 |[sinavon](elarin.md#L2393)|/si.ˈna.von/|trumpet|
 |[sirannutisham](elarin.md#L4882)|/si.ɾan.nu.ˈti.ʃam/|street show|
 |[sireshunloshate](elarin.md#L4888)|/si.ɾe.ʃun.lo.ˈʃa.te/|festival stage|
 |[sireshunverilum](elarin.md#L4658)|/si.ɾe.ʃun.ve.ˈɾi.lum/|festival drum|
+|[sitanulsamiko](elarin.md#L8606)|/si.ta.nul.sa.ˈmi.ko/|stalemate pattern|
 |[sokonverilum](elarin.md#L4654)|/so.kon.ve.ˈɾi.lum/|frame drum|
 |[sonasmelirun](elarin.md#L4668)|/so.nas.me.ˈli.ɾun/|folk instrument|
 |[sonasnurivo](elarin.md#L4960)|/so.nas.nu.ˈɾi.vo/|folk song poetry|
 |[sonasvikole](elarin.md#L4781)|/so.nas.vi.ˈko.le/|folk concert|
 |[sorasalothi](elarin.md#L5152)|/so.ɾa.sa.ˈlo.θi/|family portrait|
+|[soreresamiko](elarin.md#L8989)|/so.ɾe.ɾe.sa.ˈmi.ko/|texture pattern|
 |[sorinsalothi](elarin.md#L5153)|/so.ɾin.sa.ˈlo.θi/|group portrait|
 |[sosesroshulil](elarin.md#L5019)|/so.ses.ɾo.ˈʃu.lil/|diary novel|
 |[sosheral](elarin.md#L2348)|/so.ˈʃe.ɾal/|collection|
 |[soshurroshulil](elarin.md#L5015)|/so.ʃuɾ.ɾo.ˈʃu.lil/|mystery novel|
 |[sovati](elarin.md#L2344)|/so.ˈva.ti/|leisure|
+|[sukerisukonil](elarin.md#L8470)|/su.ke.ɾi.su.ˈko.nil/|masthead design|
+|[sukivulsamiko](elarin.md#L8569)|/su.ki.vul.sa.ˈmi.ko/|domino pattern|
 |[sukonil](elarin.md#L2351)|/su.ˈko.nil/|design (noun)|
 |[sukonilkulase](elarin.md#L5205)|/su.ko.nil.ku.ˈla.se/|design exhibition|
 |[surermelirun](elarin.md#L4665)|/su.ɾeɾ.me.ˈli.ɾun/|percussion instrument|
+|[suritarkethimum](elarin.md#L8799)|/su.ɾi.taɾ.ke.ˈθi.mum/|sketch of a narrative arc|
 |[talirkethimum](elarin.md#L5162)|/ta.liɾ.ke.ˈθi.mum/|line drawing|
 |[taluarrushakel](elarin.md#L5178)|/ta.lu.aɾ.ɾu.ˈʃa.kel/|stone sculpture|
 |[tariunverilum](elarin.md#L4653)|/ta.ɾi.un.ve.ˈɾi.lum/|foot drum|
@@ -635,125 +682,305 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |Word|Pronunciation|English|
 |---|---|---|
 |[arsumi](elarin.md#L591)|/aɾ.ˈsu.mi/|brain|
+|[arsumirunavin](elarin.md#L7879)|/aɾ.su.mi.ɾu.ˈna.vin/|brain surgery|
 |[arusho](elarin.md#L992)|/a.ˈɾu.ʃo/|cramp|
 |[ashunil](elarin.md#L978)|/a.ˈʃu.nil/|rib|
+|[ashunilsuren](elarin.md#L7747)|/a.ʃu.nil.ˈsu.ɾen/|rib pain|
+|[ashunilvushito](elarin.md#L7768)|/a.ʃu.nil.vu.ˈʃi.to/|rib fracture|
 |[ekuvo](elarin.md#L598)|/e.ˈku.vo/|infection|
 |[ikuto](elarin.md#L586)|/i.ˈku.to/|finger|
+|[ikutokoruri](elarin.md#L7831)|/i.ku.to.ko.ˈɾu.ɾi/|finger splint|
+|[ikutosuren](elarin.md#L7744)|/i.ku.to.ˈsu.ɾen/|finger pain|
+|[ikutovushito](elarin.md#L7771)|/i.ku.to.vu.ˈʃi.to/|finger fracture|
 |[itharo](elarin.md#L607)|/i.ˈθa.ɾo/|injection|
 |[itholem](elarin.md#L974)|/i.ˈθo.lem/|chin|
+|[kalame](elarin.md#L6218)|/ka.ˈla.me/|iris (eye)|
+|[kanoma](elarin.md#L6232)|/ka.ˈno.ma/|mucus|
 |[kanuvo](elarin.md#L604)|/ka.ˈnu.vo/|bandage|
 |[karin](elarin.md#L179)|/ˈka.ɾin/|body|
 |[karoshun](elarin.md#L987)|/ka.ˈɾo.ʃun/|bruise|
+|[katasi](elarin.md#L6244)|/ka.ˈta.si/|thigh|
 |[kelarshalon](elarin.md#L2906)|/ke.laɾ.ˈʃa.lon/|work appointment|
+|[kelemitevo](elarin.md#L7804)|/ke.le.mi.ˈte.vo/|wasp sting|
 |[kelothu](elarin.md#L993)|/ke.ˈlo.θu/|asthma|
+|[kelothulema](elarin.md#L7814)|/ke.lo.θu.ˈle.ma/|asthma medicine|
+|[kelothumolite](elarin.md#L7829)|/ke.lo.θu.mo.ˈli.te/|asthma inhaler|
 |[keshai](elarin.md#L588)|/ˈke.ʃai̯/|knee|
+|[keshaikanuvo](elarin.md#L7837)|/ke.ʃai̯.ka.ˈnu.vo/|knee bandage|
+|[keshaimaruthon](elarin.md#L7796)|/ke.ʃai̯.ma.ˈɾu.θon/|knee swelling|
+|[keshairetano](elarin.md#L7760)|/ke.ʃai̯.ɾe.ˈta.no/|knee sprain|
+|[keshairunavin](elarin.md#L7875)|/ke.ʃai̯.ɾu.ˈna.vin/|knee surgery|
 |[keshaisuren](elarin.md#L1150)|/ke.ʃai̯.ˈsu.ɾen/|knee pain|
+|[keshatho](elarin.md#L6282)|/ke.ˈʃa.θo/|prosthesis|
+|[kethulomoshenu](elarin.md#L7782)|/ke.θu.lo.mo.ˈʃe.nu/|peanut allergy|
+|[kevasu](elarin.md#L6223)|/ke.ˈva.su/|nostril|
+|[kikethu](elarin.md#L6216)|/ki.ˈke.θu/|eyebrow|
 |[kilothen](elarin.md#L1601)|/ki.ˈlo.θen/|constipation|
+|[kiluki](elarin.md#L6255)|/ki.ˈlu.ki/|diaphragm (body)|
 |[kilurkisuna](elarin.md#L4377)|/ki.luɾ.ki.ˈsu.na/|whale bone|
+|[kiranshalon](elarin.md#L7863)|/ki.ɾan.ˈʃa.lon/|doctor's appointment|
+|[kirime](elarin.md#L6219)|/ki.ˈɾi.me/|temple (head)|
+|[kiruli](elarin.md#L6233)|/ki.ˈɾu.li/|wrinkle|
+|[kiseri](elarin.md#L6260)|/ki.ˈse.ɾi/|hiccup|
 |[kisuna](elarin.md#L593)|/ki.ˈsu.na/|bone|
+|[kokite](elarin.md#L6261)|/ko.ˈki.te/|snore (verb)|
+|[konake](elarin.md#L6256)|/ko.ˈna.ke/|bladder|
+|[konakeekuvo](elarin.md#L7777)|/ko.na.ke.e.ˈku.vo/|bladder infection|
 |[kora](elarin.md#L183)|/ˈko.ɾa/|ear|
 |[koraekuvo](elarin.md#L1160)|/ko.ɾa.e.ˈku.vo/|ear infection|
+|[koranaveshu](elarin.md#L7843)|/ko.ɾa.na.ˈve.ʃu/|ear thermometer|
 |[korasuren](elarin.md#L800)|/ko.ɾa.ˈsu.ɾen/|earache|
+|[koravosathem](elarin.md#L7873)|/ko.ɾa.vo.ˈsa.θem/|ear examination|
+|[koruri](elarin.md#L6267)|/ko.ˈɾu.ɾi/|splint|
+|[kosava](elarin.md#L6278)|/ko.ˈsa.va/|hearing aid|
 |[kosaven](elarin.md#L1596)|/ko.ˈsa.ven/|heartbeat|
+|[koviku](elarin.md#L6266)|/ko.ˈvi.ku/|strain (injury)|
+|[kumoki](elarin.md#L6227)|/ku.ˈmo.ki/|fang|
 |[kunaril](elarin.md#L972)|/ku.ˈna.ɾil/|lip|
+|[kunarilkuthove](elarin.md#L7824)|/ku.na.ɾil.ku.ˈθo.ve/|lip balm|
+|[kushesha](elarin.md#L6272)|/ku.ˈʃe.ʃa/|antiseptic|
+|[kuthove](elarin.md#L6271)|/ku.ˈθo.ve/|balm|
+|[kuvashumavi](elarin.md#L7802)|/ku.va.ʃu.ˈma.vi/|steam burn|
+|[lakema](elarin.md#L6230)|/la.ˈke.ma/|sweat (noun)|
+|[lakuma](elarin.md#L6280)|/la.ˈku.ma/|denture|
+|[lalioshenu](elarin.md#L7788)|/la.li.o.ˈʃe.nu/|pollen allergy|
 |[lami](elarin.md#L185)|/ˈla.mi/|mouth|
+|[lashelo](elarin.md#L6254)|/la.ˈʃe.lo/|nerve|
+|[lashelosuren](elarin.md#L7746)|/la.ʃe.lo.ˈsu.ɾen/|nerve pain|
+|[latera](elarin.md#L6238)|/la.ˈte.ɾa/|knuckle|
+|[latutha](elarin.md#L6251)|/la.ˈtu.θa/|joint (body)|
+|[latuthamaruthon](elarin.md#L7794)|/la.tu.θa.ma.ˈɾu.θon/|joint swelling|
+|[latuthasuren](elarin.md#L7745)|/la.tu.θa.ˈsu.ɾen/|joint pain|
 |[lavoku](elarin.md#L606)|/la.ˈvo.ku/|dose|
 |[lekulvesa](elarin.md#L4345)|/le.kul.ˈve.sa/|snakeskin|
+|[leluve](elarin.md#L6245)|/le.ˈlu.ve/|calf (leg)|
+|[leluvearusho](elarin.md#L7754)|/le.lu.ve.a.ˈɾu.ʃo/|calf cramp|
+|[leluvesuren](elarin.md#L7748)|/le.lu.ve.ˈsu.ɾen/|calf pain|
 |[lema](elarin.md#L201)|/ˈle.ma/|medicine|
 |[lenae](elarin.md#L203)|/le.ˈna.e/|healthy|
+|[lenalithimo](elarin.md#L7858)|/le.na.li.ˈθi.mo/|reading glasses|
+|[lenaunoshenu](elarin.md#L7784)|/le.na.u.no.ˈʃe.nu/|egg allergy|
+|[lenino](elarin.md#L6239)|/le.ˈni.no/|palm (hand)|
 |[lera](elarin.md#L190)|/ˈle.ɾa/|arm|
+|[leramaveshu](elarin.md#L7834)|/le.ɾa.ma.ˈve.ʃu/|arm sling|
+|[lerasuren](elarin.md#L7741)|/le.ɾa.ˈsu.ɾen/|arm pain|
+|[letari](elarin.md#L6259)|/le.ˈta.ɾi/|migraine|
+|[letarilema](elarin.md#L7815)|/le.ta.ɾi.ˈle.ma/|migraine medicine|
 |[lethomi](elarin.md#L976)|/le.ˈθo.mi/|forehead|
+|[lethominaveshu](elarin.md#L7844)|/le.θo.mi.na.ˈve.ʃu/|forehead thermometer|
+|[levusha](elarin.md#L6222)|/le.ˈvu.ʃa/|mustache|
+|[likotu](elarin.md#L6273)|/li.ˈko.tu/|lozenge|
+|[limaoshenu](elarin.md#L7783)|/li.ma.o.ˈʃe.nu/|milk allergy|
+|[lirure](elarin.md#L6243)|/li.ˈɾu.ɾe/|navel|
+|[liruru](elarin.md#L6220)|/li.ˈɾu.ɾu/|scalp|
+|[lisomo](elarin.md#L6229)|/li.ˈso.mo/|saliva|
+|[lithimo](elarin.md#L6279)|/li.ˈθi.mo/|eyeglasses|
+|[lithutho](elarin.md#L6270)|/li.ˈθu.θo/|ointment|
+|[litino](elarin.md#L6234)|/li.ˈti.no/|freckle|
+|[liveti](elarin.md#L6240)|/li.ˈve.ti/|armpit|
+|[livoshu](elarin.md#L6269)|/li.ˈvo.ʃu/|gauze|
+|[livoshukanuvo](elarin.md#L7835)|/li.vo.ʃu.ka.ˈnu.vo/|gauze bandage|
+|[loliva](elarin.md#L6263)|/lo.ˈli.va/|sneeze (verb)|
+|[lomelo](elarin.md#L6248)|/lo.ˈme.lo/|tendon|
 |[lotartani](elarin.md#L4376)|/lo.taɾ.ˈta.ni/|shark tooth|
+|[loteshe](elarin.md#L6252)|/lo.ˈte.ʃe/|vein|
+|[lukithe](elarin.md#L6225)|/lu.ˈki.θe/|palate (mouth)|
+|[lulota](elarin.md#L6231)|/lu.ˈlo.ta/|tear (eye)|
 |[lumathil](elarin.md#L991)|/lu.ˈma.θil/|sneeze (noun)|
+|[lumeraloku](elarin.md#L7781)|/lu.me.ɾa.ˈlo.ku/|heat rash|
+|[lumini](elarin.md#L6241)|/lu.ˈmi.ni/|spine|
+|[luminisuren](elarin.md#L7750)|/lu.mi.ni.ˈsu.ɾen/|spinal pain|
+|[luminivushito](elarin.md#L7770)|/lu.mi.ni.vu.ˈʃi.to/|spine fracture|
 |[lumithol](elarin.md#L1608)|/lu.ˈmi.θol/|blister|
+|[lunonmitevo](elarin.md#L7803)|/lu.non.mi.ˈte.vo/|bee sting|
+|[luraru](elarin.md#L6247)|/lu.ˈɾa.ɾu/|sole (foot)|
+|[lureke](elarin.md#L6250)|/lu.ˈɾe.ke/|cartilage|
+|[lushanu](elarin.md#L6262)|/lu.ˈʃa.nu/|wheeze (verb)|
+|[lutanu](elarin.md#L6221)|/lu.ˈta.nu/|beard|
 |[lutheno](elarin.md#L1600)|/lu.ˈθe.no/|diarrhea|
+|[luthitaoshenu](elarin.md#L7793)|/lu.θi.ta.o.ˈʃe.nu/|soy allergy|
 |[maki](elarin.md#L205)|/ˈma.ki/|hurt|
+|[makukokanuvo](elarin.md#L7836)|/ma.ku.ko.ka.ˈnu.vo/|elastic bandage|
+|[malithi](elarin.md#L6228)|/ma.ˈli.θi/|enamel (tooth)|
 |[maruthon](elarin.md#L985)|/ma.ˈɾu.θon/|swelling|
 |[masharunashi](elarin.md#L4339)|/ma.ʃa.ɾu.ˈna.ʃi/|swan neck|
+|[matheri](elarin.md#L6275)|/ma.ˈθe.ɾi/|syringe|
+|[mathoko](elarin.md#L6281)|/ma.ˈθo.ko/|cane (walking aid)|
 |[mati](elarin.md#L189)|/ˈma.ti/|hand|
+|[matiarusho](elarin.md#L7756)|/ma.ti.a.ˈɾu.ʃo/|hand cramp|
+|[matikuthove](elarin.md#L7826)|/ma.ti.ku.ˈθo.ve/|hand balm|
+|[matimu](elarin.md#L6258)|/ma.ˈti.mu/|uterus|
+|[matisuren](elarin.md#L7743)|/ma.ti.ˈsu.ɾen/|hand pain|
 |[matunsili](elarin.md#L4336)|/ma.tun.ˈsi.li/|owl eye|
+|[maveshu](elarin.md#L6268)|/ma.ˈve.ʃu/|sling (medical)|
 |[mavushu](elarin.md#L973)|/ma.ˈvu.ʃu/|jaw|
+|[mavushusuren](elarin.md#L7739)|/ma.vu.ʃu.ˈsu.ɾen/|jaw pain|
+|[mavushuvushito](elarin.md#L7769)|/ma.vu.ʃu.vu.ˈʃi.to/|jaw fracture|
 |[menioshenu](elarin.md#L1159)|/me.ni.o.ˈʃe.nu/|food allergy|
+|[menusu](elarin.md#L6246)|/me.ˈnu.su/|shin|
+|[menususuren](elarin.md#L7749)|/me.nu.su.ˈsu.ɾen/|shin pain|
 |[meshan](elarin.md#L610)|/ˈme.ʃan/|dentist|
 |[metannimaen](elarin.md#L4344)|/me.tan.ni.ˈma.en/|turtle shell|
+|[metushi](elarin.md#L6236)|/me.ˈtu.ʃi/|pore|
 |[mevosan](elarin.md#L1587)|/me.ˈvo.san/|diagnosis|
+|[miauoshenu](elarin.md#L7790)|/mi.a.u.o.ˈʃe.nu/|cat allergy|
 |[miketho](elarin.md#L1589)|/mi.ˈke.θo/|treatment|
 |[mikora](elarin.md#L995)|/mi.ˈko.ɾa/|vaccine|
+|[mikorashalon](elarin.md#L7867)|/mi.ko.ɾa.ˈʃa.lon/|vaccination appointment|
+|[mimuto](elarin.md#L6237)|/mi.ˈmu.to/|fingernail|
 |[mina](elarin.md#L181)|/ˈmi.na/|face|
+|[minamaruthon](elarin.md#L7797)|/mi.na.ma.ˈɾu.θon/|facial swelling|
+|[minarukashom](elarin.md#L7841)|/mi.na.ɾu.ˈka.ʃom/|face mask|
+|[miniru](elarin.md#L6264)|/mi.ˈni.ɾu/|cough (verb)|
+|[miraiarshumavi](elarin.md#L7801)|/mi.ɾai̯.aɾ.ʃu.ˈma.vi/|sunburn|
+|[mirenshalon](elarin.md#L7865)|/mi.ɾen.ˈʃa.lon/|hospital appointment|
+|[miriamathoko](elarin.md#L7842)|/mi.ɾi.a.ma.ˈθo.ko/|white cane|
+|[mishuto](elarin.md#L6257)|/mi.ˈʃu.to/|intestine|
 |[mitevo](elarin.md#L1610)|/mi.ˈte.vo/|sting (insect)|
+|[mithanu](elarin.md#L6217)|/mi.ˈθa.nu/|pupil (eye)|
+|[mokivu](elarin.md#L6224)|/mo.ˈki.vu/|earlobe|
+|[molite](elarin.md#L6274)|/mo.ˈli.te/|inhaler|
 |[moraen](elarin.md#L193)|/mo.ˈɾa.en/|heart|
+|[moraenrunavin](elarin.md#L7874)|/mo.ɾa.en.ɾu.ˈna.vin/|heart surgery|
+|[moraenvosathem](elarin.md#L7872)|/mo.ɾa.en.vo.ˈsa.θem/|heart examination|
 |[mori](elarin.md#L198)|/ˈmo.ɾi/|stomach|
+|[moriarusho](elarin.md#L7752)|/mo.ɾi.a.ˈɾu.ʃo/|stomach cramp|
 |[morisuren](elarin.md#L801)|/mo.ɾi.ˈsu.ɾen/|stomachache|
+|[moruoshenu](elarin.md#L7786)|/mo.ɾu.o.ˈʃe.nu/|nut allergy|
+|[mosolo](elarin.md#L6215)|/mo.ˈso.lo/|eyelash|
+|[mosote](elarin.md#L6226)|/mo.ˈso.te/|molar|
+|[mothumi](elarin.md#L6249)|/mo.ˈθu.mi/|ligament|
+|[motushu](elarin.md#L6265)|/mo.ˈtu.ʃu/|itch (verb)|
+|[moveko](elarin.md#L6253)|/mo.ˈve.ko/|artery|
+|[muluko](elarin.md#L6276)|/mu.ˈlu.ko/|tweezers|
+|[mumase](elarin.md#L6277)|/mu.ˈma.se/|stethoscope|
 |[munaro](elarin.md#L584)|/mu.ˈna.ɾo/|elbow|
+|[munarosuren](elarin.md#L7738)|/mu.na.ɾo.ˈsu.ɾen/|elbow pain|
+|[munavu](elarin.md#L6214)|/mu.ˈna.vu/|eyelid|
+|[munavumaruthon](elarin.md#L7798)|/mu.na.vu.ma.ˈɾu.θon/|eyelid swelling|
+|[museve](elarin.md#L6242)|/mu.ˈse.ve/|waist|
+|[musomu](elarin.md#L6235)|/mu.ˈso.mu/|mole (skin)|
+|[muteoshenu](elarin.md#L7792)|/mu.te.o.ˈʃe.nu/|sesame allergy|
+|[nakuoshenu](elarin.md#L7791)|/na.ku.o.ˈʃe.nu/|dog allergy|
 |[namuroshalon](elarin.md#L2808)|/na.mu.ɾo.ˈʃa.lon/|passport appointment|
+|[nanorinkora](elarin.md#L8510)|/na.no.ɾin.ˈko.ɾa/|teddy bear ear|
 |[nashemu](elarin.md#L1591)|/na.ˈʃe.mu/|referral (medical)|
 |[nasi](elarin.md#L184)|/ˈna.si/|nose|
 |[naveshu](elarin.md#L1000)|/na.ˈve.ʃu/|thermometer|
 |[neliron](elarin.md#L1593)|/ne.ˈli.ɾon/|antibiotic|
+|[nelironlithutho](elarin.md#L7823)|/ne.li.ɾon.li.ˈθu.θo/|antibiotic ointment|
 |[nikulem](elarin.md#L981)|/ni.ˈku.lem/|toe|
+|[nikulemvushito](elarin.md#L7772)|/ni.ku.lem.vu.ˈʃi.to/|toe fracture|
 |[nimaen](elarin.md#L197)|/ni.ˈma.en/|back (body)|
+|[nimaenkoviku](elarin.md#L7762)|/ni.ma.en.ko.ˈvi.ku/|back strain|
+|[nimaenrunavin](elarin.md#L7878)|/ni.ma.en.ɾu.ˈna.vin/|back surgery|
 |[nimaensuren](elarin.md#L802)|/ni.ma.en.ˈsu.ɾen/|back pain|
+|[nimalema](elarin.md#L7816)|/ni.ma.ˈle.ma/|sleep aid|
+|[nimarukashom](elarin.md#L7840)|/ni.ma.ɾu.ˈka.ʃom/|sleep mask|
+|[nimarumaki](elarin.md#L7818)|/ni.ma.ɾu.ˈma.ki/|sleeping pill|
 |[nimora](elarin.md#L989)|/ni.ˈmo.ɾa/|itch (noun)|
 |[nira](elarin.md#L187)|/ˈni.ɾa/|tongue|
 |[nirae](elarin.md#L204)|/ni.ˈɾa.e/|tired|
 |[nivusham](elarin.md#L1598)|/ni.ˈvu.ʃam/|faint (verb)|
 |[noseka](elarin.md#L1599)|/no.ˈse.ka/|vomit (verb)|
 |[nurako](elarin.md#L589)|/nu.ˈɾa.ko/|ankle|
+|[nurakokanuvo](elarin.md#L7838)|/nu.ɾa.ko.ka.ˈnu.vo/|ankle bandage|
+|[nurakomaruthon](elarin.md#L7795)|/nu.ɾa.ko.ma.ˈɾu.θon/|ankle swelling|
+|[nurakoretano](elarin.md#L7757)|/nu.ɾa.ko.ɾe.ˈta.no/|ankle sprain|
+|[nurakosuren](elarin.md#L7736)|/nu.ɾa.ko.ˈsu.ɾen/|ankle pain|
+|[nurakovushito](elarin.md#L7767)|/nu.ɾa.ko.vu.ˈʃi.to/|ankle fracture|
 |[nusaku](elarin.md#L975)|/nu.ˈsa.ku/|cheek|
 |[okami](elarin.md#L594)|/o.ˈka.mi/|muscle|
+|[okamiarusho](elarin.md#L7753)|/o.ka.mi.a.ˈɾu.ʃo/|muscle cramp|
+|[okamikoviku](elarin.md#L7761)|/o.ka.mi.ko.ˈvi.ku/|muscle strain|
 |[okamisuren](elarin.md#L1151)|/o.ka.mi.ˈsu.ɾen/|muscle pain|
 |[olerun](elarin.md#L996)|/o.ˈle.ɾun/|clinic|
+|[olerunshalon](elarin.md#L7864)|/o.le.ɾun.ˈʃa.lon/|clinic appointment|
 |[omakutalaen](elarin.md#L2624)|/o.ma.ku.ta.ˈla.en/|showerhead|
 |[omethun](elarin.md#L983)|/o.ˈme.θun/|kidney|
+|[omethunekuvo](elarin.md#L7776)|/o.me.θu.ne.ˈku.vo/|kidney infection|
 |[oshamu](elarin.md#L998)|/o.ˈʃa.mu/|crutch|
+|[osharioshenu](elarin.md#L7785)|/o.ʃa.ɾi.o.ˈʃe.nu/|wheat allergy|
 |[oshenu](elarin.md#L599)|/o.ˈʃe.nu/|allergy|
 |[oshenulema](elarin.md#L1158)|/o.ʃe.nu.ˈle.ma/|allergy medicine|
+|[oshenurumaki](elarin.md#L7817)|/o.ʃe.nu.ɾu.ˈma.ki/|allergy pill|
 |[othilo](elarin.md#L603)|/o.ˈθi.lo/|pregnant|
 |[raloku](elarin.md#L596)|/ɾa.ˈlo.ku/|rash|
 |[rashuten](elarin.md#L1602)|/ɾa.ˈʃu.ten/|cold (illness)|
+|[rashutenlema](elarin.md#L7812)|/ɾa.ʃu.ten.ˈle.ma/|cold medicine|
 |[retami](elarin.md#L1595)|/ɾe.ˈta.mi/|temperature|
 |[retano](elarin.md#L1607)|/ɾe.ˈta.no/|sprain|
 |[rinelum](elarin.md#L1592)|/ɾi.ˈne.lum/|test result|
+|[risothuoshenu](elarin.md#L7789)|/ɾi.so.θu.o.ˈʃe.nu/|dust allergy|
+|[risothurukashom](elarin.md#L7839)|/ɾi.so.θu.ɾu.ˈka.ʃom/|dust mask|
+|[rolothanmati](elarin.md#L8580)|/ɾo.lo.θan.ˈma.ti/|poker hand|
+|[rorovunrinelum](elarin.md#L8288)|/ɾo.ɾo.vun.ɾi.ˈne.lum/|experiment result|
 |[rotika](elarin.md#L583)|/ɾo.ˈti.ka/|shoulder|
+|[rotikakoviku](elarin.md#L7764)|/ɾo.ti.ka.ko.ˈvi.ku/|shoulder strain|
 |[rotikasuren](elarin.md#L1152)|/ɾo.ti.ka.ˈsu.ɾen/|shoulder pain|
 |[rovalim](elarin.md#L1597)|/ɾo.ˈva.lim/|dizziness|
 |[rukashom](elarin.md#L1001)|/ɾu.ˈka.ʃom/|mask (protective)|
 |[rumaki](elarin.md#L605)|/ɾu.ˈma.ki/|pill · tablet (medicine)|
 |[runavin](elarin.md#L994)|/ɾu.ˈna.vin/|surgery|
+|[runavinshalon](elarin.md#L7866)|/ɾu.na.vin.ˈʃa.lon/|surgery appointment|
+|[runavinshemiro](elarin.md#L7806)|/ɾu.na.vin.ʃe.ˈmi.ɾo/|surgical scar|
 |[ruthemo](elarin.md#L980)|/ɾu.ˈθe.mo/|heel|
+|[ruthemolumithol](elarin.md#L7799)|/ɾu.θe.mo.lu.ˈmi.θol/|heel blister|
+|[ruthemosuren](elarin.md#L7740)|/ɾu.θe.mo.ˈsu.ɾen/|heel pain|
 |[ruvatho](elarin.md#L1606)|/ɾu.ˈva.θo/|cut (injury)|
 |[sairaen](elarin.md#L207)|/sai̯.ˈɾa.en/|fever|
+|[sairaenlema](elarin.md#L7813)|/sai̯.ɾa.en.ˈle.ma/|fever medicine|
 |[sama](elarin.md#L202)|/ˈsa.ma/|sick · ill|
 |[sari](elarin.md#L188)|/ˈsa.ɾi/|hair|
 |[shakem](elarin.md#L602)|/ˈʃa.kem/|injured|
 |[shalon](elarin.md#L608)|/ˈʃa.lon/|appointment|
 |[shemiro](elarin.md#L1605)|/ʃe.ˈmi.ɾo/|scar|
 |[shira](elarin.md#L208)|/ˈʃi.ɾa/|wash|
+|[shomurelraloku](elarin.md#L7780)|/ʃo.mu.ɾel.ɾa.ˈlo.ku/|diaper rash|
 |[shukisa](elarin.md#L1586)|/ʃu.ˈki.sa/|symptom|
 |[shumavi](elarin.md#L986)|/ʃu.ˈma.vi/|burn (injury)|
+|[shumavilithutho](elarin.md#L7822)|/ʃu.ma.vi.li.ˈθu.θo/|burn ointment|
+|[shumavishemiro](elarin.md#L7805)|/ʃu.ma.vi.ʃe.ˈmi.ɾo/|burn scar|
 |[shunai](elarin.md#L595)|/ˈʃu.nai̯/|cough (noun)|
 |[shunailema](elarin.md#L1156)|/ʃu.nai̯.ˈle.ma/|cough medicine|
+|[shunailikotu](elarin.md#L7828)|/ʃu.nai̯.li.ˈko.tu/|cough lozenge|
 |[shuriso](elarin.md#L1603)|/ʃu.ˈɾi.so/|chill (body)|
 |[sili](elarin.md#L182)|/ˈsi.li/|eye|
 |[siliekuvo](elarin.md#L1829)|/si.li.e.ˈku.vo/|eye infection|
+|[sililithutho](elarin.md#L7820)|/si.li.li.ˈθu.θo/|eye ointment|
+|[silirunavin](elarin.md#L7877)|/si.li.ɾu.ˈna.vin/|eye surgery|
+|[silishalon](elarin.md#L7868)|/si.li.ˈʃa.lon/|eye appointment|
 |[silisuren](elarin.md#L1827)|/si.li.ˈsu.ɾen/|eye pain|
+|[silivosathem](elarin.md#L7869)|/si.li.vo.ˈsa.θem/|eye examination|
 |[sinotel](elarin.md#L1609)|/si.ˈno.tel/|splinter|
 |[sorinai](elarin.md#L195)|/so.ˈɾi.nai̯/|blood|
 |[sumi](elarin.md#L206)|/ˈsu.mi/|rest|
 |[suren](elarin.md#L200)|/ˈsu.ɾen/|pain|
 |[surenlema](elarin.md#L1157)|/su.ɾen.ˈle.ma/|pain medicine|
+|[surenrumaki](elarin.md#L7819)|/su.ɾen.ɾu.ˈma.ki/|painkiller|
 |[talaen](elarin.md#L180)|/ta.ˈla.en/|head|
 |[talaensuren](elarin.md#L798)|/ta.la.en.ˈsu.ɾen/|headache|
 |[tami](elarin.md#L191)|/ˈta.mi/|leg|
 |[tamiarusho](elarin.md#L1828)|/ta.mi.a.ˈɾu.ʃo/|leg cramp|
+|[tamikoruri](elarin.md#L7833)|/ta.mi.ko.ˈɾu.ɾi/|leg splint|
+|[tamisuren](elarin.md#L7742)|/ta.mi.ˈsu.ɾen/|leg pain|
 |[tani](elarin.md#L186)|/ˈta.ni/|tooth|
+|[taniekuvo](elarin.md#L7778)|/ta.ni.e.ˈku.vo/|tooth infection|
+|[tanikiranvosathem](elarin.md#L7870)|/ta.ni.ki.ɾan.vo.ˈsa.θem/|dental examination|
 |[tanisuren](elarin.md#L799)|/ta.ni.ˈsu.ɾen/|toothache|
 |[tariun](elarin.md#L192)|/ta.ˈɾi.un/|foot|
+|[tariunarusho](elarin.md#L7755)|/ta.ɾi.u.na.ˈɾu.ʃo/|foot cramp|
+|[tariunkuthove](elarin.md#L7825)|/ta.ɾi.un.ku.ˈθo.ve/|foot balm|
+|[tariunlumithol](elarin.md#L7800)|/ta.ɾi.un.lu.ˈmi.θol/|foot blister|
 |[tariunsuren](elarin.md#L1825)|/ta.ɾi.un.ˈsu.ɾen/|foot pain|
 |[tavushi](elarin.md#L997)|/ta.ˈvu.ʃi/|wheelchair|
 |[teleltalaen](elarin.md#L5729)|/te.lel.ta.ˈla.en/|arrowhead|
 |[temashi](elarin.md#L597)|/te.ˈma.ʃi/|wound|
+|[temashiekuvo](elarin.md#L7774)|/te.ma.ʃi.e.ˈku.vo/|wound infection|
 |[thaveli](elarin.md#L587)|/θa.ˈve.li/|thumb|
+|[thavelikoruri](elarin.md#L7832)|/θa.ve.li.ko.ˈɾu.ɾi/|thumb splint|
+|[thaveliretano](elarin.md#L7759)|/θa.ve.li.ɾe.ˈta.no/|thumb sprain|
+|[thavelisuren](elarin.md#L7751)|/θa.ve.li.ˈsu.ɾen/|thumb pain|
 |[thesokun](elarin.md#L982)|/θe.ˈso.kun/|liver|
 |[theviku](elarin.md#L990)|/θe.ˈvi.ku/|flu|
 |[thikusham](elarin.md#L1594)|/θi.ˈku.ʃam/|blood pressure|
@@ -763,130 +990,319 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[thutelin](elarin.md#L1588)|/θu.ˈte.lin/|prescription|
 |[tisaku](elarin.md#L984)|/ti.ˈsa.ku/|pulse|
 |[tokasham](elarin.md#L979)|/to.ˈka.ʃam/|hip|
+|[tokashamrunavin](elarin.md#L7876)|/to.ka.ʃam.ɾu.ˈna.vin/|hip surgery|
+|[tokashamsuren](elarin.md#L7737)|/to.ka.ʃam.ˈsu.ɾen/|hip pain|
+|[tokashamvushito](elarin.md#L7766)|/to.ka.ʃam.vu.ˈʃi.to/|hip fracture|
 |[toraen](elarin.md#L199)|/to.ˈɾa.en/|throat|
+|[toraenekuvo](elarin.md#L7773)|/to.ɾa.e.ne.ˈku.vo/|throat infection|
+|[toraenlikotu](elarin.md#L7827)|/to.ɾa.en.li.ˈko.tu/|throat lozenge|
 |[toraensuren](elarin.md#L1147)|/to.ɾa.en.ˈsu.ɾen/|sore throat|
 |[tosestalaen](elarin.md#L5728)|/to.ses.ta.ˈla.en/|spearhead|
 |[toshen](elarin.md#L590)|/ˈto.ʃen/|chest (body)|
 |[toshensuren](elarin.md#L1149)|/to.ʃen.ˈsu.ɾen/|chest pain|
 |[unashi](elarin.md#L582)|/u.ˈna.ʃi/|neck|
+|[unashikoviku](elarin.md#L7763)|/u.na.ʃi.ko.ˈvi.ku/|neck strain|
 |[unashisuren](elarin.md#L1148)|/u.na.ʃi.ˈsu.ɾen/|neck pain|
 |[ustarishalon](elarin.md#L1909)|/us.ta.ɾi.ˈʃa.lon/|visa appointment|
 |[valuko](elarin.md#L601)|/va.ˈlu.ko/|dizzy|
 |[vasken](elarin.md#L585)|/ˈvas.ken/|wrist|
+|[vaskenkoruri](elarin.md#L7830)|/vas.ken.ko.ˈɾu.ɾi/|wrist splint|
+|[vaskenretano](elarin.md#L7758)|/vas.ken.ɾe.ˈta.no/|wrist sprain|
 |[vaskensuren](elarin.md#L1826)|/vas.ken.ˈsu.ɾen/|wrist pain|
+|[vaskenvushito](elarin.md#L7765)|/vas.ken.vu.ˈʃi.to/|wrist fracture|
 |[veruko](elarin.md#L609)|/ve.ˈɾu.ko/|ambulance|
 |[vesa](elarin.md#L196)|/ˈve.sa/|skin|
 |[vesaekuvo](elarin.md#L1161)|/ve.sa.e.ˈku.vo/|skin infection|
+|[vesalithutho](elarin.md#L7821)|/ve.sa.li.ˈθu.θo/|skin ointment|
+|[vesavosathem](elarin.md#L7871)|/ve.sa.vo.ˈsa.θem/|skin examination|
 |[vethor](elarin.md#L592)|/ˈve.θoɾ/|lung|
+|[vethorekuvo](elarin.md#L7775)|/ve.θo.ɾe.ˈku.vo/|lung infection|
 |[vilota](elarin.md#L1604)|/vi.ˈlo.ta/|insomnia|
 |[viraen](elarin.md#L194)|/vi.ˈɾa.en/|breath|
 |[vomakun](elarin.md#L977)|/vo.ˈma.kun/|gum (mouth)|
+|[vomakunekuvo](elarin.md#L7779)|/vo.ma.ku.ne.ˈku.vo/|gum infection|
 |[vosathem](elarin.md#L1590)|/vo.ˈsa.θem/|examination (medical)|
 |[vushito](elarin.md#L988)|/vu.ˈʃi.to/|fracture|
+|[vutenaloshenu](elarin.md#L7787)|/vu.te.na.lo.ˈʃe.nu/|seafood allergy|
 
 ## Books and writing
 
 |Word|Pronunciation|English|
 |---|---|---|
+|[amulnikishal](elarin.md#L8484)|/a.mul.ni.ˈki.ʃal/|printer font|
+|[amulralenin](elarin.md#L8440)|/a.mul.ɾa.ˈle.nin/|printer's colophon|
+|[amulravashor](elarin.md#L8475)|/a.mul.ɾa.ˈva.ʃoɾ/|printer's proof|
+|[asernemuthin](elarin.md#L8397)|/a.seɾ.ne.ˈmu.θin/|election leaflet|
+|[asernurite](elarin.md#L8389)|/a.seɾ.nu.ˈɾi.te/|election pamphlet|
 |[ashorvisol](elarin.md#L5971)|/a.ʃoɾ.ˈvi.sol/|wood pulp|
+|[islanuvike](elarin.md#L8363)|/is.la.nu.ˈvi.ke/|island gazetteer|
 |[kavoshinekin](elarin.md#L5118)|/ka.vo.ʃi.ˈne.kin/|translation draft|
+|[kemoronurumor](elarin.md#L8460)|/ke.mo.ɾo.nu.ˈɾu.moɾ/|photo byline|
 |[kenem](elarin.md#L3961)|/ˈke.nem/|caption|
+|[kenolnakorun](elarin.md#L8360)|/ke.nol.na.ˈko.ɾun/|farmer's almanac|
+|[kethannokumu](elarin.md#L8405)|/ke.θan.no.ˈku.mu/|museum exhibition catalog|
+|[kethansosirun](elarin.md#L8392)|/ke.θan.so.ˈsi.ɾun/|museum brochure|
+|[kilavumnemoko](elarin.md#L8466)|/ki.la.vum.ne.ˈmo.ko/|advice column|
 |[kirol](elarin.md#L3972)|/ˈki.ɾol/|scribe|
+|[komivunniveke](elarin.md#L8384)|/ko.mi.vun.ni.ˈve.ke/|literary periodical|
 |[lanaisholas](elarin.md#L5080)|/la.nai̯.ˈʃo.las/|colored pencil|
 |[larinnesis](elarin.md#L5098)|/la.ɾin.ˈne.sis/|school edition|
+|[larinniveke](elarin.md#L8383)|/la.ɾin.ni.ˈve.ke/|school periodical|
+|[larinrevonin](elarin.md#L8371)|/la.ɾin.ɾe.ˈvo.nin/|school reader|
+|[larinsesami](elarin.md#L8387)|/la.ɾin.se.ˈsa.mi/|school newsletter|
+|[lemanenovur](elarin.md#L8381)|/le.ma.ne.ˈno.vuɾ/|medical journal|
+|[lenanokeker](elarin.md#L8368)|/le.na.no.ˈke.keɾ/|reading primer|
+|[lenovanemoko](elarin.md#L8465)|/le.no.va.ne.ˈmo.ko/|opinion column|
 |[liraelnutur](elarin.md#L5106)|/li.ɾa.el.ˈnu.tuɾ/|story anthology|
+|[lishusosivako](elarin.md#L8432)|/li.ʃu.so.si.ˈva.ko/|film synopsis|
+|[litethosivako](elarin.md#L8430)|/li.te.θo.si.ˈva.ko/|plot synopsis|
 |[lolas](elarin.md#L3966)|/ˈlo.las/|endpaper|
 |[lonaenitis](elarin.md#L5969)|/lo.na.e.ˈni.tis/|flower stencil|
+|[lonanuvike](elarin.md#L8362)|/lo.na.nu.ˈvi.ke/|village gazetteer|
+|[lorutimrelini](elarin.md#L8401)|/lo.ɾu.tim.ɾe.ˈli.ni/|fanzine|
 |[lukimashulus](elarin.md#L5085)|/lu.ki.ma.ˈʃu.lus/|metal bookmark|
+|[lushinalsevekir](elarin.md#L8377)|/lu.ʃi.nal.se.ˈve.kiɾ/|art monograph|
 |[lushinalsotul](elarin.md#L5116)|/lu.ʃi.nal.ˈso.tul/|art glossary|
+|[marensakiror](elarin.md#L8366)|/ma.ɾen.sa.ˈki.ɾoɾ/|teacher handbook|
 |[masem](elarin.md#L3970)|/ˈma.sem/|staple (fastener)|
 |[menalshulus](elarin.md#L5083)|/me.nal.ˈʃu.lus/|ribbon bookmark|
+|[meralnatumel](elarin.md#L8398)|/me.ɾal.na.ˈtu.mel/|song booklet|
 |[meralnutur](elarin.md#L5107)|/me.ɾal.ˈnu.tuɾ/|song anthology|
 |[meralsetur](elarin.md#L5073)|/me.ɾal.ˈse.tuɾ/|song manuscript|
 |[mokil](elarin.md#L3963)|/ˈmo.kil/|errata|
 |[munekonesis](elarin.md#L5102)|/mu.ne.ko.ˈne.sis/|library edition|
+|[murelnokeker](elarin.md#L8370)|/mu.ɾel.no.ˈke.keɾ/|music primer|
 |[murelnovin](elarin.md#L5128)|/mu.ɾel.ˈno.vin/|music publisher|
 |[murelshenar](elarin.md#L5125)|/mu.ɾel.ˈʃe.naɾ/|music editor|
+|[murelsivisar](elarin.md#L8478)|/mu.ɾel.si.ˈvi.saɾ/|music typesetting|
 |[murelsotul](elarin.md#L5115)|/mu.ɾel.ˈso.tul/|music glossary|
+|[nakorun](elarin.md#L6463)|/na.ˈko.ɾun/|almanac|
+|[nakorunsikisul](elarin.md#L8361)|/na.ko.ɾun.si.ˈki.sul/|almanac entry|
 |[nanem](elarin.md#L3539)|/ˈna.nem/|ink|
 |[natam](elarin.md#L3556)|/ˈna.tam/|encyclopedia|
 |[naton](elarin.md#L3568)|/ˈna.ton/|edit (text)|
+|[natumel](elarin.md#L6476)|/na.ˈtu.mel/|booklet|
+|[natumelsenir](elarin.md#L8400)|/na.tu.mel.ˈse.niɾ/|booklet cover|
 |[nekin](elarin.md#L3557)|/ˈne.kin/|draft (text)|
 |[nemis](elarin.md#L3544)|/ˈne.mis/|footnote|
+|[nemoko](elarin.md#L6499)|/ne.ˈmo.ko/|column (print)|
+|[nemuthin](elarin.md#L6475)|/ne.ˈmu.θin/|leaflet|
+|[nenovur](elarin.md#L6470)|/ne.ˈno.vuɾ/|journal (academic)|
+|[nenovurshenar](elarin.md#L8382)|/ne.no.vuɾ.ˈʃe.naɾ/|journal editor|
+|[nerinarroshur](elarin.md#L8900)|/ne.ɾi.naɾ.ˈɾo.ʃuɾ/|prophecy scroll|
 |[nerir](elarin.md#L3542)|/ˈne.ɾiɾ/|eraser|
 |[nesis](elarin.md#L3551)|/ˈne.sis/|edition|
+|[nikano](elarin.md#L6489)|/ni.ˈka.no/|foreword|
 |[nikernutur](elarin.md#L5105)|/ni.keɾ.ˈnu.tuɾ/|essay anthology|
+|[nikishal](elarin.md#L6505)|/ni.ˈki.ʃal/|font (type)|
 |[niraelkenem](elarin.md#L5966)|/ni.ɾa.el.ˈke.nem/|picture caption|
 |[niral](elarin.md#L3566)|/ˈni.ɾal/|print (verb)|
 |[niralnanem](elarin.md#L5079)|/ni.ɾal.ˈna.nem/|printing ink|
+|[niraunnikishal](elarin.md#L8483)|/ni.ɾa.un.ni.ˈki.ʃal/|screen font|
+|[nisele](elarin.md#L6506)|/ni.ˈse.le/|italic type|
+|[niselenikishal](elarin.md#L8488)|/ni.se.le.ni.ˈki.ʃal/|italic font|
 |[nitis](elarin.md#L3969)|/ˈni.tis/|stencil|
+|[niveke](elarin.md#L6471)|/ni.ˈve.ke/|periodical|
+|[nivekerisil](elarin.md#L8385)|/ni.ve.ke.ˈɾi.sil/|periodical index|
+|[nokeker](elarin.md#L6466)|/no.ˈke.keɾ/|primer (book)|
+|[nokumu](elarin.md#L6478)|/no.ˈku.mu/|exhibition catalog|
+|[nokumusenir](elarin.md#L8406)|/no.ku.mu.ˈse.niɾ/|exhibition catalog cover|
 |[nosol](elarin.md#L3563)|/ˈno.sol/|illustrator|
 |[novin](elarin.md#L3560)|/ˈno.vin/|publisher|
 |[novum](elarin.md#L3567)|/ˈno.vum/|publish|
+|[nukuvon](elarin.md#L6482)|/nu.ˈku.von/|imprint (publishing)|
+|[numoshe](elarin.md#L6511)|/nu.ˈmo.ʃe/|layout (page)|
+|[nuneranekin](elarin.md#L8664)|/nu.ne.ɾa.ˈne.kin/|press release draft|
+|[nurite](elarin.md#L6473)|/nu.ˈɾi.te/|pamphlet|
+|[nuritesenir](elarin.md#L8391)|/nu.ɾi.te.ˈse.niɾ/|pamphlet cover|
 |[nurivonutur](elarin.md#L5104)|/nu.ɾi.vo.ˈnu.tuɾ/|poetry anthology|
+|[nurivorelini](elarin.md#L8402)|/nu.ɾi.vo.ɾe.ˈli.ni/|poetry zine|
+|[nurivorevonin](elarin.md#L8373)|/nu.ɾi.vo.ɾe.ˈvo.nin/|poetry reader|
 |[nurivoshenar](elarin.md#L5124)|/nu.ɾi.vo.ˈʃe.naɾ/|poetry editor|
+|[nurumor](elarin.md#L6497)|/nu.ˈɾu.moɾ/|byline|
 |[nutum](elarin.md#L3558)|/ˈnu.tum/|revision|
 |[nutur](elarin.md#L3553)|/ˈnu.tuɾ/|anthology|
+|[nuvike](elarin.md#L6464)|/nu.ˈvi.ke/|gazetteer|
 |[nuvir](elarin.md#L3964)|/ˈnu.viɾ/|proofread|
+|[ralenin](elarin.md#L6490)|/ɾa.ˈle.nin/|colophon|
+|[ramushinnekin](elarin.md#L8687)|/ɾa.mu.ʃin.ˈne.kin/|memo draft|
+|[ranasesholas](elarin.md#L8344)|/ɾa.na.se.ˈʃo.las/|compass pencil|
 |[ranul](elarin.md#L3538)|/ˈɾa.nul/|parchment|
 |[ranulroshur](elarin.md#L5075)|/ɾa.nul.ˈɾo.ʃuɾ/|parchment scroll|
 |[ranulsetur](elarin.md#L5071)|/ɾa.nul.ˈse.tuɾ/|parchment manuscript|
+|[rasikurnanem](elarin.md#L8942)|/ɾa.si.kuɾ.ˈna.nem/|etching ink|
+|[ratikor](elarin.md#L6504)|/ɾa.ˈti.koɾ/|typography|
+|[ravashor](elarin.md#L6502)|/ɾa.ˈva.ʃoɾ/|proof (printing)|
+|[ravilil](elarin.md#L6485)|/ɾa.ˈvi.lil/|excerpt|
 |[relalroshur](elarin.md#L5076)|/ɾe.lal.ˈɾo.ʃuɾ/|temple scroll|
+|[relini](elarin.md#L6477)|/ɾe.ˈli.ni/|zine|
+|[relinishenar](elarin.md#L8403)|/ɾe.li.ni.ˈʃe.naɾ/|zine editor|
+|[remisunatumel](elarin.md#L8399)|/ɾe.mi.su.na.ˈtu.mel/|instruction booklet|
+|[remisunemuthin](elarin.md#L8396)|/ɾe.mi.su.ne.ˈmu.θin/|instruction leaflet|
+|[renaisivisar](elarin.md#L8477)|/ɾe.nai̯.si.ˈvi.saɾ/|computer typesetting|
+|[renasha](elarin.md#L6486)|/ɾe.ˈna.ʃa/|abstract (summary)|
 |[resim](elarin.md#L3569)|/ˈɾe.sim/|dedication (book)|
+|[retalimsakiror](elarin.md#L8367)|/ɾe.ta.lim.sa.ˈki.ɾoɾ/|grammar handbook|
+|[retalimsolonu](elarin.md#L8375)|/ɾe.ta.lim.so.ˈlo.nu/|grammar workbook|
 |[retalimsotul](elarin.md#L5114)|/ɾe.ta.lim.ˈso.tul/|grammar glossary|
+|[revonin](elarin.md#L6467)|/ɾe.ˈvo.nin/|reader (schoolbook)|
 |[rilon](elarin.md#L3965)|/ˈɾi.lon/|spine (book)|
 |[rimanekin](elarin.md#L5120)|/ɾi.ma.ˈne.kin/|letter draft|
+|[rimarunoku](elarin.md#L8422)|/ɾi.ma.ɾu.ˈno.ku/|letter facsimile|
+|[rinaitelisikisul](elarin.md#L8453)|/ɾi.nai̯.te.li.si.ˈki.sul/|dictionary entry|
+|[rinaitelisivikir](elarin.md#L8451)|/ɾi.nai̯.te.li.si.ˈvi.kiɾ/|dictionary cross-reference|
 |[rinam](elarin.md#L3543)|/ˈɾi.nam/|margin (page)|
+|[rinamsikothen](elarin.md#L8445)|/ɾi.nam.si.ˈko.θen/|marginal annotation|
+|[rinnokeker](elarin.md#L8369)|/ɾin.no.ˈke.keɾ/|language primer|
+|[rinuni](elarin.md#L6480)|/ɾi.ˈnu.ni/|hardback|
+|[rinuninesis](elarin.md#L8410)|/ɾi.nu.ni.ˈne.sis/|hardback edition|
+|[rinunishuler](elarin.md#L8411)|/ɾi.nu.ni.ˈʃu.leɾ/|hardback binding|
 |[risil](elarin.md#L3549)|/ˈɾi.sil/|index (book)|
+|[risilsikisul](elarin.md#L8454)|/ɾi.sil.si.ˈki.sul/|index entry|
+|[risilsivikir](elarin.md#L8450)|/ɾi.sil.si.ˈvi.kiɾ/|index cross-reference|
+|[risunonsesami](elarin.md#L8386)|/ɾi.su.non.se.ˈsa.mi/|club newsletter|
 |[rithalroshur](elarin.md#L5074)|/ɾi.θal.ˈɾo.ʃuɾ/|prayer scroll|
+|[rolivol](elarin.md#L6462)|/ɾo.ˈli.vol/|atlas (book)|
 |[ronem](elarin.md#L3565)|/ˈɾo.nem/|typeface|
+|[roshulilravilil](elarin.md#L8424)|/ɾo.ʃu.lil.ɾa.ˈvi.lil/|novel excerpt|
 |[roshur](elarin.md#L3537)|/ˈɾo.ʃuɾ/|scroll|
+|[rothikamnikano](elarin.md#L8436)|/ɾo.θi.kam.ni.ˈka.no/|author's foreword|
+|[rothikamnurumor](elarin.md#L8459)|/ɾo.θi.kam.nu.ˈɾu.moɾ/|author byline|
+|[rothikamrunetu](elarin.md#L8447)|/ɾo.θi.kam.ɾu.ˈne.tu/|author citation|
+|[rothikamsuvemel](elarin.md#L8434)|/ɾo.θi.kam.su.ˈve.mel/|author blurb|
+|[rukoni](elarin.md#L6491)|/ɾu.ˈko.ni/|endnote|
 |[rulal](elarin.md#L3554)|/ˈɾu.lal/|bibliography|
+|[rumuvu](elarin.md#L6481)|/ɾu.ˈmu.vu/|audiobook|
+|[rumuvuravilil](elarin.md#L8414)|/ɾu.mu.vu.ɾa.ˈvi.lil/|audiobook excerpt|
+|[runetu](elarin.md#L6493)|/ɾu.ˈne.tu/|citation|
+|[runoku](elarin.md#L6484)|/ɾu.ˈno.ku/|facsimile|
+|[runokunesis](elarin.md#L8423)|/ɾu.no.ku.ˈne.sis/|facsimile edition|
+|[rusilirenasha](elarin.md#L8427)|/ɾu.si.li.ɾe.ˈna.ʃa/|seminar abstract|
+|[sakiror](elarin.md#L6465)|/sa.ˈki.ɾoɾ/|handbook|
 |[sakithunesis](elarin.md#L5103)|/sa.ki.θu.ˈne.sis/|gift edition|
+|[salulalnanem](elarin.md#L8336)|/sa.lu.lal.ˈna.nem/|marker ink|
 |[saras](elarin.md#L3550)|/ˈsa.ɾas/|appendix (book)|
+|[sarimensukakur](elarin.md#L8497)|/sa.ɾi.men.su.ˈka.kuɾ/|text alignment|
 |[sathin](elarin.md#L3973)|/ˈsa.θin/|bookbinder|
 |[sathis](elarin.md#L3971)|/ˈsa.θis/|blot (ink)|
+|[saveku](elarin.md#L6508)|/sa.ˈve.ku/|indentation (text)|
 |[sekanomsenir](elarin.md#L5087)|/se.ka.nom.ˈse.niɾ/|album cover|
+|[sekavu](elarin.md#L6496)|/se.ˈka.vu/|headword|
+|[selasukakur](elarin.md#L8495)|/se.la.su.ˈka.kuɾ/|left alignment|
 |[selinanem](elarin.md#L5077)|/se.li.ˈna.nem/|pen ink|
 |[selinnesis](elarin.md#L5100)|/se.lin.ˈne.sis/|student edition|
+|[selinsakiror](elarin.md#L8365)|/se.lin.sa.ˈki.ɾoɾ/|student handbook|
+|[selinsolonu](elarin.md#L8374)|/se.lin.so.ˈlo.nu/|student workbook|
 |[senir](elarin.md#L3547)|/ˈse.niɾ/|cover (book)|
+|[senirsuvemel](elarin.md#L8433)|/se.niɾ.su.ˈve.mel/|cover blurb|
 |[serom](elarin.md#L3564)|/ˈse.ɾom/|calligraphy|
 |[seromnanem](elarin.md#L5078)|/se.ɾom.ˈna.nem/|calligraphy ink|
+|[sesami](elarin.md#L6472)|/se.ˈsa.mi/|newsletter|
+|[sesamishenar](elarin.md#L8388)|/se.sa.mi.ˈʃe.naɾ/|newsletter editor|
 |[setur](elarin.md#L3536)|/ˈse.tuɾ/|manuscript|
+|[seturrunoku](elarin.md#L8421)|/se.tuɾ.ɾu.ˈno.ku/|manuscript facsimile|
 |[seval](elarin.md#L3561)|/ˈse.val/|translator|
+|[sevalnikano](elarin.md#L8438)|/se.val.ni.ˈka.no/|translator's foreword|
+|[sevekir](elarin.md#L6469)|/se.ˈve.kiɾ/|monograph|
 |[shanarnekin](elarin.md#L5119)|/ʃa.naɾ.ˈne.kin/|script draft|
+|[shavethimnokumu](elarin.md#L8404)|/ʃa.ve.θim.no.ˈku.mu/|gallery exhibition catalog|
 |[shelos](elarin.md#L3552)|/ˈʃe.los/|volume (book)|
+|[shemursoresan](elarin.md#L8463)|/ʃe.muɾ.so.ˈɾe.san/|news headline|
 |[shenar](elarin.md#L3559)|/ˈʃe.naɾ/|editor|
+|[shenarnikano](elarin.md#L8437)|/ʃe.naɾ.ni.ˈka.no/|editor's foreword|
+|[shenarsikothen](elarin.md#L8446)|/ʃe.naɾ.si.ˈko.θen/|editorial annotation|
 |[shevossholas](elarin.md#L5082)|/ʃe.vos.ˈʃo.las/|watercolor pencil|
 |[sholas](elarin.md#L3541)|/ˈʃo.las/|pencil|
+|[shukamonenovur](elarin.md#L8380)|/ʃu.ka.mo.ne.ˈno.vuɾ/|university journal|
 |[shuler](elarin.md#L3546)|/ˈʃu.leɾ/|binding (book)|
 |[shulus](elarin.md#L3545)|/ˈʃu.lus/|bookmark|
+|[shuronamsaveku](elarin.md#L8492)|/ʃu.ɾo.nam.sa.ˈve.ku/|paragraph indentation|
+|[sikisul](elarin.md#L6495)|/si.ˈki.sul/|entry (dictionary)|
+|[sikothen](elarin.md#L6492)|/si.ˈko.θen/|annotation|
 |[sinim](elarin.md#L3562)|/ˈsi.nim/|illustration|
+|[sinothi](elarin.md#L6501)|/si.ˈno.θi/|editorial (article)|
+|[sinothinekin](elarin.md#L8473)|/si.no.θi.ˈne.kin/|editorial draft|
 |[siralmasem](elarin.md#L5972)|/si.ɾal.ˈma.sem/|paper staple|
 |[siralsetur](elarin.md#L5072)|/si.ɾal.ˈse.tuɾ/|paper manuscript|
 |[siralshulus](elarin.md#L5084)|/si.ɾal.ˈʃu.lus/|paper bookmark|
+|[sirethun](elarin.md#L6479)|/si.ˈɾe.θun/|paperback|
+|[sirethunnesis](elarin.md#L8408)|/si.ɾe.θun.ˈne.sis/|paperback edition|
+|[sirethunsenir](elarin.md#L8409)|/si.ɾe.θun.ˈse.niɾ/|paperback cover|
+|[sitelesenir](elarin.md#L8538)|/si.te.le.ˈse.niɾ/|sandbox cover|
+|[sivako](elarin.md#L6487)|/si.ˈva.ko/|synopsis|
+|[sivikir](elarin.md#L6494)|/si.ˈvi.kiɾ/|cross-reference|
+|[sivisar](elarin.md#L6503)|/si.ˈvi.saɾ/|typesetting|
 |[sokunsholas](elarin.md#L5081)|/so.kun.ˈʃo.las/|charcoal pencil|
+|[solonu](elarin.md#L6468)|/so.ˈlo.nu/|workbook|
+|[solrolivol](elarin.md#L8359)|/sol.ɾo.ˈli.vol/|star atlas|
+|[sonitol](elarin.md#L6510)|/so.ˈni.tol/|gutter (page)|
+|[soralainemuthin](elarin.md#L8395)|/so.ɾa.lai̯.ne.ˈmu.θin/|safety leaflet|
+|[soresan](elarin.md#L6498)|/so.ˈɾe.san/|headline|
+|[soresanronem](elarin.md#L8464)|/so.ɾe.san.ˈɾo.nem/|headline typeface|
+|[sosesravilil](elarin.md#L8425)|/so.ses.ɾa.ˈvi.lil/|diary excerpt|
 |[sosessenir](elarin.md#L5089)|/so.ses.ˈse.niɾ/|diary cover|
+|[sosirun](elarin.md#L6474)|/so.ˈsi.ɾun/|brochure|
 |[sotul](elarin.md#L3555)|/ˈso.tul/|glossary|
+|[sotulsikisul](elarin.md#L8455)|/so.tul.si.ˈki.sul/|glossary entry|
+|[sovovel](elarin.md#L6507)|/so.ˈvo.vel/|boldface|
+|[sovovelnikishal](elarin.md#L8491)|/so.vo.vel.ni.ˈki.ʃal/|bold font|
+|[sukakur](elarin.md#L6509)|/su.ˈka.kuɾ/|alignment (text)|
+|[sukeri](elarin.md#L6500)|/su.ˈke.ɾi/|masthead|
 |[sukin](elarin.md#L3540)|/ˈsu.kin/|quill|
+|[surevanutum](elarin.md#L8186)|/su.ɾe.va.ˈnu.tum/|syllabus revision|
+|[susetenekin](elarin.md#L8771)|/su.se.te.ˈne.kin/|rebuttal draft|
+|[sutusananem](elarin.md#L8948)|/su.tu.sa.ˈna.nem/|screen printing ink|
 |[suvem](elarin.md#L3548)|/ˈsu.vem/|preface|
+|[suvemel](elarin.md#L6488)|/su.ˈve.mel/|blurb|
+|[suvemelnekin](elarin.md#L8435)|/su.ve.mel.ˈne.kin/|blurb draft|
+|[suvume](elarin.md#L6483)|/su.ˈvu.me/|reprint (noun)|
+|[suvumenesis](elarin.md#L8420)|/su.vu.me.ˈne.sis/|reprint edition|
+|[talarsosirun](elarin.md#L8394)|/ta.laɾ.so.ˈsi.ɾun/|travel brochure|
+|[talirsaveku](elarin.md#L8493)|/ta.liɾ.sa.ˈve.ku/|line indentation|
+|[tarinravashor](elarin.md#L8474)|/ta.ɾin.ɾa.ˈva.ʃoɾ/|page proof|
+|[tarinsonitol](elarin.md#L8499)|/ta.ɾin.so.ˈni.tol/|page gutter|
+|[tarunnurite](elarin.md#L8390)|/ta.ɾun.nu.ˈɾi.te/|protest pamphlet|
 |[telinosol](elarin.md#L5126)|/te.li.ˈno.sol/|book illustrator|
 |[telinovin](elarin.md#L5129)|/te.li.ˈno.vin/|book publisher|
+|[teliratikor](elarin.md#L8480)|/te.li.ɾa.ˈti.koɾ/|book typography|
 |[telirilon](elarin.md#L5968)|/te.li.ˈɾi.lon/|book spine|
+|[telirunetu](elarin.md#L8448)|/te.li.ɾu.ˈne.tu/|book citation|
 |[telisenir](elarin.md#L5086)|/te.li.ˈse.niɾ/|book cover|
 |[telishenar](elarin.md#L5121)|/te.li.ˈʃe.naɾ/|book editor|
+|[telisonitol](elarin.md#L8498)|/te.li.so.ˈni.tol/|book gutter|
 |[tenaikenem](elarin.md#L5967)|/te.nai̯.ˈke.nem/|map caption|
+|[teraennuvike](elarin.md#L8364)|/te.ɾa.en.nu.ˈvi.ke/|mountain gazetteer|
+|[terairatikor](elarin.md#L8481)|/te.ɾai̯.ɾa.ˈti.koɾ/|web typography|
+|[terrolivol](elarin.md#L8357)|/teɾ.ɾo.ˈli.vol/|world atlas|
+|[thaliremsikothen](elarin.md#L8444)|/θa.li.ɾem.si.ˈko.θen/|reader's annotation|
 |[thumashennosol](elarin.md#L5127)|/θu.ma.ʃen.ˈno.sol/|magazine illustrator|
+|[thumashennumoshe](elarin.md#L8501)|/θu.ma.ʃen.nu.ˈmo.ʃe/|magazine layout|
 |[thumashensenir](elarin.md#L5088)|/θu.ma.ʃen.ˈse.niɾ/|magazine cover|
 |[thumashenshenar](elarin.md#L5122)|/θu.ma.ʃen.ˈʃe.naɾ/|magazine editor|
+|[thumashensukeri](elarin.md#L8469)|/θu.ma.ʃen.su.ˈke.ɾi/|magazine masthead|
+|[torasukakur](elarin.md#L8496)|/to.ɾa.su.ˈka.kuɾ/|right alignment|
 |[tulir](elarin.md#L3962)|/ˈtu.liɾ/|afterword|
+|[turansosirun](elarin.md#L8393)|/tu.ɾan.so.ˈsi.ɾun/|hotel brochure|
 |[tusarenesis](elarin.md#L5101)|/tu.sa.ɾe.ˈne.sis/|anniversary edition|
 |[ulomanesis](elarin.md#L5099)|/u.lo.ma.ˈne.sis/|pocket edition|
+|[ulomasirethun](elarin.md#L8407)|/u.lo.ma.si.ˈɾe.θun/|pocket paperback|
 |[umivannitis](elarin.md#L5970)|/u.mi.van.ˈni.tis/|letter stencil|
+|[valinrolivol](elarin.md#L8358)|/va.lin.ɾo.ˈli.vol/|city atlas|
+|[vaniarsinothi](elarin.md#L8472)|/va.ni.aɾ.si.ˈno.θi/|guest editorial|
+|[vaniravilil](elarin.md#L8426)|/va.ni.ɾa.ˈvi.lil/|speech excerpt|
 |[vatironnekin](elarin.md#L5117)|/va.ti.ɾon.ˈne.kin/|chapter draft|
+|[vatironrukoni](elarin.md#L8441)|/va.ti.ɾon.ɾu.ˈko.ni/|chapter endnote|
+|[vatironsivako](elarin.md#L8431)|/va.ti.ɾon.si.ˈva.ko/|chapter synopsis|
+|[velsensevekir](elarin.md#L8378)|/vel.sen.se.ˈve.kiɾ/|historical monograph|
+|[vikatulrevonin](elarin.md#L8372)|/vi.ka.tul.ɾe.ˈvo.nin/|reader for beginners|
 |[visol](elarin.md#L3968)|/ˈvi.sol/|pulp (paper)|
 |[vithashomnovin](elarin.md#L5130)|/vi.θa.ʃom.ˈno.vin/|newspaper publisher|
+|[vithashomnumoshe](elarin.md#L8502)|/vi.θa.ʃom.nu.ˈmo.ʃe/|newspaper layout|
 |[vithashomshenar](elarin.md#L5123)|/vi.θa.ʃom.ˈʃe.naɾ/|newspaper editor|
+|[vithashomsinothi](elarin.md#L8471)|/vi.θa.ʃom.si.ˈno.θi/|newspaper editorial|
+|[vithashomsoresan](elarin.md#L8462)|/vi.θa.ʃom.so.ˈɾe.san/|newspaper headline|
+|[vithashomsukeri](elarin.md#L8468)|/vi.θa.ʃom.su.ˈke.ɾi/|newspaper masthead|
+|[vothinulnemoko](elarin.md#L8467)|/vo.θi.nul.ne.ˈmo.ko/|sports column|
 |[vovom](elarin.md#L3967)|/ˈvo.vom/|watermark (paper)|
 
 ## Civic life
@@ -954,6 +1370,121 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[sui](elarin.md#L1254)|/ˈsu.i/|equally|
 |[tau](elarin.md#L1258)|/ˈta.u/|relative clause end|
 |[vae](elarin.md#L1259)|/ˈva.e/|whether|
+
+## Communication
+
+|Word|Pronunciation|English|
+|---|---|---|
+|[aserretilin](elarin.md#L8732)|/a.seɾ.ɾe.ˈti.lin/|election hashtag|
+|[athikosarunel](elarin.md#L8706)|/a.θi.ko.sa.ˈɾu.nel/|video chat|
+|[aveshirireten](elarin.md#L8714)|/a.ve.ʃi.ɾi.ˈɾe.ten/|website post|
+|[etumosesushe](elarin.md#L8758)|/e.tu.mo.se.ˈsu.ʃe/|network administrator|
+|[ithaknukoshur](elarin.md#L8658)|/i.θak.nu.ˈko.ʃuɾ/|war dispatch|
+|[ithakrisuko](elarin.md#L8673)|/i.θak.ɾi.ˈsu.ko/|war propaganda|
+|[kelarnuveve](elarin.md#L8646)|/ke.laɾ.nu.ˈve.ve/|job interview|
+|[kemororikinal](elarin.md#L8736)|/ke.mo.ɾo.ɾi.ˈki.nal/|photo attachment|
+|[kivamurasiri](elarin.md#L8726)|/ki.va.mu.ɾa.ˈsi.ɾi/|game avatar|
+|[koshemsumolo](elarin.md#L8776)|/ko.ʃem.su.ˈmo.lo/|booking confirmation|
+|[larinrasusar](elarin.md#L8655)|/la.ɾin.ɾa.ˈsu.saɾ/|school announcement|
+|[larinsesushe](elarin.md#L8759)|/la.ɾin.se.ˈsu.ʃe/|school administrator|
+|[lomaneselalon](elarin.md#L8676)|/lo.ma.ne.se.ˈla.lon/|personal correspondence|
+|[moraenreresen](elarin.md#L8729)|/mo.ɾa.en.ɾe.ˈɾe.sen/|heart emoji|
+|[nakeron](elarin.md#L6596)|/na.ˈke.ɾon/|autoresponder|
+|[nakose](elarin.md#L6598)|/na.ˈko.se/|follower (online)|
+|[namoril](elarin.md#L6570)|/na.ˈmo.ɾil/|publicity|
+|[natetu](elarin.md#L6573)|/na.ˈte.tu/|telegram|
+|[natula](elarin.md#L6609)|/na.ˈtu.la/|disclosure|
+|[netere](elarin.md#L6605)|/ne.ˈte.ɾe/|clarification|
+|[nevutharesevor](elarin.md#L8712)|/ne.vu.θa.ɾe.ˈse.voɾ/|community forum|
+|[nikoko](elarin.md#L6564)|/ni.ˈko.ko/|broadcast (noun)|
+|[niraelroteshi](elarin.md#L8682)|/ni.ɾa.el.ɾo.ˈte.ʃi/|picture postcard|
+|[nirola](elarin.md#L6586)|/ni.ˈɾo.la/|comment (noun)|
+|[nirolaresava](elarin.md#L8718)|/ni.ɾo.la.ɾe.ˈsa.va/|comment thread|
+|[nituse](elarin.md#L6601)|/ni.ˈtu.se/|channel (media)|
+|[nonike](elarin.md#L6611)|/no.ˈni.ke/|retraction|
+|[nonikerasusar](elarin.md#L8792)|/no.ni.ke.ɾa.ˈsu.saɾ/|retraction notice|
+|[norelairovota](elarin.md#L8764)|/no.ɾe.lai̯.ɾo.ˈvo.ta/|false assertion|
+|[norivi](elarin.md#L6580)|/no.ˈɾi.vi/|extension (phone)|
+|[noruma](elarin.md#L6567)|/no.ˈɾu.ma/|bulletin|
+|[notese](elarin.md#L6576)|/no.ˈte.se/|voicemail|
+|[nukinu](elarin.md#L6593)|/nu.ˈki.nu/|inbox|
+|[nukoshur](elarin.md#L6566)|/nu.ˈko.ʃuɾ/|dispatch (news)|
+|[nunera](elarin.md#L6568)|/nu.ˈne.ɾa/|press release|
+|[nuseler](elarin.md#L6581)|/nu.ˈse.leɾ/|ringtone|
+|[nuveve](elarin.md#L6562)|/nu.ˈve.ve/|interview|
+|[rakimol](elarin.md#L6608)|/ɾa.ˈki.mol/|disclaimer|
+|[rakimolrasusar](elarin.md#L8784)|/ɾa.ki.mol.ɾa.ˈsu.saɾ/|disclaimer notice|
+|[ramushin](elarin.md#L6575)|/ɾa.ˈmu.ʃin/|memo|
+|[rasiri](elarin.md#L6589)|/ɾa.ˈsi.ɾi/|avatar|
+|[rasusar](elarin.md#L6565)|/ɾa.ˈsu.saɾ/|announcement|
+|[reresen](elarin.md#L6590)|/ɾe.ˈɾe.sen/|emoji|
+|[resava](elarin.md#L6583)|/ɾe.ˈsa.va/|thread (discussion)|
+|[resevor](elarin.md#L6584)|/ɾe.ˈse.voɾ/|forum (discussion)|
+|[resevorresava](elarin.md#L8708)|/ɾe.se.voɾ.ɾe.ˈsa.va/|forum thread|
+|[resevorrireten](elarin.md#L8715)|/ɾe.se.voɾ.ɾi.ˈɾe.ten/|forum post|
+|[resevorsukoni](elarin.md#L8713)|/ɾe.se.voɾ.su.ˈko.ni/|forum moderator|
+|[retilin](elarin.md#L6591)|/ɾe.ˈti.lin/|hashtag|
+|[rikekun](elarin.md#L6578)|/ɾi.ˈke.kun/|hotline|
+|[rikinal](elarin.md#L6592)|/ɾi.ˈki.nal/|attachment (email)|
+|[rireten](elarin.md#L6585)|/ɾi.ˈɾe.ten/|post (online)|
+|[risuko](elarin.md#L6571)|/ɾi.ˈsu.ko/|propaganda|
+|[rokure](elarin.md#L6595)|/ɾo.ˈku.ɾe/|spam (messages)|
+|[rolushan](elarin.md#L6597)|/ɾo.ˈlu.ʃan/|subscriber|
+|[romero](elarin.md#L6588)|/ɾo.ˈme.ɾo/|username|
+|[roteshi](elarin.md#L6574)|/ɾo.ˈte.ʃi/|postcard|
+|[rovota](elarin.md#L6602)|/ɾo.ˈvo.ta/|assertion|
+|[rukanel](elarin.md#L6607)|/ɾu.ˈka.nel/|acknowledgment|
+|[rukavonituse](elarin.md#L8762)|/ɾu.ka.vo.ni.ˈtu.se/|television channel|
+|[runeme](elarin.md#L6610)|/ɾu.ˈne.me/|denial|
+|[runerel](elarin.md#L6563)|/ɾu.ˈne.ɾel/|briefing|
+|[rushelimsumolo](elarin.md#L8777)|/ɾu.ʃe.lim.su.ˈmo.lo/|payment confirmation|
+|[ruvure](elarin.md#L6577)|/ɾu.ˈvu.ɾe/|fax|
+|[sarunel](elarin.md#L6582)|/sa.ˈɾu.nel/|chat (online)|
+|[sarunelsukoni](elarin.md#L8756)|/sa.ɾu.nel.su.ˈko.ni/|chat moderator|
+|[sasavu](elarin.md#L6579)|/sa.ˈsa.vu/|switchboard|
+|[sekoran](elarin.md#L6569)|/se.ˈko.ɾan/|press (media)|
+|[sekoranrunerel](elarin.md#L8649)|/se.ko.ɾan.ɾu.ˈne.ɾel/|press briefing|
+|[selalon](elarin.md#L6572)|/se.ˈla.lon/|correspondence|
+|[selinresevor](elarin.md#L8711)|/se.lin.ɾe.ˈse.voɾ/|student forum|
+|[sesushe](elarin.md#L6600)|/se.ˈsu.ʃe/|administrator|
+|[shemurnikoko](elarin.md#L8653)|/ʃe.muɾ.ni.ˈko.ko/|news broadcast|
+|[shemurnituse](elarin.md#L8761)|/ʃe.muɾ.ni.ˈtu.se/|news channel|
+|[shemurnoruma](elarin.md#L8662)|/ʃe.muɾ.no.ˈɾu.ma/|news bulletin|
+|[shemurnukoshur](elarin.md#L8660)|/ʃe.muɾ.nu.ˈko.ʃuɾ/|news dispatch|
+|[siramnakeron](elarin.md#L8747)|/si.ɾam.na.ˈke.ɾon/|email autoresponder|
+|[siramnukinu](elarin.md#L8738)|/si.ɾam.nu.ˈki.nu/|email inbox|
+|[siramresava](elarin.md#L8709)|/si.ɾam.ɾe.ˈsa.va/|email thread|
+|[siramrikinal](elarin.md#L8735)|/si.ɾam.ɾi.ˈki.nal/|email attachment|
+|[siramsokeke](elarin.md#L8741)|/si.ɾam.so.ˈke.ke/|email outbox|
+|[sivokunatula](elarin.md#L8785)|/si.vo.ku.na.ˈtu.la/|public disclosure|
+|[sivokunonike](elarin.md#L8791)|/si.vo.ku.no.ˈni.ke/|public retraction|
+|[sivokurasusar](elarin.md#L8656)|/si.vo.ku.ɾa.ˈsu.saɾ/|public announcement|
+|[sivokuruneme](elarin.md#L8788)|/si.vo.ku.ɾu.ˈne.me/|public denial|
+|[sokeke](elarin.md#L6594)|/so.ˈke.ke/|outbox|
+|[soralnorivi](elarin.md#L8700)|/so.ɾal.no.ˈɾi.vi/|office phone extension|
+|[soralnunera](elarin.md#L8666)|/so.ɾal.nu.ˈne.ɾa/|office press release|
+|[soralramushin](elarin.md#L8685)|/so.ɾal.ɾa.ˈmu.ʃin/|office memo|
+|[soralselalon](elarin.md#L8677)|/so.ɾal.se.ˈla.lon/|office correspondence|
+|[sorinsarunel](elarin.md#L8705)|/so.ɾin.sa.ˈɾu.nel/|group chat|
+|[sovavi](elarin.md#L6603)|/so.ˈva.vi/|objection|
+|[sukoni](elarin.md#L6599)|/su.ˈko.ni/|moderator|
+|[sulashi](elarin.md#L6587)|/su.ˈla.ʃi/|profile (online)|
+|[sumolo](elarin.md#L6606)|/su.ˈmo.lo/|confirmation|
+|[surenainoruma](elarin.md#L8661)|/su.ɾe.nai̯.no.ˈɾu.ma/|weather bulletin|
+|[surenalrikekun](elarin.md#L8694)|/su.ɾe.nal.ɾi.ˈke.kun/|emergency hotline|
+|[susete](elarin.md#L6604)|/su.ˈse.te/|rebuttal|
+|[suvenolruneme](elarin.md#L8789)|/su.ve.nol.ɾu.ˈne.me/|formal denial|
+|[suvenolsovavi](elarin.md#L8767)|/su.ve.nol.so.ˈva.vi/|formal objection|
+|[thaliremnirola](elarin.md#L8717)|/θa.li.ɾem.ni.ˈɾo.la/|reader comment|
+|[thinerurunerel](elarin.md#L8650)|/θi.ne.ɾu.ɾu.ˈne.ɾel/|team briefing|
+|[tinelnuseler](elarin.md#L8702)|/ti.nel.nu.ˈse.leɾ/|phone ringtone|
+|[tinelsasavu](elarin.md#L8697)|/ti.nel.sa.ˈsa.vu/|phone switchboard|
+|[totimrakimol](elarin.md#L8783)|/to.tim.ɾa.ˈki.mol/|legal disclaimer|
+|[turansasavu](elarin.md#L8698)|/tu.ɾan.sa.ˈsa.vu/|hotel switchboard|
+|[vesesukoni](elarin.md#L8755)|/ve.se.su.ˈko.ni/|debate moderator|
+|[vesesusete](elarin.md#L8772)|/ve.se.su.ˈse.te/|debate rebuttal|
+|[voleshnikoko](elarin.md#L8652)|/vo.leʃ.ni.ˈko.ko/|radio broadcast|
+|[voleshnuveve](elarin.md#L8647)|/vo.leʃ.nu.ˈve.ve/|radio interview|
 
 ## Community life
 
@@ -1034,6 +1565,11 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[kasharsenae](elarin.md#L4086)|/ka.ʃaɾ.se.ˈna.e/|nettle soup|
 |[kashutonran](elarin.md#L1786)|/ka.ʃu.ˈton.ɾan/|pumpkin bread|
 |[kashutonsenae](elarin.md#L1794)|/ka.ʃu.ton.se.ˈna.e/|pumpkin soup|
+|[kasithoama](elarin.md#L7894)|/ka.si.θo.ˈa.ma/|adoptive mother|
+|[kasithoata](elarin.md#L7899)|/ka.si.θo.ˈa.ta/|adoptive father|
+|[kasithomira](elarin.md#L7907)|/ka.si.θo.ˈmi.ɾa/|adopted child|
+|[kasithosora](elarin.md#L7922)|/ka.si.θo.ˈso.ɾa/|adoptive family|
+|[kathetunava](elarin.md#L9402)|/ka.θe.tu.ˈna.va/|sightseeing boat|
 |[kekalran](elarin.md#L4612)|/ke.ˈkal.ɾan/|barley bread|
 |[kekalsenae](elarin.md#L4630)|/ke.kal.se.ˈna.e/|barley soup|
 |[kematira](elarin.md#L4191)|/ke.ma.ˈti.ɾa/|spring water|
@@ -1043,22 +1579,29 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[kilinava](elarin.md#L5407)|/ki.li.ˈna.va/|canal boat|
 |[kilivia](elarin.md#L5406)|/ki.li.ˈvi.a/|towpath|
 |[kitavoran](elarin.md#L1787)|/ki.ta.ˈvo.ɾan/|garlic bread|
+|[kitavosenae](elarin.md#L7010)|/ki.ta.vo.se.ˈna.e/|garlic soup|
 |[komavemteli](elarin.md#L5113)|/ko.ma.vem.ˈte.li/|exercise book|
 |[kothanimir](elarin.md#L5410)|/ko.θa.ˈni.miɾ/|harbor light|
 |[kuroran](elarin.md#L4619)|/ku.ˈɾo.ɾan/|walnut bread|
+|[kurothosenae](elarin.md#L7004)|/ku.ɾo.θo.se.ˈna.e/|asparagus soup|
 |[lamorvia](elarin.md#L4126)|/la.moɾ.ˈvi.a/|herd trail|
 |[lanelteli](elarin.md#L818)|/la.nel.ˈte.li/|textbook|
+|[larinrena](elarin.md#L7919)|/la.ɾin.ˈɾe.na/|school friend|
+|[lashasisenae](elarin.md#L7005)|/la.ʃa.si.se.ˈna.e/|miso soup|
 |[lasimar](elarin.md#L1944)|/la.ˈsi.maɾ/|vegetable market|
 |[lasisenae](elarin.md#L1793)|/la.si.se.ˈna.e/|vegetable soup|
+|[lenaunsenae](elarin.md#L7007)|/le.na.un.se.ˈna.e/|egg soup|
 |[lenavel](elarin.md#L2689)|/le.ˈna.vel/|reading time|
 |[leshalran](elarin.md#L4620)|/le.ˈʃal.ɾan/|currant bread|
 |[lethavumtira](elarin.md#L4192)|/le.θa.vum.ˈti.ɾa/|pond water|
+|[limaran](elarin.md#L7312)|/li.ˈma.ɾan/|milk bread|
 |[limuran](elarin.md#L4611)|/li.ˈmu.ɾan/|rye bread|
 |[liraelteli](elarin.md#L820)|/li.ɾa.el.ˈte.li/|storybook|
 |[liraentira](elarin.md#L839)|/li.ɾa.en.ˈti.ɾa/|river water|
 |[liraenvia](elarin.md#L4122)|/li.ɾa.en.ˈvi.a/|riverside path|
 |[lirarima](elarin.md#L5318)|/li.ɾa.ˈɾi.ma/|love letter|
 |[lithaltira](elarin.md#L4193)|/li.θal.ˈti.ɾa/|well water|
+|[lithatomir](elarin.md#L7596)|/li.θa.ˈto.miɾ/|porch light|
 |[lokivia](elarin.md#L767)|/lo.ki.ˈvi.a/|bike path|
 |[lomutenava](elarin.md#L5357)|/lo.mu.te.ˈna.va/|fishing boat|
 |[lonorsenae](elarin.md#L4632)|/lo.noɾ.se.ˈna.e/|fennel soup|
@@ -1067,28 +1610,43 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[loraenvia](elarin.md#L1866)|/lo.ɾa.en.ˈvi.a/|forest path|
 |[losasenae](elarin.md#L4628)|/lo.sa.se.ˈna.e/|trout soup|
 |[losesenae](elarin.md#L4629)|/lo.se.se.ˈna.e/|oyster soup|
+|[losurilar](elarin.md#L8849)|/lo.su.ˈɾi.laɾ/|orphanage|
 |[lukisenae](elarin.md#L1118)|/lu.ki.se.ˈna.e/|onion soup|
 |[lunmir](elarin.md#L834)|/ˈlun.miɾ/|moonlight|
 |[luraiarran](elarin.md#L4616)|/lu.ɾai̯.ˈaɾ.ɾan/|seeded bread|
+|[luraimir](elarin.md#L7599)|/lu.ˈɾai̯.miɾ/|bathroom light|
 |[lusavivaira](elarin.md#L4739)|/lu.sa.vi.ˈvai̯.ɾa/|volume change|
 |[lushinalteli](elarin.md#L5111)|/lu.ʃi.nal.ˈte.li/|art book|
 |[luvelsenae](elarin.md#L4633)|/lu.vel.se.ˈna.e/|crab soup|
 |[luvurran](elarin.md#L4615)|/lu.ˈvuɾ.ɾan/|millet bread|
 |[maraimar](elarin.md#L814)|/ma.ˈɾai̯.maɾ/|fruit market|
+|[marenaimir](elarin.md#L7598)|/ma.ɾe.ˈnai̯.miɾ/|kitchen light|
 |[mashernara](elarin.md#L2988)|/ma.ʃeɾ.ˈna.ɾa/|folder name|
+|[meleshasenae](elarin.md#L7002)|/me.le.ʃa.se.ˈna.e/|squash soup|
 |[melisenae](elarin.md#L1792)|/me.li.se.ˈna.e/|tomato soup|
+|[memulasenae](elarin.md#L7003)|/me.mu.la.se.ˈna.e/|cauliflower soup|
+|[meneraama](elarin.md#L7893)|/me.ne.ɾa.ˈa.ma/|foster mother|
+|[meneraata](elarin.md#L7898)|/me.ne.ɾa.ˈa.ta/|foster father|
+|[meneramira](elarin.md#L7906)|/me.ne.ɾa.ˈmi.ɾa/|foster child|
+|[meneraneli](elarin.md#L7911)|/me.ne.ɾa.ˈne.li/|foster sibling|
+|[menerasora](elarin.md#L7921)|/me.ne.ɾa.ˈso.ɾa/|foster family|
 |[meralteli](elarin.md#L1205)|/me.ɾal.ˈte.li/|songbook|
 |[mielran](elarin.md#L4618)|/mi.ˈel.ɾan/|honey bread|
 |[milolar](elarin.md#L4284)|/mi.ˈlo.laɾ/|beaver lodge|
 |[miraiarmir](elarin.md#L835)|/mi.ɾai̯.ˈaɾ.miɾ/|sunlight|
 |[miramira](elarin.md#L1162)|/mi.ɾa.ˈmi.ɾa/|grandchild|
 |[mirateli](elarin.md#L1176)|/mi.ɾa.ˈte.li/|children's book|
+|[miravara](elarin.md#L9784)|/mi.ɾa.ˈva.ɾa/|child fare|
 |[momenvia](elarin.md#L4128)|/mo.men.ˈvi.a/|gravel road|
 |[moruran](elarin.md#L777)|/mo.ˈɾu.ɾan/|nut bread|
 |[munekoteli](elarin.md#L1223)|/mu.ne.ko.ˈte.li/|library book|
 |[murelteli](elarin.md#L2703)|/mu.ɾel.ˈte.li/|music book|
+|[musumuran](elarin.md#L7313)|/mu.su.ˈmu.ɾan/|raisin bread|
 |[muteran](elarin.md#L4613)|/mu.ˈte.ɾan/|sesame bread|
 |[muthalinvaira](elarin.md#L4738)|/mu.θa.lin.ˈvai̯.ɾa/|rhythm change|
+|[muthoseama](elarin.md#L7896)|/mu.θo.se.ˈa.ma/|godmother|
+|[muthoseata](elarin.md#L7901)|/mu.θo.se.ˈa.ta/|godfather|
+|[muthosemira](elarin.md#L7908)|/mu.θo.se.ˈmi.ɾa/|godchild|
 |[muthuntira](elarin.md#L4076)|/mu.θun.ˈti.ɾa/|rose water|
 |[mutirsenae](elarin.md#L4634)|/mu.tiɾ.se.ˈna.e/|mussel soup|
 |[nakular](elarin.md#L1874)|/na.ˈku.laɾ/|doghouse|
@@ -1096,41 +1654,69 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[nashinlar](elarin.md#L5683)|/na.ˈʃin.laɾ/|ancestral home|
 |[natitholtira](elarin.md#L4194)|/na.ti.θol.ˈti.ɾa/|stream water|
 |[navetira](elarin.md#L838)|/na.ve.ˈti.ɾa/|seawater|
+|[nevuvivaira](elarin.md#L8976)|/ne.vu.vi.ˈvai̯.ɾa/|change in saturation|
+|[nikokovel](elarin.md#L8654)|/ni.ko.ˈko.vel/|broadcast time|
+|[nilevolrena](elarin.md#L7918)|/ni.le.vol.ˈɾe.na/|childhood friend|
 |[niraelteli](elarin.md#L819)|/ni.ɾa.el.ˈte.li/|picture book|
 |[nishumisenae](elarin.md#L2598)|/ni.ʃu.mi.se.ˈna.e/|pea soup|
+|[nisulanava](elarin.md#L9404)|/ni.su.la.ˈna.va/|ferryboat|
+|[nitokateli](elarin.md#L8146)|/ni.to.ka.ˈte.li/|phonetics book|
+|[nivusoama](elarin.md#L7892)|/ni.vu.so.ˈa.ma/|mother-in-law|
+|[nivusoata](elarin.md#L7897)|/ni.vu.so.ˈa.ta/|father-in-law|
+|[nivusoneli](elarin.md#L7912)|/ni.vu.so.ˈne.li/|sibling-in-law|
+|[nolosurinaiteli](elarin.md#L8122)|/no.lo.su.ɾi.nai̯.ˈte.li/|thesaurus|
+|[nonikerima](elarin.md#L8793)|/no.ni.ke.ˈɾi.ma/|letter of retraction|
+|[noramir](elarin.md#L7597)|/no.ˈɾa.miɾ/|nightlight|
+|[nukuvonnara](elarin.md#L8416)|/nu.ku.von.ˈna.ɾa/|imprint name|
 |[numikosenae](elarin.md#L1795)|/nu.mi.ko.se.ˈna.e/|noodle soup|
 |[nurivoteli](elarin.md#L5112)|/nu.ɾi.vo.ˈte.li/|poetry book|
+|[nurumornara](elarin.md#L8461)|/nu.ɾu.moɾ.ˈna.ɾa/|byline name|
 |[nutholilar](elarin.md#L5572)|/nu.θo.ˈli.laɾ/|guardhouse|
+|[okomnava](elarin.md#L9403)|/o.kom.ˈna.va/|patrol boat|
 |[oshariran](elarin.md#L1784)|/o.ʃa.ˈɾi.ɾan/|wheat bread|
+|[rasaketeli](elarin.md#L8884)|/ɾa.sa.ke.ˈte.li/|spellbook|
 |[rekamolrima](elarin.md#L5320)|/ɾe.ka.mol.ˈɾi.ma/|farewell letter|
+|[remomelrinaiteli](elarin.md#L8128)|/ɾe.mo.mel.ɾi.nai̯.ˈte.li/|dictionary of homonyms|
 |[remusosenae](elarin.md#L2600)|/ɾe.mu.so.se.ˈna.e/|cabbage soup|
+|[resinorinaiteli](elarin.md#L8172)|/ɾe.si.no.ɾi.nai̯.ˈte.li/|acronym dictionary|
 |[rinaiteli](elarin.md#L822)|/ɾi.nai̯.ˈte.li/|dictionary|
 |[rinosamteli](elarin.md#L5110)|/ɾi.no.sam.ˈte.li/|comic book|
 |[rithalteli](elarin.md#L5108)|/ɾi.θal.ˈte.li/|prayer book|
 |[rivethunlar](elarin.md#L4304)|/ɾi.ve.ˈθun.laɾ/|rabbit hutch|
+|[romerovaira](elarin.md#L8725)|/ɾo.me.ɾo.ˈvai̯.ɾa/|username change|
 |[romimira](elarin.md#L2660)|/ɾo.mi.ˈmi.ɾa/|cousin's child|
+|[rukanelrima](elarin.md#L8779)|/ɾu.ka.nel.ˈɾi.ma/|letter of acknowledgment|
 |[rumivonteli](elarin.md#L2690)|/ɾu.mi.von.ˈte.li/|sketchbook|
+|[runemerima](elarin.md#L8790)|/ɾu.ne.me.ˈɾi.ma/|letter of denial|
 |[rushetinava](elarin.md#L5356)|/ɾu.ʃe.ti.ˈna.va/|lifeboat|
 |[sairaama](elarin.md#L2652)|/sai̯.ɾa.ˈa.ma/|partner's mother|
 |[sairaata](elarin.md#L2653)|/sai̯.ɾa.ˈa.ta/|partner's father|
 |[sairmir](elarin.md#L836)|/ˈsai̯ɾ.miɾ/|firelight|
 |[sakuroran](elarin.md#L1785)|/sa.ku.ˈɾo.ɾan/|cornbread|
+|[sakurosenae](elarin.md#L7008)|/sa.ku.ɾo.se.ˈna.e/|corn soup|
+|[saliarran](elarin.md#L7311)|/sa.li.ˈaɾ.ɾan/|potato bread|
 |[saliarsenae](elarin.md#L2599)|/sa.li.aɾ.se.ˈna.e/|potato soup|
 |[sanaitira](elarin.md#L1137)|/sa.nai̯.ˈti.ɾa/|lake water|
 |[sariasenae](elarin.md#L2601)|/sa.ɾi.a.se.ˈna.e/|carrot soup|
 |[sasheminrima](elarin.md#L5323)|/sa.ʃe.min.ˈɾi.ma/|letter of comfort|
+|[satutalvaira](elarin.md#L8162)|/sa.tu.tal.ˈvai̯.ɾa/|register shift|
+|[savetavaira](elarin.md#L8974)|/sa.ve.ta.ˈvai̯.ɾa/|hue shift|
 |[savokunteli](elarin.md#L2917)|/sa.vo.kun.ˈte.li/|employee handbook|
 |[sekarisenae](elarin.md#L2597)|/se.ka.ɾi.se.ˈna.e/|lentil soup|
+|[selinvara](elarin.md#L9785)|/se.lin.ˈva.ɾa/|student fare|
 |[selunsenae](elarin.md#L1796)|/se.lun.se.ˈna.e/|rice soup|
 |[senuvavia](elarin.md#L1770)|/se.nu.va.ˈvi.a/|garden path|
 |[serilar](elarin.md#L1873)|/se.ˈɾi.laɾ/|birdhouse|
+|[shalokeneli](elarin.md#L7913)|/ʃa.lo.ke.ˈne.li/|twin sibling|
 |[sheminateli](elarin.md#L2944)|/ʃe.mi.na.ˈte.li/|homework notebook|
 |[sheshanrima](elarin.md#L5321)|/ʃe.ʃan.ˈɾi.ma/|thank-you letter|
 |[shitharular](elarin.md#L4303)|/ʃi.θa.ˈɾu.laɾ/|duck house|
 |[silusvaira](elarin.md#L4735)|/si.lus.ˈvai̯.ɾa/|key change|
 |[sinovumar](elarin.md#L1945)|/si.no.ˈvu.maɾ/|weekend market|
+|[sirakullar](elarin.md#L8509)|/si.ɾa.ˈkul.laɾ/|dollhouse|
 |[sirannara](elarin.md#L769)|/si.ɾan.ˈna.ɾa/|street name|
 |[sivaluvia](elarin.md#L4125)|/si.va.lu.ˈvi.a/|field path|
+|[sivurevara](elarin.md#L9783)|/si.vu.ɾe.ˈva.ɾa/|tram fare|
 |[sokiranvaira](elarin.md#L4737)|/so.ki.ɾan.ˈvai̯.ɾa/|pitch change|
 |[soralar](elarin.md#L1168)|/so.ˈɾa.laɾ/|family home|
 |[soranara](elarin.md#L851)|/so.ɾa.ˈna.ɾa/|family name|
@@ -1138,23 +1724,33 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[sorarin](elarin.md#L2669)|/so.ˈɾa.ɾin/|family language|
 |[sorateli](elarin.md#L2665)|/so.ɾa.ˈte.li/|family record book|
 |[soriavel](elarin.md#L2685)|/so.ɾi.ˈa.vel/|playtime|
+|[sovavirima](elarin.md#L8768)|/so.va.vi.ˈɾi.ma/|letter of objection|
+|[sulashinara](elarin.md#L8722)|/su.la.ʃi.ˈna.ɾa/|profile name|
 |[sunaltira](elarin.md#L2748)|/su.nal.ˈti.ɾa/|snowmelt|
 |[sunulrima](elarin.md#L5322)|/su.nul.ˈɾi.ma/|letter of sympathy|
+|[suseterima](elarin.md#L8770)|/su.se.te.ˈɾi.ma/|letter of rebuttal|
+|[susirurinaiteli](elarin.md#L8138)|/su.si.ɾu.ɾi.nai̯.ˈte.li/|etymological dictionary|
 |[taluarvia](elarin.md#L4127)|/ta.lu.aɾ.ˈvi.a/|paved stone road|
 |[taronmar](elarin.md#L5581)|/ta.ˈɾon.maɾ/|suburban market|
 |[tashumnara](elarin.md#L2994)|/ta.ʃum.ˈna.ɾa/|account name|
 |[teraenvia](elarin.md#L1867)|/te.ɾa.en.ˈvi.a/|mountain trail|
+|[terathinama](elarin.md#L7895)|/te.ɾa.θi.ˈna.ma/|birth mother|
+|[terathinata](elarin.md#L7900)|/te.ɾa.θi.ˈna.ta/|birth father|
+|[terathinsora](elarin.md#L7923)|/te.ɾa.θin.ˈso.ɾa/|birth family|
 |[tesuvavia](elarin.md#L4123)|/te.su.va.ˈvi.a/|cliff path|
 |[tetalmir](elarin.md#L5472)|/te.ˈtal.miɾ/|torchlight|
 |[tetikteli](elarin.md#L5383)|/te.tik.ˈte.li/|ship's log|
 |[tharanrima](elarin.md#L5662)|/θa.ɾan.ˈɾi.ma/|queen's letter|
 |[thasarvel](elarin.md#L5917)|/θa.ˈsaɾ.vel/|lap time|
+|[thekekimir](elarin.md#L9419)|/θe.ke.ˈki.miɾ/|starboard running light|
+|[thoshasenmira](elarin.md#L7910)|/θo.ʃa.sen.ˈmi.ɾa/|uncle's child|
 |[thukallar](elarin.md#L5609)|/θu.ˈkal.laɾ/|guildhall|
 |[thurinoran](elarin.md#L1127)|/θu.ɾi.ˈno.ɾan/|banana bread|
 |[tikamnava](elarin.md#L5353)|/ti.kam.ˈna.va/|sailboat|
 |[tinalvel](elarin.md#L1971)|/ti.ˈnal.vel/|meeting time|
 |[tiraentira](elarin.md#L837)|/ti.ɾa.en.ˈti.ɾa/|rainwater|
 |[tiraisenae](elarin.md#L774)|/ti.ɾai̯.se.ˈna.e/|bean soup|
+|[tirensora](elarin.md#L7920)|/ti.ɾen.ˈso.ɾa/|host family|
 |[tirothumvia](elarin.md#L4129)|/ti.ɾo.θum.ˈvi.a/|dirt road|
 |[tisermir](elarin.md#L5435)|/ti.ˈseɾ.miɾ/|beacon light|
 |[tishukoran](elarin.md#L4614)|/ti.ʃu.ˈko.ɾan/|oat bread|
@@ -1173,9 +1769,13 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[venerteli](elarin.md#L5453)|/ve.neɾ.ˈte.li/|explorer's journal|
 |[verinmir](elarin.md#L5877)|/ve.ˈɾin.miɾ/|laser light|
 |[vikustonara](elarin.md#L1991)|/vi.kus.to.ˈna.ɾa/|file name|
+|[vinosamira](elarin.md#L7909)|/vi.no.sa.ˈmi.ɾa/|aunt's child|
 |[vosalenrima](elarin.md#L5319)|/vo.sa.len.ˈɾi.ma/|letter of apology|
+|[voseshamsenae](elarin.md#L7006)|/vo.se.ʃam.se.ˈna.e/|tofu soup|
 |[vosikamvia](elarin.md#L4121)|/vo.si.kam.ˈvi.a/|coastal trail|
 |[vurukvia](elarin.md#L5493)|/vu.ɾuk.ˈvi.a/|mountain pass road|
+|[vusilimir](elarin.md#L9418)|/vu.si.ˈli.miɾ/|port running light|
+|[vutenalsenae](elarin.md#L7009)|/vu.te.nal.se.ˈna.e/|seafood soup|
 
 ## Conflict and peace
 
@@ -1192,12 +1792,14 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[ithakemak](elarin.md#L5739)|/i.θa.ˈke.mak/|war refugee|
 |[ithaktaro](elarin.md#L5736)|/i.θak.ˈta.ɾo/|prisoner of war|
 |[kavantashos](elarin.md#L5722)|/ka.van.ˈta.ʃos/|iron armor|
+|[lemothaokur](elarin.md#L9414)|/le.mo.θa.ˈo.kuɾ/|warning flag|
 |[leselirir](elarin.md#L5725)|/le.se.ˈli.ɾiɾ/|bronze shield|
 |[muvelatashos](elarin.md#L5723)|/mu.ve.la.ˈta.ʃos/|chain mail|
 |[noraokom](elarin.md#L5718)|/no.ɾa.ˈo.kom/|night patrol|
 |[oka](elarin.md#L3836)|/ˈo.ka/|treaty|
 |[okom](elarin.md#L3838)|/ˈo.kom/|patrol (group)|
 |[okur](elarin.md#L3829)|/ˈo.kuɾ/|flag|
+|[shivalokur](elarin.md#L9415)|/ʃi.va.ˈlo.kuɾ/|signal flag|
 |[taluartelel](elarin.md#L5730)|/ta.lu.aɾ.ˈte.lel/|stone-tipped arrow|
 |[taro](elarin.md#L3833)|/ˈta.ɾo/|prisoner|
 |[tashos](elarin.md#L3828)|/ˈta.ʃos/|armor|
@@ -1263,32 +1865,65 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[kimelu](elarin.md#L2010)|/ki.ˈme.lu/|clue|
 |[kimero](elarin.md#L2004)|/ki.ˈme.ɾo/|subject (grammar)|
 |[koshasem](elarin.md#L2037)|/ko.ˈʃa.sem/|problem|
+|[kushulemotha](elarin.md#L9593)|/ku.ʃu.le.ˈmo.θa/|frost warning|
 |[lemotha](elarin.md#L2031)|/le.ˈmo.θa/|warning|
 |[lenova](elarin.md#L2012)|/le.ˈno.va/|opinion|
+|[letunlemotha](elarin.md#L9589)|/le.tun.le.ˈmo.θa/|flood warning|
+|[likomanlemotha](elarin.md#L9599)|/li.ko.man.le.ˈmo.θa/|lightning warning|
+|[litenukaleshi](elarin.md#L7975)|/li.te.nu.ka.ˈle.ʃi/|birthday invitation|
 |[lusithe](elarin.md#L2027)|/lu.ˈsi.θe/|promise (noun)|
 |[mavuton](elarin.md#L2044)|/ma.ˈvu.ton/|idiom|
 |[meravil](elarin.md#L2041)|/me.ˈɾa.vil/|wish (noun)|
+|[miraunlemotha](elarin.md#L9597)|/mi.ɾa.un.le.ˈmo.θa/|storm warning|
 |[mishuval](elarin.md#L2016)|/mi.ˈʃu.val/|fact|
+|[mumolemotha](elarin.md#L9590)|/mu.mo.le.ˈmo.θa/|avalanche warning|
 |[murashim](elarin.md#L2019)|/mu.ˈɾa.ʃim/|truth|
 |[musonan](elarin.md#L2022)|/mu.ˈso.nan/|greeting|
 |[muteshon](elarin.md#L2040)|/mu.ˈte.ʃon/|concern (noun)|
+|[narelernomuva](elarin.md#L8807)|/na.ɾe.leɾ.no.ˈmu.va/|exposition dialogue|
+|[naruvonurimen](elarin.md#L8821)|/na.ɾu.vo.nu.ˈɾi.men/|callback joke|
 |[natosim](elarin.md#L2015)|/na.ˈto.sim/|point (argument)|
 |[navithon](elarin.md#L2049)|/na.ˈvi.θon/|expert|
+|[nenatulrivatun](elarin.md#L8111)|/ne.na.tul.ɾi.ˈva.tun/|example of colon usage|
+|[nesilolkemari](elarin.md#L8056)|/ne.si.lol.ke.ˈma.ɾi/|singular pronoun|
+|[nesilolshatithu](elarin.md#L8057)|/ne.si.lol.ʃa.ˈti.θu/|singular verb form|
+|[nesilolthoruma](elarin.md#L8058)|/ne.si.lol.θo.ˈɾu.ma/|singular noun|
+|[niseletekani](elarin.md#L8487)|/ni.se.le.te.ˈka.ni/|italic title|
+|[nisirikemari](elarin.md#L8064)|/ni.si.ɾi.ke.ˈma.ɾi/|object pronoun|
 |[niveka](elarin.md#L2051)|/ni.ˈve.ka/|slang|
 |[nomuva](elarin.md#L2045)|/no.ˈmu.va/|dialogue|
+|[notesemusonan](elarin.md#L8689)|/no.te.se.mu.ˈso.nan/|voicemail greeting|
+|[nuremulemotha](elarin.md#L8905)|/nu.ɾe.mu.le.ˈmo.θa/|oracle's warning|
 |[nurimen](elarin.md#L2021)|/nu.ˈɾi.men/|joke (noun)|
+|[oroshilemotha](elarin.md#L9585)|/o.ɾo.ʃi.le.ˈmo.θa/|hurricane warning|
+|[osatelemotha](elarin.md#L9598)|/o.sa.te.le.ˈmo.θa/|heat warning|
+|[rakimolsarimen](elarin.md#L8782)|/ɾa.ki.mol.sa.ˈɾi.men/|disclaimer text|
+|[ramushinrumival](elarin.md#L8686)|/ɾa.mu.ʃin.ɾu.ˈmi.val/|memo topic|
 |[rekamol](elarin.md#L2023)|/ɾe.ˈka.mol/|farewell|
+|[remomelnurimen](elarin.md#L8129)|/ɾe.mo.mel.nu.ˈɾi.men/|homonym joke|
+|[rerokonshituthem](elarin.md#L8276)|/ɾe.ɾo.kon.ʃi.ˈtu.θem/|mnemonic phrase|
+|[resavatekani](elarin.md#L8710)|/ɾe.sa.va.te.ˈka.ni/|thread title|
 |[retalim](elarin.md#L2052)|/ɾe.ˈta.lim/|grammar|
+|[riretentekani](elarin.md#L8716)|/ɾi.ɾe.ten.te.ˈka.ni/|post title|
 |[rivatun](elarin.md#L2005)|/ɾi.ˈva.tun/|example|
+|[roloverkoshasem](elarin.md#L8309)|/ɾo.lo.veɾ.ko.ˈʃa.sem/|concentration problem|
 |[ronemam](elarin.md#L2039)|/ɾo.ˈne.mam/|doubt (noun)|
 |[rosiva](elarin.md#L2028)|/ɾo.ˈsi.va/|thanks (noun)|
+|[rovotarivatun](elarin.md#L8766)|/ɾo.vo.ta.ɾi.ˈva.tun/|example assertion|
+|[ruletalshituthem](elarin.md#L8034)|/ɾu.le.tal.ʃi.ˈtu.θem/|participial phrase|
+|[rumekanlemotha](elarin.md#L9592)|/ɾu.me.kan.le.ˈmo.θa/|fog warning|
 |[rumival](elarin.md#L2003)|/ɾu.ˈmi.val/|topic|
+|[saraenlemotha](elarin.md#L9601)|/sa.ɾa.en.le.ˈmo.θa/|ice warning|
 |[sarimen](elarin.md#L2060)|/sa.ˈɾi.men/|text (passage)|
+|[sarolunrivatun](elarin.md#L8829)|/sa.ɾo.lun.ɾi.ˈva.tun/|example of a stereotype|
+|[savelkaleshi](elarin.md#L7976)|/sa.vel.ka.ˈle.ʃi/|dinner invitation|
 |[sekavim](elarin.md#L2034)|/se.ˈka.vim/|decision|
 |[sethoril](elarin.md#L2008)|/se.ˈθo.ɾil/|correction|
+|[sevekirtekani](elarin.md#L8379)|/se.ve.kiɾ.te.ˈka.ni/|monograph title|
 |[shatithu](elarin.md#L2053)|/ʃa.ˈti.θu/|verb|
 |[shekival](elarin.md#L2050)|/ʃe.ˈki.val/|dialect|
 |[sheshanthoseva](elarin.md#L5349)|/ʃe.ʃan.θo.ˈse.va/|expression of gratitude|
+|[shesunokaleshi](elarin.md#L7974)|/ʃe.su.no.ka.ˈle.ʃi/|wedding invitation|
 |[shevolam](elarin.md#L2009)|/ʃe.ˈvo.lam/|hint|
 |[shisune](elarin.md#L2020)|/ʃi.ˈsu.ne/|lie (noun)|
 |[shitaro](elarin.md#L2035)|/ʃi.ˈta.ɾo/|option|
@@ -1297,20 +1932,41 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[shosithem](elarin.md#L2017)|/ʃo.ˈsi.θem/|rumor|
 |[shumethi](elarin.md#L2032)|/ʃu.ˈme.θi/|preference|
 |[shuronam](elarin.md#L2058)|/ʃu.ˈɾo.nam/|paragraph|
+|[silolerkimelu](elarin.md#L8567)|/si.lo.leɾ.ki.ˈme.lu/|charades clue|
+|[silotholemotha](elarin.md#L8605)|/si.lo.θo.le.ˈmo.θa/|checkmate warning|
+|[sivonelshituthem](elarin.md#L8035)|/si.vo.nel.ʃi.ˈtu.θem/|gerund phrase|
+|[sonekukarotul](elarin.md#L8832)|/so.ne.ku.ka.ˈɾo.tul/|antagonist's motive|
+|[sovavikarotul](elarin.md#L8769)|/so.va.vi.ka.ˈɾo.tul/|grounds for objection|
+|[sovoveltekani](elarin.md#L8489)|/so.vo.vel.te.ˈka.ni/|bold heading|
+|[sumomerivatun](elarin.md#L8293)|/su.mo.me.ɾi.ˈva.tun/|example hypothesis|
 |[sunulthoseva](elarin.md#L5348)|/su.nul.θo.ˈse.va/|expression of sympathy|
+|[surusutekani](elarin.md#L8203)|/su.ɾu.su.te.ˈka.ni/|module title|
 |[suthashel](elarin.md#L2047)|/su.ˈθa.ʃel/|conversation partner|
 |[suthisha](elarin.md#L2057)|/su.ˈθi.ʃa/|punctuation|
+|[suvathekemari](elarin.md#L8054)|/su.va.θe.ke.ˈma.ɾi/|plural pronoun|
+|[suvathethoruma](elarin.md#L8055)|/su.va.θe.θo.ˈɾu.ma/|plural noun|
+|[suveturrivatun](elarin.md#L8031)|/su.ve.tuɾ.ɾi.ˈva.tun/|example of an infinitive|
+|[suveturshituthem](elarin.md#L8029)|/su.ve.tuɾ.ʃi.ˈtu.θem/|infinitive phrase|
+|[tasusulemotha](elarin.md#L9586)|/ta.su.su.le.ˈmo.θa/|typhoon warning|
 |[tekani](elarin.md#L2059)|/te.ˈka.ni/|title|
+|[televolemotha](elarin.md#L9594)|/te.le.vo.le.ˈmo.θa/|landslide warning|
+|[tethulalemotha](elarin.md#L9588)|/te.θu.la.le.ˈmo.θa/|tsunami warning|
 |[thakelsekavim](elarin.md#L5761)|/θa.kel.se.ˈka.vim/|council decision|
 |[thateshi](elarin.md#L2007)|/θa.ˈte.ʃi/|explanation|
 |[theshovi](elarin.md#L2038)|/θe.ˈʃo.vi/|solution|
+|[thilesolemotha](elarin.md#L9596)|/θi.le.so.le.ˈmo.θa/|wildfire warning|
 |[thoruma](elarin.md#L2054)|/θo.ˈɾu.ma/|noun|
 |[thoseram](elarin.md#L2011)|/θo.ˈse.ɾam/|suggestion|
 |[thoseva](elarin.md#L2043)|/θo.ˈse.va/|expression (language)|
 |[tithokem](elarin.md#L2018)|/ti.ˈθo.kem/|secret|
+|[tivalolemotha](elarin.md#L9587)|/ti.va.lo.le.ˈmo.θa/|tornado warning|
+|[tokemilemotha](elarin.md#L9595)|/to.ke.mi.le.ˈmo.θa/|rockfall warning|
 |[tothelam](elarin.md#L2055)|/to.ˈθe.lam/|adjective|
 |[tukivel](elarin.md#L2002)|/tu.ˈki.vel/|conversation|
 |[tulatho](elarin.md#L2006)|/tu.ˈla.θo/|definition|
+|[tuvolakaleshi](elarin.md#L7977)|/tu.vo.la.ka.ˈle.ʃi/|party invitation|
+|[umivelemotha](elarin.md#L9600)|/u.mi.ve.le.ˈmo.θa/|blizzard warning|
+|[ushimulemotha](elarin.md#L9591)|/u.ʃi.mu.le.ˈmo.θa/|gale warning|
 |[vashuthon](elarin.md#L2046)|/va.ˈʃu.θon/|monologue|
 |[veserumival](elarin.md#L5848)|/ve.se.ɾu.ˈmi.val/|debate topic|
 |[vikatul](elarin.md#L2048)|/vi.ˈka.tul/|beginner|
@@ -1329,6 +1985,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[evil](elarin.md#L3710)|/ˈe.vil/|porter|
 |[inil](elarin.md#L3712)|/ˈi.nil/|cart (vehicle)|
 |[ishom](elarin.md#L3726)|/ˈi.ʃom/|summit|
+|[kasothuonir](elarin.md#L9101)|/ka.so.θu.ˈo.niɾ/|distance marker|
 |[kukeltivor](elarin.md#L5475)|/ku.kel.ˈti.voɾ/|leather flask|
 |[kukeltokan](elarin.md#L5463)|/ku.kel.ˈto.kan/|leather rein|
 |[menivemus](elarin.md#L5476)|/me.ni.ˈve.mus/|food ration|
@@ -1345,6 +2002,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[tetal](elarin.md#L3720)|/ˈte.tal/|torch (flame)|
 |[thamin](elarin.md#L3721)|/ˈθa.min/|provisions|
 |[thetho](elarin.md#L3718)|/ˈθe.θo/|shovel|
+|[thikenoonir](elarin.md#L9102)|/θi.ke.no.ˈo.niɾ/|survey marker|
 |[thisil](elarin.md#L3711)|/ˈθi.sil/|caravan|
 |[thitosinil](elarin.md#L5616)|/θi.to.ˈsi.nil/|peddler's cart|
 |[thoshalukes](elarin.md#L5470)|/θo.ʃa.ˈlu.kes/|steel pickaxe|
@@ -1352,10 +2010,12 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[tirativor](elarin.md#L5474)|/ti.ɾa.ˈti.voɾ/|water flask|
 |[tiravemus](elarin.md#L5477)|/ti.ɾa.ˈve.mus/|water ration|
 |[tisha](elarin.md#L3709)|/ˈti.ʃa/|scout|
+|[tivikaonir](elarin.md#L9100)|/ti.vi.ka.ˈo.niɾ/|boundary marker|
 |[tivor](elarin.md#L3723)|/ˈti.voɾ/|flask|
 |[tokan](elarin.md#L3714)|/ˈto.kan/|rein|
 |[toriaruvor](elarin.md#L5460)|/to.ɾi.a.ˈɾu.voɾ/|horse-drawn wagon|
 |[toriarvothi](elarin.md#L5464)|/to.ɾi.aɾ.ˈvo.θi/|horse harness|
+|[tukanoonir](elarin.md#L9103)|/tu.ka.no.ˈo.niɾ/|route marker|
 |[ukes](elarin.md#L3719)|/ˈu.kes/|pickaxe|
 |[uvor](elarin.md#L3713)|/ˈu.voɾ/|wagon|
 |[vemus](elarin.md#L3722)|/ˈve.mus/|ration|
@@ -1368,13 +2028,22 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 
 |Word|Pronunciation|English|
 |---|---|---|
+|[kasate](elarin.md#L6297)|/ka.ˈsa.te/|patience|
 |[kolethusivar](elarin.md#L5296)|/ko.le.θu.ˈsi.vaɾ/|romantic jealousy|
+|[konuki](elarin.md#L6304)|/ko.ˈnu.ki/|confidence|
+|[lalusho](elarin.md#L6296)|/la.ˈlu.ʃo/|irritability|
+|[lamuva](elarin.md#L6301)|/la.ˈmu.va/|trust (noun)|
 |[larinrasas](elarin.md#L5292)|/la.ɾin.ˈɾa.sas/|school pride|
 |[larinshamen](elarin.md#L5304)|/la.ɾin.ˈʃa.men/|nostalgia for school days|
 |[larinsures](elarin.md#L5287)|/la.ɾin.ˈsu.ɾes/|school anxiety|
 |[larsikim](elarin.md#L5300)|/laɾ.ˈsi.kim/|longing for home|
+|[lashomu](elarin.md#L6298)|/la.ˈʃo.mu/|frustration|
 |[lirasikim](elarin.md#L5301)|/li.ɾa.ˈsi.kim/|longing for love|
+|[lotose](elarin.md#L6299)|/lo.ˈto.se/|embarrassment|
+|[lukule](elarin.md#L6302)|/lu.ˈku.le/|self-esteem|
+|[mikumu](elarin.md#L6300)|/mi.ˈku.mu/|contentment|
 |[misanensoven](elarin.md#L5290)|/mi.sa.nen.ˈso.ven/|bereavement|
+|[mokasho](elarin.md#L6303)|/mo.ˈka.ʃo/|shyness|
 |[namem](elarin.md#L3640)|/ˈna.mem/|regret (noun)|
 |[nasher](elarin.md#L3662)|/ˈna.ʃeɾ/|excitement|
 |[nelisivar](elarin.md#L5295)|/ne.li.ˈsi.vaɾ/|sibling jealousy|
@@ -1385,6 +2054,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[niles](elarin.md#L3657)|/ˈni.les/|compassion|
 |[nilevolshamen](elarin.md#L5303)|/ni.le.vol.ˈʃa.men/|childhood nostalgia|
 |[nilevolsikim](elarin.md#L5302)|/ni.le.vol.ˈsi.kim/|longing for childhood|
+|[nimasures](elarin.md#L7809)|/ni.ma.ˈsu.ɾes/|sleep anxiety|
 |[nishin](elarin.md#L3655)|/ˈni.ʃin/|affection|
 |[notel](elarin.md#L3641)|/ˈno.tel/|envy (noun)|
 |[nunen](elarin.md#L3650)|/ˈnu.nen/|boredom|
@@ -1439,6 +2109,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[katiru](elarin.md#L2288)|/ka.ˈti.ɾu/|terrible|
 |[kavel](elarin.md#L447)|/ˈka.vel/|open (state)|
 |[kavune](elarin.md#L760)|/ka.ˈvu.ne/|shallow|
+|[kelashosuma](elarin.md#L7807)|/ke.la.ʃo.ˈsu.ma/|work stress|
 |[keliar](elarin.md#L437)|/ke.ˈli.aɾ/|strong|
 |[kelumi](elarin.md#L748)|/ke.ˈlu.mi/|confused|
 |[kenavi](elarin.md#L742)|/ke.ˈna.vi/|honest|
@@ -1522,6 +2193,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[norelai](elarin.md#L452)|/no.ˈɾe.lai̯/|false|
 |[noresa](elarin.md#L2303)|/no.ˈɾe.sa/|talented|
 |[noria](elarin.md#L460)|/no.ˈɾi.a/|black|
+|[norkashulem](elarin.md#L7810)|/noɾ.ka.ˈʃu.lem/|fear of the dark|
 |[noviku](elarin.md#L745)|/no.ˈvi.ku/|shy|
 |[nulake](elarin.md#L2289)|/nu.ˈla.ke/|ugly|
 |[nurai](elarin.md#L428)|/ˈnu.ɾai̯/|young|
@@ -1571,6 +2243,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[sikevun](elarin.md#L1742)|/si.ˈke.vun/|temporary|
 |[silero](elarin.md#L2268)|/si.ˈle.ɾo/|satisfied|
 |[siletu](elarin.md#L2273)|/si.ˈle.tu/|frustrated|
+|[silolershanto](elarin.md#L8566)|/si.lo.leɾ.ˈʃan.to/|charades round|
 |[simuta](elarin.md#L2277)|/si.ˈmu.ta/|homesick|
 |[sinal](elarin.md#L432)|/ˈsi.nal/|low|
 |[sinuka](elarin.md#L1067)|/si.ˈnu.ka/|impatient|
@@ -1579,6 +2252,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[soniken](elarin.md#L1743)|/so.ˈni.ken/|permanent|
 |[soralai](elarin.md#L445)|/so.ˈɾa.lai̯/|safe|
 |[soranai](elarin.md#L423)|/so.ˈɾa.nai̯/|friendly|
+|[sorashosuma](elarin.md#L7808)|/so.ɾa.ʃo.ˈsu.ma/|family stress|
 |[soren](elarin.md#L436)|/ˈso.ɾen/|difficult|
 |[sorinul](elarin.md#L421)|/so.ˈɾi.nul/|sorry|
 |[sothelin](elarin.md#L2280)|/so.ˈθe.lin/|sleepy|
@@ -1611,6 +2285,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[thukinen](elarin.md#L2282)|/θu.ˈki.nen/|funny|
 |[thulavi](elarin.md#L1081)|/θu.ˈla.vi/|unclear (speech)|
 |[thutivo](elarin.md#L2309)|/θu.ˈti.vo/|thoughtful (considerate)|
+|[tirakashulem](elarin.md#L7811)|/ti.ɾa.ka.ˈʃu.lem/|fear of water|
 |[tivora](elarin.md#L754)|/ti.ˈvo.ɾa/|rough (texture)|
 |[toraur](elarin.md#L462)|/to.ˈɾa.uɾ/|loud|
 |[torile](elarin.md#L1738)|/to.ˈɾi.le/|optional|
@@ -1647,175 +2322,620 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |Word|Pronunciation|English|
 |---|---|---|
 |[arunal](elarin.md#L241)|/a.ˈɾu.nal/|breakfast|
+|[arunalmisike](elarin.md#L7940)|/a.ɾu.nal.mi.ˈsi.ke/|breakfast buffet|
+|[arunalsevikon](elarin.md#L7955)|/a.ɾu.nal.se.ˈvi.kon/|breakfast menu|
 |[ashumi](elarin.md#L657)|/a.ˈʃu.mi/|pepper (spice)|
+|[ashumilenoku](elarin.md#L7229)|/a.ʃu.mi.le.ˈno.ku/|pepper sauce|
 |[avuno](elarin.md#L665)|/a.ˈvu.no/|pear|
 |[avunoliri](elarin.md#L4623)|/a.vu.no.ˈli.ɾi/|pear cake|
 |[avunomaliun](elarin.md#L2586)|/a.vu.no.ma.ˈli.un/|pear juice|
+|[avunomikoto](elarin.md#L7455)|/a.vu.no.mi.ˈko.to/|pear cider|
+|[avunoshatulo](elarin.md#L7333)|/a.vu.no.ʃa.ˈtu.lo/|pear pie|
 |[avunovesumo](elarin.md#L4648)|/a.vu.no.ve.ˈsu.mo/|pear wine|
 |[eshakum](elarin.md#L1053)|/e.ˈʃa.kum/|melon|
 |[eshivum](elarin.md#L1046)|/e.ˈʃi.vum/|lettuce|
+|[eshivumvarushi](elarin.md#L7109)|/e.ʃi.vum.va.ˈɾu.ʃi/|lettuce salad|
 |[ishuro](elarin.md#L1040)|/i.ˈʃu.ɾo/|yeast|
 |[kakirkara](elarin.md#L4392)|/ka.kiɾ.ˈka.ɾa/|venison|
+|[kakirkarakonera](elarin.md#L7020)|/ka.kiɾ.ka.ɾa.ko.ˈne.ɾa/|venison stew|
 |[kamonlenoku](elarin.md#L4637)|/ka.mon.le.ˈno.ku/|quince sauce|
 |[kamonsukavil](elarin.md#L4033)|/ka.mon.su.ˈka.vil/|quince jelly|
 |[kamuto](elarin.md#L642)|/ka.ˈmu.to/|chicken (meat)|
+|[kamutokirola](elarin.md#L7176)|/ka.mu.to.ki.ˈɾo.la/|chicken cutlet|
+|[kamutokonera](elarin.md#L7016)|/ka.mu.to.ko.ˈne.ɾa/|chicken stew|
+|[kamutolemusha](elarin.md#L7171)|/ka.mu.to.le.ˈmu.ʃa/|chicken fillet|
+|[kamutolomeku](elarin.md#L7097)|/ka.mu.to.lo.ˈme.ku/|chicken kebab|
+|[kamutolonare](elarin.md#L7138)|/ka.mu.to.lo.ˈna.ɾe/|chicken pizza|
+|[kamutomavime](elarin.md#L7088)|/ka.mu.to.ma.ˈvi.me/|chicken casserole|
+|[kamutomorini](elarin.md#L7162)|/ka.mu.to.mo.ˈɾi.ni/|chicken patty|
+|[kamutomusheko](elarin.md#L7030)|/ka.mu.to.mu.ˈʃe.ko/|chicken curry|
+|[kamutomutini](elarin.md#L7144)|/ka.mu.to.mu.ˈti.ni/|chicken burger|
 |[kamutoshasothe](elarin.md#L2593)|/ka.mu.to.ʃa.ˈso.θe/|chicken broth|
+|[kamutoshatulo](elarin.md#L7327)|/ka.mu.to.ʃa.ˈtu.lo/|chicken pie|
 |[kamutosukira](elarin.md#L1803)|/ka.mu.to.su.ˈki.ɾa/|chicken sandwich|
 |[kamutovarushi](elarin.md#L1800)|/ka.mu.to.va.ˈɾu.ʃi/|chicken salad|
+|[kanota](elarin.md#L6059)|/ka.ˈno.ta/|prune|
 |[kara](elarin.md#L252)|/ˈka.ɾa/|meat|
+|[karalenoku](elarin.md#L7239)|/ka.ɾa.le.ˈno.ku/|meat sauce|
+|[karamimulo](elarin.md#L7185)|/ka.ɾa.mi.ˈmu.lo/|meat platter|
+|[karamirura](elarin.md#L7249)|/ka.ɾa.mi.ˈɾu.ɾa/|meat filling|
+|[karashatulo](elarin.md#L7326)|/ka.ɾa.ʃa.ˈtu.lo/|meat pie|
+|[kasaki](elarin.md#L6015)|/ka.ˈsa.ki/|watercress|
 |[kashuton](elarin.md#L1050)|/ka.ˈʃu.ton/|pumpkin|
+|[kashutonlumashe](elarin.md#L7048)|/ka.ʃu.ton.lu.ˈma.ʃe/|pumpkin risotto|
+|[kashutonmusheko](elarin.md#L7042)|/ka.ʃu.ton.mu.ˈʃe.ko/|pumpkin curry|
 |[kashutonshatulo](elarin.md#L2573)|/ka.ʃu.ton.ʃa.ˈtu.lo/|pumpkin pie|
+|[kasino](elarin.md#L6105)|/ka.ˈsi.no/|buttermilk|
 |[katemu](elarin.md#L1039)|/ka.ˈte.mu/|dough|
+|[kathelo](elarin.md#L6106)|/ka.ˈθe.lo/|custard|
+|[kathelomirura](elarin.md#L7252)|/ka.θe.lo.mi.ˈɾu.ɾa/|custard filling|
+|[kathelomishoke](elarin.md#L7339)|/ka.θe.lo.mi.ˈʃo.ke/|custard tart|
+|[kathitho](elarin.md#L6048)|/ka.ˈθi.θo/|grapefruit|
+|[kathithokurosha](elarin.md#L7406)|/ka.θi.θo.ku.ˈɾo.ʃa/|grapefruit marmalade|
+|[kathithomaliun](elarin.md#L7416)|/ka.θi.θo.ma.ˈli.un/|grapefruit juice|
 |[kathuti](elarin.md#L1653)|/ka.ˈθu.ti/|chickpea|
+|[kathutikonera](elarin.md#L7013)|/ka.θu.ti.ko.ˈne.ɾa/|chickpea stew|
 |[kathutimeluko](elarin.md#L4610)|/ka.θu.ti.me.ˈlu.ko/|chickpea flour|
+|[kathutimusheko](elarin.md#L7037)|/ka.θu.ti.mu.ˈʃe.ko/|chickpea curry|
+|[kathutivarushi](elarin.md#L7117)|/ka.θu.ti.va.ˈɾu.ʃi/|chickpea salad|
 |[kavi](elarin.md#L246)|/ˈka.vi/|coffee|
+|[kavikavuthi](elarin.md#L7550)|/ka.vi.ka.ˈvu.θi/|coffee mug|
+|[kavikenuro](elarin.md#L7297)|/ka.vi.ke.ˈnu.ɾo/|coffee creamer|
+|[kavilamoka](elarin.md#L7459)|/ka.vi.la.ˈmo.ka/|coffee liqueur|
+|[kaviliri](elarin.md#L7316)|/ka.vi.ˈli.ɾi/|coffee cake|
+|[kavimaketo](elarin.md#L7310)|/ka.vi.ma.ˈke.to/|coffee syrup|
 |[kavimoru](elarin.md#L2556)|/ka.vi.ˈmo.ɾu/|coffee bean|
+|[kavinakovu](elarin.md#L7387)|/ka.vi.na.ˈko.vu/|coffee ice cream|
+|[kavithesoti](elarin.md#L7520)|/ka.vi.θe.ˈso.ti/|coffee strainer|
+|[kavuko](elarin.md#L6069)|/ka.ˈvu.ko/|bran|
+|[kavukokusasho](elarin.md#L7353)|/ka.vu.ko.ku.ˈsa.ʃo/|bran muffin|
+|[kavuna](elarin.md#L6086)|/ka.ˈvu.na/|falafel|
 |[kavuthi](elarin.md#L1669)|/ka.ˈvu.θi/|mug|
 |[kekalkonera](elarin.md#L4641)|/ke.kal.ko.ˈne.ɾa/|barley stew|
 |[kekalmeluko](elarin.md#L4605)|/ke.kal.me.ˈlu.ko/|barley flour|
+|[kekalmiruli](elarin.md#L7056)|/ke.kal.mi.ˈɾu.li/|barley porridge|
+|[kelitha](elarin.md#L6045)|/ke.ˈli.θa/|nectarine|
+|[kelola](elarin.md#L6088)|/ke.ˈlo.la/|bacon|
+|[kelolasukira](elarin.md#L7125)|/ke.lo.la.su.ˈki.ɾa/|bacon sandwich|
+|[kemivo](elarin.md#L6080)|/ke.ˈmi.vo/|sushi|
+|[kemivomimulo](elarin.md#L7188)|/ke.mi.vo.mi.ˈmu.lo/|sushi platter|
+|[keneva](elarin.md#L6115)|/ke.ˈne.va/|waffle|
+|[kenevakosovi](elarin.md#L7261)|/ke.ne.va.ko.ˈso.vi/|waffle batter|
+|[kenonu](elarin.md#L6044)|/ke.ˈno.nu/|wasabi|
 |[kenuro](elarin.md#L649)|/ke.ˈnu.ɾo/|cream (dairy)|
+|[kenurokavi](elarin.md#L7452)|/ke.nu.ɾo.ˈka.vi/|coffee with cream|
+|[kenurokimimu](elarin.md#L7441)|/ke.nu.ɾo.ki.ˈmi.mu/|cream soda|
+|[kenurolenoku](elarin.md#L7228)|/ke.nu.ɾo.le.ˈno.ku/|cream sauce|
+|[kenuroleshivu](elarin.md#L7527)|/ke.nu.ɾo.le.ˈʃi.vu/|cream jug|
+|[kenuroliri](elarin.md#L7324)|/ke.nu.ɾo.ˈli.ɾi/|cream cake|
+|[kenuroshisathu](elarin.md#L7544)|/ke.nu.ɾo.ʃi.ˈsa.θu/|cream carton|
+|[keshinkemivo](elarin.md#L7152)|/ke.ʃin.ke.ˈmi.vo/|salmon sushi|
+|[keshinlemusha](elarin.md#L7167)|/ke.ʃin.le.ˈmu.ʃa/|salmon fillet|
+|[keshinlothive](elarin.md#L7180)|/ke.ʃin.lo.ˈθi.ve/|salmon steak|
+|[keshinvarushi](elarin.md#L7105)|/ke.ʃin.va.ˈɾu.ʃi/|salmon salad|
+|[ketasho](elarin.md#L6099)|/ke.ˈta.ʃo/|whey|
 |[kethulom](elarin.md#L1058)|/ke.ˈθu.lom/|peanut|
+|[kethulomlathen](elarin.md#L7343)|/ke.θu.lom.ˈla.θen/|peanut cookie|
+|[kethulomlenoku](elarin.md#L7238)|/ke.θu.lom.le.ˈno.ku/|peanut sauce|
 |[kethulomnarin](elarin.md#L2582)|/ke.θu.lom.ˈna.ɾin/|peanut oil|
 |[kethulomtashiro](elarin.md#L1788)|/ke.θu.lom.ta.ˈʃi.ɾo/|peanut butter|
+|[kethulomtashirosukira](elarin.md#L7131)|/ke.θu.lom.ta.ʃi.ɾo.su.ˈki.ɾa/|peanut butter sandwich|
 |[kethumolima](elarin.md#L4385)|/ke.θu.mo.ˈli.ma/|cow’s milk|
+|[kevutho](elarin.md#L6314)|/ke.ˈvu.θo/|vinaigrette|
+|[kikema](elarin.md#L6037)|/ki.ˈke.ma/|chutney|
+|[kikenu](elarin.md#L6323)|/ki.ˈke.nu/|wedge (portion)|
+|[kikushe](elarin.md#L6053)|/ki.ˈku.ʃe/|passion fruit|
 |[kilulmoru](elarin.md#L4013)|/ki.lul.ˈmo.ɾu/|hazelnut|
+|[kilulmorutemoku](elarin.md#L7414)|/ki.lul.mo.ɾu.te.ˈmo.ku/|hazelnut chocolate|
 |[kilulnarin](elarin.md#L4030)|/ki.lul.ˈna.ɾin/|hazelnut oil|
 |[kimillenoku](elarin.md#L4039)|/ki.mil.le.ˈno.ku/|cranberry sauce|
+|[kimilmaliun](elarin.md#L7418)|/ki.mil.ma.ˈli.un/|cranberry juice|
+|[kimimu](elarin.md#L6123)|/ki.ˈmi.mu/|soda (drink)|
 |[kiretu](elarin.md#L663)|/ki.ˈɾe.tu/|grape|
+|[kiretukimimu](elarin.md#L7440)|/ki.ɾe.tu.ki.ˈmi.mu/|grape soda|
 |[kiretumaliun](elarin.md#L1130)|/ki.ɾe.tu.ma.ˈli.un/|grape juice|
+|[kiretuvesumo](elarin.md#L7458)|/ki.ɾe.tu.ve.ˈsu.mo/|grape wine|
+|[kirola](elarin.md#L6328)|/ki.ˈɾo.la/|cutlet|
+|[kishanu](elarin.md#L6107)|/ki.ˈʃa.nu/|pudding|
 |[kisholenaun](elarin.md#L4357)|/ki.ʃo.le.ˈna.un/|frogspawn|
+|[kisunashasothe](elarin.md#L7026)|/ki.su.na.ʃa.ˈso.θe/|bone broth|
 |[kitavo](elarin.md#L656)|/ki.ˈta.vo/|garlic|
+|[kitavokukore](elarin.md#L7242)|/ki.ta.vo.ku.ˈko.ɾe/|garlic marinade|
+|[kitavolavushi](elarin.md#L7219)|/ki.ta.vo.la.ˈvu.ʃi/|garlic mayonnaise|
 |[kitavolenoku](elarin.md#L2591)|/ki.ta.vo.le.ˈno.ku/|garlic sauce|
+|[kitavolevashu](elarin.md#L7197)|/ki.ta.vo.le.ˈva.ʃu/|garlic hummus|
+|[kitavomolu](elarin.md#L7286)|/ki.ta.vo.ˈmo.lu/|garlic salt|
+|[kitavomushana](elarin.md#L7195)|/ki.ta.vo.mu.ˈʃa.na/|garlic dip|
+|[kitavonarin](elarin.md#L7280)|/ki.ta.vo.ˈna.ɾin/|garlic oil|
+|[kitavonolati](elarin.md#L7159)|/ki.ta.vo.no.ˈla.ti/|garlic toast|
 |[kitavotashiro](elarin.md#L1121)|/ki.ta.vo.ta.ˈʃi.ɾo/|garlic butter|
+|[kitavovilash](elarin.md#L7064)|/ki.ta.vo.ˈvi.laʃ/|garlic pasta|
+|[kithishi](elarin.md#L6098)|/ki.ˈθi.ʃi/|caviar|
 |[kitimiel](elarin.md#L4082)|/ki.ti.ˈmi.el/|clover honey|
+|[kivelkevutho](elarin.md#L7224)|/ki.vel.ke.ˈvu.θo/|raspberry vinaigrette|
 |[kivelmaketo](elarin.md#L4037)|/ki.vel.ma.ˈke.to/|raspberry syrup|
+|[kivelmaliun](elarin.md#L7426)|/ki.vel.ma.ˈli.un/|raspberry juice|
+|[kivelmisoka](elarin.md#L7380)|/ki.vel.mi.ˈso.ka/|raspberry sorbet|
+|[kivelnakovu](elarin.md#L7391)|/ki.vel.na.ˈko.vu/|raspberry ice cream|
+|[kivelshatulo](elarin.md#L7335)|/ki.vel.ʃa.ˈtu.lo/|raspberry pie|
+|[kivelsukavil](elarin.md#L7400)|/ki.vel.su.ˈka.vil/|raspberry jam|
+|[kivemo](elarin.md#L6322)|/ki.ˈve.mo/|sprig|
+|[kivinu](elarin.md#L6032)|/ki.ˈvi.nu/|ketchup|
+|[kolama](elarin.md#L6040)|/ko.ˈla.ma/|horseradish|
 |[kolamel](elarin.md#L1676)|/ko.ˈla.mel/|grater|
+|[kolova](elarin.md#L6056)|/ko.ˈlo.va/|guava|
+|[kolula](elarin.md#L6036)|/ko.ˈlu.la/|salsa|
+|[komotha](elarin.md#L6075)|/ko.ˈmo.θa/|tortilla|
 |[konera](elarin.md#L1647)|/ko.ˈne.ɾa/|stew|
 |[konitam](elarin.md#L1656)|/ko.ˈni.tam/|avocado|
+|[konitamkemivo](elarin.md#L7156)|/ko.ni.tam.ke.ˈmi.vo/|avocado sushi|
+|[konitammushana](elarin.md#L7192)|/ko.ni.tam.mu.ˈʃa.na/|avocado dip|
+|[konitamnarin](elarin.md#L7282)|/ko.ni.tam.ˈna.ɾin/|avocado oil|
+|[konitamnolati](elarin.md#L7157)|/ko.ni.tam.no.ˈla.ti/|avocado toast|
+|[konitamsukira](elarin.md#L7130)|/ko.ni.tam.su.ˈki.ɾa/|avocado sandwich|
+|[konitamvarushi](elarin.md#L7111)|/ko.ni.tam.va.ˈɾu.ʃi/|avocado salad|
+|[konuli](elarin.md#L6315)|/ko.ˈnu.li/|topping (food)|
 |[konurnarin](elarin.md#L4078)|/ko.nuɾ.ˈna.ɾin/|rosemary oil|
+|[kosheno](elarin.md#L6126)|/ko.ˈʃe.no/|champagne|
+|[koshenomethuli](elarin.md#L7468)|/ko.ʃe.no.me.ˈθu.li/|champagne cocktail|
+|[koshenorasotem](elarin.md#L7548)|/ko.ʃe.no.ɾa.ˈso.tem/|champagne glass|
+|[kosovi](elarin.md#L6312)|/ko.ˈso.vi/|batter (cooking)|
+|[kosuse](elarin.md#L6038)|/ko.ˈsu.se/|pickle (food)|
+|[kotumu](elarin.md#L6332)|/ko.ˈtu.mu/|decanter|
 |[kovasun](elarin.md#L1037)|/ko.ˈva.sun/|portion|
+|[kukore](elarin.md#L6309)|/ku.ˈko.ɾe/|marinade|
+|[kuline](elarin.md#L6122)|/ku.ˈli.ne/|espresso|
 |[kulorvesumo](elarin.md#L4035)|/ku.loɾ.ve.ˈsu.mo/|mulberry wine|
 |[kuma](elarin.md#L272)|/ˈku.ma/|cook|
 |[kumoleshivu](elarin.md#L4467)|/ku.mo.le.ˈʃi.vu/|clay jug|
 |[kumona](elarin.md#L1678)|/ku.ˈmo.na/|microwave (oven)|
+|[kunonu](elarin.md#L6097)|/ku.ˈno.nu/|lobster|
+|[kurala](elarin.md#L6333)|/ku.ˈɾa.la/|carafe|
+|[kuroliri](elarin.md#L7319)|/ku.ɾo.ˈli.ɾi/|walnut cake|
+|[kurolisuvu](elarin.md#L7215)|/ku.ɾo.li.ˈsu.vu/|walnut pesto|
 |[kuronarin](elarin.md#L4029)|/ku.ɾo.ˈna.ɾin/|walnut oil|
+|[kurosha](elarin.md#L6060)|/ku.ˈɾo.ʃa/|marmalade|
+|[kurotho](elarin.md#L6008)|/ku.ˈɾo.θo/|asparagus|
+|[kurotholumashe](elarin.md#L7045)|/ku.ɾo.θo.lu.ˈma.ʃe/|asparagus risotto|
+|[kusasho](elarin.md#L6114)|/ku.ˈsa.ʃo/|muffin|
+|[kusashokosovi](elarin.md#L7263)|/ku.sa.ʃo.ko.ˈso.vi/|muffin batter|
 |[kushalnarin](elarin.md#L5473)|/ku.ʃal.ˈna.ɾin/|lantern oil|
+|[kutavo](elarin.md#L6055)|/ku.ˈta.vo/|mandarin (fruit)|
+|[kutheku](elarin.md#L6076)|/ku.ˈθe.ku/|pita|
+|[kutota](elarin.md#L6119)|/ku.ˈto.ta/|mousse (dessert)|
+|[kutuva](elarin.md#L6313)|/ku.ˈtu.va/|glaze (food)|
+|[kuvasho](elarin.md#L6079)|/ku.ˈva.ʃo/|dumpling|
 |[lakime](elarin.md#L1654)|/la.ˈki.me/|bell pepper|
+|[lakimelevashu](elarin.md#L7198)|/la.ki.me.le.ˈva.ʃu/|bell pepper hummus|
+|[laleti](elarin.md#L6111)|/la.ˈle.ti/|marshmallow|
+|[lamoka](elarin.md#L6131)|/la.ˈmo.ka/|liqueur|
+|[lamoshe](elarin.md#L6013)|/la.ˈmo.ʃe/|radicchio|
 |[laniso](elarin.md#L1664)|/la.ˈni.so/|pinch (amount)|
+|[lanole](elarin.md#L6073)|/la.ˈno.le/|croissant|
+|[lanolekatemu](elarin.md#L7267)|/la.no.le.ka.ˈte.mu/|croissant dough|
 |[larinlirun](elarin.md#L1193)|/la.ɾin.ˈli.ɾun/|school lunch|
+|[lashame](elarin.md#L6103)|/la.ˈʃa.me/|parmesan|
+|[lashasi](elarin.md#L6042)|/la.ˈʃa.si/|miso|
+|[lashusu](elarin.md#L6052)|/la.ˈʃu.su/|papaya|
 |[lasi](elarin.md#L249)|/ˈla.si/|vegetable|
 |[lasikonera](elarin.md#L2596)|/la.si.ko.ˈne.ɾa/|vegetable stew|
+|[lasilomeku](elarin.md#L7100)|/la.si.lo.ˈme.ku/|vegetable kebab|
+|[lasilonare](elarin.md#L7142)|/la.si.lo.ˈna.ɾe/|vegetable pizza|
+|[lasimareshi](elarin.md#L7095)|/la.si.ma.ˈɾe.ʃi/|vegetable lasagna|
+|[lasimimulo](elarin.md#L7985)|/la.si.mi.ˈmu.lo/|vegetable platter|
+|[lasimusheko](elarin.md#L7038)|/la.si.mu.ˈʃe.ko/|vegetable curry|
+|[lasimutini](elarin.md#L7147)|/la.si.mu.ˈti.ni/|vegetable burger|
 |[lasishasothe](elarin.md#L4638)|/la.si.ʃa.ˈso.θe/|vegetable broth|
 |[lasisukira](elarin.md#L2607)|/la.si.su.ˈki.ɾa/|vegetable sandwich|
+|[lasulo](elarin.md#L6020)|/la.ˈsu.lo/|cilantro|
 |[lathen](elarin.md#L667)|/ˈla.θen/|cookie · biscuit (sweet)|
+|[lathenkatemu](elarin.md#L7265)|/la.θen.ka.ˈte.mu/|cookie dough|
 |[lathisho](elarin.md#L1659)|/la.ˈθi.ʃo/|eggplant · aubergine|
 |[latortavi](elarin.md#L4091)|/la.toɾ.ˈta.vi/|sage tea|
+|[laveto](elarin.md#L6010)|/la.ˈve.to/|okra|
+|[lavetokonera](elarin.md#L7022)|/la.ve.to.ko.ˈne.ɾa/|okra stew|
+|[lavushi](elarin.md#L6033)|/la.ˈvu.ʃi/|mayonnaise|
+|[lekini](elarin.md#L6305)|/le.ˈki.ni/|brunch|
+|[lekinisevikon](elarin.md#L7993)|/le.ki.ni.se.ˈvi.kon/|brunch menu|
+|[lelalamoka](elarin.md#L7463)|/le.la.la.ˈmo.ka/|almond liqueur|
+|[lelalanole](elarin.md#L7359)|/le.la.la.ˈno.le/|almond croissant|
+|[lelalathen](elarin.md#L7342)|/le.la.ˈla.θen/|almond cookie|
 |[lelalima](elarin.md#L4028)|/le.la.ˈli.ma/|almond milk|
 |[lelaliri](elarin.md#L4621)|/le.la.ˈli.ɾi/|almond cake|
 |[lelameluko](elarin.md#L4609)|/le.la.me.ˈlu.ko/|almond flour|
+|[lelamirura](elarin.md#L7253)|/le.la.mi.ˈɾu.ɾa/|almond filling|
+|[lelamishoke](elarin.md#L7340)|/le.la.mi.ˈʃo.ke/|almond tart|
 |[lelanarin](elarin.md#L4079)|/le.la.ˈna.ɾin/|almond oil|
+|[lelatashiro](elarin.md#L7288)|/le.la.ta.ˈʃi.ɾo/|almond butter|
+|[lelola](elarin.md#L6039)|/le.ˈlo.la/|relish (condiment)|
+|[lelone](elarin.md#L6065)|/le.ˈlo.ne/|quinoa|
+|[lelonemiruli](elarin.md#L7059)|/le.lo.ne.mi.ˈɾu.li/|quinoa porridge|
+|[lelonevarushi](elarin.md#L7118)|/le.lo.ne.va.ˈɾu.ʃi/|quinoa salad|
 |[lemosashiron](elarin.md#L4245)|/le.mo.sa.ˈʃi.ɾon/|dewdrop|
+|[lemusha](elarin.md#L6327)|/le.ˈmu.ʃa/|fillet|
+|[lemuva](elarin.md#L6311)|/le.ˈmu.va/|crust|
 |[lenaun](elarin.md#L253)|/le.ˈna.un/|egg|
+|[lenaunkathelo](elarin.md#L7372)|/le.na.un.ka.ˈθe.lo/|egg custard|
+|[lenaunmusheko](elarin.md#L7040)|/le.na.un.mu.ˈʃe.ko/|egg curry|
 |[lenaunnumiko](elarin.md#L2610)|/le.na.un.nu.ˈmi.ko/|egg noodle|
+|[lenaunshisathu](elarin.md#L7543)|/le.na.un.ʃi.ˈsa.θu/|egg carton|
 |[lenaunsukira](elarin.md#L1124)|/le.na.un.su.ˈki.ɾa/|egg sandwich|
 |[lenaunvarushi](elarin.md#L1802)|/le.na.un.va.ˈɾu.ʃi/|egg salad|
 |[lenoku](elarin.md#L658)|/le.ˈno.ku/|sauce|
+|[lenokuvinasel](elarin.md#L7518)|/le.no.ku.vi.ˈna.sel/|sauce ladle|
+|[lerithe](elarin.md#L6012)|/le.ˈɾi.θe/|chard|
 |[leshalsukavil](elarin.md#L4040)|/le.ʃal.su.ˈka.vil/|currant jelly|
 |[leshivu](elarin.md#L1672)|/le.ˈʃi.vu/|jug · pitcher (container)|
 |[leshulenoku](elarin.md#L4635)|/le.ʃu.le.ˈno.ku/|fig sauce|
 |[leshusukavil](elarin.md#L4031)|/le.ʃu.su.ˈka.vil/|fig preserves|
+|[lesuvu](elarin.md#L6062)|/le.ˈsu.vu/|pistachio|
+|[lesuvunakovu](elarin.md#L7386)|/le.su.vu.na.ˈko.vu/|pistachio ice cream|
+|[letevu](elarin.md#L6109)|/le.ˈte.vu/|caramel|
+|[letevukishanu](elarin.md#L7371)|/le.te.vu.ki.ˈʃa.nu/|caramel pudding|
+|[letevukonuli](elarin.md#L7259)|/le.te.vu.ko.ˈnu.li/|caramel topping|
+|[letevulenoku](elarin.md#L7231)|/le.te.vu.le.ˈno.ku/|caramel sauce|
+|[letevumaketo](elarin.md#L7303)|/le.te.vu.ma.ˈke.to/|caramel syrup|
+|[letevumovatim](elarin.md#L7410)|/le.te.vu.mo.ˈva.tim/|caramel candy|
+|[letevunakovu](elarin.md#L7385)|/le.te.vu.na.ˈko.vu/|caramel ice cream|
+|[lethemi](elarin.md#L6028)|/le.ˈθe.mi/|cardamom|
+|[lethimu](elarin.md#L6093)|/le.ˈθi.mu/|sardine|
+|[letutha](elarin.md#L6102)|/le.ˈtu.θa/|cheddar|
+|[levashu](elarin.md#L6035)|/le.ˈva.ʃu/|hummus|
+|[likiru](elarin.md#L6023)|/li.ˈki.ɾu/|coriander seed|
+|[likoso](elarin.md#L6090)|/li.ˈko.so/|salami|
+|[likososukira](elarin.md#L7127)|/li.ko.so.su.ˈki.ɾa/|salami sandwich|
+|[likoto](elarin.md#L6070)|/li.ˈko.to/|granola|
 |[lilellenaun](elarin.md#L4358)|/li.lel.le.ˈna.un/|butterfly egg|
 |[lima](elarin.md#L244)|/ˈli.ma/|milk|
 |[limakavi](elarin.md#L2583)|/li.ma.ˈka.vi/|coffee with milk|
+|[limale](elarin.md#L6100)|/li.ˈma.le/|curd|
 |[limaleshivu](elarin.md#L2557)|/li.ma.le.ˈʃi.vu/|milk jug|
+|[limasaiarun](elarin.md#L7300)|/li.ma.sai̯.ˈa.ɾun/|milk sugar|
 |[limashisathu](elarin.md#L2558)|/li.ma.ʃi.ˈsa.θu/|milk carton|
 |[limatavi](elarin.md#L773)|/li.ma.ˈta.vi/|milk tea|
+|[limatemoku](elarin.md#L7412)|/li.ma.te.ˈmo.ku/|milk chocolate|
 |[limumeluko](elarin.md#L4604)|/li.mu.me.ˈlu.ko/|rye flour|
 |[linimeni](elarin.md#L1173)|/li.ni.ˈme.ni/|baby food|
 |[lininarin](elarin.md#L2677)|/li.ni.ˈna.ɾin/|baby oil|
 |[linonnarin](elarin.md#L4021)|/li.non.ˈna.ɾin/|cedar oil|
 |[liraentori](elarin.md#L1144)|/li.ɾa.en.ˈto.ɾi/|river fish|
 |[liri](elarin.md#L265)|/ˈli.ɾi/|cake|
+|[lirikosovi](elarin.md#L7262)|/li.ɾi.ko.ˈso.vi/|cake batter|
+|[lirimimulo](elarin.md#L7571)|/li.ɾi.mi.ˈmu.lo/|cake platter|
 |[lirun](elarin.md#L242)|/ˈli.ɾun/|lunch|
+|[lirunmisike](elarin.md#L7941)|/li.ɾun.mi.ˈsi.ke/|lunch buffet|
+|[lirunsevikon](elarin.md#L7956)|/li.ɾun.se.ˈvi.kon/|lunch menu|
+|[lishaki](elarin.md#L6024)|/li.ˈʃa.ki/|cumin|
 |[lishatulima](elarin.md#L4387)|/li.ʃa.tu.ˈli.ma/|sheep’s milk|
 |[lishatusilu](elarin.md#L4384)|/li.ʃa.tu.ˈsi.lu/|sheep’s milk cheese|
+|[lisheta](elarin.md#L6118)|/li.ˈʃe.ta/|icing|
+|[lisuva](elarin.md#L6127)|/li.ˈsu.va/|rum|
+|[lisuvamethuli](elarin.md#L7464)|/li.su.va.me.ˈθu.li/|rum cocktail|
+|[lisuvu](elarin.md#L6034)|/li.ˈsu.vu/|pesto|
+|[lisuvuvilash](elarin.md#L7060)|/li.su.vu.ˈvi.laʃ/|pesto pasta|
+|[litane](elarin.md#L6129)|/li.ˈta.ne/|whiskey|
+|[litanekotumu](elarin.md#L7566)|/li.ta.ne.ko.ˈtu.mu/|whiskey decanter|
+|[litasha](elarin.md#L6051)|/li.ˈta.ʃa/|coconut|
+|[litashakenuro](elarin.md#L7296)|/li.ta.ʃa.ke.ˈnu.ɾo/|coconut cream|
+|[litashalathen](elarin.md#L7346)|/li.ta.ʃa.ˈla.θen/|coconut cookie|
+|[litashalenoku](elarin.md#L7236)|/li.ta.ʃa.le.ˈno.ku/|coconut sauce|
+|[litashalima](elarin.md#L7292)|/li.ta.ʃa.ˈli.ma/|coconut milk|
+|[litashaliri](elarin.md#L7315)|/li.ta.ʃa.ˈli.ɾi/|coconut cake|
+|[litashamaliun](elarin.md#L7422)|/li.ta.ʃa.ma.ˈli.un/|coconut juice|
+|[litashameluko](elarin.md#L7273)|/li.ta.ʃa.me.ˈlu.ko/|coconut flour|
+|[litashamisoka](elarin.md#L7383)|/li.ta.ʃa.mi.ˈso.ka/|coconut sorbet|
+|[litashamusheko](elarin.md#L7035)|/li.ta.ʃa.mu.ˈʃe.ko/|coconut curry|
+|[litashanakovu](elarin.md#L7389)|/li.ta.ʃa.na.ˈko.vu/|coconut ice cream|
+|[litashanarin](elarin.md#L7281)|/li.ta.ʃa.ˈna.ɾin/|coconut oil|
+|[litashasaiarun](elarin.md#L7298)|/li.ta.ʃa.sai̯.ˈa.ɾun/|coconut sugar|
+|[litashashatulo](elarin.md#L7331)|/li.ta.ʃa.ʃa.ˈtu.lo/|coconut pie|
+|[litashausalo](elarin.md#L7396)|/li.ta.ʃa.u.ˈsa.lo/|coconut yogurt|
+|[litenulekini](elarin.md#L7939)|/li.te.nu.le.ˈki.ni/|birthday brunch|
+|[litenuliri](elarin.md#L7322)|/li.te.nu.ˈli.ɾi/|birthday cake|
+|[livema](elarin.md#L6083)|/li.ˈve.ma/|omelet|
+|[livesu](elarin.md#L6003)|/li.ˈve.su/|beetroot|
+|[livesulevashu](elarin.md#L7196)|/li.ve.su.le.ˈva.ʃu/|beetroot hummus|
+|[livesumaliun](elarin.md#L7423)|/li.ve.su.ma.ˈli.un/|beetroot juice|
+|[livesuvarushi](elarin.md#L7106)|/li.ve.su.va.ˈɾu.ʃi/|beetroot salad|
+|[lokaki](elarin.md#L6017)|/lo.ˈka.ki/|scallion|
+|[lokashi](elarin.md#L6330)|/lo.ˈka.ʃi/|drumstick (meat)|
 |[lokinkara](elarin.md#L4393)|/lo.kin.ˈka.ɾa/|wild boar meat|
+|[lomeku](elarin.md#L6085)|/lo.ˈme.ku/|kebab|
+|[lonare](elarin.md#L6077)|/lo.ˈna.ɾe/|pizza|
+|[lonarekatemu](elarin.md#L7264)|/lo.na.ɾe.ka.ˈte.mu/|pizza dough|
+|[lonarelemuva](elarin.md#L7270)|/lo.na.ɾe.le.ˈmu.va/|pizza crust|
 |[lonortavi](elarin.md#L4092)|/lo.noɾ.ˈta.vi/|fennel tea|
+|[lonusa](elarin.md#L6030)|/lo.ˈnu.sa/|vanilla|
+|[lonusakathelo](elarin.md#L7373)|/lo.nu.sa.ka.ˈθe.lo/|vanilla custard|
+|[lonusakavi](elarin.md#L7451)|/lo.nu.sa.ˈka.vi/|vanilla coffee|
+|[lonusakishanu](elarin.md#L7370)|/lo.nu.sa.ki.ˈʃa.nu/|vanilla pudding|
+|[lonusalenoku](elarin.md#L7233)|/lo.nu.sa.le.ˈno.ku/|vanilla sauce|
+|[lonusamaketo](elarin.md#L7304)|/lo.nu.sa.ma.ˈke.to/|vanilla syrup|
+|[lonusanakovu](elarin.md#L7384)|/lo.nu.sa.na.ˈko.vu/|vanilla ice cream|
+|[lonusasaiarun](elarin.md#L7301)|/lo.nu.sa.sai̯.ˈa.ɾun/|vanilla sugar|
+|[lonusausalo](elarin.md#L7395)|/lo.nu.sa.u.ˈsa.lo/|vanilla yogurt|
+|[loramu](elarin.md#L6026)|/lo.ˈɾa.mu/|paprika|
+|[lorivu](elarin.md#L6089)|/lo.ˈɾi.vu/|ham|
+|[lorivulanole](elarin.md#L7361)|/lo.ɾi.vu.la.ˈno.le/|ham croissant|
+|[lorivulivema](elarin.md#L7080)|/lo.ɾi.vu.li.ˈve.ma/|ham omelet|
+|[lorivulonare](elarin.md#L7135)|/lo.ɾi.vu.lo.ˈna.ɾe/|ham pizza|
+|[lorivusukira](elarin.md#L7124)|/lo.ɾi.vu.su.ˈki.ɾa/|ham sandwich|
 |[lorushi](elarin.md#L1035)|/lo.ˈɾu.ʃi/|recipe|
+|[losalemusha](elarin.md#L7170)|/lo.sa.le.ˈmu.ʃa/|trout fillet|
+|[losethi](elarin.md#L6061)|/lo.ˈse.θi/|cashew|
+|[losethilima](elarin.md#L7295)|/lo.se.θi.ˈli.ma/|cashew milk|
+|[losethitashiro](elarin.md#L7289)|/lo.se.θi.ta.ˈʃi.ɾo/|cashew butter|
 |[lothamu](elarin.md#L1056)|/lo.ˈθa.mu/|strawberry|
+|[lothamukutota](elarin.md#L7377)|/lo.θa.mu.ku.ˈto.ta/|strawberry mousse|
+|[lothamumaketo](elarin.md#L7309)|/lo.θa.mu.ma.ˈke.to/|strawberry syrup|
 |[lothamumaliun](elarin.md#L2584)|/lo.θa.mu.ma.ˈli.un/|strawberry juice|
+|[lothamumonivo](elarin.md#L7432)|/lo.θa.mu.mo.ˈni.vo/|strawberry smoothie|
 |[lothamunakovu](elarin.md#L2575)|/lo.θa.mu.na.ˈko.vu/|strawberry ice cream|
+|[lothamushatulo](elarin.md#L7334)|/lo.θa.mu.ʃa.ˈtu.lo/|strawberry pie|
 |[lothamusukavil](elarin.md#L1789)|/lo.θa.mu.su.ˈka.vil/|strawberry jam|
 |[lothamuusalo](elarin.md#L1809)|/lo.θa.mu.u.ˈsa.lo/|strawberry yogurt|
 |[lothikum](elarin.md#L1048)|/lo.ˈθi.kum/|broccoli|
+|[lothikumvarushi](elarin.md#L7112)|/lo.θi.kum.va.ˈɾu.ʃi/|broccoli salad|
+|[lothive](elarin.md#L6329)|/lo.ˈθi.ve/|steak|
+|[lothuse](elarin.md#L6018)|/lo.ˈθu.se/|shallot|
+|[lotiso](elarin.md#L6068)|/lo.ˈti.so/|starch|
+|[lukathi](elarin.md#L6074)|/lu.ˈka.θi/|pretzel|
+|[luketho](elarin.md#L6317)|/lu.ˈke.θo/|pulp (fruit)|
 |[luki](elarin.md#L260)|/ˈlu.ki/|onion|
+|[lukikikema](elarin.md#L7205)|/lu.ki.ki.ˈke.ma/|onion chutney|
+|[lukilenoku](elarin.md#L7237)|/lu.ki.le.ˈno.ku/|onion sauce|
+|[lukilivema](elarin.md#L7082)|/lu.ki.li.ˈve.ma/|onion omelet|
+|[lukimushana](elarin.md#L7193)|/lu.ki.mu.ˈʃa.na/|onion dip|
+|[lukivarushi](elarin.md#L7122)|/lu.ki.va.ˈɾu.ʃi/|onion salad|
+|[lulenkusasho](elarin.md#L7350)|/lu.len.ku.ˈsa.ʃo/|blueberry muffin|
 |[lulenshatulo](elarin.md#L4038)|/lu.len.ʃa.ˈtu.lo/|blueberry pie|
+|[lulensheliral](elarin.md#L7363)|/lu.len.ʃe.ˈli.ɾal/|blueberry pancake|
+|[lulensukavil](elarin.md#L7401)|/lu.len.su.ˈka.vil/|blueberry jam|
+|[lulenusalo](elarin.md#L7397)|/lu.le.nu.ˈsa.lo/|blueberry yogurt|
+|[lulevo](elarin.md#L6108)|/lu.ˈle.vo/|gelatin|
+|[lumashe](elarin.md#L6082)|/lu.ˈma.ʃe/|risotto|
 |[lume](elarin.md#L268)|/ˈlu.me/|hot|
+|[lunuthu](elarin.md#L6325)|/lu.ˈnu.θu/|loaf|
+|[lushusho](elarin.md#L6043)|/lu.ˈʃu.ʃo/|tahini|
 |[lusushatulo](elarin.md#L4626)|/lu.su.ʃa.ˈtu.lo/|blackberry pie|
 |[lususukavil](elarin.md#L4036)|/lu.su.su.ˈka.vil/|blackberry jam|
+|[lutanunarin](elarin.md#L7853)|/lu.ta.nu.ˈna.ɾin/|beard oil|
+|[luteshe](elarin.md#L6067)|/lu.ˈte.ʃe/|semolina|
+|[luteshemeluko](elarin.md#L7276)|/lu.te.ʃe.me.ˈlu.ko/|semolina flour|
+|[luteshemiruli](elarin.md#L7058)|/lu.te.ʃe.mi.ˈɾu.li/|semolina porridge|
 |[luthelmaliun](elarin.md#L4034)|/lu.θel.ma.ˈli.un/|pomegranate juice|
+|[lutheto](elarin.md#L6063)|/lu.ˈθe.to/|pecan|
+|[luthetoshatulo](elarin.md#L7332)|/lu.θe.to.ʃa.ˈtu.lo/|pecan pie|
+|[luthita](elarin.md#L6064)|/lu.ˈθi.ta/|soybean|
+|[luthitalenoku](elarin.md#L7225)|/lu.θi.ta.le.ˈno.ku/|soy sauce|
+|[luthitalima](elarin.md#L7294)|/lu.θi.ta.ˈli.ma/|soy milk|
+|[luthitameluko](elarin.md#L7275)|/lu.θi.ta.me.ˈlu.ko/|soy flour|
+|[luthitanarin](elarin.md#L7283)|/lu.θi.ta.ˈna.ɾin/|soybean oil|
+|[luveku](elarin.md#L6066)|/lu.ˈve.ku/|couscous|
+|[luvekuvarushi](elarin.md#L7119)|/lu.ve.ku.va.ˈɾu.ʃi/|couscous salad|
 |[luvenmaketo](elarin.md#L4026)|/lu.ven.ma.ˈke.to/|maple syrup|
 |[luvomaketo](elarin.md#L4095)|/lu.vo.ma.ˈke.to/|elderflower syrup|
 |[luvovesumo](elarin.md#L4041)|/lu.vo.ve.ˈsu.mo/|elderberry wine|
 |[luvurmeluko](elarin.md#L4608)|/lu.vuɾ.me.ˈlu.ko/|millet flour|
+|[luvurmiruli](elarin.md#L7054)|/lu.vuɾ.mi.ˈɾu.li/|millet porridge|
 |[maketo](elarin.md#L1642)|/ma.ˈke.to/|syrup|
+|[makumi](elarin.md#L6004)|/ma.ˈku.mi/|turnip|
 |[malen](elarin.md#L267)|/ˈma.len/|sour|
+|[maleso](elarin.md#L6104)|/ma.ˈle.so/|feta|
 |[maliun](elarin.md#L247)|/ma.ˈli.un/|juice|
+|[maliunleshivu](elarin.md#L7526)|/ma.li.un.le.ˈʃi.vu/|juice jug|
+|[maliunrasotem](elarin.md#L7546)|/ma.li.un.ɾa.ˈso.tem/|juice glass|
+|[maliunshisathu](elarin.md#L7542)|/ma.li.un.ʃi.ˈsa.θu/|juice carton|
+|[malukikema](elarin.md#L7206)|/ma.lu.ki.ˈke.ma/|apple chutney|
+|[malukusasho](elarin.md#L7355)|/ma.lu.ku.ˈsa.ʃo/|apple muffin|
+|[malukuvasho](elarin.md#L7076)|/ma.lu.ku.ˈva.ʃo/|apple dumpling|
 |[malulenoku](elarin.md#L2590)|/ma.lu.le.ˈno.ku/|applesauce|
 |[maluliri](elarin.md#L776)|/ma.lu.ˈli.ɾi/|apple cake|
 |[malumaliun](elarin.md#L771)|/ma.lu.ma.ˈli.un/|apple juice|
+|[malumikoto](elarin.md#L7454)|/ma.lu.mi.ˈko.to/|apple cider|
+|[malumirura](elarin.md#L7248)|/ma.lu.mi.ˈɾu.ɾa/|apple filling|
+|[malumishoke](elarin.md#L7336)|/ma.lu.mi.ˈʃo.ke/|apple tart|
 |[malushatulo](elarin.md#L2572)|/ma.lu.ʃa.ˈtu.lo/|apple pie|
+|[malusukavil](elarin.md#L7402)|/ma.lu.su.ˈka.vil/|apple jam|
+|[malutavi](elarin.md#L7446)|/ma.lu.ˈta.vi/|apple tea|
 |[maluvelashil](elarin.md#L1790)|/ma.lu.ve.ˈla.ʃil/|apple cider vinegar|
 |[maluvesumo](elarin.md#L4647)|/ma.lu.ve.ˈsu.mo/|apple wine|
+|[mamelo](elarin.md#L6005)|/ma.ˈme.lo/|parsnip|
+|[mamemi](elarin.md#L6029)|/ma.ˈme.mi/|nutmeg|
+|[mamemikolamel](elarin.md#L7522)|/ma.me.mi.ko.ˈla.mel/|nutmeg grater|
+|[mameshu](elarin.md#L6041)|/ma.ˈme.ʃu/|caper|
+|[mamoto](elarin.md#L6334)|/ma.ˈmo.to/|tureen|
+|[manishi](elarin.md#L6014)|/ma.ˈni.ʃi/|endive|
 |[marai](elarin.md#L248)|/ˈma.ɾai̯/|fruit|
+|[maraikonuli](elarin.md#L7257)|/ma.ɾai̯.ko.ˈnu.li/|fruit topping|
+|[marailiri](elarin.md#L7317)|/ma.ɾai̯.ˈli.ɾi/|fruitcake|
+|[maraimaketo](elarin.md#L7307)|/ma.ɾai̯.ma.ˈke.to/|fruit syrup|
+|[maraimethuli](elarin.md#L7467)|/ma.ɾai̯.me.ˈθu.li/|fruit cocktail|
+|[maraimimulo](elarin.md#L7186)|/ma.ɾai̯.mi.ˈmu.lo/|fruit platter|
+|[maraimishoke](elarin.md#L7338)|/ma.ɾai̯.mi.ˈʃo.ke/|fruit tart|
+|[maraimovatim](elarin.md#L7408)|/ma.ɾai̯.mo.ˈva.tim/|fruit candy|
+|[maraisaiarun](elarin.md#L7299)|/ma.ɾai̯.sai̯.ˈa.ɾun/|fruit sugar|
+|[maraiusalo](elarin.md#L7398)|/ma.ɾai̯.u.ˈsa.lo/|fruit yogurt|
 |[maraivarushi](elarin.md#L1123)|/ma.ɾai̯.va.ˈɾu.ʃi/|fruit salad|
+|[mareshi](elarin.md#L6087)|/ma.ˈɾe.ʃi/|lasagna|
 |[marosum](elarin.md#L1640)|/ma.ˈɾo.sum/|pastry|
+|[marosumkatemu](elarin.md#L7268)|/ma.ɾo.sum.ka.ˈte.mu/|pastry dough|
 |[marusi](elarin.md#L1662)|/ma.ˈɾu.si/|piece|
+|[masenmuthike](elarin.md#L7218)|/ma.sen.mu.ˈθi.ke/|whole grain mustard|
+|[mashashu](elarin.md#L6308)|/ma.ˈʃa.ʃu/|garnish (food)|
+|[mashite](elarin.md#L6094)|/ma.ˈʃi.te/|anchovy|
 |[mathesu](elarin.md#L1043)|/ma.ˈθe.su/|ginger (spice)|
+|[mathesukimimu](elarin.md#L7438)|/ma.θe.su.ki.ˈmi.mu/|ginger soda|
 |[mathesulathen](elarin.md#L1808)|/ma.θe.su.ˈla.θen/|ginger cookie|
+|[mathesumaketo](elarin.md#L7306)|/ma.θe.su.ma.ˈke.to/|ginger syrup|
+|[mathesumovatim](elarin.md#L7411)|/ma.θe.su.mo.ˈva.tim/|ginger candy|
 |[mathesutavi](elarin.md#L1812)|/ma.θe.su.ˈta.vi/|ginger tea|
+|[mathotho](elarin.md#L6016)|/ma.ˈθo.θo/|arugula|
+|[mathunu](elarin.md#L6324)|/ma.ˈθu.nu/|scoop (portion)|
+|[mavime](elarin.md#L6084)|/ma.ˈvi.me/|casserole (food)|
+|[mekethi](elarin.md#L6095)|/me.ˈke.θi/|squid|
+|[melesha](elarin.md#L6006)|/me.ˈle.ʃa/|squash (vegetable)|
+|[meleshamavime](elarin.md#L7092)|/me.le.ʃa.ma.ˈvi.me/|squash casserole|
 |[meli](elarin.md#L261)|/ˈme.li/|tomato|
+|[melikikema](elarin.md#L7204)|/me.li.ki.ˈke.ma/|tomato chutney|
+|[melikolula](elarin.md#L7200)|/me.li.ko.ˈlu.la/|tomato salsa|
+|[melikonera](elarin.md#L7017)|/me.li.ko.ˈne.ɾa/|tomato stew|
+|[melilelola](elarin.md#L7213)|/me.li.le.ˈlo.la/|tomato relish|
 |[melilenoku](elarin.md#L1120)|/me.li.le.ˈno.ku/|tomato sauce|
+|[melilivema](elarin.md#L7083)|/me.li.li.ˈve.ma/|tomato omelet|
+|[melilonare](elarin.md#L7140)|/me.li.lo.ˈna.ɾe/|tomato pizza|
 |[melimaliun](elarin.md#L2585)|/me.li.ma.ˈli.un/|tomato juice|
+|[melisukira](elarin.md#L7129)|/me.li.su.ˈki.ɾa/|tomato sandwich|
 |[melivarushi](elarin.md#L2603)|/me.li.va.ˈɾu.ʃi/|tomato salad|
+|[melivilash](elarin.md#L7066)|/me.li.ˈvi.laʃ/|tomato pasta|
 |[melothin](elarin.md#L1637)|/me.ˈlo.θin/|cereal (breakfast)|
 |[meluko](elarin.md#L646)|/me.ˈlu.ko/|flour|
+|[memoro](elarin.md#L6091)|/me.ˈmo.ɾo/|tuna|
+|[memorokemivo](elarin.md#L7153)|/me.mo.ɾo.ke.ˈmi.vo/|tuna sushi|
+|[memorolemusha](elarin.md#L7169)|/me.mo.ɾo.le.ˈmu.ʃa/|tuna fillet|
+|[memorolothive](elarin.md#L7179)|/me.mo.ɾo.lo.ˈθi.ve/|tuna steak|
+|[memoromavime](elarin.md#L7086)|/me.mo.ɾo.ma.ˈvi.me/|tuna casserole|
+|[memorosukira](elarin.md#L7123)|/me.mo.ɾo.su.ˈki.ɾa/|tuna sandwich|
+|[memorovarushi](elarin.md#L7102)|/me.mo.ɾo.va.ˈɾu.ʃi/|tuna salad|
+|[memorovilash](elarin.md#L7065)|/me.mo.ɾo.ˈvi.laʃ/|tuna pasta|
+|[memula](elarin.md#L6007)|/me.ˈmu.la/|cauliflower|
+|[memulalothive](elarin.md#L7181)|/me.mu.la.lo.ˈθi.ve/|cauliflower steak|
 |[menati](elarin.md#L1666)|/me.ˈna.ti/|sip (noun)|
+|[menemo](elarin.md#L6130)|/me.ˈne.mo/|vodka|
+|[menemomethuli](elarin.md#L7466)|/me.ne.mo.me.ˈθu.li/|vodka cocktail|
 |[meni](elarin.md#L239)|/ˈme.ni/|food|
+|[menithu](elarin.md#L6019)|/me.ˈni.θu/|gingerbread|
+|[mesusa](elarin.md#L6021)|/me.ˈsu.sa/|oregano|
 |[metanlenaun](elarin.md#L4356)|/me.tan.le.ˈna.un/|turtle egg|
+|[metheshi](elarin.md#L6025)|/me.ˈθe.ʃi/|turmeric|
+|[methuli](elarin.md#L6125)|/me.ˈθu.li/|cocktail|
+|[methulirasotem](elarin.md#L7547)|/me.θu.li.ɾa.ˈso.tem/|cocktail glass|
+|[metushu](elarin.md#L6116)|/me.ˈtu.ʃu/|brownie|
 |[mevasi](elarin.md#L1645)|/me.ˈva.si/|cracker (food)|
+|[mevote](elarin.md#L6057)|/me.ˈvo.te/|lychee|
 |[miaumeni](elarin.md#L1876)|/mi.a.u.ˈme.ni/|cat food|
 |[miel](elarin.md#L257)|/ˈmi.el/|honey|
+|[mielkutuva](elarin.md#L7246)|/mi.el.ku.ˈtu.va/|honey glaze|
 |[mielliri](elarin.md#L779)|/mi.el.ˈli.ɾi/|honey cake|
+|[mielmovatim](elarin.md#L7409)|/mi.el.mo.ˈva.tim/|honey candy|
+|[mielmuthike](elarin.md#L7217)|/mi.el.mu.ˈθi.ke/|honey mustard|
+|[mieltavi](elarin.md#L7448)|/mi.el.ˈta.vi/|honey tea|
+|[mikima](elarin.md#L6009)|/mi.ˈki.ma/|artichoke|
+|[mikini](elarin.md#L6112)|/mi.ˈki.ni/|fudge|
+|[mikoto](elarin.md#L6124)|/mi.ˈko.to/|cider|
+|[mikuni](elarin.md#L6319)|/mi.ˈku.ni/|rind|
 |[milaen](elarin.md#L270)|/mi.ˈla.en/|hungry|
+|[milole](elarin.md#L6307)|/mi.ˈlo.le/|appetizer|
+|[milolemimulo](elarin.md#L7982)|/mi.lo.le.mi.ˈmu.lo/|appetizer platter|
 |[milunmiel](elarin.md#L4081)|/mi.lun.ˈmi.el/|thyme honey|
 |[miluntavi](elarin.md#L4090)|/mi.lun.ˈta.vi/|thyme tea|
+|[mimate](elarin.md#L6110)|/mi.ˈma.te/|cocoa|
+|[mimatekavuthi](elarin.md#L7552)|/mi.ma.te.ka.ˈvu.θi/|cocoa mug|
+|[mimatetashiro](elarin.md#L7291)|/mi.ma.te.ta.ˈʃi.ɾo/|cocoa butter|
+|[mimulo](elarin.md#L6331)|/mi.ˈmu.lo/|platter|
+|[miraiarlonaenarin](elarin.md#L7278)|/mi.ɾai̯.aɾ.lo.na.e.ˈna.ɾin/|sunflower oil|
+|[miraiarlonaetashiro](elarin.md#L7290)|/mi.ɾai̯.aɾ.lo.na.e.ta.ˈʃi.ɾo/|sunflower seed butter|
 |[mirasevikon](elarin.md#L2680)|/mi.ɾa.se.ˈvi.kon/|children's menu|
+|[mireka](elarin.md#L6092)|/mi.ˈɾe.ka/|cod|
+|[mirekalemusha](elarin.md#L7168)|/mi.ɾe.ka.le.ˈmu.ʃa/|cod fillet|
+|[miriatemoku](elarin.md#L7413)|/mi.ɾi.a.te.ˈmo.ku/|white chocolate|
+|[miriavesumo](elarin.md#L7457)|/mi.ɾi.a.ve.ˈsu.mo/|white wine|
 |[miroka](elarin.md#L1052)|/mi.ˈɾo.ka/|peach|
+|[mirokamaliun](elarin.md#L7421)|/mi.ɾo.ka.ma.ˈli.un/|peach juice|
 |[mirokashatulo](elarin.md#L4625)|/mi.ɾo.ka.ʃa.ˈtu.lo/|peach pie|
 |[mirokasukavil](elarin.md#L2587)|/mi.ɾo.ka.su.ˈka.vil/|peach jam|
+|[mirokatavi](elarin.md#L7447)|/mi.ɾo.ka.ˈta.vi/|peach tea|
+|[mirokausalo](elarin.md#L7394)|/mi.ɾo.ka.u.ˈsa.lo/|peach yogurt|
+|[mirotha](elarin.md#L6022)|/mi.ˈɾo.θa/|chives|
+|[miruli](elarin.md#L6071)|/mi.ˈɾu.li/|porridge|
+|[mirura](elarin.md#L6310)|/mi.ˈɾu.ɾa/|filling (food)|
 |[miselmeluko](elarin.md#L4607)|/mi.sel.me.ˈlu.ko/|buckwheat flour|
+|[miselmiruli](elarin.md#L7057)|/mi.sel.mi.ˈɾu.li/|buckwheat porridge|
+|[miselnumiko](elarin.md#L7068)|/mi.sel.nu.ˈmi.ko/|buckwheat noodle|
+|[miselsheliral](elarin.md#L7364)|/mi.sel.ʃe.ˈli.ɾal/|buckwheat pancake|
+|[mishathu](elarin.md#L6002)|/mi.ˈʃa.θu/|radish|
+|[mishathukosuse](elarin.md#L7209)|/mi.ʃa.θu.ko.ˈsu.se/|radish pickle|
+|[mishathuvarushi](elarin.md#L7110)|/mi.ʃa.θu.va.ˈɾu.ʃi/|radish salad|
+|[mishoke](elarin.md#L6121)|/mi.ˈʃo.ke/|tart (pastry)|
+|[mishokelemuva](elarin.md#L7272)|/mi.ʃo.ke.le.ˈmu.va/|tart crust|
 |[misholkara](elarin.md#L4391)|/mi.ʃol.ˈka.ɾa/|goose meat|
 |[mishollenaun](elarin.md#L4381)|/mi.ʃol.le.ˈna.un/|goose egg|
+|[mishuso](elarin.md#L6054)|/mi.ˈʃu.so/|watermelon|
+|[mishusomaliun](elarin.md#L7419)|/mi.ʃu.so.ma.ˈli.un/|watermelon juice|
+|[misike](elarin.md#L6306)|/mi.ˈsi.ke/|buffet|
+|[misikesevikon](elarin.md#L7994)|/mi.si.ke.se.ˈvi.kon/|buffet menu|
+|[misoka](elarin.md#L6117)|/mi.ˈso.ka/|sorbet|
 |[mitannarin](elarin.md#L4077)|/mi.tan.ˈna.ɾin/|lavender oil|
+|[mitantavi](elarin.md#L7450)|/mi.tan.ˈta.vi/|lavender tea|
+|[mitura](elarin.md#L6318)|/mi.ˈtu.ɾa/|zest (citrus)|
+|[mivisa](elarin.md#L6072)|/mi.ˈvi.sa/|bagel|
 |[mokenrushel](elarin.md#L4042)|/mo.ken.ˈɾu.ʃel/|juniper berry|
+|[molethe](elarin.md#L6321)|/mo.ˈle.θe/|husk|
 |[molu](elarin.md#L255)|/ˈmo.lu/|salt|
+|[momoru](elarin.md#L6049)|/mo.ˈmo.ɾu/|lime (fruit)|
+|[momorukimimu](elarin.md#L7439)|/mo.mo.ɾu.ki.ˈmi.mu/|lime soda|
+|[momorumaliun](elarin.md#L7417)|/mo.mo.ɾu.ma.ˈli.un/|lime juice|
 |[monashin](elarin.md#L1059)|/mo.ˈna.ʃin/|shrimp|
+|[monashinkemivo](elarin.md#L7155)|/mo.na.ʃin.ke.ˈmi.vo/|shrimp sushi|
+|[monashinkuvasho](elarin.md#L7072)|/mo.na.ʃin.ku.ˈva.ʃo/|shrimp dumpling|
+|[monashinmusheko](elarin.md#L7034)|/mo.na.ʃin.mu.ˈʃe.ko/|shrimp curry|
+|[monashinvarushi](elarin.md#L7104)|/mo.na.ʃin.va.ˈɾu.ʃi/|shrimp salad|
+|[monesa](elarin.md#L6050)|/mo.ˈne.sa/|date (fruit)|
+|[monilo](elarin.md#L6047)|/mo.ˈni.lo/|kiwi fruit|
+|[monivo](elarin.md#L6132)|/mo.ˈni.vo/|smoothie|
+|[morini](elarin.md#L6326)|/mo.ˈɾi.ni/|patty|
 |[moru](elarin.md#L264)|/ˈmo.ɾu/|nut|
 |[moruliri](elarin.md#L2578)|/mo.ɾu.ˈli.ɾi/|nut cake|
+|[morumirura](elarin.md#L7255)|/mo.ɾu.mi.ˈɾu.ɾa/|nut filling|
+|[mosethu](elarin.md#L6320)|/mo.ˈse.θu/|pit (fruit)|
+|[mosiro](elarin.md#L6011)|/mo.ˈsi.ɾo/|kale|
+|[mosirovarushi](elarin.md#L7113)|/mo.si.ɾo.va.ˈɾu.ʃi/|kale salad|
 |[mositen](elarin.md#L1665)|/mo.ˈsi.ten/|bite (food)|
+|[mosoni](elarin.md#L6120)|/mo.ˈso.ni/|truffle (fungus)|
 |[mothalshatulo](elarin.md#L4624)|/mo.θal.ʃa.ˈtu.lo/|apricot pie|
 |[mothalsukavil](elarin.md#L4032)|/mo.θal.su.ˈka.vil/|apricot jam|
+|[motirumimulo](elarin.md#L7572)|/mo.ti.ɾu.mi.ˈmu.lo/|serving platter|
+|[mototi](elarin.md#L6101)|/mo.ˈto.ti/|mozzarella|
 |[movatim](elarin.md#L1644)|/mo.ˈva.tim/|candy · sweets (candy)|
 |[mulisha](elarin.md#L1685)|/mu.ˈli.ʃa/|stale|
 |[muna](elarin.md#L274)|/ˈmu.na/|taste|
 |[muravo](elarin.md#L669)|/mu.ˈɾa.vo/|beer|
 |[muravokavuthi](elarin.md#L2561)|/mu.ɾa.vo.ka.ˈvu.θi/|beer mug|
+|[muravorasotem](elarin.md#L7549)|/mu.ɾa.vo.ɾa.ˈso.tem/|beer glass|
+|[mushana](elarin.md#L6316)|/mu.ˈʃa.na/|dip (food)|
+|[musheko](elarin.md#L6081)|/mu.ˈʃe.ko/|curry|
+|[musheshasothe](elarin.md#L7029)|/mu.ʃe.ʃa.ˈso.θe/|seaweed broth|
+|[mushira](elarin.md#L6027)|/mu.ˈʃi.ɾa/|saffron|
+|[mushiralumashe](elarin.md#L7050)|/mu.ʃi.ɾa.lu.ˈma.ʃe/|saffron risotto|
 |[mushuvarushi](elarin.md#L4087)|/mu.ʃu.va.ˈɾu.ʃi/|dandelion salad|
+|[musumu](elarin.md#L6058)|/mu.ˈsu.mu/|raisin|
+|[musumulathen](elarin.md#L7349)|/mu.su.mu.ˈla.θen/|raisin cookie|
+|[musuvi](elarin.md#L6046)|/mu.ˈsu.vi/|mango|
+|[musuvikikema](elarin.md#L7203)|/mu.su.vi.ki.ˈke.ma/|mango chutney|
+|[musuvikolula](elarin.md#L7199)|/mu.su.vi.ko.ˈlu.la/|mango salsa|
+|[musuvikosuse](elarin.md#L7210)|/mu.su.vi.ko.ˈsu.se/|mango pickle|
+|[musuvikutota](elarin.md#L7378)|/mu.su.vi.ku.ˈto.ta/|mango mousse|
+|[musuvimaliun](elarin.md#L7420)|/mu.su.vi.ma.ˈli.un/|mango juice|
+|[musuvimisoka](elarin.md#L7381)|/mu.su.vi.mi.ˈso.ka/|mango sorbet|
+|[musuvimonivo](elarin.md#L7430)|/mu.su.vi.mo.ˈni.vo/|mango smoothie|
+|[musuvinakovu](elarin.md#L7390)|/mu.su.vi.na.ˈko.vu/|mango ice cream|
+|[musuvisukavil](elarin.md#L7403)|/mu.su.vi.su.ˈka.vil/|mango jam|
+|[mutavu](elarin.md#L6113)|/mu.ˈta.vu/|donut|
+|[mutenarin](elarin.md#L7277)|/mu.te.ˈna.ɾin/|sesame oil|
+|[muthike](elarin.md#L6031)|/mu.ˈθi.ke/|mustard|
+|[muthikekevutho](elarin.md#L7223)|/mu.θi.ke.ke.ˈvu.θo/|mustard vinaigrette|
+|[muthikelenoku](elarin.md#L7230)|/mu.θi.ke.le.ˈno.ku/|mustard sauce|
 |[muthunmaketo](elarin.md#L4093)|/mu.θun.ma.ˈke.to/|rose syrup|
+|[muthuntavi](elarin.md#L7445)|/mu.θun.ˈta.vi/|rose tea|
+|[mutini](elarin.md#L6078)|/mu.ˈti.ni/|burger|
+|[mutoso](elarin.md#L6096)|/mu.ˈto.so/|scallop|
 |[mutulenoku](elarin.md#L4089)|/mu.tu.le.ˈno.ku/|dill sauce|
 |[muvalenoku](elarin.md#L4088)|/mu.va.le.ˈno.ku/|parsley sauce|
+|[muvalisuvu](elarin.md#L7216)|/mu.va.li.ˈsu.vu/|parsley pesto|
+|[muvethi](elarin.md#L6128)|/mu.ˈve.θi/|gin|
+|[muvethimethuli](elarin.md#L7465)|/mu.ve.θi.me.ˈθu.li/|gin cocktail|
 |[nakovu](elarin.md#L1643)|/na.ˈko.vu/|ice cream|
+|[nakovusukira](elarin.md#L7132)|/na.ko.vu.su.ˈki.ɾa/|ice cream sandwich|
 |[nakumeni](elarin.md#L1875)|/na.ku.ˈme.ni/|dog food|
 |[naliso](elarin.md#L1657)|/na.ˈli.so/|leek|
 |[namethin](elarin.md#L1036)|/na.ˈme.θin/|ingredient|
@@ -1826,102 +2946,237 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[nelusol](elarin.md#L1661)|/ne.ˈlu.sol/|slice (noun)|
 |[nemusi](elarin.md#L1667)|/ne.ˈmu.si/|can (container) · tin (container)|
 |[nishumi](elarin.md#L1049)|/ni.ˈʃu.mi/|pea|
+|[nishumilumashe](elarin.md#L7049)|/ni.ʃu.mi.lu.ˈma.ʃe/|pea risotto|
 |[nivase](elarin.md#L1680)|/ni.ˈva.se/|raw|
 |[nolati](elarin.md#L1636)|/no.ˈla.ti/|toast (bread)|
 |[norae](elarin.md#L240)|/no.ˈɾa.e/|meal|
+|[noriatavi](elarin.md#L7443)|/no.ɾi.a.ˈta.vi/|black tea|
 |[numiko](elarin.md#L651)|/nu.ˈmi.ko/|noodle|
+|[numikomavime](elarin.md#L7091)|/nu.mi.ko.ma.ˈvi.me/|noodle casserole|
+|[numikoshasothe](elarin.md#L7028)|/nu.mi.ko.ʃa.ˈso.θe/|noodle broth|
 |[nusheli](elarin.md#L1032)|/nu.ˈʃe.li/|snack|
 |[nuveshi](elarin.md#L1054)|/nu.ˈve.ʃi/|cherry|
+|[nuveshilamoka](elarin.md#L7462)|/nu.ve.ʃi.la.ˈmo.ka/|cherry liqueur|
+|[nuveshimaketo](elarin.md#L7308)|/nu.ve.ʃi.ma.ˈke.to/|cherry syrup|
+|[nuveshimaliun](elarin.md#L7425)|/nu.ve.ʃi.ma.ˈli.un/|cherry juice|
+|[nuveshimirura](elarin.md#L7251)|/nu.ve.ʃi.mi.ˈɾu.ɾa/|cherry filling|
+|[nuveshimishoke](elarin.md#L7341)|/nu.ve.ʃi.mi.ˈʃo.ke/|cherry tart|
 |[nuveshishatulo](elarin.md#L2574)|/nu.ve.ʃi.ʃa.ˈtu.lo/|cherry pie|
+|[nuveshisukavil](elarin.md#L7399)|/nu.ve.ʃi.su.ˈka.vil/|cherry jam|
 |[okoresh](elarin.md#L671)|/o.ˈko.ɾeʃ/|spicy|
 |[omista](elarin.md#L661)|/o.ˈmis.ta/|orange (fruit)|
+|[omistakimimu](elarin.md#L7437)|/o.mis.ta.ki.ˈmi.mu/|orange soda|
+|[omistakurosha](elarin.md#L7404)|/o.mis.ta.ku.ˈɾo.ʃa/|orange marmalade|
+|[omistalamoka](elarin.md#L7460)|/o.mis.ta.la.ˈmo.ka/|orange liqueur|
+|[omistaliri](elarin.md#L7318)|/o.mis.ta.ˈli.ɾi/|orange cake|
 |[omistamaliun](elarin.md#L1128)|/o.mis.ta.ma.ˈli.un/|orange juice|
 |[omistamiel](elarin.md#L4083)|/o.mis.ta.ˈmi.el/|orange blossom honey|
+|[omistamisoka](elarin.md#L7382)|/o.mis.ta.mi.ˈso.ka/|orange sorbet|
+|[omistatavi](elarin.md#L7449)|/o.mis.ta.ˈta.vi/|orange tea|
 |[oshari](elarin.md#L653)|/o.ˈʃa.ɾi/|wheat|
 |[osharimeluko](elarin.md#L2608)|/o.ʃa.ɾi.me.ˈlu.ko/|wheat flour|
+|[osharinumiko](elarin.md#L7067)|/o.ʃa.ɾi.nu.ˈmi.ko/|wheat noodle|
 |[ramise](elarin.md#L1658)|/ɾa.ˈmi.se/|celery|
+|[ramisemaliun](elarin.md#L7427)|/ɾa.mi.se.ma.ˈli.un/|celery juice|
+|[ramisemolu](elarin.md#L7287)|/ɾa.mi.se.ˈmo.lu/|celery salt|
 |[rankatemu](elarin.md#L1782)|/ɾan.ka.ˈte.mu/|bread dough|
+|[rankishanu](elarin.md#L7368)|/ɾan.ki.ˈʃa.nu/|bread pudding|
+|[ranlemuva](elarin.md#L7271)|/ɾan.le.ˈmu.va/|bread crust|
 |[ranmeluko](elarin.md#L1783)|/ɾan.me.ˈlu.ko/|bread flour|
 |[rasotem](elarin.md#L1670)|/ɾa.ˈso.tem/|drinking glass|
 |[remuso](elarin.md#L655)|/ɾe.ˈmu.so/|cabbage|
+|[remusokonera](elarin.md#L7019)|/ɾe.mu.so.ko.ˈne.ɾa/|cabbage stew|
+|[remusokosuse](elarin.md#L7211)|/ɾe.mu.so.ko.ˈsu.se/|cabbage pickle|
+|[remusokuvasho](elarin.md#L7073)|/ɾe.mu.so.ku.ˈva.ʃo/|cabbage dumpling|
 |[remusovarushi](elarin.md#L2604)|/ɾe.mu.so.va.ˈɾu.ʃi/|cabbage salad|
 |[rikashe](elarin.md#L1649)|/ɾi.ˈka.ʃe/|turkey (meat)|
+|[rikashekirola](elarin.md#L7177)|/ɾi.ka.ʃe.ki.ˈɾo.la/|turkey cutlet|
+|[rikashemutini](elarin.md#L7150)|/ɾi.ka.ʃe.mu.ˈti.ni/|turkey burger|
+|[rikasheshasothe](elarin.md#L7027)|/ɾi.ka.ʃe.ʃa.ˈso.θe/|turkey broth|
 |[rikashesukira](elarin.md#L2605)|/ɾi.ka.ʃe.su.ˈki.ɾa/|turkey sandwich|
+|[rilavesumo](elarin.md#L7456)|/ɾi.la.ve.ˈsu.mo/|red wine|
 |[rivethunkara](elarin.md#L4389)|/ɾi.ve.θun.ˈka.ɾa/|rabbit meat|
 |[rivethunkonera](elarin.md#L4643)|/ɾi.ve.θun.ko.ˈne.ɾa/|rabbit stew|
 |[rokath](elarin.md#L643)|/ˈɾo.kaθ/|beef|
 |[rokathkonera](elarin.md#L2594)|/ɾo.kaθ.ko.ˈne.ɾa/|beef stew|
+|[rokathkuvasho](elarin.md#L7075)|/ɾo.kaθ.ku.ˈva.ʃo/|beef dumpling|
+|[rokathlemusha](elarin.md#L7173)|/ɾo.kaθ.le.ˈmu.ʃa/|beef fillet|
+|[rokathlomeku](elarin.md#L7098)|/ɾo.kaθ.lo.ˈme.ku/|beef kebab|
+|[rokathlothive](elarin.md#L7178)|/ɾo.kaθ.lo.ˈθi.ve/|beef steak|
+|[rokathmareshi](elarin.md#L7093)|/ɾo.kaθ.ma.ˈɾe.ʃi/|beef lasagna|
+|[rokathmorini](elarin.md#L7161)|/ɾo.kaθ.mo.ˈɾi.ni/|beef patty|
+|[rokathmusheko](elarin.md#L7031)|/ɾo.kaθ.mu.ˈʃe.ko/|beef curry|
+|[rokathmutini](elarin.md#L7148)|/ɾo.kaθ.mu.ˈti.ni/|beef burger|
 |[rokathshasothe](elarin.md#L4640)|/ɾo.kaθ.ʃa.ˈso.θe/|beef broth|
+|[rokathsukira](elarin.md#L7126)|/ɾo.kaθ.su.ˈki.ɾa/|beef sandwich|
 |[rumathon](elarin.md#L1038)|/ɾu.ˈma.θon/|leftovers|
 |[rumikol](elarin.md#L1044)|/ɾu.ˈmi.kol/|mint (herb)|
+|[rumikolkikema](elarin.md#L7207)|/ɾu.mi.kol.ki.ˈke.ma/|mint chutney|
+|[rumikollenoku](elarin.md#L7234)|/ɾu.mi.kol.le.ˈno.ku/|mint sauce|
+|[rumikolmaketo](elarin.md#L7305)|/ɾu.mi.kol.ma.ˈke.to/|mint syrup|
+|[rumikolmovatim](elarin.md#L7407)|/ɾu.mi.kol.mo.ˈva.tim/|mint candy|
+|[rumikolnakovu](elarin.md#L7388)|/ɾu.mi.kol.na.ˈko.vu/|mint ice cream|
 |[rumikolnarin](elarin.md#L4080)|/ɾu.mi.kol.ˈna.ɾin/|mint oil|
 |[rumikoltavi](elarin.md#L1811)|/ɾu.mi.kol.ˈta.vi/|mint tea|
+|[rumikoltemoku](elarin.md#L7415)|/ɾu.mi.kol.te.ˈmo.ku/|mint chocolate|
 |[rushel](elarin.md#L664)|/ˈɾu.ʃel/|berry|
 |[rushellenoku](elarin.md#L4646)|/ɾu.ʃel.le.ˈno.ku/|berry sauce|
+|[rushelmonivo](elarin.md#L7431)|/ɾu.ʃel.mo.ˈni.vo/|berry smoothie|
 |[rushelsukavil](elarin.md#L2589)|/ɾu.ʃel.su.ˈka.vil/|berry jam|
 |[rushelvesumo](elarin.md#L4650)|/ɾu.ʃel.ve.ˈsu.mo/|berry wine|
 |[ruveton](elarin.md#L1060)|/ɾu.ˈve.ton/|sausage|
+|[ruvetonkonera](elarin.md#L7023)|/ɾu.ve.ton.ko.ˈne.ɾa/|sausage stew|
+|[ruvetonlonare](elarin.md#L7141)|/ɾu.ve.ton.lo.ˈna.ɾe/|sausage pizza|
 |[saiarun](elarin.md#L256)|/sai̯.ˈa.ɾun/|sugar|
+|[saiarunkutuva](elarin.md#L7244)|/sai̯.a.ɾun.ku.ˈtu.va/|sugar glaze|
+|[saiarunlathen](elarin.md#L7348)|/sai̯.a.ɾun.ˈla.θen/|sugar cookie|
 |[sairen](elarin.md#L266)|/ˈsai̯.ɾen/|sweet|
 |[sakuro](elarin.md#L652)|/sa.ˈku.ɾo/|corn · maize|
+|[sakurokolula](elarin.md#L7201)|/sa.ku.ɾo.ko.ˈlu.la/|corn salsa|
+|[sakurokusasho](elarin.md#L7354)|/sa.ku.ɾo.ku.ˈsa.ʃo/|corn muffin|
 |[sakuromeluko](elarin.md#L2609)|/sa.ku.ɾo.me.ˈlu.ko/|corn flour|
+|[sakuromiruli](elarin.md#L7055)|/sa.ku.ɾo.mi.ˈɾu.li/|corn porridge|
+|[sakurovarushi](elarin.md#L7120)|/sa.ku.ɾo.va.ˈɾu.ʃi/|corn salad|
 |[saliar](elarin.md#L259)|/sa.ˈli.aɾ/|potato|
+|[saliarkeneva](elarin.md#L7357)|/sa.li.aɾ.ke.ˈne.va/|potato waffle|
+|[saliarkonera](elarin.md#L7014)|/sa.li.aɾ.ko.ˈne.ɾa/|potato stew|
+|[saliarkuvasho](elarin.md#L7071)|/sa.li.aɾ.ku.ˈva.ʃo/|potato dumpling|
+|[saliarlivema](elarin.md#L7085)|/sa.li.aɾ.li.ˈve.ma/|potato omelet|
+|[saliarmavime](elarin.md#L7087)|/sa.li.aɾ.ma.ˈvi.me/|potato casserole|
+|[saliarmeluko](elarin.md#L7274)|/sa.li.aɾ.me.ˈlu.ko/|potato flour|
+|[saliarmorini](elarin.md#L7164)|/sa.li.aɾ.mo.ˈɾi.ni/|potato patty|
+|[saliarmusheko](elarin.md#L7036)|/sa.li.aɾ.mu.ˈʃe.ko/|potato curry|
+|[saliarshatulo](elarin.md#L7329)|/sa.li.aɾ.ʃa.ˈtu.lo/|potato pie|
+|[saliarsheliral](elarin.md#L7365)|/sa.li.aɾ.ʃe.ˈli.ɾal/|potato pancake|
 |[saliarvarushi](elarin.md#L1122)|/sa.li.aɾ.va.ˈɾu.ʃi/|potato salad|
 |[sanaitori](elarin.md#L2736)|/sa.nai̯.ˈto.ɾi/|lake fish|
 |[saraenkavi](elarin.md#L1814)|/sa.ɾa.en.ˈka.vi/|iced coffee|
 |[saraentavi](elarin.md#L1813)|/sa.ɾa.en.ˈta.vi/|iced tea|
 |[saria](elarin.md#L262)|/sa.ˈɾi.a/|carrot|
+|[sariakonera](elarin.md#L7021)|/sa.ɾi.a.ko.ˈne.ɾa/|carrot stew|
 |[sarialiri](elarin.md#L1806)|/sa.ɾi.a.ˈli.ɾi/|carrot cake|
 |[sariamaliun](elarin.md#L772)|/sa.ɾi.a.ma.ˈli.un/|carrot juice|
+|[sariavarushi](elarin.md#L7108)|/sa.ɾi.a.va.ˈɾu.ʃi/|carrot salad|
 |[sarinarin](elarin.md#L2620)|/sa.ɾi.ˈna.ɾin/|hair oil|
 |[sashiron](elarin.md#L1663)|/sa.ˈʃi.ɾon/|drop (liquid)|
 |[savel](elarin.md#L243)|/ˈsa.vel/|dinner|
+|[savelmisike](elarin.md#L7942)|/sa.vel.mi.ˈsi.ke/|dinner buffet|
+|[savelsevikon](elarin.md#L7957)|/sa.vel.se.ˈvi.kon/|dinner menu|
 |[sekari](elarin.md#L1652)|/se.ˈka.ɾi/|lentil|
+|[sekarikonera](elarin.md#L7011)|/se.ka.ɾi.ko.ˈne.ɾa/|lentil stew|
+|[sekarimorini](elarin.md#L7165)|/se.ka.ɾi.mo.ˈɾi.ni/|lentil patty|
+|[sekarimusheko](elarin.md#L7043)|/se.ka.ɾi.mu.ˈʃe.ko/|lentil curry|
+|[sekarivarushi](elarin.md#L7116)|/se.ka.ɾi.va.ˈɾu.ʃi/|lentil salad|
 |[selun](elarin.md#L250)|/ˈse.lun/|rice|
+|[selunkishanu](elarin.md#L7367)|/se.lun.ki.ˈʃa.nu/|rice pudding|
+|[selunlima](elarin.md#L7293)|/se.lun.ˈli.ma/|rice milk|
+|[selunliri](elarin.md#L7320)|/se.lun.ˈli.ɾi/|rice cake|
+|[selunmavime](elarin.md#L7090)|/se.lun.ma.ˈvi.me/|rice casserole|
 |[selunmeluko](elarin.md#L1131)|/se.lun.me.ˈlu.ko/|rice flour|
+|[selunmiruli](elarin.md#L7053)|/se.lun.mi.ˈɾu.li/|rice porridge|
 |[selunnumiko](elarin.md#L1805)|/se.lun.nu.ˈmi.ko/|rice noodle|
+|[selunsheliral](elarin.md#L7366)|/se.lun.ʃe.ˈli.ɾal/|rice pancake|
+|[selunvarushi](elarin.md#L7115)|/se.lun.va.ˈɾu.ʃi/|rice salad|
+|[selunvelashil](elarin.md#L7284)|/se.lun.ve.ˈla.ʃil/|rice vinegar|
 |[selunvesumo](elarin.md#L4651)|/se.lun.ve.ˈsu.mo/|rice wine|
+|[senaekuvasho](elarin.md#L7077)|/se.na.e.ku.ˈva.ʃo/|soup dumpling|
+|[senaemamoto](elarin.md#L7569)|/se.na.e.ma.ˈmo.to/|soup tureen|
+|[senaevinasel](elarin.md#L7517)|/se.na.e.vi.ˈna.sel/|soup ladle|
+|[senelolenaun](elarin.md#L8854)|/se.ne.lo.le.ˈna.un/|dragon egg|
 |[serilenaun](elarin.md#L2731)|/se.ɾi.le.ˈna.un/|bird egg|
 |[serimeni](elarin.md#L2729)|/se.ɾi.ˈme.ni/|bird food|
 |[sevikon](elarin.md#L1034)|/se.ˈvi.kon/|menu|
 |[shasothe](elarin.md#L1646)|/ʃa.ˈso.θe/|broth|
 |[shatulo](elarin.md#L1641)|/ʃa.ˈtu.lo/|pie|
+|[shatulolemuva](elarin.md#L7269)|/ʃa.tu.lo.le.ˈmu.va/|pie crust|
 |[sheliral](elarin.md#L1639)|/ʃe.ˈli.ɾal/|pancake|
+|[sheliralkosovi](elarin.md#L7260)|/ʃe.li.ɾal.ko.ˈso.vi/|pancake batter|
+|[shesunolekini](elarin.md#L7938)|/ʃe.su.no.le.ˈki.ni/|wedding brunch|
+|[shesunoliri](elarin.md#L7323)|/ʃe.su.no.ˈli.ɾi/|wedding cake|
+|[shesunomisike](elarin.md#L7943)|/ʃe.su.no.mi.ˈsi.ke/|wedding buffet|
+|[shesunosevikon](elarin.md#L7959)|/ʃe.su.no.se.ˈvi.kon/|wedding menu|
 |[shethoka](elarin.md#L1655)|/ʃe.ˈθo.ka/|chili (pepper)|
+|[shethokalavushi](elarin.md#L7220)|/ʃe.θo.ka.la.ˈvu.ʃi/|chili mayonnaise|
 |[shethokalenoku](elarin.md#L2592)|/ʃe.θo.ka.le.ˈno.ku/|chili sauce|
+|[shethokanarin](elarin.md#L7279)|/ʃe.θo.ka.ˈna.ɾin/|chili oil|
 |[shisathu](elarin.md#L1668)|/ʃi.ˈsa.θu/|carton|
 |[shitharukara](elarin.md#L4390)|/ʃi.θa.ɾu.ˈka.ɾa/|duck meat|
 |[shitharulenaun](elarin.md#L4380)|/ʃi.θa.ɾu.le.ˈna.un/|duck egg|
 |[shovian](elarin.md#L662)|/ʃo.ˈvi.an/|lemon|
+|[shoviankathelo](elarin.md#L7374)|/ʃo.vi.an.ka.ˈθe.lo/|lemon custard|
+|[shoviankevutho](elarin.md#L7222)|/ʃo.vi.an.ke.ˈvu.θo/|lemon vinaigrette|
+|[shoviankimimu](elarin.md#L7436)|/ʃo.vi.an.ki.ˈmi.mu/|lemon soda|
+|[shoviankolamel](elarin.md#L7521)|/ʃo.vi.an.ko.ˈla.mel/|lemon grater|
+|[shoviankukore](elarin.md#L7241)|/ʃo.vi.an.ku.ˈko.ɾe/|lemon marinade|
+|[shoviankurosha](elarin.md#L7405)|/ʃo.vi.an.ku.ˈɾo.ʃa/|lemon marmalade|
+|[shoviankutota](elarin.md#L7376)|/ʃo.vi.an.ku.ˈto.ta/|lemon mousse|
+|[shoviankutuva](elarin.md#L7245)|/ʃo.vi.an.ku.ˈtu.va/|lemon glaze|
+|[shovianlathen](elarin.md#L7347)|/ʃo.vi.an.ˈla.θen/|lemon cookie|
+|[shovianlavushi](elarin.md#L7221)|/ʃo.vi.an.la.ˈvu.ʃi/|lemon mayonnaise|
+|[shovianlenoku](elarin.md#L7227)|/ʃo.vi.an.le.ˈno.ku/|lemon sauce|
 |[shovianliri](elarin.md#L2579)|/ʃo.vi.an.ˈli.ɾi/|lemon cake|
+|[shovianlumashe](elarin.md#L7047)|/ʃo.vi.an.lu.ˈma.ʃe/|lemon risotto|
 |[shovianmaliun](elarin.md#L1815)|/ʃo.vi.an.ma.ˈli.un/|lemon juice|
+|[shovianmishoke](elarin.md#L7337)|/ʃo.vi.an.mi.ˈʃo.ke/|lemon tart|
+|[shovianmisoka](elarin.md#L7379)|/ʃo.vi.an.mi.ˈso.ka/|lemon sorbet|
+|[shoviannakovu](elarin.md#L7393)|/ʃo.vi.an.na.ˈko.vu/|lemon ice cream|
+|[shovianshatulo](elarin.md#L7330)|/ʃo.vi.an.ʃa.ˈtu.lo/|lemon pie|
 |[shoviantavi](elarin.md#L1129)|/ʃo.vi.an.ˈta.vi/|lemon tea|
 |[shumonellenaun](elarin.md#L4382)|/ʃu.mo.nel.le.ˈna.un/|hen egg|
 |[sikushel](elarin.md#L1683)|/si.ˈku.ʃel/|salty|
 |[silu](elarin.md#L254)|/ˈsi.lu/|cheese|
 |[silukolamel](elarin.md#L2564)|/si.lu.ko.ˈla.mel/|cheese grater|
+|[silukonuli](elarin.md#L7258)|/si.lu.ko.ˈnu.li/|cheese topping|
+|[silukuvasho](elarin.md#L7074)|/si.lu.ku.ˈva.ʃo/|cheese dumpling|
 |[silulenoku](elarin.md#L1798)|/si.lu.le.ˈno.ku/|cheese sauce|
 |[siluliri](elarin.md#L778)|/si.lu.ˈli.ɾi/|cheesecake|
+|[silulivema](elarin.md#L7079)|/si.lu.li.ˈve.ma/|cheese omelet|
+|[silulonare](elarin.md#L7133)|/si.lu.lo.ˈna.ɾe/|cheese pizza|
+|[silumimulo](elarin.md#L7184)|/si.lu.mi.ˈmu.lo/|cheese platter|
+|[silumirura](elarin.md#L7250)|/si.lu.mi.ˈɾu.ɾa/|cheese filling|
+|[silumushana](elarin.md#L7190)|/si.lu.mu.ˈʃa.na/|cheese dip|
+|[silumutini](elarin.md#L7143)|/si.lu.mu.ˈti.ni/|cheeseburger|
+|[silunolati](elarin.md#L7158)|/si.lu.no.ˈla.ti/|cheese toast|
 |[silusukira](elarin.md#L1125)|/si.lu.su.ˈki.ɾa/|cheese sandwich|
 |[siraen](elarin.md#L269)|/si.ˈɾa.en/|cold|
+|[soralekini](elarin.md#L7937)|/so.ɾa.le.ˈki.ni/|family brunch|
 |[soralorushi](elarin.md#L1845)|/so.ɾa.lo.ˈɾu.ʃi/|family recipe|
 |[sorasavel](elarin.md#L1169)|/so.ɾa.ˈsa.vel/|family dinner|
 |[sukavil](elarin.md#L1061)|/su.ˈka.vil/|jam (fruit)|
 |[sukira](elarin.md#L668)|/su.ˈki.ɾa/|sandwich|
+|[sukiramimulo](elarin.md#L7984)|/su.ki.ɾa.mi.ˈmu.lo/|sandwich platter|
 |[tarai](elarin.md#L271)|/ˈta.ɾai̯/|thirsty|
 |[tarukim](elarin.md#L1033)|/ta.ˈɾu.kim/|dessert|
+|[tarukimmimulo](elarin.md#L7983)|/ta.ɾu.kim.mi.ˈmu.lo/|dessert platter|
+|[tarukimmisike](elarin.md#L7992)|/ta.ɾu.kim.mi.ˈsi.ke/|dessert buffet|
+|[tarukimsevikon](elarin.md#L7958)|/ta.ɾu.kim.se.ˈvi.kon/|dessert menu|
 |[tashiro](elarin.md#L647)|/ta.ˈʃi.ɾo/|butter|
+|[tashirolanole](elarin.md#L7358)|/ta.ʃi.ɾo.la.ˈno.le/|butter croissant|
+|[tashirolathen](elarin.md#L7345)|/ta.ʃi.ɾo.ˈla.θen/|butter cookie|
+|[tashirolenoku](elarin.md#L7226)|/ta.ʃi.ɾo.le.ˈno.ku/|butter sauce|
 |[tavi](elarin.md#L245)|/ˈta.vi/|tea|
+|[tavikavuthi](elarin.md#L7551)|/ta.vi.ka.ˈvu.θi/|tea mug|
 |[tavithesoti](elarin.md#L2555)|/ta.vi.θe.ˈso.ti/|tea strainer|
 |[tekulo](elarin.md#L1681)|/te.ˈku.lo/|cooked|
 |[temoku](elarin.md#L666)|/te.ˈmo.ku/|chocolate|
+|[temokukeneva](elarin.md#L7356)|/te.mo.ku.ke.ˈne.va/|chocolate waffle|
+|[temokukishanu](elarin.md#L7369)|/te.mo.ku.ki.ˈʃa.nu/|chocolate pudding|
+|[temokukonuli](elarin.md#L7256)|/te.mo.ku.ko.ˈnu.li/|chocolate topping|
+|[temokukusasho](elarin.md#L7352)|/te.mo.ku.ku.ˈsa.ʃo/|chocolate muffin|
+|[temokukutota](elarin.md#L7375)|/te.mo.ku.ku.ˈto.ta/|chocolate mousse|
+|[temokukutuva](elarin.md#L7247)|/te.mo.ku.ku.ˈtu.va/|chocolate glaze|
+|[temokulamoka](elarin.md#L7461)|/te.mo.ku.la.ˈmo.ka/|chocolate liqueur|
+|[temokulanole](elarin.md#L7360)|/te.mo.ku.la.ˈno.le/|chocolate croissant|
 |[temokulathen](elarin.md#L1807)|/te.mo.ku.ˈla.θen/|chocolate cookie|
+|[temokulenoku](elarin.md#L7232)|/te.mo.ku.le.ˈno.ku/|chocolate sauce|
 |[temokulima](elarin.md#L1810)|/te.mo.ku.ˈli.ma/|chocolate milk|
 |[temokuliri](elarin.md#L1126)|/te.mo.ku.ˈli.ɾi/|chocolate cake|
+|[temokumaketo](elarin.md#L7302)|/te.mo.ku.ma.ˈke.to/|chocolate syrup|
 |[temokunakovu](elarin.md#L2576)|/te.mo.ku.na.ˈko.vu/|chocolate ice cream|
 |[thakorem](elarin.md#L1055)|/θa.ˈko.ɾem/|plum|
 |[thakoremlenoku](elarin.md#L4636)|/θa.ko.ɾem.le.ˈno.ku/|plum sauce|
 |[thakoremliri](elarin.md#L4622)|/θa.ko.ɾem.ˈli.ɾi/|plum cake|
+|[thakoremmaliun](elarin.md#L7424)|/θa.ko.ɾem.ma.ˈli.un/|plum juice|
 |[thakoremsukavil](elarin.md#L2588)|/θa.ko.ɾem.su.ˈka.vil/|plum jam|
 |[thakoremvesumo](elarin.md#L4649)|/θa.ko.ɾem.ve.ˈsu.mo/|plum wine|
 |[thelokankara](elarin.md#L4388)|/θe.lo.kan.ˈka.ɾa/|goat meat|
@@ -1930,53 +3185,137 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[thelokansilu](elarin.md#L4383)|/θe.lo.kan.ˈsi.lu/|goat cheese|
 |[thesoti](elarin.md#L1675)|/θe.ˈso.ti/|strainer|
 |[thurino](elarin.md#L660)|/θu.ˈɾi.no/|banana|
+|[thurinokusasho](elarin.md#L7351)|/θu.ɾi.no.ku.ˈsa.ʃo/|banana muffin|
+|[thurinoliri](elarin.md#L7314)|/θu.ɾi.no.ˈli.ɾi/|banana cake|
+|[thurinomonivo](elarin.md#L7429)|/θu.ɾi.no.mo.ˈni.vo/|banana smoothie|
+|[thurinonakovu](elarin.md#L7392)|/θu.ɾi.no.na.ˈko.vu/|banana ice cream|
+|[thurinosheliral](elarin.md#L7362)|/θu.ɾi.no.ʃe.ˈli.ɾal/|banana pancake|
 |[thutile](elarin.md#L1679)|/θu.ˈti.le/|dishwasher|
 |[tina](elarin.md#L273)|/ˈti.na/|cut|
 |[tiraensashiron](elarin.md#L2741)|/ti.ɾa.en.sa.ˈʃi.ɾon/|raindrop|
 |[tirai](elarin.md#L263)|/ˈti.ɾai̯/|bean|
+|[tiraikonera](elarin.md#L7012)|/ti.ɾai̯.ko.ˈne.ɾa/|bean stew|
+|[tiraimavime](elarin.md#L7089)|/ti.ɾai̯.ma.ˈvi.me/|bean casserole|
+|[tiraimorini](elarin.md#L7166)|/ti.ɾai̯.mo.ˈɾi.ni/|bean patty|
+|[tiraimushana](elarin.md#L7189)|/ti.ɾai̯.mu.ˈʃa.na/|bean dip|
+|[tiraimutini](elarin.md#L7146)|/ti.ɾai̯.mu.ˈti.ni/|bean burger|
+|[tiraivarushi](elarin.md#L7114)|/ti.ɾai̯.va.ˈɾu.ʃi/|bean salad|
+|[tirakurala](elarin.md#L7567)|/ti.ɾa.ku.ˈɾa.la/|water carafe|
 |[tiraleshivu](elarin.md#L4476)|/ti.ɾa.le.ˈʃi.vu/|water jug|
+|[tirarasotem](elarin.md#L7545)|/ti.ɾa.ɾa.ˈso.tem/|water glass|
 |[tishuko](elarin.md#L1638)|/ti.ˈʃu.ko/|oats|
 |[tishukolathen](elarin.md#L2577)|/ti.ʃu.ko.ˈla.θen/|oat cookie|
 |[tishukolima](elarin.md#L2581)|/ti.ʃu.ko.ˈli.ma/|oat milk|
 |[tishukomeluko](elarin.md#L4606)|/ti.ʃu.ko.me.ˈlu.ko/|oat flour|
+|[tishukomiruli](elarin.md#L7052)|/ti.ʃu.ko.mi.ˈɾu.li/|oat porridge|
 |[tishulaleshivu](elarin.md#L4552)|/ti.ʃu.la.le.ˈʃi.vu/|watering can|
 |[tori](elarin.md#L251)|/ˈto.ɾi/|fish|
 |[torikonera](elarin.md#L2595)|/to.ɾi.ko.ˈne.ɾa/|fish stew|
 |[torilenoku](elarin.md#L1797)|/to.ɾi.le.ˈno.ku/|fish sauce|
 |[toriliri](elarin.md#L2611)|/to.ɾi.ˈli.ɾi/|fish cake|
+|[torilomeku](elarin.md#L7101)|/to.ɾi.lo.ˈme.ku/|fish kebab|
+|[torimimulo](elarin.md#L7570)|/to.ɾi.mi.ˈmu.lo/|fish platter|
+|[torimorini](elarin.md#L7163)|/to.ɾi.mo.ˈɾi.ni/|fish patty|
+|[torimusheko](elarin.md#L7033)|/to.ɾi.mu.ˈʃe.ko/|fish curry|
+|[torimutini](elarin.md#L7145)|/to.ɾi.mu.ˈti.ni/|fish burger|
 |[torishasothe](elarin.md#L4639)|/to.ɾi.ʃa.ˈso.θe/|fish broth|
+|[torishatulo](elarin.md#L7328)|/to.ɾi.ʃa.ˈtu.lo/|fish pie|
 |[torisukira](elarin.md#L1804)|/to.ɾi.su.ˈki.ɾa/|fish sandwich|
 |[toshuna](elarin.md#L1045)|/to.ˈʃu.na/|basil|
+|[toshunalenoku](elarin.md#L7240)|/to.ʃu.na.le.ˈno.ku/|basil sauce|
+|[toshunalisuvu](elarin.md#L7214)|/to.ʃu.na.li.ˈsu.vu/|basil pesto|
 |[turinav](elarin.md#L1042)|/tu.ˈɾi.nav/|cinnamon|
+|[turinavkavi](elarin.md#L7453)|/tu.ɾi.nav.ˈka.vi/|cinnamon coffee|
+|[turinavlathen](elarin.md#L7344)|/tu.ɾi.nav.ˈla.θen/|cinnamon cookie|
+|[turinavliri](elarin.md#L7325)|/tu.ɾi.nav.ˈli.ɾi/|cinnamon cake|
+|[turinavnolati](elarin.md#L7160)|/tu.ɾi.nav.no.ˈla.ti/|cinnamon toast|
+|[turinavtavi](elarin.md#L7444)|/tu.ɾi.nav.ˈta.vi/|cinnamon tea|
 |[tusholim](elarin.md#L1648)|/tu.ˈʃo.lim/|lamb (meat)|
+|[tusholimkirola](elarin.md#L7175)|/tu.ʃo.lim.ki.ˈɾo.la/|lamb cutlet|
 |[tusholimkonera](elarin.md#L4642)|/tu.ʃo.lim.ko.ˈne.ɾa/|lamb stew|
+|[tusholimlomeku](elarin.md#L7099)|/tu.ʃo.lim.lo.ˈme.ku/|lamb kebab|
+|[tusholimmusheko](elarin.md#L7032)|/tu.ʃo.lim.mu.ˈʃe.ko/|lamb curry|
 |[tuvamin](elarin.md#L1684)|/tu.ˈva.min/|bitter|
 |[urishi](elarin.md#L645)|/u.ˈɾi.ʃi/|mushroom|
+|[urishikonera](elarin.md#L7015)|/u.ɾi.ʃi.ko.ˈne.ɾa/|mushroom stew|
+|[urishikuvasho](elarin.md#L7078)|/u.ɾi.ʃi.ku.ˈva.ʃo/|mushroom dumpling|
 |[urishilenoku](elarin.md#L4645)|/u.ɾi.ʃi.le.ˈno.ku/|mushroom sauce|
+|[urishilivema](elarin.md#L7081)|/u.ɾi.ʃi.li.ˈve.ma/|mushroom omelet|
+|[urishilonare](elarin.md#L7134)|/u.ɾi.ʃi.lo.ˈna.ɾe/|mushroom pizza|
+|[urishilumashe](elarin.md#L7044)|/u.ɾi.ʃi.lu.ˈma.ʃe/|mushroom risotto|
+|[urishimareshi](elarin.md#L7096)|/u.ɾi.ʃi.ma.ˈɾe.ʃi/|mushroom lasagna|
+|[urishimirura](elarin.md#L7254)|/u.ɾi.ʃi.mi.ˈɾu.ɾa/|mushroom filling|
+|[urishimutini](elarin.md#L7151)|/u.ɾi.ʃi.mu.ˈti.ni/|mushroom burger|
+|[urishishasothe](elarin.md#L7024)|/u.ɾi.ʃi.ʃa.ˈso.θe/|mushroom broth|
+|[urishivilash](elarin.md#L7062)|/u.ɾi.ʃi.ˈvi.laʃ/|mushroom pasta|
 |[usalo](elarin.md#L648)|/u.ˈsa.lo/|yogurt · yoghurt|
+|[usalokukore](elarin.md#L7243)|/u.sa.lo.ku.ˈko.ɾe/|yogurt marinade|
+|[usalolenoku](elarin.md#L7235)|/u.sa.lo.le.ˈno.ku/|yogurt sauce|
+|[usaloliri](elarin.md#L7321)|/u.sa.lo.ˈli.ɾi/|yogurt cake|
+|[usalomonivo](elarin.md#L7435)|/u.sa.lo.mo.ˈni.vo/|yogurt smoothie|
+|[usalomushana](elarin.md#L7194)|/u.sa.lo.mu.ˈʃa.na/|yogurt dip|
 |[uthelo](elarin.md#L1051)|/u.ˈθe.lo/|olive|
 |[uthelonarin](elarin.md#L1791)|/u.θe.lo.ˈna.ɾin/|olive oil|
 |[uvoshi](elarin.md#L1057)|/u.ˈvo.ʃi/|pineapple|
+|[uvoshikolula](elarin.md#L7202)|/u.vo.ʃi.ko.ˈlu.la/|pineapple salsa|
+|[uvoshilonare](elarin.md#L7136)|/u.vo.ʃi.lo.ˈna.ɾe/|pineapple pizza|
 |[uvoshimaliun](elarin.md#L1816)|/u.vo.ʃi.ma.ˈli.un/|pineapple juice|
+|[uvoshimonivo](elarin.md#L7434)|/u.vo.ʃi.mo.ˈni.vo/|pineapple smoothie|
 |[varushi](elarin.md#L659)|/va.ˈɾu.ʃi/|salad|
 |[varushilenoku](elarin.md#L1799)|/va.ɾu.ʃi.le.ˈno.ku/|salad dressing|
+|[varushimisike](elarin.md#L7991)|/va.ɾu.ʃi.mi.ˈsi.ke/|salad buffet|
 |[vasusho](elarin.md#L1677)|/va.ˈsu.ʃo/|toaster|
 |[velashil](elarin.md#L1041)|/ve.ˈla.ʃil/|vinegar|
 |[vesumo](elarin.md#L670)|/ve.ˈsu.mo/|wine|
+|[vesumokotumu](elarin.md#L7565)|/ve.su.mo.ko.ˈtu.mu/|wine decanter|
+|[vesumokurala](elarin.md#L7568)|/ve.su.mo.ku.ˈɾa.la/|wine carafe|
 |[vesumorasotem](elarin.md#L2560)|/ve.su.mo.ɾa.ˈso.tem/|wine glass|
+|[vesumovelashil](elarin.md#L7285)|/ve.su.mo.ve.ˈla.ʃil/|wine vinegar|
 |[vilash](elarin.md#L650)|/ˈvi.laʃ/|pasta|
+|[vilashkatemu](elarin.md#L7266)|/vi.laʃ.ka.ˈte.mu/|pasta dough|
+|[vilashthesoti](elarin.md#L7519)|/vi.laʃ.θe.ˈso.ti/|pasta strainer|
 |[vilashvarushi](elarin.md#L2602)|/vi.laʃ.va.ˈɾu.ʃi/|pasta salad|
 |[vilatho](elarin.md#L1047)|/vi.ˈla.θo/|spinach|
+|[vilatholivema](elarin.md#L7084)|/vi.la.θo.li.ˈve.ma/|spinach omelet|
+|[vilatholonare](elarin.md#L7139)|/vi.la.θo.lo.ˈna.ɾe/|spinach pizza|
+|[vilatholumashe](elarin.md#L7051)|/vi.la.θo.lu.ˈma.ʃe/|spinach risotto|
+|[vilathomareshi](elarin.md#L7094)|/vi.la.θo.ma.ˈɾe.ʃi/|spinach lasagna|
+|[vilathomonivo](elarin.md#L7433)|/vi.la.θo.mo.ˈni.vo/|spinach smoothie|
+|[vilathomushana](elarin.md#L7191)|/vi.la.θo.mu.ˈʃa.na/|spinach dip|
+|[vilathomusheko](elarin.md#L7041)|/vi.la.θo.mu.ˈʃe.ko/|spinach curry|
+|[vilathonumiko](elarin.md#L7069)|/vi.la.θo.nu.ˈmi.ko/|spinach noodle|
+|[vilathovarushi](elarin.md#L7107)|/vi.la.θo.va.ˈɾu.ʃi/|spinach salad|
+|[vilathovilash](elarin.md#L7061)|/vi.la.θo.ˈvi.laʃ/|spinach pasta|
 |[vimasun](elarin.md#L1682)|/vi.ˈma.sun/|frozen|
 |[vimotam](elarin.md#L1674)|/vi.ˈmo.tam/|spatula|
 |[vinasel](elarin.md#L1673)|/vi.ˈna.sel/|ladle|
+|[virentavi](elarin.md#L7442)|/vi.ɾen.ˈta.vi/|green tea|
 |[vitano](elarin.md#L644)|/vi.ˈta.no/|pork|
+|[vitanokirola](elarin.md#L7174)|/vi.ta.no.ki.ˈɾo.la/|pork cutlet|
 |[vitanokonera](elarin.md#L2606)|/vi.ta.no.ko.ˈne.ɾa/|pork stew|
+|[vitanokuvasho](elarin.md#L7070)|/vi.ta.no.ku.ˈva.ʃo/|pork dumpling|
+|[vitanolemusha](elarin.md#L7172)|/vi.ta.no.le.ˈmu.ʃa/|pork fillet|
+|[vitanoshasothe](elarin.md#L7025)|/vi.ta.no.ʃa.ˈso.θe/|pork broth|
 |[vokemi](elarin.md#L1660)|/vo.ˈke.mi/|zucchini · courgette|
 |[vontika](elarin.md#L654)|/von.ˈti.ka/|cucumber|
+|[vontikakemivo](elarin.md#L7154)|/von.ti.ka.ke.ˈmi.vo/|cucumber sushi|
+|[vontikakosuse](elarin.md#L7208)|/von.ti.ka.ko.ˈsu.se/|cucumber pickle|
+|[vontikalelola](elarin.md#L7212)|/von.ti.ka.le.ˈlo.la/|cucumber relish|
+|[vontikamaliun](elarin.md#L7428)|/von.ti.ka.ma.ˈli.un/|cucumber juice|
+|[vontikasukira](elarin.md#L7128)|/von.ti.ka.su.ˈki.ɾa/|cucumber sandwich|
 |[vontikavarushi](elarin.md#L1801)|/von.ti.ka.va.ˈɾu.ʃi/|cucumber salad|
 |[vosesham](elarin.md#L1651)|/vo.ˈse.ʃam/|tofu|
+|[voseshammusheko](elarin.md#L7039)|/vo.se.ʃam.mu.ˈʃe.ko/|tofu curry|
+|[voseshammutini](elarin.md#L7149)|/vo.se.ʃam.mu.ˈti.ni/|tofu burger|
+|[voseshamvarushi](elarin.md#L7121)|/vo.se.ʃam.va.ˈɾu.ʃi/|tofu salad|
+|[votesalkavuthi](elarin.md#L7553)|/vo.te.sal.ka.ˈvu.θi/|travel mug|
 |[vutenal](elarin.md#L1650)|/vu.ˈte.nal/|seafood|
+|[vutenalkonera](elarin.md#L7018)|/vu.te.nal.ko.ˈne.ɾa/|seafood stew|
+|[vutenallonare](elarin.md#L7137)|/vu.te.nal.lo.ˈna.ɾe/|seafood pizza|
+|[vutenallumashe](elarin.md#L7046)|/vu.te.nal.lu.ˈma.ʃe/|seafood risotto|
+|[vutenalmimulo](elarin.md#L7187)|/vu.te.nal.mi.ˈmu.lo/|seafood platter|
+|[vutenalvarushi](elarin.md#L7103)|/vu.te.nal.va.ˈɾu.ʃi/|seafood salad|
+|[vutenalvilash](elarin.md#L7063)|/vu.te.nal.ˈvi.laʃ/|seafood pasta|
 
 ## Founding and core vocabulary
 
@@ -2143,6 +3482,110 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[vira](elarin.md#L111)|/ˈvi.ɾa/|breathe|
 |[Virsen](elarin.md#L016)|/ˈviɾ.sen/|Biology|
 
+## Games and play
+
+|Word|Pronunciation|English|
+|---|---|---|
+|[ashornimamu](elarin.md#L8504)|/a.ʃoɾ.ni.ˈma.mu/|wooden toy|
+|[ashorrinival](elarin.md#L8516)|/a.ʃoɾ.ɾi.ˈni.val/|wooden spinning top|
+|[ashorruveli](elarin.md#L8535)|/a.ʃoɾ.ɾu.ˈve.li/|wooden playhouse|
+|[ashorsimoshu](elarin.md#L8621)|/a.ʃoɾ.si.ˈmo.ʃu/|wooden game token|
+|[ithumsumote](elarin.md#L8610)|/i.θum.su.ˈmo.te/|king's gambit|
+|[karelrusisol](elarin.md#L8634)|/ka.ɾel.ɾu.ˈsi.sol/|card shuffle|
+|[keshirososuni](elarin.md#L8522)|/ke.ʃi.ɾo.so.ˈsu.ni/|glass marble|
+|[kovishenorolol](elarin.md#L8640)|/ko.vi.ʃe.no.ˈɾo.lol/|chess move|
+|[kovisherisison](elarin.md#L8612)|/ko.vi.ʃe.ɾi.ˈsi.son/|chess opening|
+|[kovishesuvivin](elarin.md#L8615)|/ko.vi.ʃe.su.ˈvi.vin/|chess endgame|
+|[linirolini](elarin.md#L8531)|/li.ni.ɾo.ˈli.ni/|baby rattle|
+|[lukimarinival](elarin.md#L8517)|/lu.ki.ma.ɾi.ˈni.val/|metal spinning top|
+|[luraiarrolini](elarin.md#L8532)|/lu.ɾai̯.aɾ.ɾo.ˈli.ni/|seed rattle|
+|[mevorinativu](elarin.md#L8543)|/me.vo.ɾi.na.ˈti.vu/|rope swing|
+|[mirianisunol](elarin.md#L8595)|/mi.ɾi.a.ni.ˈsu.nol/|white bishop|
+|[nanorin](elarin.md#L6514)|/na.ˈno.ɾin/|teddy bear|
+|[nasurol](elarin.md#L6544)|/na.ˈsu.ɾol/|rook (chess)|
+|[nasurolnorolol](elarin.md#L8598)|/na.su.ɾol.no.ˈɾo.lol/|rook move|
+|[nasurolsuvivin](elarin.md#L8597)|/na.su.ɾol.su.ˈvi.vin/|rook endgame|
+|[nativu](elarin.md#L6525)|/na.ˈti.vu/|swing (seat)|
+|[nikisu](elarin.md#L6530)|/ni.ˈki.su/|hopscotch|
+|[nimamu](elarin.md#L6512)|/ni.ˈma.mu/|toy|
+|[nimaver](elarin.md#L6554)|/ni.ˈma.veɾ/|suit (cards)|
+|[nirila](elarin.md#L6559)|/ni.ˈɾi.la/|turn (game)|
+|[nisunol](elarin.md#L6543)|/ni.ˈsu.nol/|bishop (chess)|
+|[nisunolnorolol](elarin.md#L8596)|/ni.su.nol.no.ˈɾo.lol/|bishop move|
+|[nolonu](elarin.md#L6545)|/no.ˈlo.nu/|knight (chess)|
+|[nolonunorolol](elarin.md#L8600)|/no.lo.nu.no.ˈɾo.lol/|knight move|
+|[nolonusuvivin](elarin.md#L8602)|/no.lo.nu.su.ˈvi.vin/|knight endgame|
+|[norianimaver](elarin.md#L8627)|/no.ɾi.a.ni.ˈma.veɾ/|black card suit|
+|[norianisunol](elarin.md#L8594)|/no.ɾi.a.ni.ˈsu.nol/|black bishop|
+|[noriasotashol](elarin.md#L8633)|/no.ɾi.a.so.ˈta.ʃol/|black ace|
+|[norolol](elarin.md#L6560)|/no.ˈɾo.lol/|move (game)|
+|[nulevo](elarin.md#L6539)|/nu.ˈle.vo/|solitaire (cards)|
+|[orshenaraseson](elarin.md#L8540)|/oɾ.ʃe.na.ɾa.ˈse.son/|playground seesaw|
+|[orshenasanulor](elarin.md#L8547)|/oɾ.ʃe.na.sa.ˈnu.loɾ/|playground slide|
+|[orshenasitele](elarin.md#L8537)|/oɾ.ʃe.na.si.ˈte.le/|playground sandbox|
+|[ralinretothe](elarin.md#L8528)|/ɾa.lin.ɾe.ˈto.θe/|soap bubble|
+|[ralolu](elarin.md#L6555)|/ɾa.ˈlo.lu/|trump (cards)|
+|[ralolunimaver](elarin.md#L8625)|/ɾa.lo.lu.ni.ˈma.veɾ/|trump suit|
+|[ranitir](elarin.md#L6527)|/ɾa.ˈni.tiɾ/|trampoline|
+|[raseson](elarin.md#L6524)|/ɾa.ˈse.son/|seesaw|
+|[relavi](elarin.md#L6517)|/ɾe.ˈla.vi/|yo-yo|
+|[relavinorolol](elarin.md#L8521)|/ɾe.la.vi.no.ˈɾo.lol/|yo-yo trick|
+|[remoshar](elarin.md#L6553)|/ɾe.ˈmo.ʃaɾ/|deck (cards)|
+|[retothe](elarin.md#L6520)|/ɾe.ˈto.θe/|bubble|
+|[revomen](elarin.md#L6542)|/ɾe.ˈvo.men/|pawn (chess)|
+|[revomennorolol](elarin.md#L8591)|/ɾe.vo.men.no.ˈɾo.lol/|pawn move|
+|[revomensuvivin](elarin.md#L8616)|/ɾe.vo.men.su.ˈvi.vin/|pawn endgame|
+|[rilanimaver](elarin.md#L8626)|/ɾi.la.ni.ˈma.veɾ/|red card suit|
+|[rilasotashol](elarin.md#L8632)|/ɾi.la.so.ˈta.ʃol/|red ace|
+|[rimisha](elarin.md#L6529)|/ɾi.ˈmi.ʃa/|maze|
+|[rinival](elarin.md#L6516)|/ɾi.ˈni.val/|spinning top|
+|[riratin](elarin.md#L6541)|/ɾi.ˈɾa.tin/|mahjong|
+|[risesho](elarin.md#L6532)|/ɾi.ˈse.ʃo/|hide-and-seek|
+|[risison](elarin.md#L6549)|/ɾi.ˈsi.son/|opening (chess)|
+|[risisonnorolol](elarin.md#L8613)|/ɾi.si.son.no.ˈɾo.lol/|opening move|
+|[rolini](elarin.md#L6521)|/ɾo.ˈli.ni/|rattle (toy)|
+|[rolothan](elarin.md#L6538)|/ɾo.ˈlo.θan/|poker|
+|[rosika](elarin.md#L6536)|/ɾo.ˈsi.ka/|backgammon|
+|[rovoler](elarin.md#L6561)|/ɾo.ˈvo.leɾ/|handicap (sport)|
+|[rusara](elarin.md#L6556)|/ɾu.ˈsa.ɾa/|joker (cards)|
+|[rushithorovoler](elarin.md#L8643)|/ɾu.ʃi.θo.ɾo.ˈvo.leɾ/|golf handicap|
+|[rusisol](elarin.md#L6558)|/ɾu.ˈsi.sol/|shuffle (cards)|
+|[ruveli](elarin.md#L6522)|/ɾu.ˈve.li/|playhouse (toy)|
+|[sanulor](elarin.md#L6526)|/sa.ˈnu.loɾ/|slide (playground)|
+|[senashon](elarin.md#L6528)|/se.ˈna.ʃon/|carousel|
+|[senoni](elarin.md#L6535)|/se.ˈno.ni/|checkers (game)|
+|[senuvanativu](elarin.md#L8544)|/se.nu.va.na.ˈti.vu/|garden swing|
+|[senuvarimisha](elarin.md#L8555)|/se.nu.va.ɾi.ˈmi.ʃa/|garden maze|
+|[senuvaruveli](elarin.md#L8534)|/se.nu.va.ɾu.ˈve.li/|garden playhouse|
+|[sikire](elarin.md#L6515)|/si.ˈki.ɾe/|kite (toy)|
+|[siloler](elarin.md#L6533)|/si.ˈlo.leɾ/|charades|
+|[silotho](elarin.md#L6546)|/si.ˈlo.θo/|checkmate|
+|[simoshu](elarin.md#L6552)|/si.ˈmo.ʃu/|token (game piece)|
+|[sirakul](elarin.md#L6513)|/si.ˈɾa.kul/|doll|
+|[siralsikire](elarin.md#L8513)|/si.ɾal.si.ˈki.ɾe/|paper kite|
+|[siralsirakul](elarin.md#L8507)|/si.ɾal.si.ˈɾa.kul/|paper doll|
+|[sitanul](elarin.md#L6547)|/si.ˈta.nul/|stalemate|
+|[sitele](elarin.md#L6523)|/si.ˈte.le/|sandbox|
+|[sitelenimamu](elarin.md#L8539)|/si.te.le.ni.ˈma.mu/|sandbox toy|
+|[sonutor](elarin.md#L6519)|/so.ˈnu.toɾ/|balloon|
+|[sorisal](elarin.md#L6537)|/so.ˈɾi.sal/|bingo|
+|[sosathor](elarin.md#L6551)|/so.ˈsa.θoɾ/|castling|
+|[sosathornorolol](elarin.md#L8619)|/so.sa.θoɾ.no.ˈɾo.lol/|castling move|
+|[sosuni](elarin.md#L6518)|/so.ˈsu.ni/|marble (toy)|
+|[sotashol](elarin.md#L6557)|/so.ˈta.ʃol/|ace (cards)|
+|[sukivul](elarin.md#L6534)|/su.ˈki.vul/|domino (tile)|
+|[sulitu](elarin.md#L6540)|/su.ˈli.tu/|bridge (card game)|
+|[sumote](elarin.md#L6548)|/su.ˈmo.te/|gambit|
+|[sunerur](elarin.md#L6531)|/su.ˈne.ɾuɾ/|tag (game)|
+|[suvivin](elarin.md#L6550)|/su.ˈvi.vin/|endgame|
+|[tharansumote](elarin.md#L8609)|/θa.ɾan.su.ˈmo.te/|queen's gambit|
+|[thinerusunerur](elarin.md#L8560)|/θi.ne.ɾu.su.ˈne.ɾuɾ/|team tag game|
+|[tirasanulor](elarin.md#L8546)|/ti.ɾa.sa.ˈnu.loɾ/|water slide|
+|[tirasonutor](elarin.md#L8526)|/ti.ɾa.so.ˈnu.toɾ/|water balloon|
+|[tuvolasonutor](elarin.md#L8525)|/tu.vo.la.so.ˈnu.toɾ/|party balloon|
+|[umekorimisha](elarin.md#L8556)|/u.me.ko.ɾi.ˈmi.ʃa/|mirror maze|
+|[venutasirakul](elarin.md#L8508)|/ve.nu.ta.si.ˈɾa.kul/|cloth doll|
+
 ## History and power
 
 |Word|Pronunciation|English|
@@ -2164,6 +3607,9 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[leselvivos](elarin.md#L5690)|/le.sel.ˈvi.vos/|Bronze Age|
 |[lonavunus](elarin.md#L5685)|/lo.na.ˈvu.nus/|village chronicle|
 |[ovon](elarin.md#L3796)|/ˈo.von/|emperor|
+|[rererutharan](elarin.md#L8862)|/ɾe.ɾe.ɾu.ˈθa.ɾan/|elf queen|
+|[rokishenithum](elarin.md#L8866)|/ɾo.ki.ʃe.ˈni.θum/|dwarf king|
+|[sivinalithum](elarin.md#L8859)|/si.vi.na.ˈli.θum/|goblin king|
 |[sorathosem](elarin.md#L5688)|/so.ɾa.ˈθo.sem/|family historian|
 |[soravunus](elarin.md#L5684)|/so.ɾa.ˈvu.nus/|family chronicle|
 |[sotelilthosem](elarin.md#L5687)|/so.te.lil.ˈθo.sem/|town historian|
@@ -2198,18 +3644,27 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |Word|Pronunciation|English|
 |---|---|---|
 |[alkivolether](elarin.md#L4508)|/al.ki.vo.ˈle.θeɾ/|gate latch|
+|[alkivoniloshul](elarin.md#L7619)|/al.ki.vo.ni.ˈlo.ʃul/|gate hinge|
+|[alkivoselar](elarin.md#L7621)|/al.ki.vo.ˈse.laɾ/|gate key|
+|[alkivosokethu](elarin.md#L7616)|/al.ki.vo.so.ˈke.θu/|gate lock|
 |[alkumo](elarin.md#L624)|/al.ˈku.mo/|carpet · rug|
+|[arunalthelanu](elarin.md#L7504)|/a.ɾu.nal.θe.ˈla.nu/|breakfast tray|
 |[asanvokuse](elarin.md#L5897)|/a.san.vo.ˈku.se/|motor switch|
 |[ashor](elarin.md#L636)|/ˈa.ʃoɾ/|wood (material)|
+|[ashorkukuri](elarin.md#L7562)|/a.ʃoɾ.ku.ˈku.ɾi/|wooden chopstick|
 |[ashorleni](elarin.md#L4599)|/a.ʃoɾ.ˈle.ni/|wooden barrel|
 |[ashorlular](elarin.md#L4514)|/a.ʃoɾ.ˈlu.laɾ/|woodworking chisel|
+|[ashorlumevo](elarin.md#L7634)|/a.ʃoɾ.lu.ˈme.vo/|wood stove|
 |[ashorlurol](elarin.md#L4452)|/a.ʃoɾ.ˈlu.ɾol/|wooden bead|
 |[ashormariku](elarin.md#L4534)|/a.ʃoɾ.ma.ˈɾi.ku/|wooden fence|
 |[ashorrilame](elarin.md#L4503)|/a.ʃoɾ.ɾi.ˈla.me/|wooden ladder|
 |[ashorshitonel](elarin.md#L4519)|/a.ʃoɾ.ʃi.ˈto.nel/|wooden mallet|
 |[ashortathiru](elarin.md#L4517)|/a.ʃoɾ.ta.ˈθi.ɾu/|wood saw|
 |[ashortisi](elarin.md#L1780)|/a.ʃoɾ.ˈti.si/|wooden spoon|
+|[avetarasushom](elarin.md#L9997)|/a.ve.ta.ɾa.ˈsu.ʃom/|irrigation pump|
 |[ekarsi](elarin.md#L630)|/e.ˈkaɾ.si/|pan (cooking)|
+|[ekarsirukina](elarin.md#L7607)|/e.kaɾ.si.ɾu.ˈki.na/|pan handle|
+|[enuthurasushom](elarin.md#L9998)|/e.nu.θu.ɾa.ˈsu.ʃom/|drainage pump|
 |[ethakun](elarin.md#L1013)|/e.ˈθa.kun/|sponge|
 |[evorlenaer](elarin.md#L5397)|/e.voɾ.le.ˈna.eɾ/|cargo hatch|
 |[evortorin](elarin.md#L5398)|/e.voɾ.ˈto.ɾin/|cargo hold|
@@ -2217,6 +3672,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[ishen](elarin.md#L625)|/ˈi.ʃen/|ceiling|
 |[ishenlemothul](elarin.md#L2517)|/i.ʃen.le.ˈmo.θul/|ceiling fan|
 |[ishennorai](elarin.md#L1105)|/i.ʃen.ˈno.ɾai̯/|ceiling light|
+|[itheshaturi](elarin.md#L9312)|/i.θe.ʃa.ˈtu.ɾi/|sleeping bag sack|
 |[kakal](elarin.md#L3269)|/ˈka.kal/|copper|
 |[kakalekarsi](elarin.md#L4489)|/ka.ka.le.ˈkaɾ.si/|copper pan|
 |[kakalkevishu](elarin.md#L4492)|/ka.kal.ke.ˈvi.ʃu/|copper wire|
@@ -2225,27 +3681,40 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[kakalthelanu](elarin.md#L4491)|/ka.kal.θe.ˈla.nu/|copper tray|
 |[kalenmeri](elarin.md#L1859)|/ka.len.ˈme.ɾi/|beach towel|
 |[kalennavi](elarin.md#L2711)|/ka.len.ˈna.vi/|beach chair|
+|[kalenranikom](elarin.md#L7709)|/ka.len.ɾa.ˈni.kom/|beach sandal|
 |[kalenshirova](elarin.md#L2710)|/ka.len.ʃi.ˈɾo.va/|beach umbrella|
 |[kalenturi](elarin.md#L1860)|/ka.len.ˈtu.ɾi/|beach bag|
+|[kamatu](elarin.md#L6181)|/ka.ˈma.tu/|clasp|
 |[kamuri](elarin.md#L1028)|/ka.ˈmu.ɾi/|glove|
 |[kana](elarin.md#L3266)|/ˈka.na/|wax|
 |[kanashemuto](elarin.md#L4573)|/ka.na.ʃe.ˈmu.to/|wax candle|
 |[kanil](elarin.md#L3247)|/ˈka.nil/|sickle|
 |[karakiri](elarin.md#L2570)|/ka.ɾa.ˈki.ɾi/|meat knife|
+|[karakiviti](elarin.md#L7564)|/ka.ɾa.ki.ˈvi.ti/|meat skewer|
+|[karalaviur](elarin.md#L7487)|/ka.ɾa.la.ˈvi.uɾ/|meat fork|
 |[karimukelo](elarin.md#L4590)|/ka.ɾi.mu.ˈke.lo/|willow basket|
 |[karinnilethu](elarin.md#L2614)|/ka.ɾin.ni.ˈle.θu/|body lotion|
 |[karo](elarin.md#L238)|/ˈka.ɾo/|clothing|
 |[karolavetu](elarin.md#L1758)|/ka.ɾo.la.ˈve.tu/|wardrobe|
+|[karosho](elarin.md#L6151)|/ka.ˈɾo.ʃo/|cleaver|
 |[karosorna](elarin.md#L2548)|/ka.ɾo.ˈsoɾ.na/|clothes box|
 |[karotorin](elarin.md#L1115)|/ka.ɾo.ˈto.ɾin/|dressing room|
 |[karoturi](elarin.md#L1113)|/ka.ɾo.ˈtu.ɾi/|garment bag|
 |[karoveshko](elarin.md#L1824)|/ka.ɾo.ˈveʃ.ko/|clothes brush|
+|[kashire](elarin.md#L6337)|/ka.ˈʃi.ɾe/|humidifier|
+|[kashiva](elarin.md#L6136)|/ka.ˈʃi.va/|cupboard|
+|[kashivalenaer](elarin.md#L7573)|/ka.ʃi.va.le.ˈna.eɾ/|cupboard door|
+|[kashivaniloshul](elarin.md#L7618)|/ka.ʃi.va.ni.ˈlo.ʃul/|cupboard hinge|
+|[kashivarukina](elarin.md#L7604)|/ka.ʃi.va.ɾu.ˈki.na/|cupboard handle|
+|[kashivasokethu](elarin.md#L7614)|/ka.ʃi.va.so.ˈke.θu/|cupboard lock|
+|[kashotha](elarin.md#L6153)|/ka.ˈʃo.θa/|trivet|
 |[kathalmaloshun](elarin.md#L4460)|/ka.θal.ma.ˈlo.ʃun/|knitting needle|
 |[katu](elarin.md#L3251)|/ˈka.tu/|spade|
 |[katurukina](elarin.md#L4502)|/ka.tu.ɾu.ˈki.na/|spade handle|
 |[kavan](elarin.md#L3268)|/ˈka.van/|iron (metal)|
 |[kavanekarsi](elarin.md#L4486)|/ka.va.ne.ˈkaɾ.si/|iron pan|
 |[kavankesithal](elarin.md#L4480)|/ka.van.ke.ˈsi.θal/|iron hook|
+|[kavankovuvi](elarin.md#L7516)|/ka.van.ko.ˈvu.vi/|iron skillet|
 |[kavanlenil](elarin.md#L4487)|/ka.van.ˈle.nil/|iron plow|
 |[kavanlether](elarin.md#L4483)|/ka.van.ˈle.θeɾ/|iron latch|
 |[kavanmotel](elarin.md#L5588)|/ka.van.ˈmo.tel/|iron anvil|
@@ -2253,8 +3722,15 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[kavanniloshul](elarin.md#L4484)|/ka.van.ni.ˈlo.ʃul/|iron hinge|
 |[kavanshisutol](elarin.md#L4479)|/ka.van.ʃi.ˈsu.tol/|iron nail|
 |[kavanshukel](elarin.md#L4485)|/ka.van.ˈʃu.kel/|iron pot|
+|[kaveva](elarin.md#L6340)|/ka.ˈve.va/|intercom|
+|[kavikenilo](elarin.md#L7560)|/ka.vi.ke.ˈni.lo/|coffee saucer|
 |[kavilomi](elarin.md#L781)|/ka.vi.ˈlo.mi/|coffee cup|
+|[kavirukeno](elarin.md#L7539)|/ka.vi.ɾu.ˈke.no/|coffee jar|
+|[kavishukel](elarin.md#L7508)|/ka.vi.ˈʃu.kel/|coffee pot|
 |[kavitelar](elarin.md#L2545)|/ka.vi.ˈte.laɾ/|coffee table|
+|[kavithelanu](elarin.md#L7503)|/ka.vi.θe.ˈla.nu/|coffee tray|
+|[kavitisi](elarin.md#L7479)|/ka.vi.ˈti.si/|coffee spoon|
+|[kekasha](elarin.md#L6178)|/ke.ˈka.ʃa/|cot|
 |[keke](elarin.md#L3264)|/ˈke.ke/|yarn|
 |[kekel](elarin.md#L3298)|/ˈke.kel/|manure|
 |[kekellaviur](elarin.md#L4542)|/ke.kel.la.ˈvi.uɾ/|manure fork|
@@ -2266,22 +3742,31 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[kelasonutam](elarin.md#L2910)|/ke.la.so.ˈnu.tam/|work tool|
 |[kelatelar](elarin.md#L2911)|/ke.la.ˈte.laɾ/|workbench|
 |[kelatorin](elarin.md#L2913)|/ke.la.ˈto.ɾin/|workroom|
+|[kemeku](elarin.md#L6163)|/ke.ˈme.ku/|shed|
+|[kemekulenaer](elarin.md#L7580)|/ke.me.ku.le.ˈna.eɾ/|shed door|
 |[kemor](elarin.md#L3255)|/ˈke.moɾ/|kiln|
+|[kenelkiviti](elarin.md#L7563)|/ke.nel.ki.ˈvi.ti/|bamboo skewer|
+|[kenelkukuri](elarin.md#L7561)|/ke.nel.ku.ˈku.ɾi/|bamboo chopstick|
 |[kenelmariku](elarin.md#L4533)|/ke.nel.ma.ˈɾi.ku/|bamboo fence|
 |[kenelmukelo](elarin.md#L4591)|/ke.nel.mu.ˈke.lo/|bamboo basket|
+|[kenelmusuro](elarin.md#L7997)|/ke.nel.mu.ˈsu.ɾo/|bamboo placemat|
 |[kenelthoshusa](elarin.md#L4417)|/ke.nel.θo.ˈʃu.sa/|bamboo mat|
+|[kenilo](elarin.md#L6137)|/ke.ˈni.lo/|saucer|
 |[kenoli](elarin.md#L1343)|/ke.ˈno.li/|pliers|
 |[kera](elarin.md#L3274)|/ˈke.ɾa/|knot|
 |[kesarrani](elarin.md#L4588)|/ke.saɾ.ˈɾa.ni/|feather pillow|
+|[keshathu](elarin.md#L6157)|/ke.ˈʃa.θu/|colander|
 |[keshiro](elarin.md#L633)|/ke.ˈʃi.ɾo/|glass (material)|
 |[keshirolurol](elarin.md#L4453)|/ke.ʃi.ɾo.ˈlu.ɾol/|glass bead|
 |[kesi](elarin.md#L3261)|/ˈke.si/|silk|
 |[kesikeke](elarin.md#L4396)|/ke.si.ˈke.ke/|silk yarn|
+|[kesikosune](elarin.md#L7698)|/ke.si.ko.ˈsu.ne/|silk shawl|
 |[kesilekutam](elarin.md#L4436)|/ke.si.le.ˈku.tam/|silk collar|
 |[kesiletor](elarin.md#L4431)|/ke.si.ˈle.toɾ/|silk cloak|
 |[kesimenal](elarin.md#L4410)|/ke.si.ˈme.nal/|silk ribbon|
 |[kesimila](elarin.md#L5648)|/ke.si.ˈmi.la/|silk shirt|
 |[kesimukoten](elarin.md#L4399)|/ke.si.mu.ˈko.ten/|silk thread|
+|[kesimuthusha](elarin.md#L7685)|/ke.si.mu.ˈθu.ʃa/|silk blouse|
 |[kesin](elarin.md#L3244)|/ˈke.sin/|sheaf|
 |[kesiomesh](elarin.md#L4424)|/ke.si.ˈo.meʃ/|silk dress|
 |[kesirkimel](elarin.md#L4536)|/ke.siɾ.ˈki.mel/|oxcart|
@@ -2296,11 +3781,16 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[kethumilai](elarin.md#L4295)|/ke.θu.ˈmi.lai̯/|fleece blanket|
 |[kethumoloman](elarin.md#L4299)|/ke.θu.mo.ˈlo.man/|cow barn|
 |[kethumosisheko](elarin.md#L4308)|/ke.θu.mo.si.ˈʃe.ko/|cowbell|
+|[kethusetiko](elarin.md#L7677)|/ke.θu.se.ˈti.ko/|fleece jacket|
+|[ketosu](elarin.md#L6148)|/ke.ˈto.su/|mortar (bowl)|
 |[kevishu](elarin.md#L1346)|/ke.ˈvi.ʃu/|wire|
 |[kevishumariku](elarin.md#L4546)|/ke.vi.ʃu.ma.ˈɾi.ku/|wire fence|
+|[kikumi](elarin.md#L6184)|/ki.ˈku.mi/|hood (clothing)|
 |[kilote](elarin.md#L1325)|/ki.ˈlo.te/|bulb (lamp)|
 |[kimel](elarin.md#L3245)|/ˈki.mel/|cart (farm)|
+|[kimimunamiku](elarin.md#L7531)|/ki.mi.mu.na.ˈmi.ku/|soda bottle|
 |[kimushalsorna](elarin.md#L4702)|/ki.mu.ʃal.ˈsoɾ.na/|violin case|
+|[kinare](elarin.md#L6180)|/ki.ˈna.ɾe/|footrest|
 |[kiramukelo](elarin.md#L1928)|/ki.ɾa.mu.ˈke.lo/|shopping basket|
 |[kiraturi](elarin.md#L1929)|/ki.ɾa.ˈtu.ɾi/|shopping bag|
 |[kiretumuse](elarin.md#L4558)|/ki.ɾe.tu.ˈmu.se/|grapevine trellis|
@@ -2310,27 +3800,51 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[kishatenselar](elarin.md#L4698)|/ki.ʃa.ten.ˈse.laɾ/|piano key|
 |[kiva](elarin.md#L3267)|/ˈki.va/|charcoal|
 |[kivakemor](elarin.md#L4526)|/ki.va.ˈke.moɾ/|charcoal kiln|
+|[kivinunamiku](elarin.md#L7535)|/ki.vi.nu.na.ˈmi.ku/|ketchup bottle|
+|[kiviti](elarin.md#L6140)|/ki.ˈvi.ti/|skewer (utensil)|
 |[kivuta](elarin.md#L1004)|/ki.ˈvu.ta/|garage|
 |[kivutalenaer](elarin.md#L1766)|/ki.vu.ta.le.ˈna.eɾ/|garage door|
+|[kivutaselar](elarin.md#L7622)|/ki.vu.ta.ˈse.laɾ/|garage key|
+|[kivutasokethu](elarin.md#L7615)|/ki.vu.ta.so.ˈke.θu/|garage lock|
+|[kokare](elarin.md#L6146)|/ko.ˈka.ɾe/|wok|
+|[kokevu](elarin.md#L6192)|/ko.ˈke.vu/|nylon|
+|[kokita](elarin.md#L6190)|/ko.ˈki.ta/|flannel|
+|[kokitamila](elarin.md#L7672)|/ko.ki.ta.ˈmi.la/|flannel shirt|
+|[kokushe](elarin.md#L6213)|/ko.ˈku.ʃe/|pendant|
+|[kolashe](elarin.md#L6143)|/ko.ˈla.ʃe/|cork (stopper)|
+|[komavi](elarin.md#L6187)|/ko.ˈma.vi/|suede|
+|[komavisetiko](elarin.md#L7674)|/ko.ma.vi.se.ˈti.ko/|suede jacket|
 |[komitamaloshun](elarin.md#L4459)|/ko.mi.ta.ma.ˈlo.ʃun/|sewing needle|
+|[komitamukelo](elarin.md#L7666)|/ko.mi.ta.mu.ˈke.lo/|sewing basket|
 |[komitasorna](elarin.md#L2694)|/ko.mi.ta.ˈsoɾ.na/|sewing box|
+|[komitatelar](elarin.md#L7658)|/ko.mi.ta.ˈte.laɾ/|sewing table|
 |[komitatorin](elarin.md#L2695)|/ko.mi.ta.ˈto.ɾin/|sewing room|
+|[konerashukel](elarin.md#L7511)|/ko.ne.ɾa.ˈʃu.kel/|stew pot|
 |[konil](elarin.md#L3275)|/ˈko.nil/|stitch (noun)|
 |[koshu](elarin.md#L3257)|/ˈko.ʃu/|loom|
 |[koshumukoten](elarin.md#L5595)|/ko.ʃu.mu.ˈko.ten/|weaving thread|
 |[koshushiroman](elarin.md#L4511)|/ko.ʃu.ʃi.ˈɾo.man/|weaver’s bench|
+|[kosune](elarin.md#L6205)|/ko.ˈsu.ne/|shawl|
+|[kosuserukeno](elarin.md#L7538)|/ko.su.se.ɾu.ˈke.no/|pickle jar|
 |[kothunlekutam](elarin.md#L4435)|/ko.θun.le.ˈku.tam/|fur collar|
 |[kothunlorai](elarin.md#L4296)|/ko.θun.ˈlo.ɾai̯/|fur hat|
 |[kothunteliar](elarin.md#L4293)|/ko.θun.te.ˈli.aɾ/|fur coat|
 |[kothusal](elarin.md#L1347)|/ko.ˈθu.sal/|tape (adhesive)|
+|[kotota](elarin.md#L6154)|/ko.ˈto.ta/|coaster (drink mat)|
+|[kovashi](elarin.md#L6196)|/ko.ˈva.ʃi/|vest|
 |[kovenatorin](elarin.md#L1890)|/ko.ve.na.ˈto.ɾin/|luggage room|
+|[kovethu](elarin.md#L6208)|/ko.ˈve.θu/|bonnet|
 |[kovishesathine](elarin.md#L5927)|/ko.vi.ʃe.sa.ˈθi.ne/|chessboard|
+|[kovuvi](elarin.md#L6147)|/ko.ˈvu.vi/|skillet|
 |[kukel](elarin.md#L3263)|/ˈku.kel/|leather|
 |[kukelkamuri](elarin.md#L4426)|/ku.kel.ka.ˈmu.ɾi/|leather glove|
+|[kukelkuteni](elarin.md#L7731)|/ku.kel.ku.ˈte.ni/|leather bracelet|
 |[kukelmashal](elarin.md#L4427)|/ku.kel.ˈma.ʃal/|leather apron|
+|[kukelnisa](elarin.md#L7708)|/ku.kel.ˈni.sa/|leather shoe|
 |[kukelranikom](elarin.md#L4433)|/ku.kel.ɾa.ˈni.kom/|leather sandal|
 |[kukelsetiko](elarin.md#L4429)|/ku.kel.se.ˈti.ko/|leather jacket|
 |[kukelsomaki](elarin.md#L4418)|/ku.kel.so.ˈma.ki/|leather belt|
+|[kukelteliar](elarin.md#L7681)|/ku.kel.te.ˈli.aɾ/|leather coat|
 |[kukelthenuka](elarin.md#L4432)|/ku.kel.θe.ˈnu.ka/|leather boot|
 |[kukelturi](elarin.md#L4461)|/ku.kel.ˈtu.ɾi/|leather bag|
 |[kuker](elarin.md#L3242)|/ˈku.keɾ/|straw (stalks)|
@@ -2338,10 +3852,16 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[kukerloro](elarin.md#L4569)|/ku.keɾ.ˈlo.ɾo/|straw mulch|
 |[kukermevori](elarin.md#L4544)|/ku.keɾ.me.ˈvo.ɾi/|straw rope|
 |[kukermukelo](elarin.md#L4592)|/ku.keɾ.mu.ˈke.lo/|straw basket|
+|[kukermusuro](elarin.md#L7999)|/ku.keɾ.mu.ˈsu.ɾo/|straw placemat|
 |[kukerserin](elarin.md#L4531)|/ku.keɾ.ˈse.ɾin/|thatched roof|
 |[kukerthoshusa](elarin.md#L4416)|/ku.keɾ.θo.ˈʃu.sa/|straw mat|
+|[kukuri](elarin.md#L6139)|/ku.ˈku.ɾi/|chopstick|
 |[kuleri](elarin.md#L1634)|/ku.ˈle.ɾi/|scissors|
 |[kulevo](elarin.md#L1302)|/ku.ˈle.vo/|mattress|
+|[kulinelomi](elarin.md#L7554)|/ku.li.ne.ˈlo.mi/|espresso cup|
+|[kulosinliren](elarin.md#L7584)|/ku.lo.sin.ˈli.ɾen/|attic window|
+|[kuluse](elarin.md#L6210)|/ku.ˈlu.se/|necklace|
+|[kulusekamatu](elarin.md#L7724)|/ku.lu.se.ka.ˈma.tu/|necklace clasp|
 |[kumelom](elarin.md#L1339)|/ku.ˈme.lom/|screwdriver|
 |[kumokemor](elarin.md#L4527)|/ku.mo.ˈke.moɾ/|pottery kiln|
 |[kumolomi](elarin.md#L4466)|/ku.mo.ˈlo.mi/|clay cup|
@@ -2356,18 +3876,31 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[kumotaren](elarin.md#L4176)|/ku.mo.ˈta.ɾen/|clay wall|
 |[kumovarael](elarin.md#L4473)|/ku.mo.va.ˈɾa.el/|clay plate|
 |[kunemo](elarin.md#L620)|/ku.ˈne.mo/|drawer|
+|[kunemorukina](elarin.md#L7603)|/ku.ne.mo.ɾu.ˈki.na/|drawer handle|
 |[kuroashor](elarin.md#L4020)|/ku.ɾo.ˈa.ʃoɾ/|walnut timber|
+|[kusashoekarsi](elarin.md#L7514)|/ku.sa.ʃo.e.ˈkaɾ.si/|muffin pan|
+|[kusashomukelo](elarin.md#L7987)|/ku.sa.ʃo.mu.ˈke.lo/|muffin basket|
 |[kushal](elarin.md#L3283)|/ˈku.ʃal/|lantern|
 |[kushalmekil](elarin.md#L4575)|/ku.ʃal.ˈme.kil/|lantern wick|
 |[kushan](elarin.md#L612)|/ˈku.ʃan/|toilet|
 |[kushanveshko](elarin.md#L2633)|/ku.ʃan.ˈveʃ.ko/|toilet brush|
+|[kushena](elarin.md#L6176)|/ku.ˈʃe.na/|headboard|
+|[kuteni](elarin.md#L6211)|/ku.ˈte.ni/|bracelet|
+|[kutenikamatu](elarin.md#L7725)|/ku.te.ni.ka.ˈma.tu/|bracelet clasp|
 |[kuthor](elarin.md#L3256)|/ˈku.θoɾ/|forge (workshop)|
 |[kutisathine](elarin.md#L4019)|/ku.ti.sa.ˈθi.ne/|oak plank|
 |[kuver](elarin.md#L3265)|/ˈku.veɾ/|dye (noun)|
+|[lakumasorna](elarin.md#L7862)|/la.ku.ma.ˈsoɾ.na/|denture box|
 |[lalan](elarin.md#L3296)|/ˈla.lan/|yoke|
+|[lalasha](elarin.md#L6188)|/la.ˈla.ʃa/|satin|
+|[lalashamuthusha](elarin.md#L7688)|/la.la.ʃa.mu.ˈθu.ʃa/|satin blouse|
+|[lalashaomesh](elarin.md#L7691)|/la.la.ʃa.ˈo.meʃ/|satin dress|
+|[lalashathimukan](elarin.md#L8001)|/la.la.ʃa.θi.ˈmu.kan/|satin pillowcase|
+|[lalashatikuro](elarin.md#L7684)|/la.la.ʃa.ti.ˈku.ɾo/|satin skirt|
 |[lalul](elarin.md#L3292)|/ˈla.lul/|rafter|
 |[lamu](elarin.md#L3276)|/ˈla.mu/|seam|
 |[laneltorin](elarin.md#L1197)|/la.nel.ˈto.ɾin/|classroom|
+|[laneshu](elarin.md#L6156)|/la.ˈne.ʃu/|foil|
 |[lanumukelo](elarin.md#L4589)|/la.nu.mu.ˈke.lo/|reed basket|
 |[lanuserin](elarin.md#L4532)|/la.nu.ˈse.ɾin/|reed roof|
 |[lanusima](elarin.md#L4173)|/la.nu.ˈsi.ma/|reed bed|
@@ -2377,12 +3910,25 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[larinkaro](elarin.md#L1196)|/la.ɾin.ˈka.ɾo/|school uniform|
 |[larinturi](elarin.md#L816)|/la.ɾin.ˈtu.ɾi/|schoolbag|
 |[larselar](elarin.md#L792)|/laɾ.ˈse.laɾ/|house key|
+|[lasare](elarin.md#L6336)|/la.ˈsa.ɾe/|plunger|
+|[lasikiri](elarin.md#L7473)|/la.si.ˈki.ɾi/|vegetable knife|
 |[lasisima](elarin.md#L4561)|/la.si.ˈsi.ma/|vegetable bed|
+|[latasha](elarin.md#L6158)|/la.ˈta.ʃa/|ramekin|
 |[latenkiri](elarin.md#L4516)|/la.ten.ˈki.ɾi/|carving knife|
+|[lathenrukeno](elarin.md#L7540)|/la.θen.ɾu.ˈke.no/|cookie jar|
+|[lathime](elarin.md#L6174)|/la.ˈθi.me/|dresser|
+|[lathimekunemo](elarin.md#L7594)|/la.θi.me.ku.ˈne.mo/|dresser drawer|
+|[latholluthivol](elarin.md#L7626)|/la.θol.lu.ˈθi.vol/|smoke alarm|
+|[latikolukavo](elarin.md#L9266)|/la.ti.ko.lu.ˈka.vo/|cafe awning|
 |[lave](elarin.md#L3248)|/ˈla.ve/|scythe|
 |[lavetu](elarin.md#L621)|/la.ˈve.tu/|closet · wardrobe (furniture)|
+|[lavetulenaer](elarin.md#L7575)|/la.ve.tu.le.ˈna.eɾ/|closet door|
+|[lavetuniloshul](elarin.md#L7620)|/la.ve.tu.ni.ˈlo.ʃul/|closet hinge|
+|[lavetusovika](elarin.md#L7590)|/la.ve.tu.so.ˈvi.ka/|closet shelf|
 |[laviur](elarin.md#L230)|/la.ˈvi.uɾ/|fork|
+|[lavolkamuri](elarin.md#L7701)|/la.vol.ka.ˈmu.ɾi/|cotton glove|
 |[lavolkeke](elarin.md#L4395)|/la.vol.ˈke.ke/|cotton yarn|
+|[lavollorai](elarin.md#L7706)|/la.vol.ˈlo.ɾai̯/|cotton hat|
 |[lavollutol](elarin.md#L4411)|/la.vol.ˈlu.tol/|cotton lace|
 |[lavolmanar](elarin.md#L5649)|/la.vol.ˈma.naɾ/|cotton mill|
 |[lavolmashal](elarin.md#L4428)|/la.vol.ˈma.ʃal/|cotton apron|
@@ -2390,15 +3936,24 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[lavolmila](elarin.md#L4421)|/la.vol.ˈmi.la/|cotton shirt|
 |[lavolmosur](elarin.md#L4583)|/la.vol.ˈmo.suɾ/|cotton quilt|
 |[lavolmukoten](elarin.md#L4400)|/la.vol.mu.ˈko.ten/|cotton thread|
+|[lavolmuthusha](elarin.md#L7687)|/la.vol.mu.ˈθu.ʃa/|cotton blouse|
+|[lavolrekuvan](elarin.md#L7996)|/la.vol.ɾe.ˈku.van/|cotton napkin|
+|[lavolshulin](elarin.md#L7704)|/la.vol.ˈʃu.lin/|cotton sock|
+|[lavolthimukan](elarin.md#L8000)|/la.vol.θi.ˈmu.kan/|cotton pillowcase|
+|[lavolvenathin](elarin.md#L7695)|/la.vol.ve.ˈna.θin/|cotton scarf|
 |[lavolvenuta](elarin.md#L4408)|/la.vol.ve.ˈnu.ta/|cotton cloth|
 |[lavuthimsorna](elarin.md#L4703)|/la.vu.θim.ˈsoɾ.na/|guitar case|
 |[lekutam](elarin.md#L1628)|/le.ˈku.tam/|collar (clothing)|
 |[lelan](elarin.md#L3295)|/ˈle.lan/|saddle|
 |[lelanmilai](elarin.md#L5462)|/le.lan.ˈmi.lai̯/|saddle blanket|
 |[lelanturi](elarin.md#L5461)|/le.lan.ˈtu.ɾi/|saddlebag|
+|[lelelo](elarin.md#L6145)|/le.ˈle.lo/|mixer (appliance)|
 |[lemalavetu](elarin.md#L2536)|/le.ma.la.ˈve.tu/|medicine cabinet|
 |[lemasorna](elarin.md#L806)|/le.ma.ˈsoɾ.na/|medicine box|
+|[lematuri](elarin.md#L7859)|/le.ma.ˈtu.ɾi/|medicine bag|
+|[lemavo](elarin.md#L6197)|/le.ˈma.vo/|leggings|
 |[lemothul](elarin.md#L1319)|/le.ˈmo.θul/|fan (appliance)|
+|[lemothulvokuse](elarin.md#L7601)|/le.mo.θul.vo.ˈku.se/|fan switch|
 |[lemu](elarin.md#L3282)|/ˈle.mu/|chimney|
 |[lemutho](elarin.md#L1310)|/le.ˈmu.θo/|stool (seat)|
 |[lenaer](elarin.md#L210)|/le.ˈna.eɾ/|door|
@@ -2412,21 +3967,37 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[lenanavi](elarin.md#L2688)|/le.na.ˈna.vi/|reading chair|
 |[lenanorai](elarin.md#L2687)|/le.na.ˈno.ɾai̯/|reading lamp|
 |[lenatorin](elarin.md#L1917)|/le.na.ˈto.ɾin/|reading room|
+|[lenaunlomi](elarin.md#L7556)|/le.na.un.ˈlo.mi/|eggcup|
 |[lenaunmukelo](elarin.md#L4593)|/le.na.un.mu.ˈke.lo/|egg basket|
+|[lenemu](elarin.md#L6189)|/le.ˈne.mu/|velvet|
+|[lenemuomesh](elarin.md#L7690)|/le.ne.mu.ˈo.meʃ/|velvet dress|
+|[lenemusetiko](elarin.md#L7679)|/le.ne.mu.se.ˈti.ko/|velvet jacket|
+|[lenemutikuro](elarin.md#L7683)|/le.ne.mu.ti.ˈku.ɾo/|velvet skirt|
+|[lenemuvenathin](elarin.md#L7697)|/le.ne.mu.ve.ˈna.θin/|velvet scarf|
 |[leni](elarin.md#L3286)|/ˈle.ni/|barrel|
 |[lenil](elarin.md#L3246)|/ˈle.nil/|plow|
+|[lenise](elarin.md#L6160)|/le.ˈni.se/|patio|
+|[leniselenaer](elarin.md#L7579)|/le.ni.se.le.ˈna.eɾ/|patio door|
+|[lenisenavi](elarin.md#L7659)|/le.ni.se.ˈna.vi/|patio chair|
+|[lenisetelar](elarin.md#L7656)|/le.ni.se.ˈte.laɾ/|patio table|
+|[lenokunamiku](elarin.md#L7534)|/le.no.ku.na.ˈmi.ku/|sauce bottle|
+|[lenose](elarin.md#L6341)|/le.ˈno.se/|sprinkler|
 |[lenu](elarin.md#L3262)|/ˈle.nu/|linen|
 |[lenumeri](elarin.md#L4584)|/le.nu.ˈme.ɾi/|linen towel|
 |[lenumila](elarin.md#L4422)|/le.nu.ˈmi.la/|linen shirt|
 |[lenumukoten](elarin.md#L4398)|/le.nu.mu.ˈko.ten/|linen thread|
+|[lenumusuro](elarin.md#L7998)|/le.nu.mu.ˈsu.ɾo/|linen placemat|
+|[lenumuthusha](elarin.md#L7686)|/le.nu.mu.ˈθu.ʃa/|linen blouse|
 |[lenuomesh](elarin.md#L4423)|/le.nu.ˈo.meʃ/|linen dress|
 |[lenurekuvan](elarin.md#L4585)|/le.nu.ɾe.ˈku.van/|linen napkin|
 |[lenuroniku](elarin.md#L4413)|/le.nu.ɾo.ˈni.ku/|linen curtain|
 |[lenuthimukan](elarin.md#L4587)|/le.nu.θi.ˈmu.kan/|linen pillowcase|
 |[lenuthushiko](elarin.md#L4580)|/le.nu.θu.ˈʃi.ko/|linen sheet|
+|[lenuvenathin](elarin.md#L7696)|/le.nu.ve.ˈna.θin/|linen scarf|
 |[lenuvenuta](elarin.md#L4407)|/le.nu.ve.ˈnu.ta/|linen cloth|
 |[leranol](elarin.md#L1618)|/le.ˈɾa.nol/|tissue (paper)|
 |[leranolsorna](elarin.md#L2635)|/le.ɾa.nol.ˈsoɾ.na/|tissue box|
+|[leruse](elarin.md#L6161)|/le.ˈɾu.se/|loft|
 |[lese](elarin.md#L3250)|/ˈle.se/|hoe|
 |[lesel](elarin.md#L3270)|/ˈle.sel/|bronze|
 |[leselsisheko](elarin.md#L4493)|/le.sel.si.ˈʃe.ko/|bronze bell|
@@ -2435,13 +4006,19 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[lesimevori](elarin.md#L4545)|/le.si.me.ˈvo.ɾi/|hemp rope|
 |[lesimukoten](elarin.md#L4397)|/le.si.mu.ˈko.ten/|hemp thread|
 |[lesivenuta](elarin.md#L4406)|/le.si.ve.ˈnu.ta/|hemp cloth|
+|[lethashe](elarin.md#L6166)|/le.ˈθa.ʃe/|baseboard|
 |[lethenveshko](elarin.md#L5998)|/le.θen.ˈveʃ.ko/|varnish brush|
 |[lether](elarin.md#L3289)|/ˈle.θeɾ/|latch|
+|[lethini](elarin.md#L6149)|/le.ˈθi.ni/|pestle|
 |[letolelan](elarin.md#L4313)|/le.to.ˈle.lan/|pack saddle|
 |[letor](elarin.md#L3278)|/ˈle.toɾ/|cloak|
+|[levaki](elarin.md#L6206)|/le.ˈva.ki/|tunic|
+|[lilalo](elarin.md#L6182)|/li.ˈla.lo/|brooch|
 |[lilir](elarin.md#L3291)|/ˈli.liɾ/|beam (timber)|
 |[limanamiku](elarin.md#L2559)|/li.ma.na.ˈmi.ku/|milk bottle|
+|[limaru](elarin.md#L6191)|/li.ˈma.ɾu/|polyester|
 |[linikaro](elarin.md#L1837)|/li.ni.ˈka.ɾo/|baby clothes|
+|[linilinote](elarin.md#L7703)|/li.ni.li.ˈno.te/|baby mitten|
 |[linimeri](elarin.md#L2675)|/li.ni.ˈme.ɾi/|baby towel|
 |[linimilai](elarin.md#L1174)|/li.ni.ˈmi.lai̯/|baby blanket|
 |[linimosur](elarin.md#L4582)|/li.ni.ˈmo.suɾ/|baby quilt|
@@ -2451,11 +4028,14 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[lininilethu](elarin.md#L2676)|/li.ni.ni.ˈle.θu/|baby lotion|
 |[liniralin](elarin.md#L1821)|/li.ni.ˈɾa.lin/|baby soap|
 |[liniraveni](elarin.md#L2678)|/li.ni.ɾa.ˈve.ni/|baby comb|
+|[linisariralin](elarin.md#L7848)|/li.ni.sa.ɾi.ˈɾa.lin/|baby shampoo|
 |[linisima](elarin.md#L797)|/li.ni.ˈsi.ma/|crib|
 |[linithenuka](elarin.md#L4451)|/li.ni.θe.ˈnu.ka/|baby bootie|
 |[linitisi](elarin.md#L2674)|/li.ni.ˈti.si/|baby spoon|
 |[linitorin](elarin.md#L1838)|/li.ni.ˈto.ɾin/|nursery room|
 |[linituri](elarin.md#L2672)|/li.ni.ˈtu.ɾi/|baby bag|
+|[linonu](elarin.md#L6200)|/li.ˈno.nu/|robe|
+|[linote](elarin.md#L6207)|/li.ˈno.te/|mitten|
 |[liraerveshko](elarin.md#L1778)|/li.ɾa.eɾ.ˈveʃ.ko/|scrub brush|
 |[liren](elarin.md#L211)|/ˈli.ɾen/|window|
 |[lirenkeshiro](elarin.md#L1776)|/li.ɾen.ke.ˈʃi.ɾo/|window glass|
@@ -2465,49 +4045,96 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[lirenselar](elarin.md#L2510)|/li.ɾen.ˈse.laɾ/|window key|
 |[lirensokethu](elarin.md#L2507)|/li.ɾen.so.ˈke.θu/|window lock|
 |[lirensovika](elarin.md#L2509)|/li.ɾen.so.ˈvi.ka/|windowsill|
+|[liriekarsi](elarin.md#L7512)|/li.ɾi.e.ˈkaɾ.si/|cake pan|
 |[liriunmanar](elarin.md#L4522)|/li.ɾi.un.ˈma.naɾ/|windmill|
+|[liriunsetiko](elarin.md#L9325)|/li.ɾi.un.se.ˈti.ko/|windbreaker|
 |[lirivarael](elarin.md#L2566)|/li.ɾi.va.ˈɾa.el/|cake plate|
 |[lirunsorna](elarin.md#L2569)|/li.ɾun.ˈsoɾ.na/|lunchbox|
+|[lirunthelanu](elarin.md#L7965)|/li.ɾun.θe.ˈla.nu/|lunch tray|
 |[lirunturi](elarin.md#L785)|/li.ɾun.ˈtu.ɾi/|lunch bag|
 |[lishar](elarin.md#L3301)|/ˈli.ʃaɾ/|scarecrow|
 |[lishatuliva](elarin.md#L4289)|/li.ʃa.tu.ˈli.va/|sheep wool|
 |[lishatuloman](elarin.md#L4300)|/li.ʃa.tu.ˈlo.man/|sheep barn|
 |[lison](elarin.md#L3239)|/ˈli.son/|stable (building)|
+|[lisuvekiri](elarin.md#L9315)|/li.su.ve.ˈki.ɾi/|camping knife|
+|[lisuveloshevu](elarin.md#L9263)|/li.su.ve.lo.ˈʃe.vu/|camping hammock|
+|[lisuvelumevo](elarin.md#L9314)|/li.su.ve.lu.ˈme.vo/|camping stove|
 |[lithal](elarin.md#L3285)|/ˈli.θal/|well (water)|
 |[lithalmevori](elarin.md#L5531)|/li.θal.me.ˈvo.ɾi/|well rope|
+|[lithatolomavo](elarin.md#L7653)|/li.θa.to.lo.ˈma.vo/|porch railing|
+|[lithatoshiroman](elarin.md#L7655)|/li.θa.to.ʃi.ˈɾo.man/|porch bench|
+|[lithava](elarin.md#L6199)|/li.ˈθa.va/|bra|
 |[lithoke](elarin.md#L1317)|/li.ˈθo.ke/|heater|
+|[lithokevokuse](elarin.md#L7602)|/li.θo.ke.vo.ˈku.se/|heater switch|
 |[lithu](elarin.md#L3294)|/ˈli.θu/|wheelbarrow|
+|[litiva](elarin.md#L6183)|/li.ˈti.va/|lapel|
+|[litore](elarin.md#L6186)|/li.ˈto.ɾe/|denim|
+|[litorekovashi](elarin.md#L7694)|/li.to.ɾe.ko.ˈva.ʃi/|denim vest|
+|[litoremila](elarin.md#L7671)|/li.to.ɾe.ˈmi.la/|denim shirt|
+|[litoresetiko](elarin.md#L7673)|/li.to.ɾe.se.ˈti.ko/|denim jacket|
+|[litoretikuro](elarin.md#L7682)|/li.to.ɾe.ti.ˈku.ɾo/|denim skirt|
 |[liva](elarin.md#L3259)|/ˈli.va/|wool|
 |[livaalkumo](elarin.md#L4414)|/li.va.al.ˈku.mo/|wool rug|
 |[livakamuri](elarin.md#L4447)|/li.va.ka.ˈmu.ɾi/|wool glove|
 |[livakeke](elarin.md#L4394)|/li.va.ˈke.ke/|wool yarn|
+|[livakosune](elarin.md#L7699)|/li.va.ko.ˈsu.ne/|wool shawl|
+|[livakovashi](elarin.md#L7693)|/li.va.ko.ˈva.ʃi/|wool vest|
 |[livakuver](elarin.md#L4401)|/li.va.ˈku.veɾ/|wool dye|
 |[livaletor](elarin.md#L4430)|/li.va.ˈle.toɾ/|wool cloak|
+|[livalinote](elarin.md#L7702)|/li.va.li.ˈno.te/|wool mitten|
 |[livalorai](elarin.md#L4448)|/li.va.ˈlo.ɾai̯/|wool hat|
+|[livalusaku](elarin.md#L7710)|/li.va.lu.ˈsa.ku/|wool slippers|
 |[livamilai](elarin.md#L4294)|/li.va.ˈmi.lai̯/|wool blanket|
 |[livamusita](elarin.md#L4449)|/li.va.mu.ˈsi.ta/|wool sweater|
+|[livasetiko](elarin.md#L7678)|/li.va.se.ˈti.ko/|wool jacket|
 |[livashulin](elarin.md#L4446)|/li.va.ˈʃu.lin/|wool sock|
+|[livateliar](elarin.md#L7680)|/li.va.te.ˈli.aɾ/|wool coat|
 |[livatikuro](elarin.md#L4425)|/li.va.ti.ˈku.ɾo/|wool skirt|
 |[livavenathin](elarin.md#L4420)|/li.va.ve.ˈna.θin/|wool scarf|
 |[livavenuta](elarin.md#L4405)|/li.va.ve.ˈnu.ta/|woolen cloth|
+|[livike](elarin.md#L6168)|/li.ˈvi.ke/|wallpaper|
+|[lokilelan](elarin.md#L9225)|/lo.ki.ˈle.lan/|bicycle saddle|
 |[lokimuvela](elarin.md#L2789)|/lo.ki.mu.ˈve.la/|bicycle chain|
 |[lokirasushom](elarin.md#L2790)|/lo.ki.ɾa.ˈsu.ʃom/|bicycle pump|
 |[lokisisheko](elarin.md#L2788)|/lo.ki.si.ˈʃe.ko/|bicycle bell|
 |[lokisokethu](elarin.md#L2787)|/lo.ki.so.ˈke.θu/|bicycle lock|
 |[lokituri](elarin.md#L2709)|/lo.ki.ˈtu.ɾi/|bicycle bag|
 |[lokol](elarin.md#L3280)|/ˈlo.kol/|cradle|
+|[lolano](elarin.md#L6338)|/lo.ˈla.no/|dehumidifier|
 |[loman](elarin.md#L3238)|/ˈlo.man/|barn|
+|[lomavo](elarin.md#L6169)|/lo.ˈma.vo/|railing|
 |[lomi](elarin.md#L226)|/ˈlo.mi/|cup · cupful|
+|[lomutekiri](elarin.md#L9316)|/lo.mu.te.ˈki.ɾi/|fishing knife|
+|[lomutelorai](elarin.md#L7707)|/lo.mu.te.ˈlo.ɾai̯/|fishing hat|
 |[lonaemukelo](elarin.md#L1865)|/lo.na.e.mu.ˈke.lo/|flower basket|
 |[lonaeshukel](elarin.md#L4474)|/lo.na.e.ˈʃu.kel/|flowerpot|
 |[lonaesima](elarin.md#L4560)|/lo.na.e.ˈsi.ma/|flowerbed|
+|[lonarevakito](elarin.md#L7638)|/lo.na.ɾe.va.ˈki.to/|pizza oven|
 |[lonathuomesh](elarin.md#L2640)|/lo.na.θu.ˈo.meʃ/|summer dress|
+|[lonuti](elarin.md#L6194)|/lo.ˈnu.ti/|cardigan|
 |[lorai](elarin.md#L237)|/ˈlo.ɾai̯/|hat|
+|[loraisorna](elarin.md#L7670)|/lo.ɾai̯.ˈsoɾ.na/|hatbox|
 |[loro](elarin.md#L3300)|/ˈlo.ɾo/|mulch|
+|[lororo](elarin.md#L6144)|/lo.ˈɾo.ɾo/|blender|
+|[loshevu](elarin.md#L6172)|/lo.ˈʃe.vu/|hammock|
 |[losimsorna](elarin.md#L5989)|/lo.sim.ˈsoɾ.na/|pin box|
+|[losiru](elarin.md#L6204)|/lo.ˈsi.ɾu/|poncho|
+|[lothale](elarin.md#L6173)|/lo.ˈθa.le/|recliner|
+|[lothivekiri](elarin.md#L7469)|/lo.θi.ve.ˈki.ɾi/|steak knife|
+|[lothutemnavi](elarin.md#L7660)|/lo.θu.tem.ˈna.vi/|folding chair|
+|[lotishi](elarin.md#L6202)|/lo.ˈti.ʃi/|sneaker|
+|[lotoke](elarin.md#L6203)|/lo.ˈto.ke/|loafer|
+|[lovata](elarin.md#L6150)|/lo.ˈva.ta/|sieve|
+|[lovathi](elarin.md#L6133)|/lo.ˈva.θi/|pantry|
+|[lovathilenaer](elarin.md#L7574)|/lo.va.θi.le.ˈna.eɾ/|pantry door|
+|[lovathisovika](elarin.md#L7588)|/lo.va.θi.so.ˈvi.ka/|pantry shelf|
+|[lukavo](elarin.md#L6171)|/lu.ˈka.vo/|awning|
+|[lukenu](elarin.md#L6164)|/lu.ˈke.nu/|fireplace|
 |[lukima](elarin.md#L635)|/lu.ˈki.ma/|metal|
 |[lular](elarin.md#L3253)|/ˈlu.laɾ/|chisel|
+|[lulevu](elarin.md#L6198)|/lu.ˈle.vu/|tights|
 |[lumevo](elarin.md#L627)|/lu.ˈme.vo/|stove|
+|[lunathollosiru](elarin.md#L9304)|/lu.na.θol.lo.ˈsi.ɾu/|cycling poncho|
 |[lunel](elarin.md#L3290)|/ˈlu.nel/|threshold|
 |[lunonkana](elarin.md#L4574)|/lu.non.ˈka.na/|beeswax|
 |[lunu](elarin.md#L3288)|/ˈlu.nu/|vase|
@@ -2515,94 +4142,153 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[luraiarsima](elarin.md#L4566)|/lu.ɾai̯.aɾ.ˈsi.ma/|seedbed|
 |[luraiarturi](elarin.md#L4553)|/lu.ɾai̯.aɾ.ˈtu.ɾi/|seed packet|
 |[lurailavetu](elarin.md#L2535)|/lu.ɾai̯.la.ˈve.tu/|bathroom cabinet|
+|[lurailemothul](elarin.md#L7629)|/lu.ɾai̯.le.ˈmo.θul/|bathroom fan|
+|[lurailiren](elarin.md#L7583)|/lu.ɾai̯.ˈli.ɾen/|bathroom window|
 |[luraimeri](elarin.md#L1106)|/lu.ɾai̯.ˈme.ɾi/|bath towel|
 |[luraishokal](elarin.md#L1773)|/lu.ɾai̯.ˈʃo.kal/|bathroom sink|
+|[luraisovika](elarin.md#L7589)|/lu.ɾai̯.so.ˈvi.ka/|bathroom shelf|
 |[luraithoshusa](elarin.md#L2534)|/lu.ɾai̯.θo.ˈʃu.sa/|bath mat|
+|[luraitushek](elarin.md#L7646)|/lu.ɾai̯.ˈtu.ʃek/|bathroom faucet|
 |[luraiumeko](elarin.md#L1772)|/lu.ɾai̯.u.ˈme.ko/|bathroom mirror|
+|[luremithelanu](elarin.md#L7507)|/lu.ɾe.mi.θe.ˈla.nu/|baking tray|
 |[lurol](elarin.md#L3271)|/ˈlu.ɾol/|bead|
+|[lurolkuteni](elarin.md#L7730)|/lu.ɾol.ku.ˈte.ni/|beaded bracelet|
 |[lurolmuvela](elarin.md#L4455)|/lu.ɾol.mu.ˈve.la/|bead necklace|
+|[lusaku](elarin.md#L6201)|/lu.ˈsa.ku/|slippers|
+|[lutanukuleri](elarin.md#L7857)|/lu.ta.nu.ku.ˈle.ɾi/|beard scissors|
+|[lutanuraveni](elarin.md#L7854)|/lu.ta.nu.ɾa.ˈve.ni/|beard comb|
+|[lutanusariralin](elarin.md#L7849)|/lu.ta.nu.sa.ɾi.ˈɾa.lin/|beard shampoo|
+|[lutanuveshko](elarin.md#L7852)|/lu.ta.nu.ˈveʃ.ko/|beard brush|
 |[luthivol](elarin.md#L1333)|/lu.ˈθi.vol/|alarm|
 |[luthivolsisheko](elarin.md#L5735)|/lu.θi.vol.si.ˈʃe.ko/|alarm bell|
 |[lutol](elarin.md#L3273)|/ˈlu.tol/|lace (fabric)|
+|[lutolkosune](elarin.md#L7700)|/lu.tol.ko.ˈsu.ne/|lace shawl|
 |[lutolroniku](elarin.md#L4412)|/lu.tol.ɾo.ˈni.ku/|lace curtain|
 |[luvun](elarin.md#L3258)|/ˈlu.vun/|spindle|
 |[luvunkesithal](elarin.md#L4404)|/lu.vun.ke.ˈsi.θal/|spindle hook|
+|[makuko](elarin.md#L6185)|/ma.ˈku.ko/|elastic (material)|
 |[makure](elarin.md#L1311)|/ma.ˈku.ɾe/|pipe|
+|[maliunnamiku](elarin.md#L7530)|/ma.li.un.na.ˈmi.ku/|juice bottle|
 |[maloshun](elarin.md#L1632)|/ma.ˈlo.ʃun/|needle|
 |[malumukelo](elarin.md#L4596)|/ma.lu.mu.ˈke.lo/|apple basket|
 |[mamelkiri](elarin.md#L4513)|/ma.mel.ˈki.ɾi/|flint knife|
+|[mamena](elarin.md#L6167)|/ma.ˈme.na/|molding (trim)|
 |[manar](elarin.md#L3293)|/ˈma.naɾ/|mill|
 |[manol](elarin.md#L3252)|/ˈma.nol/|axe|
+|[manola](elarin.md#L6335)|/ma.ˈno.la/|bidet|
 |[manolrukina](elarin.md#L4496)|/ma.nol.ɾu.ˈki.na/|axe handle|
+|[maraikiri](elarin.md#L7472)|/ma.ɾai̯.ˈki.ɾi/|fruit knife|
 |[maraimukelo](elarin.md#L4595)|/ma.ɾai̯.mu.ˈke.lo/|fruit basket|
 |[maraisenaer](elarin.md#L2567)|/ma.ɾai̯.se.ˈna.eɾ/|fruit bowl|
+|[maraithelanu](elarin.md#L7990)|/ma.ɾai̯.θe.ˈla.nu/|fruit tray|
+|[maraivarael](elarin.md#L7494)|/ma.ɾai̯.va.ˈɾa.el/|fruit plate|
 |[marenai](elarin.md#L220)|/ma.ˈɾe.nai̯/|kitchen|
 |[marenaikelamu](elarin.md#L2532)|/ma.ɾe.nai̯.ke.ˈla.mu/|kitchen bin|
 |[marenaikiri](elarin.md#L1759)|/ma.ɾe.nai̯.ˈki.ɾi/|kitchen knife|
 |[marenaikunemo](elarin.md#L1761)|/ma.ɾe.nai̯.ku.ˈne.mo/|kitchen drawer|
+|[marenailemothul](elarin.md#L7628)|/ma.ɾe.nai̯.le.ˈmo.θul/|kitchen fan|
+|[marenailemutho](elarin.md#L7662)|/ma.ɾe.nai̯.le.ˈmu.θo/|kitchen stool|
+|[marenailiren](elarin.md#L7582)|/ma.ɾe.nai̯.ˈli.ɾen/|kitchen window|
+|[marenailuthivol](elarin.md#L7627)|/ma.ɾe.nai̯.lu.ˈθi.vol/|kitchen alarm|
 |[marenaimeri](elarin.md#L1110)|/ma.ɾe.nai̯.ˈme.ɾi/|kitchen towel|
 |[marenainavi](elarin.md#L1760)|/ma.ɾe.nai̯.ˈna.vi/|kitchen chair|
+|[marenaironiku](elarin.md#L7650)|/ma.ɾe.nai̯.ɾo.ˈni.ku/|kitchen curtain|
+|[marenaishiroman](elarin.md#L7654)|/ma.ɾe.nai̯.ʃi.ˈɾo.man/|kitchen bench|
 |[marenaishokal](elarin.md#L1109)|/ma.ɾe.nai̯.ˈʃo.kal/|kitchen sink|
+|[marenaisovika](elarin.md#L7587)|/ma.ɾe.nai̯.so.ˈvi.ka/|kitchen shelf|
+|[marenaitasevu](elarin.md#L7649)|/ma.ɾe.nai̯.ta.ˈse.vu/|kitchen drain|
 |[marenaitelar](elarin.md#L786)|/ma.ɾe.nai̯.ˈte.laɾ/|kitchen table|
 |[marenaithoshusa](elarin.md#L2533)|/ma.ɾe.nai̯.θo.ˈʃu.sa/|kitchen mat|
+|[marenaitushek](elarin.md#L7645)|/ma.ɾe.nai̯.ˈtu.ʃek/|kitchen faucet|
 |[mariku](elarin.md#L1006)|/ma.ˈɾi.ku/|fence|
 |[maroshel](elarin.md#L1016)|/ma.ˈɾo.ʃel/|washing machine|
+|[maroshelnuthotal](elarin.md#L7643)|/ma.ɾo.ʃel.nu.ˈθo.tal/|washing machine hose|
+|[marosummukelo](elarin.md#L7986)|/ma.ɾo.sum.mu.ˈke.lo/|pastry basket|
+|[marosumveshko](elarin.md#L7523)|/ma.ɾo.sum.ˈveʃ.ko/|pastry brush|
 |[masen](elarin.md#L3243)|/ˈma.sen/|grain|
 |[masenmanar](elarin.md#L4523)|/ma.sen.ˈma.naɾ/|grain mill|
 |[masenmenel](elarin.md#L4317)|/ma.sen.ˈme.nel/|grain sack|
+|[maseshunmilai](elarin.md#L9318)|/ma.se.ʃun.ˈmi.lai̯/|picnic blanket|
+|[maseshunmukelo](elarin.md#L7665)|/ma.se.ʃun.mu.ˈke.lo/|picnic basket|
+|[maseshuntelar](elarin.md#L7657)|/ma.se.ʃun.ˈte.laɾ/|picnic table|
 |[mashal](elarin.md#L3277)|/ˈma.ʃal/|apron|
+|[mashaluloma](elarin.md#L7720)|/ma.ʃa.lu.ˈlo.ma/|apron pocket|
 |[mashoni](elarin.md#L1011)|/ma.ˈʃo.ni/|broom|
+|[mashonirukina](elarin.md#L7610)|/ma.ʃo.ni.ɾu.ˈki.na/|broom handle|
+|[mashumu](elarin.md#L6209)|/ma.ˈʃu.mu/|sunglasses|
 |[mathanshukel](elarin.md#L4475)|/ma.θan.ˈʃu.kel/|nursery pot|
 |[matikimel](elarin.md#L4538)|/ma.ti.ˈki.mel/|handcart|
 |[matikoshu](elarin.md#L5594)|/ma.ti.ˈko.ʃu/|handloom|
+|[matilelelo](elarin.md#L7639)|/ma.ti.le.ˈle.lo/|hand mixer|
 |[matimeri](elarin.md#L787)|/ma.ti.ˈme.ɾi/|hand towel|
 |[matimonol](elarin.md#L4548)|/ma.ti.ˈmo.nol/|hand rake|
 |[matinilethu](elarin.md#L2612)|/ma.ti.ni.ˈle.θu/|hand lotion|
 |[matiralin](elarin.md#L788)|/ma.ti.ˈɾa.lin/|hand soap|
 |[matisisheko](elarin.md#L4718)|/ma.ti.si.ˈʃe.ko/|handbell|
 |[matitathiru](elarin.md#L4518)|/ma.ti.ta.ˈθi.ɾu/|handsaw|
+|[matituri](elarin.md#L7716)|/ma.ti.ˈtu.ɾi/|handbag|
 |[matiumeko](elarin.md#L1823)|/ma.ti.u.ˈme.ko/|hand mirror|
 |[mavo](elarin.md#L3240)|/ˈma.vo/|coop|
 |[mavoshemsomaki](elarin.md#L5479)|/ma.vo.ʃem.so.ˈma.ki/|backpack waist belt|
 |[mavulshitonel](elarin.md#L5586)|/ma.vul.ʃi.ˈto.nel/|smith's hammer|
+|[mavuno](elarin.md#L6175)|/ma.ˈvu.no/|nightstand|
 |[mekil](elarin.md#L3284)|/ˈme.kil/|wick|
+|[melanavi](elarin.md#L7661)|/me.la.ˈna.vi/|dining chair|
 |[melatelar](elarin.md#L1763)|/me.la.ˈte.laɾ/|dining table|
 |[melatorin](elarin.md#L1762)|/me.la.ˈto.ɾin/|dining room|
+|[melikiri](elarin.md#L7474)|/me.li.ˈki.ɾi/|tomato knife|
 |[melirashor](elarin.md#L4018)|/me.li.ˈɾa.ʃoɾ/|pinewood|
+|[melishu](elarin.md#L6134)|/me.ˈli.ʃu/|countertop|
+|[melothinsenaer](elarin.md#L7496)|/me.lo.θin.se.ˈna.eɾ/|cereal bowl|
 |[melukomanar](elarin.md#L5603)|/me.lu.ko.ˈma.naɾ/|flour mill|
 |[melukomenel](elarin.md#L4602)|/me.lu.ko.ˈme.nel/|flour sack|
 |[meman](elarin.md#L3297)|/ˈme.man/|compost|
 |[memankelamu](elarin.md#L4541)|/me.man.ke.ˈla.mu/|compost bin|
+|[memoru](elarin.md#L6141)|/me.ˈmo.ɾu/|funnel|
 |[menal](elarin.md#L3272)|/ˈme.nal/|ribbon|
 |[menalkera](elarin.md#L4456)|/me.nal.ˈke.ɾa/|ribbon bow|
 |[menel](elarin.md#L3287)|/ˈme.nel/|sack|
+|[meneno](elarin.md#L6170)|/me.ˈne.no/|banister|
 |[menilavetu](elarin.md#L2549)|/me.ni.la.ˈve.tu/|pantry cupboard|
 |[menisorna](elarin.md#L784)|/me.ni.ˈsoɾ.na/|food box|
 |[menithukaro](elarin.md#L4318)|/me.ni.θu.ˈka.ɾo/|feed pail|
 |[mera](elarin.md#L213)|/ˈme.ɾa/|floor|
 |[meranorai](elarin.md#L2515)|/me.ɾa.ˈno.ɾai̯/|floor lamp|
 |[merasholase](elarin.md#L2513)|/me.ɾa.ʃo.ˈla.se/|floor tile|
+|[meratasevu](elarin.md#L7648)|/me.ɾa.ta.ˈse.vu/|floor drain|
 |[meri](elarin.md#L232)|/ˈme.ɾi/|towel|
 |[merikesithal](elarin.md#L2538)|/me.ɾi.ke.ˈsi.θal/|towel hook|
 |[merovunselar](elarin.md#L4700)|/me.ɾo.vun.ˈse.laɾ/|flute key|
+|[meruku](elarin.md#L6142)|/me.ˈɾu.ku/|corkscrew|
 |[metashuvokuse](elarin.md#L3001)|/me.ta.ʃu.vo.ˈku.se/|microphone switch|
+|[mevena](elarin.md#L6179)|/me.ˈve.na/|ottoman|
 |[mevori](elarin.md#L1344)|/me.ˈvo.ɾi/|rope|
+|[mevoriloshevu](elarin.md#L9264)|/me.vo.ɾi.lo.ˈʃe.vu/|rope hammock|
+|[mevorituri](elarin.md#L9313)|/me.vo.ɾi.ˈtu.ɾi/|rope bag|
 |[miausima](elarin.md#L2734)|/mi.a.u.ˈsi.ma/|cat bed|
 |[mielrukeno](elarin.md#L4478)|/mi.el.ɾu.ˈke.no/|honey jar|
+|[mieltisi](elarin.md#L7482)|/mi.el.ˈti.si/|honey spoon|
 |[mila](elarin.md#L234)|/ˈmi.la/|shirt|
 |[milai](elarin.md#L218)|/ˈmi.lai̯/|blanket|
 |[milalamu](elarin.md#L4443)|/mi.la.ˈla.mu/|shirt seam|
 |[milateshikul](elarin.md#L4437)|/mi.la.te.ˈʃi.kul/|shirt sleeve|
 |[milatiseshon](elarin.md#L4439)|/mi.la.ti.ˈse.ʃon/|shirt button|
 |[milauloma](elarin.md#L4441)|/mi.la.u.ˈlo.ma/|shirt pocket|
+|[milolethelanu](elarin.md#L7988)|/mi.lo.le.θe.ˈla.nu/|appetizer tray|
 |[milotaren](elarin.md#L4285)|/mi.lo.ˈta.ɾen/|beaver dam|
+|[mimutokuleri](elarin.md#L7856)|/mi.mu.to.ku.ˈle.ɾi/|nail scissors|
+|[mimutoveshko](elarin.md#L7851)|/mi.mu.to.ˈveʃ.ko/|nail brush|
 |[minameri](elarin.md#L1820)|/mi.na.ˈme.ɾi/|face towel|
 |[minanilethu](elarin.md#L2613)|/mi.na.ni.ˈle.θu/|face lotion|
 |[minaralin](elarin.md#L2615)|/mi.na.ˈɾa.lin/|facial soap|
 |[minaritake](elarin.md#L5143)|/mi.na.ɾi.ˈta.ke/|face paint|
 |[miraiarlorai](elarin.md#L2643)|/mi.ɾai̯.aɾ.ˈlo.ɾai̯/|sun hat|
 |[miratorin](elarin.md#L1840)|/mi.ɾa.ˈto.ɾin/|children's room|
+|[mirore](elarin.md#L6165)|/mi.ˈɾo.ɾe/|mantelpiece|
+|[mirushi](elarin.md#L6135)|/mi.ˈɾu.ʃi/|backsplash|
 |[mishasu](elarin.md#L1296)|/mi.ˈʃa.su/|dustpan|
+|[mishuki](elarin.md#L6212)|/mi.ˈʃu.ki/|earring|
+|[misiketelar](elarin.md#L7960)|/mi.si.ke.ˈte.laɾ/|buffet table|
 |[mitanralin](elarin.md#L4094)|/mi.tan.ˈɾa.lin/|lavender soap|
 |[mitutho](elarin.md#L1611)|/mi.ˈtu.θo/|shampoo|
 |[mituthonamiku](elarin.md#L2617)|/mi.tu.θo.na.ˈmi.ku/|shampoo bottle|
@@ -2613,24 +4299,44 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[mivuloman](elarin.md#L4301)|/mi.vu.ˈlo.man/|hay barn|
 |[mivumevori](elarin.md#L4543)|/mi.vu.me.ˈvo.ɾi/|hay tie|
 |[mokivamevori](elarin.md#L5486)|/mo.ki.va.me.ˈvo.ɾi/|climbing rope|
+|[mokivathenuka](elarin.md#L9323)|/mo.ki.va.θe.ˈnu.ka/|climbing boot|
+|[molava](elarin.md#L6152)|/mo.ˈla.va/|rolling pin|
 |[molika](elarin.md#L638)|/mo.ˈli.ka/|pants · trousers|
+|[molikasholatu](elarin.md#L7723)|/mo.li.ka.ʃo.ˈla.tu/|pants zipper|
+|[molikauloma](elarin.md#L7719)|/mo.li.ka.u.ˈlo.ma/|pants pocket|
 |[molurukeno](elarin.md#L2562)|/mo.lu.ɾu.ˈke.no/|salt jar|
 |[monol](elarin.md#L3249)|/ˈmo.nol/|rake|
 |[monolrukina](elarin.md#L4500)|/mo.nol.ɾu.ˈki.na/|rake handle|
+|[monore](elarin.md#L6339)|/mo.ˈno.ɾe/|thermostat|
 |[moranloro](elarin.md#L4570)|/mo.ɾan.ˈlo.ɾo/|bark mulch|
 |[mosur](elarin.md#L3279)|/ˈmo.suɾ/|quilt|
 |[motel](elarin.md#L3254)|/ˈmo.tel/|anvil|
+|[motirusenaer](elarin.md#L7500)|/mo.ti.ɾu.se.ˈna.eɾ/|serving bowl|
+|[motiruthelanu](elarin.md#L7505)|/mo.ti.ɾu.θe.ˈla.nu/|serving tray|
+|[motirutisi](elarin.md#L7477)|/mo.ti.ɾu.ˈti.si/|serving spoon|
 |[motuvem](elarin.md#L1290)|/mo.ˈtu.vem/|crumb|
+|[movene](elarin.md#L6159)|/mo.ˈve.ne/|crock|
 |[movesi](elarin.md#L1291)|/mo.ˈve.si/|grease|
 |[mukelo](elarin.md#L1025)|/mu.ˈke.lo/|basket|
 |[mukoten](elarin.md#L1633)|/mu.ˈko.ten/|thread (sewing)|
 |[mumer](elarin.md#L3281)|/ˈmu.meɾ/|hearth|
 |[muravoleni](elarin.md#L4601)|/mu.ɾa.vo.ˈle.ni/|beer barrel|
+|[muravonamiku](elarin.md#L7529)|/mu.ɾa.vo.na.ˈmi.ku/|beer bottle|
 |[murelsorna](elarin.md#L4701)|/mu.ɾel.ˈsoɾ.na/|music box|
 |[mureltorin](elarin.md#L2702)|/mu.ɾel.ˈto.ɾin/|music room|
 |[muse](elarin.md#L3299)|/ˈmu.se/|trellis|
+|[musevesomaki](elarin.md#L7713)|/mu.se.ve.so.ˈma.ki/|waist belt|
+|[musheshe](elarin.md#L6138)|/mu.ˈʃe.ʃe/|whisk (utensil)|
 |[musita](elarin.md#L1625)|/mu.ˈsi.ta/|sweater · jumper (clothing)|
+|[musovi](elarin.md#L6162)|/mu.ˈso.vi/|bassinet|
+|[musuro](elarin.md#L6155)|/mu.ˈsu.ɾo/|placemat|
+|[muthikerukeno](elarin.md#L7537)|/mu.θi.ke.ɾu.ˈke.no/|mustard jar|
+|[muthiketisi](elarin.md#L7481)|/mu.θi.ke.ˈti.si/|mustard spoon|
+|[muthusha](elarin.md#L6195)|/mu.ˈθu.ʃa/|blouse|
+|[mutoshu](elarin.md#L6193)|/mu.ˈto.ʃu/|canvas (cloth)|
 |[muvela](elarin.md#L1351)|/mu.ˈve.la/|chain|
+|[muvose](elarin.md#L6177)|/mu.ˈvo.se/|bunk|
+|[nakovusenaer](elarin.md#L7501)|/na.ko.vu.se.ˈna.eɾ/|ice cream bowl|
 |[nakulekutam](elarin.md#L2732)|/na.ku.le.ˈku.tam/|dog collar|
 |[nakumevori](elarin.md#L2733)|/na.ku.me.ˈvo.ɾi/|dog leash|
 |[nakusenaer](elarin.md#L2735)|/na.ku.se.ˈna.eɾ/|dog bowl|
@@ -2639,36 +4345,55 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[nalismera](elarin.md#L2697)|/na.lis.ˈme.ɾa/|dance floor|
 |[nalisnisa](elarin.md#L2699)|/na.lis.ˈni.sa/|dance shoe|
 |[nalisomesh](elarin.md#L2698)|/na.li.ˈso.meʃ/|dance dress|
+|[namelonsorna](elarin.md#L8969)|/na.me.lon.ˈsoɾ.na/|lacquer box|
+|[namelonveshko](elarin.md#L8971)|/na.me.lon.ˈveʃ.ko/|lacquer brush|
 |[namiku](elarin.md#L631)|/na.ˈmi.ku/|bottle|
+|[namikuveshko](elarin.md#L7524)|/na.mi.ku.ˈveʃ.ko/|bottle brush|
 |[nanemveshko](elarin.md#L5144)|/na.nem.ˈveʃ.ko/|ink brush|
 |[naraetorin](elarin.md#L1905)|/na.ɾa.e.ˈto.ɾin/|waiting room|
 |[narinkushal](elarin.md#L5471)|/na.ɾin.ˈku.ʃal/|oil lantern|
+|[narinmemoru](elarin.md#L7525)|/na.ɾin.me.ˈmo.ɾu/|oil funnel|
+|[narinnamiku](elarin.md#L7532)|/na.ɾin.na.ˈmi.ku/|oil bottle|
 |[narinnorai](elarin.md#L4572)|/na.ɾin.ˈno.ɾai̯/|oil lamp|
 |[narinritake](elarin.md#L5141)|/na.ɾin.ɾi.ˈta.ke/|oil paint|
 |[narinrukeno](elarin.md#L4477)|/na.ɾin.ɾu.ˈke.no/|oil jar|
 |[navi](elarin.md#L216)|/ˈna.vi/|chair|
+|[nekurosenaer](elarin.md#L7499)|/ne.ku.ɾo.se.ˈna.eɾ/|mixing bowl|
+|[nemakuekarsi](elarin.md#L7515)|/ne.ma.ku.e.ˈkaɾ.si/|frying pan|
 |[netathu](elarin.md#L1614)|/ne.ˈta.θu/|razor|
 |[nevathol](elarin.md#L1323)|/ne.ˈva.θol/|plug (electrical)|
 |[nevuthamarenai](elarin.md#L5807)|/ne.vu.θa.ma.ˈɾe.nai̯/|community kitchen|
 |[nilethu](elarin.md#L1616)|/ni.ˈle.θu/|lotion|
 |[niloshul](elarin.md#L1331)|/ni.ˈlo.ʃul/|hinge|
 |[nimaluthivol](elarin.md#L2518)|/ni.ma.lu.ˈθi.vol/|wake-up alarm|
+|[nimamusorna](elarin.md#L8506)|/ni.ma.mu.ˈsoɾ.na/|toy box|
 |[nimatorin](elarin.md#L789)|/ni.ma.ˈto.ɾin/|bedroom|
+|[nimatorinliren](elarin.md#L7586)|/ni.ma.to.ɾin.ˈli.ɾen/|bedroom window|
+|[nimatorinlusaku](elarin.md#L7711)|/ni.ma.to.ɾin.lu.ˈsa.ku/|bedroom slippers|
+|[nimatorinroniku](elarin.md#L7651)|/ni.ma.to.ɾin.ɾo.ˈni.ku/|bedroom curtain|
 |[nisa](elarin.md#L236)|/ˈni.sa/|shoe|
 |[nisakukel](elarin.md#L5601)|/ni.sa.ˈku.kel/|shoe leather|
+|[nisasorna](elarin.md#L7669)|/ni.sa.ˈsoɾ.na/|shoebox|
 |[nisasovika](elarin.md#L1757)|/ni.sa.so.ˈvi.ka/|shoe rack|
 |[nisaveshko](elarin.md#L1111)|/ni.sa.ˈveʃ.ko/|shoe brush|
 |[nithasu](elarin.md#L1303)|/ni.ˈθa.su/|duvet|
 |[nithasuvenuta](elarin.md#L2551)|/ni.θa.su.ve.ˈnu.ta/|duvet cover|
+|[nitokatorin](elarin.md#L8147)|/ni.to.ka.ˈto.ɾin/|phonetics room|
+|[nivasasorna](elarin.md#L8935)|/ni.va.sa.ˈsoɾ.na/|diorama box|
 |[nivosa](elarin.md#L1338)|/ni.ˈvo.sa/|screw|
 |[nolaru](elarin.md#L1360)|/no.ˈla.ɾu/|sandpaper|
 |[nomakul](elarin.md#L1018)|/no.ˈma.kul/|kettle|
+|[nomakulrukina](elarin.md#L7609)|/no.ma.kul.ɾu.ˈki.na/|kettle handle|
 |[norai](elarin.md#L222)|/ˈno.ɾai̯/|lamp|
 |[noraimekil](elarin.md#L4576)|/no.ɾai̯.ˈme.kil/|lamp wick|
+|[noraivokuse](elarin.md#L7600)|/no.ɾai̯.vo.ˈku.se/|lamp switch|
 |[noranilethu](elarin.md#L2639)|/no.ɾa.ni.ˈle.θu/|night lotion|
 |[noraomesh](elarin.md#L2638)|/no.ɾa.ˈo.meʃ/|nightgown|
 |[novalu](elarin.md#L1613)|/no.ˈva.lu/|toothbrush|
 |[novaluoketha](elarin.md#L2630)|/no.va.lu.o.ˈke.θa/|toothbrush holder|
+|[numikosenaer](elarin.md#L7497)|/nu.mi.ko.se.ˈna.eɾ/|noodle bowl|
+|[nurakoshulin](elarin.md#L7705)|/nu.ɾa.ko.ˈʃu.lin/|ankle sock|
+|[nushelithelanu](elarin.md#L7966)|/nu.ʃe.li.θe.ˈla.nu/|snack tray|
 |[nutaso](elarin.md#L1340)|/nu.ˈta.so/|wrench · spanner|
 |[nuthevi](elarin.md#L1009)|/nu.ˈθe.vi/|trash|
 |[nuthevituri](elarin.md#L1756)|/nu.θe.vi.ˈtu.ɾi/|trash bag|
@@ -2676,8 +4401,10 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[nuvarmera](elarin.md#L5652)|/nu.vaɾ.ˈme.ɾa/|marble floor|
 |[oketha](elarin.md#L1024)|/o.ˈke.θa/|container|
 |[omaku](elarin.md#L613)|/o.ˈma.ku/|shower (fixture)|
+|[omakulenaer](elarin.md#L7576)|/o.ma.ku.le.ˈna.eɾ/|shower door|
 |[omakulorai](elarin.md#L2622)|/o.ma.ku.ˈlo.ɾai̯/|shower cap|
 |[omakumeri](elarin.md#L2623)|/o.ma.ku.ˈme.ɾi/|shower towel|
+|[omakunuthotal](elarin.md#L7642)|/o.ma.ku.nu.ˈθo.tal/|shower hose|
 |[omakuralin](elarin.md#L1822)|/o.ma.ku.ˈɾa.lin/|shower soap|
 |[omakuroniku](elarin.md#L1108)|/o.ma.ku.ɾo.ˈni.ku/|shower curtain|
 |[omakutasevu](elarin.md#L2625)|/o.ma.ku.ta.ˈse.vu/|shower drain|
@@ -2685,62 +4412,107 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[omuknorai](elarin.md#L5413)|/o.muk.ˈno.ɾai̯/|lighthouse lamp|
 |[onthira](elarin.md#L1015)|/on.ˈθi.ɾa/|laundry|
 |[onthiramukelo](elarin.md#L1752)|/on.θi.ɾa.mu.ˈke.lo/|laundry basket|
+|[onthiraralin](elarin.md#L7847)|/on.θi.ɾa.ˈɾa.lin/|laundry soap|
 |[onthirasivarul](elarin.md#L1753)|/on.θi.ɾa.si.ˈva.ɾul/|laundry detergent|
 |[onthiratorin](elarin.md#L1754)|/on.θi.ɾa.ˈto.ɾin/|laundry room|
 |[onthiraturi](elarin.md#L2550)|/on.θi.ɾa.ˈtu.ɾi/|laundry bag|
 |[oshanum](elarin.md#L1005)|/o.ˈʃa.num/|basement|
+|[oshanumlenaer](elarin.md#L7581)|/o.ʃa.num.le.ˈna.eɾ/|basement door|
+|[oshanumliren](elarin.md#L7585)|/o.ʃa.num.ˈli.ɾen/|basement window|
+|[ovitunlomi](elarin.md#L7555)|/o.vi.tun.ˈlo.mi/|measuring cup|
+|[ovituntisi](elarin.md#L7483)|/o.vi.tun.ˈti.si/|measuring spoon|
 |[ralin](elarin.md#L233)|/ˈɾa.lin/|soap|
 |[ralinnamiku](elarin.md#L2616)|/ɾa.lin.na.ˈmi.ku/|soap bottle|
+|[ralinrasushom](elarin.md#L7640)|/ɾa.lin.ɾa.ˈsu.ʃom/|soap pump|
 |[ralinvarael](elarin.md#L2537)|/ɾa.lin.va.ˈɾa.el/|soap dish|
+|[ranasemaloshun](elarin.md#L8343)|/ɾa.na.se.ma.ˈlo.ʃun/|compass needle|
+|[ranasesorna](elarin.md#L8345)|/ɾa.na.se.ˈsoɾ.na/|compass box|
+|[ranekarsi](elarin.md#L7513)|/ɾa.ne.ˈkaɾ.si/|loaf pan|
 |[rani](elarin.md#L219)|/ˈɾa.ni/|pillow|
 |[ranikom](elarin.md#L1627)|/ɾa.ˈni.kom/|sandal|
 |[ranilo](elarin.md#L1321)|/ɾa.ˈni.lo/|electricity|
+|[ranilolithoke](elarin.md#L7633)|/ɾa.ni.lo.li.ˈθo.ke/|electric heater|
 |[ranilonomakul](elarin.md#L2522)|/ɾa.ni.lo.no.ˈma.kul/|electric kettle|
+|[ranilovakito](elarin.md#L7636)|/ɾa.ni.lo.va.ˈki.to/|electric oven|
 |[rankiri](elarin.md#L782)|/ɾan.ˈki.ɾi/|bread knife|
 |[ranmukelo](elarin.md#L4594)|/ɾan.mu.ˈke.lo/|breadbasket|
 |[ransorna](elarin.md#L1781)|/ɾan.ˈsoɾ.na/|breadbox|
+|[ranvarael](elarin.md#L7492)|/ɾan.va.ˈɾa.el/|bread plate|
+|[rasesonrukina](elarin.md#L8542)|/ɾa.se.son.ɾu.ˈki.na/|seesaw handle|
+|[rasikurvarael](elarin.md#L8943)|/ɾa.si.kuɾ.va.ˈɾa.el/|etching plate|
 |[rasushom](elarin.md#L1315)|/ɾa.ˈsu.ʃom/|pump (device)|
+|[ratulenamiku](elarin.md#L8890)|/ɾa.tu.le.na.ˈmi.ku/|potion bottle|
 |[raveni](elarin.md#L617)|/ɾa.ˈve.ni/|comb|
 |[rekuvan](elarin.md#L1022)|/ɾe.ˈku.van/|napkin|
 |[relalsisheko](elarin.md#L4717)|/ɾe.lal.si.ˈʃe.ko/|temple bell|
+|[relavikirune](elarin.md#L8519)|/ɾe.la.vi.ki.ˈɾu.ne/|yo-yo string|
 |[relothun](elarin.md#L1327)|/ɾe.ˈlo.θun/|power outage|
 |[remikalmariku](elarin.md#L4305)|/ɾe.mi.kal.ma.ˈɾi.ku/|pig enclosure|
+|[remosharsorna](elarin.md#L8623)|/ɾe.mo.ʃaɾ.ˈsoɾ.na/|deck box|
 |[renaitorin](elarin.md#L2956)|/ɾe.nai̯.ˈto.ɾin/|computer lab|
 |[renaituri](elarin.md#L829)|/ɾe.nai̯.ˈtu.ɾi/|computer bag|
 |[resukilorai](elarin.md#L2642)|/ɾe.su.ki.ˈlo.ɾai̯/|winter hat|
+|[resukisetiko](elarin.md#L7675)|/ɾe.su.ki.se.ˈti.ko/|winter jacket|
 |[resukiteliar](elarin.md#L2641)|/ɾe.su.ki.te.ˈli.aɾ/|winter coat|
+|[resukithenuka](elarin.md#L9324)|/ɾe.su.ki.θe.ˈnu.ka/|winter boot|
+|[retorunturi](elarin.md#L8895)|/ɾe.to.ɾun.ˈtu.ɾi/|talisman bag|
+|[revomenmuvela](elarin.md#L8592)|/ɾe.vo.men.mu.ˈve.la/|pawn chain|
 |[rilame](elarin.md#L1334)|/ɾi.ˈla.me/|ladder|
 |[rimasorna](elarin.md#L2841)|/ɾi.ma.ˈsoɾ.na/|mailbox|
 |[rinavul](elarin.md#L1355)|/ɾi.ˈna.vul/|match (fire)|
+|[riratinsholase](elarin.md#L8588)|/ɾi.ɾa.tin.ʃo.ˈla.se/|mahjong tile|
+|[riratintelar](elarin.md#L8589)|/ɾi.ɾa.tin.ˈte.laɾ/|mahjong table|
 |[rishole](elarin.md#L1293)|/ɾi.ˈʃo.le/|rag|
 |[risothu](elarin.md#L1286)|/ɾi.ˈso.θu/|dust|
 |[ritake](elarin.md#L1349)|/ɾi.ˈta.ke/|paint (noun)|
 |[ritakethukaro](elarin.md#L2529)|/ɾi.ta.ke.θu.ˈka.ɾo/|paint bucket|
 |[ritakeveshko](elarin.md#L2528)|/ɾi.ta.ke.ˈveʃ.ko/|paintbrush|
 |[rivetal](elarin.md#L1288)|/ɾi.ˈve.tal/|stain|
+|[rolinirukina](elarin.md#L8533)|/ɾo.li.ni.ɾu.ˈki.na/|rattle handle|
+|[rolothantelar](elarin.md#L8581)|/ɾo.lo.θan.ˈte.laɾ/|poker table|
+|[romilirsorna](elarin.md#L8339)|/ɾo.mi.liɾ.ˈsoɾ.na/|crayon box|
+|[romusilmevori](elarin.md#L9321)|/ɾo.mu.sil.me.ˈvo.ɾi/|tent rope|
+|[romusilturi](elarin.md#L9310)|/ɾo.mu.sil.ˈtu.ɾi/|tent bag|
 |[roniku](elarin.md#L623)|/ɾo.ˈni.ku/|curtain|
 |[ronikuvenuta](elarin.md#L1777)|/ɾo.ni.ku.ve.ˈnu.ta/|curtain fabric|
 |[rotikalamu](elarin.md#L4444)|/ɾo.ti.ka.ˈla.mu/|shoulder seam|
+|[rotikaturi](elarin.md#L7715)|/ɾo.ti.ka.ˈtu.ɾi/|shoulder bag|
 |[roveshu](elarin.md#L1356)|/ɾo.ˈve.ʃu/|brick|
 |[roveshukemor](elarin.md#L4525)|/ɾo.ve.ʃu.ˈke.moɾ/|brick kiln|
 |[roveshulemu](elarin.md#L4529)|/ɾo.ve.ʃu.ˈle.mu/|brick chimney|
 |[roveshutaren](elarin.md#L5637)|/ɾo.ve.ʃu.ˈta.ɾen/|brick wall|
+|[roveshuvakito](elarin.md#L7637)|/ɾo.ve.ʃu.va.ˈki.to/|brick oven|
 |[rukeno](elarin.md#L632)|/ɾu.ˈke.no/|jar|
 |[rukina](elarin.md#L1330)|/ɾu.ˈki.na/|handle|
+|[rumakisorna](elarin.md#L7861)|/ɾu.ma.ki.ˈsoɾ.na/|pillbox|
 |[rumekansisheko](elarin.md#L5411)|/ɾu.me.kan.si.ˈʃe.ko/|fog bell|
+|[rushetimevori](elarin.md#L9320)|/ɾu.ʃe.ti.me.ˈvo.ɾi/|rescue rope|
+|[rusilitorin](elarin.md#L8189)|/ɾu.si.li.ˈto.ɾin/|seminar room|
 |[ruthoshi](elarin.md#L1289)|/ɾu.ˈθo.ʃi/|mud|
+|[ruvelilenaer](elarin.md#L8536)|/ɾu.ve.li.le.ˈna.eɾ/|playhouse door|
 |[ruvosem](elarin.md#L1299)|/ɾu.ˈvo.sem/|clothesline|
+|[saiarunrukeno](elarin.md#L7541)|/sai̯.a.ɾun.ɾu.ˈke.no/|sugar jar|
 |[saiarunsenaer](elarin.md#L2563)|/sai̯.a.ɾun.se.ˈna.eɾ/|sugar bowl|
+|[saiaruntisi](elarin.md#L7480)|/sai̯.a.ɾun.ˈti.si/|sugar spoon|
 |[sairluthivol](elarin.md#L2831)|/sai̯ɾ.lu.ˈθi.vol/|fire alarm|
+|[sakithumukelo](elarin.md#L7967)|/sa.ki.θu.mu.ˈke.lo/|gift basket|
+|[sakithusorna](elarin.md#L7969)|/sa.ki.θu.ˈsoɾ.na/|gift box|
+|[sakithutelar](elarin.md#L7963)|/sa.ki.θu.ˈte.laɾ/|gift table|
+|[sakithuturi](elarin.md#L7968)|/sa.ki.θu.ˈtu.ɾi/|gift bag|
 |[saliarmenel](elarin.md#L4603)|/sa.li.aɾ.ˈme.nel/|potato sack|
+|[salukomuvela](elarin.md#L8892)|/sa.lu.ko.mu.ˈve.la/|amulet chain|
+|[sanulorrilame](elarin.md#L8548)|/sa.nu.loɾ.ɾi.ˈla.me/|slide ladder|
 |[saraenmanol](elarin.md#L5467)|/sa.ɾa.en.ˈma.nol/|ice axe|
 |[saraentaren](elarin.md#L4243)|/sa.ɾa.en.ˈta.ɾen/|ice wall|
+|[saraenthelanu](elarin.md#L7506)|/sa.ɾa.en.θe.ˈla.nu/|ice cube tray|
 |[sarikirune](elarin.md#L2619)|/sa.ɾi.ki.ˈɾu.ne/|hair tie|
 |[sarikuleri](elarin.md#L2618)|/sa.ɾi.ku.ˈle.ɾi/|hair scissors|
 |[sarimeri](elarin.md#L1819)|/sa.ɾi.ˈme.ɾi/|hair towel|
 |[sariralin](elarin.md#L1818)|/sa.ɾi.ˈɾa.lin/|shampoo|
+|[sariraveni](elarin.md#L7855)|/sa.ɾi.ɾa.ˈve.ni/|hair comb|
 |[sarivenuta](elarin.md#L2621)|/sa.ɾi.ve.ˈnu.ta/|head wrap|
 |[sariveshko](elarin.md#L1112)|/sa.ɾi.ˈveʃ.ko/|hairbrush|
+|[saruneltorin](elarin.md#L8707)|/sa.ɾu.nel.ˈto.ɾin/|chat room|
 |[sasheti](elarin.md#L1298)|/sa.ˈʃe.ti/|dryer (laundry)|
 |[sathine](elarin.md#L1359)|/sa.ˈθi.ne/|plank|
 |[sathinmaloshun](elarin.md#L5974)|/sa.θin.ma.ˈlo.ʃun/|bookbinding needle|
@@ -2748,12 +4520,18 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[sathinshuthami](elarin.md#L5973)|/sa.θin.ʃu.ˈθa.mi/|bookbinding glue|
 |[sathukin](elarin.md#L1621)|/sa.ˈθu.kin/|pajamas · pyjamas|
 |[savelsisheko](elarin.md#L4719)|/sa.vel.si.ˈʃe.ko/|dinner bell|
+|[savelthelanu](elarin.md#L7964)|/sa.vel.θe.ˈla.nu/|dinner tray|
+|[savelvarael](elarin.md#L7488)|/sa.vel.va.ˈɾa.el/|dinner plate|
 |[savokuntishavu](elarin.md#L2915)|/sa.vo.kun.ti.ˈʃa.vu/|employee uniform|
 |[selar](elarin.md#L223)|/ˈse.laɾ/|key · key (instrument mechanism)|
+|[selunsenaer](elarin.md#L7495)|/se.lun.se.ˈna.eɾ/|rice bowl|
+|[selunshukel](elarin.md#L7509)|/se.lun.ˈʃu.kel/|rice pot|
+|[seluntisi](elarin.md#L7478)|/se.lun.ˈti.si/|rice spoon|
 |[senaer](elarin.md#L231)|/se.ˈna.eɾ/|bowl|
 |[senaesenaer](elarin.md#L783)|/se.na.e.se.ˈna.eɾ/|soup bowl|
 |[senaeshukel](elarin.md#L2554)|/se.na.e.ˈʃu.kel/|soup pot|
 |[senaetisi](elarin.md#L2553)|/se.na.e.ˈti.si/|soup spoon|
+|[senaevarael](elarin.md#L7491)|/se.na.e.va.ˈɾa.el/|soup plate|
 |[senuvakamuri](elarin.md#L2650)|/se.nu.va.ka.ˈmu.ɾi/|gardening glove|
 |[senuvakatu](elarin.md#L4549)|/se.nu.va.ˈka.tu/|garden spade|
 |[senuvalese](elarin.md#L4550)|/se.nu.va.ˈle.se/|garden hoe|
@@ -2764,6 +4542,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[senuvashiroman](elarin.md#L2524)|/se.nu.va.ʃi.ˈɾo.man/|garden bench|
 |[senuvasonutam](elarin.md#L2525)|/se.nu.va.so.ˈnu.tam/|garden tool|
 |[serailiren](elarin.md#L1936)|/se.ɾai̯.ˈli.ɾen/|shop window|
+|[serailukavo](elarin.md#L9265)|/se.ɾai̯.lu.ˈka.vo/|shop awning|
 |[seraiselar](elarin.md#L1920)|/se.ɾai̯.ˈse.laɾ/|shop key|
 |[seraisovika](elarin.md#L2859)|/se.ɾai̯.so.ˈvi.ka/|store shelf|
 |[serin](elarin.md#L214)|/ˈse.ɾin/|roof|
@@ -2771,7 +4550,13 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[serinliren](elarin.md#L2511)|/se.ɾin.ˈli.ɾen/|skylight|
 |[serinsholase](elarin.md#L2512)|/se.ɾin.ʃo.ˈla.se/|roof tile|
 |[seromveshko](elarin.md#L5146)|/se.ɾom.ˈveʃ.ko/|calligraphy brush|
+|[setelonlorai](elarin.md#L8872)|/se.te.lon.ˈlo.ɾai̯/|witch's hat|
+|[setelonmashoni](elarin.md#L8871)|/se.te.lon.ma.ˈʃo.ni/|witch's broom|
 |[setiko](elarin.md#L1624)|/se.ˈti.ko/|jacket|
+|[setikosholatu](elarin.md#L7721)|/se.ti.ko.ʃo.ˈla.tu/|jacket zipper|
+|[setikouloma](elarin.md#L7718)|/se.ti.ko.u.ˈlo.ma/|jacket pocket|
+|[sevamervenuta](elarin.md#L8957)|/se.va.meɾ.ve.ˈnu.ta/|batik cloth|
+|[severuveshko](elarin.md#L8967)|/se.ve.ɾu.ˈveʃ.ko/|acrylic paintbrush|
 |[shalurol](elarin.md#L1620)|/ʃa.ˈlu.ɾol/|bathtub|
 |[shalurolralin](elarin.md#L2628)|/ʃa.lu.ɾol.ˈɾa.lin/|bath soap|
 |[shalurolthoshusa](elarin.md#L2627)|/ʃa.lu.ɾol.θo.ˈʃu.sa/|tub mat|
@@ -2781,23 +4566,28 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[shemuto](elarin.md#L1354)|/ʃe.ˈmu.to/|candle|
 |[shemutokushal](elarin.md#L5275)|/ʃe.mu.to.ˈku.ʃal/|candle lantern|
 |[shemutomekil](elarin.md#L4577)|/ʃe.mu.to.ˈme.kil/|candle wick|
+|[shesunoomesh](elarin.md#L7689)|/ʃe.su.no.ˈo.meʃ/|wedding dress|
 |[shetoki](elarin.md#L1020)|/ʃe.ˈto.ki/|lid|
 |[shevosveshko](elarin.md#L5145)|/ʃe.vos.ˈveʃ.ko/|watercolor brush|
 |[shikuvamanol](elarin.md#L5469)|/ʃi.ku.va.ˈma.nol/|camping axe|
 |[shirevun](elarin.md#L1341)|/ʃi.ˈɾe.vun/|drill (tool)|
 |[shiroman](elarin.md#L1309)|/ʃi.ˈɾo.man/|bench|
 |[shirova](elarin.md#L1026)|/ʃi.ˈɾo.va/|umbrella|
+|[shirovarukina](elarin.md#L7613)|/ʃi.ɾo.va.ɾu.ˈki.na/|umbrella handle|
 |[shisutol](elarin.md#L1337)|/ʃi.ˈsu.tol/|nail (fastener)|
 |[shitonel](elarin.md#L1336)|/ʃi.ˈto.nel/|hammer|
 |[shitonelrukina](elarin.md#L4497)|/ʃi.to.nel.ɾu.ˈki.na/|hammer handle|
 |[shokal](elarin.md#L614)|/ˈʃo.kal/|sink (basin)|
 |[shokaltasevu](elarin.md#L2626)|/ʃo.kal.ta.ˈse.vu/|sink drain|
+|[shokaltushek](elarin.md#L7647)|/ʃo.kal.ˈtu.ʃek/|sink faucet|
 |[sholase](elarin.md#L1357)|/ʃo.ˈla.se/|tile|
 |[sholatu](elarin.md#L1630)|/ʃo.ˈla.tu/|zipper · zip (fastener)|
 |[shomurel](elarin.md#L1619)|/ʃo.ˈmu.ɾel/|diaper · nappy|
+|[shomurelkelamu](elarin.md#L7667)|/ʃo.mu.ɾel.ke.ˈla.mu/|diaper bin|
 |[shomurelturi](elarin.md#L2673)|/ʃo.mu.ɾel.ˈtu.ɾi/|diaper bag|
 |[shovethikuleri](elarin.md#L4551)|/ʃo.ve.θi.ku.ˈle.ɾi/|pruning shears|
 |[shukel](elarin.md#L629)|/ˈʃu.kel/|pot (cooking)|
+|[shukelrukina](elarin.md#L7608)|/ʃu.kel.ɾu.ˈki.na/|pot handle|
 |[shuleko](elarin.md#L1320)|/ʃu.ˈle.ko/|air conditioner|
 |[shulin](elarin.md#L641)|/ˈʃu.lin/|sock|
 |[shulinkunemo](elarin.md#L2637)|/ʃu.lin.ku.ˈne.mo/|sock drawer|
@@ -2805,25 +4595,39 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[shusinam](elarin.md#L1322)|/ʃu.ˈsi.nam/|outlet (electrical) · socket (electrical)|
 |[shuthami](elarin.md#L1348)|/ʃu.ˈθa.mi/|glue|
 |[shutisan](elarin.md#L1615)|/ʃu.ˈti.san/|deodorant|
+|[sikirekirune](elarin.md#L8514)|/si.ki.ɾe.ki.ˈɾu.ne/|kite string|
+|[silarasushom](elarin.md#L9999)|/si.la.ɾa.ˈsu.ʃom/|well pump|
 |[silokul](elarin.md#L1007)|/si.ˈlo.kul/|yard|
+|[silukiri](elarin.md#L7470)|/si.lu.ˈki.ɾi/|cheese knife|
+|[siluthelanu](elarin.md#L7989)|/si.lu.θe.ˈla.nu/|cheese tray|
+|[siluvarael](elarin.md#L7493)|/si.lu.va.ˈɾa.el/|cheese plate|
 |[sima](elarin.md#L217)|/ˈsi.ma/|bed|
 |[simamilai](elarin.md#L1765)|/si.ma.ˈmi.lai̯/|bedspread|
 |[simanorai](elarin.md#L794)|/si.ma.ˈno.ɾai̯/|bedside lamp|
 |[simarani](elarin.md#L2542)|/si.ma.ˈɾa.ni/|bed pillow|
 |[simatelar](elarin.md#L1774)|/si.ma.ˈte.laɾ/|bedside table|
+|[simirarsonutam](elarin.md#L8952)|/si.mi.ɾaɾ.so.ˈnu.tam/|linocut tool|
+|[simoshuturi](elarin.md#L8622)|/si.mo.ʃu.ˈtu.ɾi/|bag for game tokens|
+|[sinelorsorna](elarin.md#L8960)|/si.ne.loɾ.ˈsoɾ.na/|enamel box|
 |[siralkelamu](elarin.md#L2530)|/si.ɾal.ke.ˈla.mu/|wastepaper basket|
 |[siralkushal](elarin.md#L5274)|/si.ɾal.ˈku.ʃal/|paper lantern|
+|[sirallomi](elarin.md#L7557)|/si.ɾal.ˈlo.mi/|paper cup|
+|[siralrekuvan](elarin.md#L7995)|/si.ɾal.ɾe.ˈku.van/|paper napkin|
 |[siramun](elarin.md#L1612)|/si.ˈɾa.mun/|toothpaste|
 |[siramunshetoki](elarin.md#L2631)|/si.ɾa.mun.ʃe.ˈto.ki/|toothpaste cap|
 |[sirannorai](elarin.md#L1229)|/si.ɾan.ˈno.ɾai̯/|streetlamp|
 |[siratelar](elarin.md#L2547)|/si.ɾa.ˈte.laɾ/|writing desk|
+|[siratelarkunemo](elarin.md#L7593)|/si.ɾa.te.laɾ.ku.ˈne.mo/|desk drawer|
+|[sirothanrukina](elarin.md#L8897)|/si.ɾo.θan.ɾu.ˈki.na/|wand handle|
 |[sisheko](elarin.md#L1332)|/si.ˈʃe.ko/|bell|
 |[sivarul](elarin.md#L1014)|/si.ˈva.ɾul/|detergent|
+|[sivuresisheko](elarin.md#L9226)|/si.vu.ɾe.si.ˈʃe.ko/|tram bell|
 |[sokethu](elarin.md#L1329)|/so.ˈke.θu/|lock (noun)|
 |[somaki](elarin.md#L1031)|/so.ˈma.ki/|belt|
 |[sonutam](elarin.md#L1335)|/so.ˈnu.tam/|tool|
 |[sonutamsomaki](elarin.md#L2527)|/so.nu.tam.so.ˈma.ki/|tool belt|
 |[sonutamsorna](elarin.md#L2526)|/so.nu.tam.ˈsoɾ.na/|toolbox|
+|[sonutamturi](elarin.md#L9311)|/so.nu.tam.ˈtu.ɾi/|tool bag|
 |[soralliren](elarin.md#L1965)|/so.ɾal.ˈli.ɾen/|office window|
 |[soralnavi](elarin.md#L1248)|/so.ɾal.ˈna.vi/|office chair|
 |[soralselar](elarin.md#L1247)|/so.ɾal.ˈse.laɾ/|office key|
@@ -2834,16 +4638,23 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[sorekuturi](elarin.md#L2531)|/so.ɾe.ku.ˈtu.ɾi/|recycling bag|
 |[soriatorin](elarin.md#L2683)|/so.ɾi.a.ˈto.ɾin/|playroom|
 |[sorna](elarin.md#L225)|/ˈsoɾ.na/|box|
+|[sosunituri](elarin.md#L8524)|/so.su.ni.ˈtu.ɾi/|marble bag|
 |[sotelillithal](elarin.md#L5500)|/so.te.lil.ˈli.θal/|town well|
 |[soteliltaren](elarin.md#L5567)|/so.te.lil.ˈta.ɾen/|town wall|
 |[sovika](elarin.md#L619)|/so.ˈvi.ka/|shelf|
+|[sukavilrukeno](elarin.md#L7536)|/su.ka.vil.ɾu.ˈke.no/|jam jar|
+|[sukivulsorna](elarin.md#L8568)|/su.ki.vul.ˈsoɾ.na/|domino box|
 |[sunalaituri](elarin.md#L4463)|/su.na.lai̯.ˈtu.ɾi/|coin purse|
 |[sunalmilai](elarin.md#L1871)|/su.nal.ˈmi.lai̯/|blanket of snow|
 |[sunalnisa](elarin.md#L796)|/su.nal.ˈni.sa/|snow boot|
 |[sunalo](elarin.md#L1314)|/su.ˈna.lo/|valve|
 |[sunimselar](elarin.md#L4699)|/su.nim.ˈse.laɾ/|organ key|
+|[surenalmilai](elarin.md#L9319)|/su.ɾe.nal.ˈmi.lai̯/|emergency blanket|
 |[surenalnorai](elarin.md#L1904)|/su.ɾe.nal.ˈno.ɾai̯/|emergency light|
 |[surinisa](elarin.md#L2647)|/su.ɾi.ˈni.sa/|running shoe|
+|[surotorukina](elarin.md#L8352)|/su.ɾo.to.ɾu.ˈki.na/|duster handle|
+|[surotovenuta](elarin.md#L8353)|/su.ɾo.to.ve.ˈnu.ta/|duster cloth|
+|[sushamturi](elarin.md#L7714)|/su.ʃam.ˈtu.ɾi/|canvas bag|
 |[taluarlular](elarin.md#L4515)|/ta.lu.aɾ.ˈlu.laɾ/|stone chisel|
 |[taluarmanol](elarin.md#L4512)|/ta.lu.aɾ.ˈma.nol/|stone axe|
 |[taluarmumer](elarin.md#L4528)|/ta.lu.aɾ.ˈmu.meɾ/|stone hearth|
@@ -2854,18 +4665,31 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[tarennorai](elarin.md#L2516)|/ta.ɾen.ˈno.ɾai̯/|wall lamp|
 |[tarenritake](elarin.md#L5142)|/ta.ɾen.ɾi.ˈta.ke/|wall paint|
 |[tarensholase](elarin.md#L2514)|/ta.ɾen.ʃo.ˈla.se/|wall tile|
+|[tarensovika](elarin.md#L7591)|/ta.ɾen.so.ˈvi.ka/|wall shelf|
 |[tarishu](elarin.md#L1353)|/ta.ˈɾi.ʃu/|flashlight · torch (electric)|
+|[tariunlemutho](elarin.md#L7664)|/ta.ɾi.un.le.ˈmu.θo/|footstool|
+|[tariunmeri](elarin.md#L7845)|/ta.ɾi.un.ˈme.ɾi/|foot towel|
+|[tariunnilethu](elarin.md#L7850)|/ta.ɾi.un.ni.ˈle.θu/|foot lotion|
+|[tarukimlaviur](elarin.md#L7485)|/ta.ɾu.kim.la.ˈvi.uɾ/|dessert fork|
+|[tarukimtelar](elarin.md#L7962)|/ta.ɾu.kim.ˈte.laɾ/|dessert table|
+|[tarukimtisi](elarin.md#L7476)|/ta.ɾu.kim.ˈti.si/|dessert spoon|
+|[tarukimvarael](elarin.md#L7489)|/ta.ɾu.kim.va.ˈɾa.el/|dessert plate|
 |[tasevu](elarin.md#L1312)|/ta.ˈse.vu/|drain (noun)|
 |[tashirokiri](elarin.md#L2565)|/ta.ʃi.ɾo.ˈki.ɾi/|butter knife|
 |[tasumil](elarin.md#L1023)|/ta.ˈsu.mil/|straw (drinking)|
 |[tathiru](elarin.md#L1342)|/ta.ˈθi.ɾu/|saw (tool)|
 |[tathirurukina](elarin.md#L4499)|/ta.θi.ɾu.ɾu.ˈki.na/|saw handle|
+|[tavikenilo](elarin.md#L7559)|/ta.vi.ke.ˈni.lo/|tea saucer|
 |[tavilomi](elarin.md#L780)|/ta.vi.ˈlo.mi/|teacup|
+|[tavithelanu](elarin.md#L7502)|/ta.vi.θe.ˈla.nu/|tea tray|
 |[tavitisi](elarin.md#L2552)|/ta.vi.ˈti.si/|teaspoon|
 |[telar](elarin.md#L215)|/ˈte.laɾ/|table|
+|[telarlemothul](elarin.md#L7630)|/te.laɾ.le.ˈmo.θul/|table fan|
 |[telarnorai](elarin.md#L1104)|/te.laɾ.ˈno.ɾai̯/|table lamp|
 |[telarvenuta](elarin.md#L2546)|/te.laɾ.ve.ˈnu.ta/|tablecloth|
 |[telasom](elarin.md#L1352)|/te.ˈla.som/|padlock|
+|[telasomselar](elarin.md#L7624)|/te.la.som.ˈse.laɾ/|padlock key|
+|[teliamuvela](elarin.md#L9220)|/te.li.a.mu.ˈve.la/|drive chain|
 |[teliar](elarin.md#L235)|/te.ˈli.aɾ/|coat|
 |[teliarkesithal](elarin.md#L2539)|/te.li.aɾ.ke.ˈsi.θal/|coat hook|
 |[teliarlavetu](elarin.md#L2541)|/te.li.aɾ.la.ˈve.tu/|coat closet|
@@ -2878,17 +4702,22 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[temensorna](elarin.md#L5772)|/te.men.ˈsoɾ.na/|ballot box|
 |[teraenthenuka](elarin.md#L2645)|/te.ɾa.en.θe.ˈnu.ka/|hiking boot|
 |[terenturi](elarin.md#L4554)|/te.ɾen.ˈtu.ɾi/|bag of soil|
+|[tesethemevori](elarin.md#L9322)|/te.se.θe.me.ˈvo.ɾi/|tow rope|
 |[teshikul](elarin.md#L1029)|/te.ˈʃi.kul/|sleeve|
 |[tesikamuri](elarin.md#L5937)|/te.si.ka.ˈmu.ɾi/|boxing glove|
 |[tethasil](elarin.md#L1297)|/te.ˈθa.sil/|bleach|
 |[tetikmarenai](elarin.md#L5395)|/te.tik.ma.ˈɾe.nai̯/|galley|
 |[tetiksisheko](elarin.md#L5360)|/te.tik.si.ˈʃe.ko/|ship's bell|
 |[thakero](elarin.md#L1328)|/θa.ˈke.ɾo/|gas (fuel)|
+|[thakerolithoke](elarin.md#L7632)|/θa.ke.ɾo.li.ˈθo.ke/|gas heater|
 |[thakerolumevo](elarin.md#L2521)|/θa.ke.ɾo.lu.ˈme.vo/|gas stove|
+|[thakeronorai](elarin.md#L9317)|/θa.ke.ɾo.ˈno.ɾai̯/|gas lamp|
+|[thakerovakito](elarin.md#L7635)|/θa.ke.ɾo.va.ˈki.to/|gas oven|
 |[thalikirune](elarin.md#L5731)|/θa.li.ki.ˈɾu.ne/|bowstring|
 |[thaminsorna](elarin.md#L5491)|/θa.min.ˈsoɾ.na/|provision chest|
 |[tharunitorin](elarin.md#L1982)|/θa.ɾu.ni.ˈto.ɾin/|exam room|
 |[thelanu](elarin.md#L1021)|/θe.ˈla.nu/|tray|
+|[thelekorasushom](elarin.md#L9420)|/θe.le.ko.ɾa.ˈsu.ʃom/|bilge pump|
 |[thelokanliva](elarin.md#L4290)|/θe.lo.kan.ˈli.va/|goat wool|
 |[thelokanloman](elarin.md#L4298)|/θe.lo.kan.ˈlo.man/|goat barn|
 |[thelokansisheko](elarin.md#L4309)|/θe.lo.kan.si.ˈʃe.ko/|goat bell|
@@ -2901,17 +4730,20 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[thikalsima](elarin.md#L5512)|/θi.kal.ˈsi.ma/|hostel bed|
 |[thikoru](elarin.md#L1003)|/θi.ˈko.ɾu/|balcony|
 |[thikorulenaer](elarin.md#L1771)|/θi.ko.ɾu.le.ˈna.eɾ/|balcony door|
+|[thikorulomavo](elarin.md#L7652)|/θi.ko.ɾu.lo.ˈma.vo/|balcony railing|
 |[thiloshu](elarin.md#L1305)|/θi.ˈlo.ʃu/|cushion|
 |[thimukan](elarin.md#L1304)|/θi.ˈmu.kan/|pillowcase|
 |[thoshalmanar](elarin.md#L5654)|/θo.ʃal.ˈma.naɾ/|steelworks|
 |[thoshusa](elarin.md#L1306)|/θo.ˈʃu.sa/|mat|
 |[thukaro](elarin.md#L1294)|/θu.ˈka.ɾo/|bucket|
+|[thukarorukina](elarin.md#L7612)|/θu.ka.ɾo.ɾu.ˈki.na/|bucket handle|
 |[thukekshukel](elarin.md#L5598)|/θu.kek.ˈʃu.kel/|dye vat|
 |[thuralo](elarin.md#L622)|/θu.ˈɾa.lo/|sofa · couch|
 |[thuralosima](elarin.md#L2544)|/θu.ɾa.lo.ˈsi.ma/|sofa bed|
 |[thuralothiloshu](elarin.md#L2543)|/θu.ɾa.lo.θi.ˈlo.ʃu/|sofa cushion|
 |[thushevarael](elarin.md#L5645)|/θu.ʃe.va.ˈɾa.el/|tin plate|
 |[thushiko](elarin.md#L1301)|/θu.ˈʃi.ko/|sheet (bedding)|
+|[thusholilemutho](elarin.md#L7663)|/θu.ʃo.li.le.ˈmu.θo/|bar stool|
 |[thusori](elarin.md#L1307)|/θu.ˈso.ɾi/|blinds (window)|
 |[thuthannorai](elarin.md#L5633)|/θu.θan.ˈno.ɾai̯/|miner's lamp|
 |[tikamvenuta](elarin.md#L5364)|/ti.kam.ve.ˈnu.ta/|sailcloth|
@@ -2920,6 +4752,8 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[tinaltorin](elarin.md#L791)|/ti.nal.ˈto.ɾin/|meeting room|
 |[tinasathine](elarin.md#L2571)|/ti.na.sa.ˈθi.ne/|cutting board|
 |[tiraenleni](elarin.md#L4540)|/ti.ɾa.en.ˈle.ni/|rain barrel|
+|[tiraenlosiru](elarin.md#L9303)|/ti.ɾa.en.lo.ˈsi.ɾu/|rain poncho|
+|[tiraensetiko](elarin.md#L7676)|/ti.ɾa.en.se.ˈti.ko/|rain jacket|
 |[tiraenteliar](elarin.md#L795)|/ti.ɾa.en.te.ˈli.aɾ/|raincoat|
 |[tiraenthenuka](elarin.md#L2644)|/ti.ɾa.en.θe.ˈnu.ka/|rain boot|
 |[tiraimuse](elarin.md#L4559)|/ti.ɾai̯.ˈmu.se/|bean trellis|
@@ -2936,46 +4770,69 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[tiseshon](elarin.md#L1629)|/ti.ˈse.ʃon/|button (clothes)|
 |[tishavu](elarin.md#L1635)|/ti.ˈʃa.vu/|uniform|
 |[tishelu](elarin.md#L1012)|/ti.ˈʃe.lu/|mop|
+|[tishelurukina](elarin.md#L7611)|/ti.ʃe.lu.ɾu.ˈki.na/|mop handle|
 |[tishunal](elarin.md#L1622)|/ti.ˈʃu.nal/|underwear|
 |[tishunalkunemo](elarin.md#L2636)|/ti.ʃu.nal.ku.ˈne.mo/|underwear drawer|
 |[tisi](elarin.md#L228)|/ˈti.si/|spoon|
+|[titotesetiko](elarin.md#L9326)|/ti.to.te.se.ˈti.ko/|ski jacket|
 |[toriarkimel](elarin.md#L4535)|/to.ɾi.aɾ.ˈki.mel/|horse cart|
 |[toriarlelan](elarin.md#L4311)|/to.ɾi.aɾ.ˈle.lan/|riding saddle|
 |[toriarlison](elarin.md#L4297)|/to.ɾi.aɾ.ˈli.son/|horse stable|
 |[toriarmariku](elarin.md#L4306)|/to.ɾi.aɾ.ma.ˈɾi.ku/|horse fence|
 |[toriarnisa](elarin.md#L4310)|/to.ɾi.aɾ.ˈni.sa/|horseshoe|
 |[toriarveshko](elarin.md#L4315)|/to.ɾi.aɾ.ˈveʃ.ko/|grooming brush|
+|[torikiri](elarin.md#L7471)|/to.ɾi.ˈki.ɾi/|fish knife|
+|[torilaviur](elarin.md#L7486)|/to.ɾi.la.ˈvi.uɾ/|fish fork|
 |[torimukelo](elarin.md#L4597)|/to.ɾi.mu.ˈke.lo/|fish basket|
 |[torin](elarin.md#L209)|/ˈto.ɾin/|room|
+|[torinlithoke](elarin.md#L7631)|/to.ɾin.li.ˈθo.ke/|room heater|
 |[tosumshitonel](elarin.md#L5592)|/to.sum.ʃi.ˈto.nel/|mason's hammer|
 |[tukivo](elarin.md#L1313)|/tu.ˈki.vo/|leak (noun)|
 |[tulansonutam](elarin.md#L5902)|/tu.lan.so.ˈnu.tam/|machine tool|
 |[tureko](elarin.md#L628)|/tu.ˈɾe.ko/|refrigerator · fridge|
+|[turekolenaer](elarin.md#L7577)|/tu.ɾe.ko.le.ˈna.eɾ/|refrigerator door|
+|[turekorukina](elarin.md#L7605)|/tu.ɾe.ko.ɾu.ˈki.na/|refrigerator handle|
+|[turekosovika](elarin.md#L7592)|/tu.ɾe.ko.so.ˈvi.ka/|refrigerator shelf|
 |[turi](elarin.md#L224)|/ˈtu.ɾi/|bag|
+|[turisholatu](elarin.md#L7722)|/tu.ɾi.ʃo.ˈla.tu/|bag zipper|
 |[turoka](elarin.md#L1617)|/tu.ˈɾo.ka/|sunscreen|
 |[tusashi](elarin.md#L1631)|/tu.ˈsa.ʃi/|lace (shoe)|
 |[tushek](elarin.md#L615)|/ˈtu.ʃek/|faucet · tap (water)|
+|[tuvolaomesh](elarin.md#L7692)|/tu.vo.la.ˈo.meʃ/|party dress|
 |[ukulmakure](elarin.md#L5646)|/u.kul.ma.ˈku.ɾe/|lead pipe|
 |[ulashom](elarin.md#L1017)|/u.ˈla.ʃom/|iron (appliance)|
 |[uloma](elarin.md#L1030)|/u.ˈlo.ma/|pocket|
+|[ulomakiri](elarin.md#L7475)|/u.lo.ma.ˈki.ɾi/|pocketknife|
 |[umeko](elarin.md#L616)|/u.ˈme.ko/|mirror|
+|[urikelselar](elarin.md#L7625)|/u.ɾi.kel.ˈse.laɾ/|suitcase key|
+|[urikelsokethu](elarin.md#L7617)|/u.ɾi.kel.so.ˈke.θu/|suitcase lock|
 |[urishimukelo](elarin.md#L4598)|/u.ɾi.ʃi.mu.ˈke.lo/|mushroom basket|
 |[vakimsorna](elarin.md#L5854)|/va.kim.ˈsoɾ.na/|gearbox|
 |[vakito](elarin.md#L626)|/va.ˈki.to/|oven|
 |[vakitokamuri](elarin.md#L1779)|/va.ki.to.ka.ˈmu.ɾi/|oven mitt|
+|[vakitolenaer](elarin.md#L7578)|/va.ki.to.le.ˈna.eɾ/|oven door|
+|[vakitorukina](elarin.md#L7606)|/va.ki.to.ɾu.ˈki.na/|oven handle|
 |[vakonmuvela](elarin.md#L5366)|/va.kon.mu.ˈve.la/|steering chain|
 |[valintaren](elarin.md#L5565)|/va.lin.ˈta.ɾen/|city wall|
 |[vamoshu](elarin.md#L1300)|/va.ˈmo.ʃu/|hanger (clothes)|
 |[vamusmevori](elarin.md#L5857)|/va.mus.me.ˈvo.ɾi/|pulley rope|
+|[vaniartelar](elarin.md#L7961)|/va.ni.aɾ.ˈte.laɾ/|guest table|
 |[vaniartorin](elarin.md#L790)|/va.ni.aɾ.ˈto.ɾin/|guest room|
 |[varael](elarin.md#L227)|/va.ˈɾa.el/|plate|
+|[varushilaviur](elarin.md#L7484)|/va.ɾu.ʃi.la.ˈvi.uɾ/|salad fork|
 |[varushisenaer](elarin.md#L2568)|/va.ɾu.ʃi.se.ˈna.eɾ/|salad bowl|
+|[varushivarael](elarin.md#L7490)|/va.ɾu.ʃi.va.ˈɾa.el/|salad plate|
 |[vashuki](elarin.md#L1623)|/va.ˈʃu.ki/|shorts (clothing)|
+|[velashilnamiku](elarin.md#L7533)|/ve.la.ʃil.na.ˈmi.ku/|vinegar bottle|
 |[veliktorin](elarin.md#L5656)|/ve.lik.ˈto.ɾin/|throne room|
 |[vemusturi](elarin.md#L5478)|/ve.mus.ˈtu.ɾi/|ration bag|
+|[venashimeri](elarin.md#L7846)|/ve.na.ʃi.ˈme.ɾi/|gym towel|
+|[venashituri](elarin.md#L7860)|/ve.na.ʃi.ˈtu.ɾi/|gym bag|
 |[venathin](elarin.md#L1027)|/ve.ˈna.θin/|scarf|
 |[venuta](elarin.md#L637)|/ve.ˈnu.ta/|fabric · cloth|
 |[venutakuver](elarin.md#L4402)|/ve.nu.ta.ˈku.veɾ/|cloth dye|
+|[venutasomaki](elarin.md#L7712)|/ve.nu.ta.so.ˈma.ki/|fabric belt|
+|[venutaturi](elarin.md#L7717)|/ve.nu.ta.ˈtu.ɾi/|cloth bag|
 |[verilenaer](elarin.md#L2797)|/ve.ɾi.le.ˈna.eɾ/|car door|
 |[verilumsorna](elarin.md#L4704)|/ve.ɾi.lum.ˈsoɾ.na/|drum case|
 |[veriluthivol](elarin.md#L2796)|/ve.ɾi.lu.ˈθi.vol/|car alarm|
@@ -2986,18 +4843,35 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[vesimeman](elarin.md#L4567)|/ve.si.ˈme.man/|leaf compost|
 |[vesimonol](elarin.md#L4547)|/ve.si.ˈmo.nol/|leaf rake|
 |[vesumoleni](elarin.md#L4600)|/ve.su.mo.ˈle.ni/|wine barrel|
+|[vesumonamiku](elarin.md#L7528)|/ve.su.mo.na.ˈmi.ku/|wine bottle|
 |[vetharselar](elarin.md#L5703)|/ve.θaɾ.ˈse.laɾ/|palace key|
+|[vilashsenaer](elarin.md#L7498)|/vi.laʃ.se.ˈna.eɾ/|pasta bowl|
+|[vilashshukel](elarin.md#L7510)|/vi.laʃ.ˈʃu.kel/|pasta pot|
 |[vimaro](elarin.md#L1019)|/vi.ˈma.ɾo/|freezer|
+|[vimarokunemo](elarin.md#L7595)|/vi.ma.ɾo.ku.ˈne.mo/|freezer drawer|
+|[virairasushom](elarin.md#L7641)|/vi.ɾai̯.ɾa.ˈsu.ʃom/|air pump|
 |[vokuse](elarin.md#L1324)|/vo.ˈku.se/|switch (device)|
 |[volran](elarin.md#L634)|/ˈvol.ɾan/|plastic (material)|
+|[volranlomi](elarin.md#L7558)|/vol.ɾan.ˈlo.mi/|plastic cup|
 |[vomira](elarin.md#L1002)|/vo.ˈmi.ɾa/|apartment|
+|[vomiraselar](elarin.md#L7623)|/vo.mi.ɾa.ˈse.laɾ/|apartment key|
 |[vonanvokuse](elarin.md#L5864)|/vo.nan.vo.ˈku.se/|circuit switch|
 |[voshalrukina](elarin.md#L5727)|/vo.ʃal.ɾu.ˈki.na/|sword hilt|
+|[voshathunthoshusa](elarin.md#L7668)|/vo.ʃa.θun.θo.ˈʃu.sa/|yoga mat|
 |[vovetorin](elarin.md#L5764)|/vo.ve.ˈto.ɾin/|assembly chamber|
 |[vulesilokul](elarin.md#L5510)|/vu.le.si.ˈlo.kul/|inn courtyard|
 |[vuletorin](elarin.md#L5511)|/vu.le.ˈto.ɾin/|guest room at an inn|
 |[vulori](elarin.md#L1295)|/vu.ˈlo.ɾi/|vacuum cleaner|
+|[vulorinuthotal](elarin.md#L7644)|/vu.lo.ɾi.nu.ˈθo.tal/|vacuum cleaner hose|
+|[vunukokushe](elarin.md#L7734)|/vu.nu.ko.ˈku.ʃe/|silver pendant|
+|[vunukuluse](elarin.md#L7727)|/vu.nu.ku.ˈlu.se/|silver necklace|
+|[vunukuteni](elarin.md#L7729)|/vu.nu.ku.ˈte.ni/|silver bracelet|
+|[vunumishuki](elarin.md#L7733)|/vu.nu.mi.ˈʃu.ki/|silver earring|
 |[vurashe](elarin.md#L1308)|/vu.ˈɾa.ʃe/|shutter|
+|[vushikokushe](elarin.md#L7735)|/vu.ʃi.ko.ˈku.ʃe/|gold pendant|
+|[vushikuluse](elarin.md#L7726)|/vu.ʃi.ku.ˈlu.se/|gold necklace|
+|[vushikuteni](elarin.md#L7728)|/vu.ʃi.ku.ˈte.ni/|gold bracelet|
+|[vushimishuki](elarin.md#L7732)|/vu.ʃi.mi.ˈʃu.ki/|gold earring|
 |[vushimukoten](elarin.md#L5651)|/vu.ʃi.mu.ˈko.ten/|gold thread|
 |[vusorselar](elarin.md#L5674)|/vu.soɾ.ˈse.laɾ/|castle key|
 |[vusortaren](elarin.md#L5672)|/vu.soɾ.ˈta.ɾen/|castle wall|
@@ -3031,6 +4905,700 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[vulom](elarin.md#L3738)|/ˈvu.lom/|carriage (horse-drawn)|
 |[vuruk](elarin.md#L3727)|/ˈvu.ɾuk/|pass (mountains)|
 
+## Language study
+
+|Word|Pronunciation|English|
+|---|---|---|
+|[enasetiser](elarin.md#L8059)|/e.na.se.ˈti.seɾ/|first person|
+|[kanetinen](elarin.md#L8003)|/ka.ne.ˈti.nen/|adverb of place|
+|[karatusor](elarin.md#L8007)|/ka.ɾa.ˈtu.soɾ/|preposition of place|
+|[karotulretushi](elarin.md#L8010)|/ka.ɾo.tul.ɾe.ˈtu.ʃi/|causal conjunction|
+|[kemutararashi](elarin.md#L8100)|/ke.mu.ta.ɾa.ˈɾa.ʃi/|vowel mark|
+|[kemutarokeshon](elarin.md#L8096)|/ke.mu.ta.ɾo.ˈke.ʃon/|vowel digraph|
+|[kemutasoravan](elarin.md#L8089)|/ke.mu.ta.so.ˈɾa.van/|vowel phoneme|
+|[kimerorisokol](elarin.md#L8047)|/ki.me.ɾo.ɾi.ˈso.kol/|subject case|
+|[kimerororothel](elarin.md#L8071)|/ki.me.ɾo.ɾo.ˈɾo.θel/|subject complement|
+|[larimomriluno](elarin.md#L8163)|/la.ɾi.mom.ɾi.ˈlu.no/|common vocabulary|
+|[lemariruthul](elarin.md#L8158)|/le.ma.ɾi.ˈɾu.θul/|medical jargon|
+|[lenaremoto](elarin.md#L8151)|/le.na.ɾe.ˈmo.to/|reading fluency|
+|[lerainatikal](elarin.md#L8109)|/le.ɾai̯.na.ˈti.kal/|serial comma|
+|[liraunreluvo](elarin.md#L8170)|/li.ɾa.un.ɾe.ˈlu.vo/|abbreviation for a currency unit|
+|[lirielnurerur](elarin.md#L8079)|/li.ɾi.el.nu.ˈɾe.ɾuɾ/|numerical prefix|
+|[lirielnusuthur](elarin.md#L8020)|/li.ɾi.el.nu.ˈsu.θuɾ/|numerical determiner|
+|[lirielrameler](elarin.md#L8088)|/li.ɾi.el.ɾa.ˈme.leɾ/|grammatical number morpheme|
+|[luneteta](elarin.md#L8039)|/lu.ne.ˈte.ta/|future tense|
+|[luretevi](elarin.md#L8027)|/lu.ɾe.ˈte.vi/|future tense auxiliary|
+|[murelsevomar](elarin.md#L8134)|/mu.ɾel.se.ˈvo.maɾ/|musical loanword|
+|[musekomnivuko](elarin.md#L8166)|/mu.se.kom.ni.ˈvu.ko/|verse paraphrase|
+|[naraninoki](elarin.md#L8175)|/na.ɾa.ni.ˈno.ki/|name transliteration|
+|[narareluvo](elarin.md#L8169)|/na.ɾa.ɾe.ˈlu.vo/|abbreviated name|
+|[narasusiru](elarin.md#L8137)|/na.ɾa.su.ˈsi.ɾu/|name etymology|
+|[natikal](elarin.md#L6377)|/na.ˈti.kal/|comma|
+|[nenatul](elarin.md#L6378)|/ne.ˈna.tul/|colon (punctuation)|
+|[nenurerur](elarin.md#L8077)|/ne.nu.ˈɾe.ɾuɾ/|negative prefix|
+|[nerukilrilisha](elarin.md#L8017)|/ne.ɾu.kil.ɾi.ˈli.ʃa/|interjection of surprise|
+|[nesamose](elarin.md#L8012)|/ne.sa.ˈmo.se/|negation particle|
+|[nesilol](elarin.md#L6360)|/ne.ˈsi.lol/|singular|
+|[nesime](elarin.md#L6389)|/ne.ˈsi.me/|morphology (linguistics)|
+|[neteta](elarin.md#L6354)|/ne.ˈte.ta/|tense (grammar)|
+|[netetarameler](elarin.md#L8087)|/ne.te.ta.ɾa.ˈme.leɾ/|tense morpheme|
+|[netetasamose](elarin.md#L8013)|/ne.te.ta.sa.ˈmo.se/|tense particle|
+|[netinen](elarin.md#L6342)|/ne.ˈti.nen/|adverb|
+|[nilisa](elarin.md#L6366)|/ni.ˈli.sa/|modifier|
+|[ninoki](elarin.md#L6400)|/ni.ˈno.ki/|transliteration|
+|[nisiri](elarin.md#L6362)|/ni.ˈsi.ɾi/|object (grammar)|
+|[nisiririsokol](elarin.md#L8048)|/ni.si.ɾi.ɾi.ˈso.kol/|object case|
+|[nisirirorothel](elarin.md#L8072)|/ni.si.ɾi.ɾo.ˈɾo.θel/|object complement|
+|[nisomi](elarin.md#L6401)|/ni.ˈso.mi/|transcription (linguistics)|
+|[nisumon](elarin.md#L6385)|/ni.ˈsu.mon/|cognate|
+|[nitoka](elarin.md#L6390)|/ni.ˈto.ka/|phonetics|
+|[nivuko](elarin.md#L6397)|/ni.ˈvu.ko/|paraphrase (noun)|
+|[nolosu](elarin.md#L6382)|/no.ˈlo.su/|synonym|
+|[nomuvasivisha](elarin.md#L8118)|/no.mu.va.si.ˈvi.ʃa/|ellipsis in dialogue|
+|[norelainisumon](elarin.md#L8130)|/no.ɾe.lai̯.ni.ˈsu.mon/|false cognate|
+|[noruthon](elarin.md#L6375)|/no.ˈɾu.θon/|ligature (writing)|
+|[notakan](elarin.md#L6393)|/no.ˈta.kan/|literacy|
+|[notisal](elarin.md#L6346)|/no.ˈti.sal/|article (grammar)|
+|[nurerur](elarin.md#L6367)|/nu.ˈɾe.ɾuɾ/|prefix|
+|[nururutul](elarin.md#L8041)|/nu.ɾu.ˈɾu.tul/|progressive aspect|
+|[nusuthur](elarin.md#L6348)|/nu.ˈsu.θuɾ/|determiner|
+|[orivanrokeshon](elarin.md#L8095)|/o.ɾi.van.ɾo.ˈke.ʃon/|consonant digraph|
+|[orivansoravan](elarin.md#L8090)|/o.ɾi.van.so.ˈɾa.van/|consonant phoneme|
+|[rameler](elarin.md#L6370)|/ɾa.ˈme.leɾ/|morpheme|
+|[raneteta](elarin.md#L8038)|/ɾa.ne.ˈte.ta/|past tense|
+|[rarashi](elarin.md#L6374)|/ɾa.ˈɾa.ʃi/|diacritic|
+|[raretevi](elarin.md#L8026)|/ɾa.ɾe.ˈte.vi/|past tense auxiliary|
+|[raruletal](elarin.md#L8032)|/ɾa.ɾu.ˈle.tal/|past participle|
+|[ratelul](elarin.md#L6380)|/ɾa.ˈte.lul/|apostrophe|
+|[ratusor](elarin.md#L6343)|/ɾa.ˈtu.soɾ/|preposition|
+|[ratusornisiri](elarin.md#L8063)|/ɾa.tu.soɾ.ni.ˈsi.ɾi/|object of a preposition|
+|[ravathen](elarin.md#L6358)|/ɾa.ˈva.θen/|gender (grammar)|
+|[ravathenronever](elarin.md#L8052)|/ɾa.va.θen.ɾo.ˈne.veɾ/|gender suffix|
+|[relisnivuko](elarin.md#L8167)|/ɾe.lis.ni.ˈvu.ko/|prose paraphrase|
+|[reluvo](elarin.md#L6398)|/ɾe.ˈlu.vo/|abbreviation|
+|[remomel](elarin.md#L6384)|/ɾe.ˈmo.mel/|homonym|
+|[remoto](elarin.md#L6392)|/ɾe.ˈmo.to/|fluency|
+|[renainotakan](elarin.md#L8154)|/ɾe.nai̯.no.ˈta.kan/|computer literacy|
+|[resalur](elarin.md#L6376)|/ɾe.ˈsa.luɾ/|hyphen|
+|[resino](elarin.md#L6399)|/ɾe.ˈsi.no/|acronym|
+|[retalimrameler](elarin.md#L8086)|/ɾe.ta.lim.ɾa.ˈme.leɾ/|grammatical morpheme|
+|[retevi](elarin.md#L6350)|/ɾe.ˈte.vi/|auxiliary verb|
+|[retika](elarin.md#L6391)|/ɾe.ˈti.ka/|intonation|
+|[retushi](elarin.md#L6344)|/ɾe.ˈtu.ʃi/|conjunction|
+|[rikitil](elarin.md#L6364)|/ɾi.ˈki.til/|clause|
+|[rilisha](elarin.md#L6347)|/ɾi.ˈli.ʃa/|interjection|
+|[riluno](elarin.md#L6396)|/ɾi.ˈlu.no/|vocabulary|
+|[rinaisuroter](elarin.md#L8085)|/ɾi.nai̯.su.ˈɾo.teɾ/|word stem|
+|[rinalnetinen](elarin.md#L8004)|/ɾi.nal.ne.ˈti.nen/|sentence adverb|
+|[rinalrurote](elarin.md#L8139)|/ɾi.nal.ɾu.ˈɾo.te/|sentence syntax|
+|[rinalsivisha](elarin.md#L8119)|/ɾi.nal.si.ˈvi.ʃa/|sentence ellipsis|
+|[riruthul](elarin.md#L6394)|/ɾi.ˈɾu.θul/|jargon|
+|[risokol](elarin.md#L6357)|/ɾi.ˈso.kol/|case (grammar)|
+|[risokolronever](elarin.md#L8049)|/ɾi.so.kol.ɾo.ˈne.veɾ/|case suffix|
+|[risunonresino](elarin.md#L8174)|/ɾi.su.non.ɾe.ˈsi.no/|club acronym|
+|[rokeshon](elarin.md#L6373)|/ɾo.ˈke.ʃon/|digraph|
+|[ronemnoruthon](elarin.md#L8102)|/ɾo.nem.no.ˈɾu.θon/|typographic ligature|
+|[ronever](elarin.md#L6368)|/ɾo.ˈne.veɾ/|suffix|
+|[rorothel](elarin.md#L6365)|/ɾo.ˈɾo.θel/|complement (grammar)|
+|[ruketer](elarin.md#L6372)|/ɾu.ˈke.teɾ/|diphthong|
+|[ruletal](elarin.md#L6352)|/ɾu.ˈle.tal/|participle|
+|[rurote](elarin.md#L6388)|/ɾu.ˈɾo.te/|syntax|
+|[rurutul](elarin.md#L6355)|/ɾu.ˈɾu.tul/|aspect (grammar)|
+|[rurutulretevi](elarin.md#L8028)|/ɾu.ɾu.tul.ɾe.ˈte.vi/|aspectual auxiliary|
+|[rurutulsamose](elarin.md#L8043)|/ɾu.ɾu.tul.sa.ˈmo.se/|aspect particle|
+|[rutevu](elarin.md#L6383)|/ɾu.ˈte.vu/|antonym|
+|[salennolosu](elarin.md#L8121)|/sa.len.no.ˈlo.su/|near synonym|
+|[samose](elarin.md#L6345)|/sa.ˈmo.se/|particle (grammar)|
+|[saniner](elarin.md#L6349)|/sa.ˈni.neɾ/|numeral|
+|[sansetiser](elarin.md#L8061)|/san.se.ˈti.seɾ/|third person|
+|[satutal](elarin.md#L6395)|/sa.ˈtu.tal/|register (language)|
+|[sekorannotakan](elarin.md#L8155)|/se.ko.ɾan.no.ˈta.kan/|media literacy|
+|[setiser](elarin.md#L6361)|/se.ˈti.seɾ/|person (grammar)|
+|[sevomar](elarin.md#L6386)|/se.ˈvo.maɾ/|loanword|
+|[shakorirarashi](elarin.md#L8098)|/ʃa.ko.ɾi.ɾa.ˈɾa.ʃi/|stress mark|
+|[shatithunesime](elarin.md#L8142)|/ʃa.ti.θu.ne.ˈsi.me/|verbal morphology|
+|[shatithunilisa](elarin.md#L8075)|/ʃa.ti.θu.ni.ˈli.sa/|adverbial modifier|
+|[shatithunisiri](elarin.md#L8062)|/ʃa.ti.θu.ni.ˈsi.ɾi/|object of a verb|
+|[shatithunurerur](elarin.md#L8078)|/ʃa.ti.θu.nu.ˈɾe.ɾuɾ/|verbal prefix|
+|[shatithuronever](elarin.md#L8080)|/ʃa.ti.θu.ɾo.ˈne.veɾ/|verb suffix|
+|[shatithurorothel](elarin.md#L8073)|/ʃa.ti.θu.ɾo.ˈɾo.θel/|verb complement|
+|[shatithusirorol](elarin.md#L8067)|/ʃa.ti.θu.si.ˈɾo.ɾol/|verbal predicate|
+|[shatithusuroter](elarin.md#L8084)|/ʃa.ti.θu.su.ˈɾo.teɾ/|verb stem|
+|[shituthemnilisa](elarin.md#L8076)|/ʃi.tu.θem.ni.ˈli.sa/|phrasal modifier|
+|[shituthemrurote](elarin.md#L8140)|/ʃi.tu.θem.ɾu.ˈɾo.te/|phrase syntax|
+|[sikasan](elarin.md#L6356)|/si.ˈka.san/|mood (grammar)|
+|[sikasanronever](elarin.md#L8046)|/si.ka.san.ɾo.ˈne.veɾ/|mood suffix|
+|[sirorol](elarin.md#L6363)|/si.ˈɾo.ɾol/|predicate|
+|[sivisha](elarin.md#L6381)|/si.ˈvi.ʃa/|ellipsis|
+|[sivonel](elarin.md#L6353)|/si.ˈvo.nel/|gerund|
+|[sivonelnisiri](elarin.md#L8036)|/si.vo.nel.ni.ˈsi.ɾi/|object of a gerund|
+|[sivonelrikitil](elarin.md#L8037)|/si.vo.nel.ɾi.ˈki.til/|gerund clause|
+|[sokiranrarashi](elarin.md#L8099)|/so.ki.ɾan.ɾa.ˈɾa.ʃi/|tone mark|
+|[soralriruthul](elarin.md#L8157)|/so.ɾal.ɾi.ˈɾu.θul/|office jargon|
+|[soravan](elarin.md#L6371)|/so.ˈɾa.van/|phoneme|
+|[soravannisomi](elarin.md#L8179)|/so.ɾa.van.ni.ˈso.mi/|phonemic transcription|
+|[sumavorilisha](elarin.md#L8018)|/su.ma.vo.ɾi.ˈli.ʃa/|interjection of joy|
+|[surenrilisha](elarin.md#L8019)|/su.ɾen.ɾi.ˈli.ʃa/|interjection of pain|
+|[suroter](elarin.md#L6369)|/su.ˈɾo.teɾ/|stem (linguistics)|
+|[susiru](elarin.md#L6387)|/su.ˈsi.ɾu/|etymology|
+|[sutiro](elarin.md#L6379)|/su.ˈti.ɾo/|semicolon|
+|[suvathe](elarin.md#L6359)|/su.ˈva.θe/|plural|
+|[suvathenusuthur](elarin.md#L8022)|/su.va.θe.nu.ˈsu.θuɾ/|plural determiner|
+|[suvatheratelul](elarin.md#L8115)|/su.va.θe.ɾa.ˈte.lul/|apostrophe in a plural|
+|[suvatheronever](elarin.md#L8053)|/su.va.θe.ɾo.ˈne.veɾ/|plural suffix|
+|[suvenolsatutal](elarin.md#L8160)|/su.ve.nol.sa.ˈtu.tal/|formal register|
+|[suvetur](elarin.md#L6351)|/su.ˈve.tuɾ/|infinitive|
+|[suveturrikitil](elarin.md#L8030)|/su.ve.tuɾ.ɾi.ˈki.til/|infinitive clause|
+|[talarriluno](elarin.md#L8164)|/ta.laɾ.ɾi.ˈlu.no/|vocabulary for travelers|
+|[talirresalur](elarin.md#L8104)|/ta.liɾ.ɾe.ˈsa.luɾ/|line-break hyphen|
+|[talratusor](elarin.md#L8006)|/tal.ɾa.ˈtu.soɾ/|preposition of movement|
+|[taneisevomar](elarin.md#L8133)|/ta.ne.i.se.ˈvo.maɾ/|early borrowing|
+|[teirurutul](elarin.md#L8042)|/te.i.ɾu.ˈɾu.tul/|completive aspect|
+|[therivusatutal](elarin.md#L8161)|/θe.ɾi.vu.sa.ˈtu.tal/|informal register|
+|[thomuniretushi](elarin.md#L8009)|/θo.mu.ni.ɾe.ˈtu.ʃi/|conditional conjunction|
+|[thomunirikitil](elarin.md#L8069)|/θo.mu.ni.ɾi.ˈki.til/|conditional clause|
+|[thomunisikasan](elarin.md#L8045)|/θo.mu.ni.si.ˈka.san/|conditional mood|
+|[thorumanesime](elarin.md#L8143)|/θo.ɾu.ma.ne.ˈsi.me/|nominal morphology|
+|[thorumanilisa](elarin.md#L8074)|/θo.ɾu.ma.ni.ˈli.sa/|noun modifier|
+|[thorumaravathen](elarin.md#L8050)|/θo.ɾu.ma.ɾa.ˈva.θen/|noun gender|
+|[thorumaronever](elarin.md#L8081)|/θo.ɾu.ma.ɾo.ˈne.veɾ/|noun suffix|
+|[thorumasirorol](elarin.md#L8065)|/θo.ɾu.ma.si.ˈɾo.ɾol/|noun predicate|
+|[thorumasuroter](elarin.md#L8083)|/θo.ɾu.ma.su.ˈɾo.teɾ/|noun stem|
+|[toralnusuthur](elarin.md#L8021)|/to.ɾal.nu.ˈsu.θuɾ/|interrogative determiner|
+|[toralretika](elarin.md#L8148)|/to.ɾal.ɾe.ˈti.ka/|question intonation|
+|[toralrikitil](elarin.md#L8068)|/to.ɾal.ɾi.ˈki.til/|interrogative clause|
+|[toralsamose](elarin.md#L8011)|/to.ɾal.sa.ˈmo.se/|question particle|
+|[torsikasan](elarin.md#L8044)|/toɾ.si.ˈka.san/|imperative mood|
+|[tothelamronever](elarin.md#L8082)|/to.θe.lam.ɾo.ˈne.veɾ/|adjective suffix|
+|[tothelamsirorol](elarin.md#L8066)|/to.θe.lam.si.ˈɾo.ɾol/|adjectival predicate|
+|[totimriruthul](elarin.md#L8159)|/to.tim.ɾi.ˈɾu.θul/|legal jargon|
+|[tusetiser](elarin.md#L8060)|/tu.se.ˈti.seɾ/|second person|
+|[umivannoruthon](elarin.md#L8101)|/u.mi.van.no.ˈɾu.θon/|alphabetic ligature|
+|[vaniremoto](elarin.md#L8152)|/va.ni.ɾe.ˈmo.to/|speaking fluency|
+|[velanruletal](elarin.md#L8033)|/ve.lan.ɾu.ˈle.tal/|present participle|
+|[velnetinen](elarin.md#L8002)|/vel.ne.ˈti.nen/|adverb of time|
+|[velratusor](elarin.md#L8005)|/vel.ɾa.ˈtu.soɾ/|temporal preposition|
+|[velretushi](elarin.md#L8008)|/vel.ɾe.ˈtu.ʃi/|temporal conjunction|
+|[velrikitil](elarin.md#L8070)|/vel.ɾi.ˈki.til/|time clause|
+|[virelnisomi](elarin.md#L8178)|/vi.ɾel.ni.ˈso.mi/|phonetic transcription|
+|[volisususiru](elarin.md#L8136)|/vo.li.su.su.ˈsi.ɾu/|folk etymology|
+
+## Learning
+
+|Word|Pronunciation|English|
+|---|---|---|
+|[aertalsorutin](elarin.md#L8283)|/a.eɾ.tal.so.ˈɾu.tin/|flight simulation|
+|[athikoruvuvun](elarin.md#L8190)|/a.θi.ko.ɾu.ˈvu.vun/|video tutorial|
+|[elarorovun](elarin.md#L8286)|/e.la.ɾo.ˈɾo.vun/|thought experiment|
+|[eshavonrerokon](elarin.md#L8274)|/e.ʃa.von.ɾe.ˈɾo.kon/|spelling mnemonic|
+|[eshavonruresor](elarin.md#L8244)|/e.ʃa.von.ɾu.ˈɾe.soɾ/|spelling worksheet|
+|[kanaromilir](elarin.md#L8337)|/ka.na.ɾo.ˈmi.liɾ/|wax crayon|
+|[kavoshiruvome](elarin.md#L8196)|/ka.vo.ʃi.ɾu.ˈvo.me/|translation workshop|
+|[kethannivotal](elarin.md#L8226)|/ke.θan.ni.ˈvo.tal/|museum intern|
+|[kishatenruvuvun](elarin.md#L8192)|/ki.ʃa.ten.ɾu.ˈvu.vun/|piano tutorial|
+|[kivamusanarul](elarin.md#L8326)|/ki.va.mu.sa.ˈna.ɾul/|game strategy|
+|[lanelnamirel](elarin.md#L8322)|/la.nel.na.ˈmi.ɾel/|lesson objective|
+|[larinravile](elarin.md#L8181)|/la.ɾin.ɾa.ˈvi.le/|school curriculum|
+|[larinrovase](elarin.md#L8230)|/la.ɾin.ɾo.ˈva.se/|school alumnus|
+|[larinsamomar](elarin.md#L8206)|/la.ɾin.sa.ˈmo.maɾ/|school term|
+|[larinsatilal](elarin.md#L8280)|/la.ɾin.sa.ˈti.lal/|school demonstration|
+|[larinsirushin](elarin.md#L8319)|/la.ɾin.si.ˈɾu.ʃin/|school achievement|
+|[lemisituki](elarin.md#L8224)|/le.mi.si.ˈtu.ki/|trainee nurse|
+|[lenanolorer](elarin.md#L8314)|/le.na.no.ˈlo.ɾeɾ/|reading proficiency|
+|[lenanukarur](elarin.md#L8265)|/le.na.nu.ˈka.ɾuɾ/|reading benchmark|
+|[lenanuraka](elarin.md#L8259)|/le.na.nu.ˈɾa.ka/|reading assessment|
+|[lenasanarul](elarin.md#L8325)|/le.na.sa.ˈna.ɾul/|reading strategy|
+|[lenasekoru](elarin.md#L8242)|/le.na.se.ˈko.ɾu/|reading assignment|
+|[lenasevoku](elarin.md#L8298)|/le.na.se.ˈvo.ku/|reading comprehension|
+|[lenovareviror](elarin.md#L8296)|/le.no.va.ɾe.ˈvi.ɾoɾ/|opinion survey|
+|[leriasanarul](elarin.md#L8327)|/le.ɾi.a.sa.ˈna.ɾul/|teaching strategy|
+|[limokunsituki](elarin.md#L8223)|/li.mo.kun.si.ˈtu.ki/|trainee pilot|
+|[liraelramiko](elarin.md#L8278)|/li.ɾa.el.ɾa.ˈmi.ko/|story prompt|
+|[lirielrerokon](elarin.md#L8275)|/li.ɾi.el.ɾe.ˈɾo.kon/|number mnemonic|
+|[lonathunivotal](elarin.md#L8225)|/lo.na.θu.ni.ˈvo.tal/|summer intern|
+|[lonathusamomar](elarin.md#L8205)|/lo.na.θu.sa.ˈmo.maɾ/|summer term|
+|[lukimasaluse](elarin.md#L8340)|/lu.ki.ma.sa.ˈlu.se/|metal protractor|
+|[lukimaseseri](elarin.md#L8354)|/lu.ki.ma.se.ˈse.ɾi/|metal clipboard|
+|[lurolsolitir](elarin.md#L8346)|/lu.ɾol.so.ˈli.tiɾ/|bead abacus|
+|[lushinalravevo](elarin.md#L8194)|/lu.ʃi.nal.ɾa.ˈve.vo/|art lecture|
+|[lushinalrumoman](elarin.md#L8254)|/lu.ʃi.nal.ɾu.ˈmo.man/|art portfolio|
+|[marennutota](elarin.md#L8256)|/ma.ɾen.nu.ˈto.ta/|teacher feedback|
+|[marensituki](elarin.md#L8222)|/ma.ɾen.si.ˈtu.ki/|trainee teacher|
+|[murelnakoshar](elarin.md#L8234)|/mu.ɾel.na.ˈko.ʃaɾ/|music examiner|
+|[murelravile](elarin.md#L8182)|/mu.ɾel.ɾa.ˈvi.le/|music curriculum|
+|[murelsirosha](elarin.md#L8268)|/mu.ɾel.si.ˈɾo.ʃa/|musical dictation|
+|[murelsokinor](elarin.md#L8310)|/mu.ɾel.so.ˈki.noɾ/|musical aptitude|
+|[muthalinrisikur](elarin.md#L8273)|/mu.θa.lin.ɾi.ˈsi.kuɾ/|rhythm drill|
+|[nakonul](elarin.md#L6411)|/na.ˈko.nul/|semester|
+|[nakoshar](elarin.md#L6420)|/na.ˈko.ʃaɾ/|examiner|
+|[nalisrusakun](elarin.md#L8217)|/na.lis.ɾu.ˈsa.kun/|dance instructor|
+|[nalisruvome](elarin.md#L8198)|/na.lis.ɾu.ˈvo.me/|dance workshop|
+|[namirel](elarin.md#L6450)|/na.ˈmi.ɾel/|objective|
+|[nanulu](elarin.md#L6452)|/na.ˈnu.lu/|chalkboard|
+|[narasusuthu](elarin.md#L8302)|/na.ɾa.su.ˈsu.θu/|name recall|
+|[neraku](elarin.md#L6426)|/ne.ˈɾa.ku/|rubric (assessment)|
+|[nikerneraku](elarin.md#L8250)|/ni.keɾ.ne.ˈɾa.ku/|essay rubric|
+|[nimema](elarin.md#L6444)|/ni.ˈme.ma/|retention (memory)|
+|[niraelnutevul](elarin.md#L8238)|/ni.ɾa.el.nu.ˈte.vul/|picture quiz|
+|[niraelramiko](elarin.md#L8279)|/ni.ɾa.el.ɾa.ˈmi.ko/|picture prompt|
+|[nirelur](elarin.md#L6412)|/ni.ˈɾe.luɾ/|coach (teacher)|
+|[nirelurnutota](elarin.md#L8213)|/ni.ɾe.luɾ.nu.ˈto.ta/|feedback from the coach|
+|[nitokarisate](elarin.md#L8145)|/ni.to.ka.ɾi.ˈsa.te/|phonetics course|
+|[nivotal](elarin.md#L6417)|/ni.ˈvo.tal/|intern|
+|[nolorer](elarin.md#L6447)|/no.ˈlo.ɾeɾ/|proficiency|
+|[nolorernuraka](elarin.md#L8260)|/no.lo.ɾeɾ.nu.ˈɾa.ka/|proficiency assessment|
+|[noromi](elarin.md#L6413)|/no.ˈɾo.mi/|supervisor (academic)|
+|[nukarur](elarin.md#L6431)|/nu.ˈka.ɾuɾ/|benchmark|
+|[nunoshul](elarin.md#L6430)|/nu.ˈno.ʃul/|evaluation|
+|[nuraka](elarin.md#L6429)|/nu.ˈɾa.ka/|assessment|
+|[nurivorusili](elarin.md#L8188)|/nu.ɾi.vo.ɾu.ˈsi.li/|poetry seminar|
+|[nuselo](elarin.md#L6439)|/nu.ˈse.lo/|observation|
+|[nutevul](elarin.md#L6422)|/nu.ˈte.vul/|quiz|
+|[nutevulritemu](elarin.md#L8248)|/nu.te.vul.ɾi.ˈte.mu/|quiz answer key|
+|[nutota](elarin.md#L6428)|/nu.ˈto.ta/|feedback|
+|[oluvirisikur](elarin.md#L9582)|/o.lu.vi.ɾi.ˈsi.kuɾ/|evacuation drill|
+|[ramiko](elarin.md#L6435)|/ɾa.ˈmi.ko/|prompt (exercise)|
+|[ranase](elarin.md#L6457)|/ɾa.ˈna.se/|compass (drawing)|
+|[ratikorrisate](elarin.md#L8482)|/ɾa.ti.koɾ.ɾi.ˈsa.te/|typography course|
+|[ravevo](elarin.md#L6406)|/ɾa.ˈve.vo/|lecture|
+|[ravile](elarin.md#L6402)|/ɾa.ˈvi.le/|curriculum|
+|[remotonukarur](elarin.md#L8266)|/ɾe.mo.to.nu.ˈka.ɾuɾ/|fluency benchmark|
+|[renaisorutin](elarin.md#L8284)|/ɾe.nai̯.so.ˈɾu.tin/|computer simulation|
+|[rerokon](elarin.md#L6434)|/ɾe.ˈɾo.kon/|mnemonic|
+|[reshikunirelur](elarin.md#L8211)|/ɾe.ʃi.ku.ni.ˈɾe.luɾ/|voice coach|
+|[retalimruresor](elarin.md#L8245)|/ɾe.ta.lim.ɾu.ˈɾe.soɾ/|grammar worksheet|
+|[retalimsurusu](elarin.md#L8202)|/ɾe.ta.lim.su.ˈɾu.su/|grammar module|
+|[retomon](elarin.md#L6418)|/ɾe.ˈto.mon/|lab partner|
+|[reviror](elarin.md#L6441)|/ɾe.ˈvi.ɾoɾ/|survey (research)|
+|[rilasalulal](elarin.md#L8335)|/ɾi.la.sa.ˈlu.lal/|red marker|
+|[rilunonimema](elarin.md#L8304)|/ɾi.lu.no.ni.ˈme.ma/|vocabulary retention|
+|[rimisher](elarin.md#L6421)|/ɾi.ˈmi.ʃeɾ/|invigilator|
+|[rinaisusuthu](elarin.md#L8301)|/ɾi.nai̯.su.ˈsu.θu/|word recall|
+|[rinalsirosha](elarin.md#L8269)|/ɾi.nal.si.ˈɾo.ʃa/|sentence dictation|
+|[rinnakoshar](elarin.md#L8233)|/ɾin.na.ˈko.ʃaɾ/|language examiner|
+|[rinnolorer](elarin.md#L8313)|/ɾin.no.ˈlo.ɾeɾ/|language proficiency|
+|[rinrisate](elarin.md#L8199)|/ɾin.ɾi.ˈsa.te/|language course|
+|[rinsokinor](elarin.md#L8311)|/ɾin.so.ˈki.noɾ/|language aptitude|
+|[risate](elarin.md#L6408)|/ɾi.ˈsa.te/|course (study)|
+|[risatenamirel](elarin.md#L8323)|/ɾi.sa.te.na.ˈmi.ɾel/|course objective|
+|[risatenunoshul](elarin.md#L8262)|/ɾi.sa.te.nu.ˈno.ʃul/|course evaluation|
+|[risatesureva](elarin.md#L8184)|/ɾi.sa.te.su.ˈɾe.va/|course syllabus|
+|[risikur](elarin.md#L6433)|/ɾi.ˈsi.kuɾ/|drill (practice)|
+|[risire](elarin.md#L6453)|/ɾi.ˈsi.ɾe/|whiteboard|
+|[risiresalulal](elarin.md#L8331)|/ɾi.si.ɾe.sa.ˈlu.lal/|whiteboard marker|
+|[risisonsanarul](elarin.md#L8614)|/ɾi.si.son.sa.ˈna.ɾul/|opening strategy|
+|[ritemu](elarin.md#L6425)|/ɾi.ˈte.mu/|answer key|
+|[roleninirelur](elarin.md#L8212)|/ɾo.le.ni.ni.ˈɾe.luɾ/|drama coach|
+|[rolover](elarin.md#L6445)|/ɾo.ˈlo.veɾ/|concentration (attention)|
+|[romilir](elarin.md#L6455)|/ɾo.ˈmi.liɾ/|crayon|
+|[rorovun](elarin.md#L6438)|/ɾo.ˈɾo.vun/|experiment|
+|[rorovunsumome](elarin.md#L8294)|/ɾo.ɾo.vun.su.ˈmo.me/|experimental hypothesis|
+|[rosikasanarul](elarin.md#L8574)|/ɾo.si.ka.sa.ˈna.ɾul/|backgammon strategy|
+|[rovase](elarin.md#L6419)|/ɾo.ˈva.se/|alumnus|
+|[ruketerrisikur](elarin.md#L8093)|/ɾu.ke.teɾ.ɾi.ˈsi.kuɾ/|diphthong drill|
+|[rumoman](elarin.md#L6427)|/ɾu.ˈmo.man/|portfolio|
+|[ruresor](elarin.md#L6424)|/ɾu.ˈɾe.soɾ/|worksheet|
+|[ruresorritemu](elarin.md#L8249)|/ɾu.ɾe.soɾ.ɾi.ˈte.mu/|worksheet answer key|
+|[rusakun](elarin.md#L6414)|/ɾu.ˈsa.kun/|instructor|
+|[rushetirisikur](elarin.md#L9584)|/ɾu.ʃe.ti.ɾi.ˈsi.kuɾ/|rescue drill|
+|[rusili](elarin.md#L6404)|/ɾu.ˈsi.li/|seminar|
+|[rusisolsanarul](elarin.md#L8635)|/ɾu.si.sol.sa.ˈna.ɾul/|shuffling method|
+|[ruvome](elarin.md#L6407)|/ɾu.ˈvo.me/|workshop (class)|
+|[ruvuvun](elarin.md#L6405)|/ɾu.ˈvu.vun/|tutorial|
+|[sairrisikur](elarin.md#L9581)|/sai̯ɾ.ɾi.ˈsi.kuɾ/|fire drill|
+|[sakisor](elarin.md#L6459)|/sa.ˈki.soɾ/|calculator|
+|[salulal](elarin.md#L6454)|/sa.ˈlu.lal/|marker (pen)|
+|[saluse](elarin.md#L6456)|/sa.ˈlu.se/|protractor|
+|[samomar](elarin.md#L6410)|/sa.ˈmo.maɾ/|term (school)|
+|[sanarul](elarin.md#L6451)|/sa.ˈna.ɾul/|strategy|
+|[satilal](elarin.md#L6436)|/sa.ˈti.lal/|demonstration|
+|[sekoru](elarin.md#L6423)|/se.ˈko.ɾu/|assignment|
+|[selessatilal](elarin.md#L8281)|/se.les.sa.ˈti.lal/|weaving demonstration|
+|[selinnimema](elarin.md#L8305)|/se.lin.ni.ˈme.ma/|student retention|
+|[selinnutota](elarin.md#L8257)|/se.lin.nu.ˈto.ta/|student feedback|
+|[selinreviror](elarin.md#L8295)|/se.lin.ɾe.ˈvi.ɾoɾ/|student survey|
+|[selinrorovun](elarin.md#L8287)|/se.lin.ɾo.ˈɾo.vun/|student experiment|
+|[selinrumoman](elarin.md#L8253)|/se.lin.ɾu.ˈmo.man/|student portfolio|
+|[selinsirushin](elarin.md#L8320)|/se.lin.si.ˈɾu.ʃin/|student achievement|
+|[selinsoluson](elarin.md#L8316)|/se.lin.so.ˈlu.son/|student progress|
+|[serinuselo](elarin.md#L8289)|/se.ɾi.nu.ˈse.lo/|bird observation|
+|[seseri](elarin.md#L6461)|/se.ˈse.ɾi/|clipboard|
+|[sevoku](elarin.md#L6442)|/se.ˈvo.ku/|comprehension|
+|[shukamorovase](elarin.md#L8231)|/ʃu.ka.mo.ɾo.ˈva.se/|university alumnus|
+|[shukamorusili](elarin.md#L8187)|/ʃu.ka.mo.ɾu.ˈsi.li/|university seminar|
+|[shukamosikimor](elarin.md#L8220)|/ʃu.ka.mo.si.ˈki.moɾ/|university lecturer|
+|[sikimor](elarin.md#L6415)|/si.ˈki.moɾ/|lecturer|
+|[siraramiko](elarin.md#L8277)|/si.ɾa.ɾa.ˈmi.ko/|writing prompt|
+|[siraruvome](elarin.md#L8197)|/si.ɾa.ɾu.ˈvo.me/|writing workshop|
+|[sirasekoru](elarin.md#L8241)|/si.ɾa.se.ˈko.ɾu/|writing assignment|
+|[sirosha](elarin.md#L6432)|/si.ˈɾo.ʃa/|dictation|
+|[sirushin](elarin.md#L6449)|/si.ˈɾu.ʃin/|achievement|
+|[situki](elarin.md#L6416)|/si.ˈtu.ki/|trainee|
+|[sokinor](elarin.md#L6446)|/so.ˈki.noɾ/|aptitude|
+|[solitir](elarin.md#L6458)|/so.ˈli.tiɾ/|abacus|
+|[soluson](elarin.md#L6448)|/so.ˈlu.son/|progress|
+|[sonikensalulal](elarin.md#L8334)|/so.ni.ken.sa.ˈlu.lal/|permanent marker|
+|[soraesevoku](elarin.md#L8299)|/so.ɾa.e.se.ˈvo.ku/|listening comprehension|
+|[soralnivotal](elarin.md#L8227)|/so.ɾal.ni.ˈvo.tal/|office intern|
+|[sorinruvuvun](elarin.md#L8191)|/so.ɾin.ɾu.ˈvu.vun/|group tutorial|
+|[sorutin](elarin.md#L6437)|/so.ˈɾu.tin/|simulation|
+|[sosathorsanarul](elarin.md#L8620)|/so.sa.θoɾ.sa.ˈna.ɾul/|castling strategy|
+|[sukonilrumoman](elarin.md#L8255)|/su.ko.nil.ɾu.ˈmo.man/|design portfolio|
+|[sumome](elarin.md#L6440)|/su.ˈmo.me/|hypothesis|
+|[sumotesanarul](elarin.md#L8611)|/su.mo.te.sa.ˈna.ɾul/|gambit strategy|
+|[sunarnamirel](elarin.md#L8324)|/su.naɾ.na.ˈmi.ɾel/|project objective|
+|[sunarneraku](elarin.md#L8251)|/su.naɾ.ne.ˈɾa.ku/|project rubric|
+|[sunarnoromi](elarin.md#L8214)|/su.naɾ.no.ˈɾo.mi/|project supervisor|
+|[sunarnunoshul](elarin.md#L8263)|/su.naɾ.nu.ˈno.ʃul/|project evaluation|
+|[sureva](elarin.md#L6403)|/su.ˈɾe.va/|syllabus|
+|[suroto](elarin.md#L6460)|/su.ˈɾo.to/|blackboard duster|
+|[surusu](elarin.md#L6409)|/su.ˈɾu.su/|module (study)|
+|[surusunuraka](elarin.md#L8204)|/su.ɾu.su.nu.ˈɾa.ka/|module assessment|
+|[susuthu](elarin.md#L6443)|/su.ˈsu.θu/|recall (memory)|
+|[sutusaruvome](elarin.md#L8950)|/su.tu.sa.ɾu.ˈvo.me/|screen printing workshop|
+|[teliarusakun](elarin.md#L8218)|/te.li.a.ɾu.ˈsa.kun/|driving instructor|
+|[tharunirimisher](elarin.md#L8236)|/θa.ɾu.ni.ɾi.ˈmi.ʃeɾ/|exam invigilator|
+|[tharuniritemu](elarin.md#L8247)|/θa.ɾu.ni.ɾi.ˈte.mu/|exam answer key|
+|[tharunisureva](elarin.md#L8185)|/θa.ɾu.ni.su.ˈɾe.va/|exam syllabus|
+|[thinerunutevul](elarin.md#L8239)|/θi.ne.ɾu.nu.ˈte.vul/|team quiz|
+|[tomelunutota](elarin.md#L8258)|/to.me.lu.nu.ˈto.ta/|audience feedback|
+|[toralrisikur](elarin.md#L8272)|/to.ɾal.ɾi.ˈsi.kuɾ/|question drill|
+|[ukethilnakonul](elarin.md#L8209)|/u.ke.θil.na.ˈko.nul/|spring semester|
+|[ulomasakisor](elarin.md#L8349)|/u.lo.ma.sa.ˈki.soɾ/|pocket calculator|
+|[vaniarsikimor](elarin.md#L8219)|/va.ni.aɾ.si.ˈki.moɾ/|guest lecturer|
+|[vasikurisikur](elarin.md#L8271)|/va.si.ku.ɾi.ˈsi.kuɾ/|pronunciation drill|
+|[velsenravevo](elarin.md#L8193)|/vel.sen.ɾa.ˈve.vo/|history lecture|
+|[velsensikimor](elarin.md#L8221)|/vel.sen.si.ˈki.moɾ/|history lecturer|
+|[vikatulrisate](elarin.md#L8200)|/vi.ka.tul.ɾi.ˈsa.te/|course for beginners|
+|[volransaluse](elarin.md#L8341)|/vol.ɾan.sa.ˈlu.se/|plastic protractor|
+|[votekanakonul](elarin.md#L8208)|/vo.te.ka.na.ˈko.nul/|autumn semester|
+|[vututharisikur](elarin.md#L9583)|/vu.tu.θa.ɾi.ˈsi.kuɾ/|earthquake drill|
+
+## Local services
+
+|Word|Pronunciation|English|
+|---|---|---|
+|[anima](elarin.md#L6970)|/a.ˈni.ma/|collection (pickup)|
+|[avetathilevo](elarin.md#L9869)|/a.ve.ta.θi.ˈle.vo/|irrigation reservoir|
+|[ekori](elarin.md#L6948)|/e.ˈko.ɾi/|storage (service)|
+|[evorteshethi](elarin.md#L9893)|/e.voɾ.te.ˈʃe.θi/|cargo dispatch|
+|[imoro](elarin.md#L6972)|/i.ˈmo.ɾo/|booth|
+|[ishanutirishe](elarin.md#L9813)|/i.ʃa.nu.ti.ˈɾi.ʃe/|parking attendant|
+|[kalenthimumo](elarin.md#L9818)|/ka.len.θi.ˈmu.mo/|beach lifeguard|
+|[kavanvalite](elarin.md#L9879)|/ka.van.va.ˈli.te/|iron scrap|
+|[kovenaekori](elarin.md#L9836)|/ko.ve.na.e.ˈko.ɾi/|luggage storage|
+|[kovenaurova](elarin.md#L9887)|/ko.ve.na.u.ˈɾo.va/|luggage locker|
+|[larinthuruko](elarin.md#L9902)|/la.ɾin.θu.ˈɾu.ko/|school noticeboard|
+|[larintokusha](elarin.md#L9810)|/la.ɾin.to.ˈku.ʃa/|school caretaker|
+|[larinurova](elarin.md#L9885)|/la.ɾi.nu.ˈɾo.va/|school locker|
+|[lartemaki](elarin.md#L9890)|/laɾ.te.ˈma.ki/|home parcel pickup|
+|[letuntakama](elarin.md#L9877)|/le.tun.ta.ˈka.ma/|flood debris|
+|[lirenaiimoro](elarin.md#L9900)|/li.ɾe.nai̯.i.ˈmo.ɾo/|ticket booth|
+|[lokiekori](elarin.md#L9837)|/lo.ki.e.ˈko.ɾi/|bicycle storage|
+|[lokithiloro](elarin.md#L9847)|/lo.ki.θi.ˈlo.ɾo/|bicycle maintenance|
+|[lokithulako](elarin.md#L9826)|/lo.ki.θu.ˈla.ko/|bicycle rental|
+|[lonathitheli](elarin.md#L9872)|/lo.na.θi.ˈθe.li/|village waterworks|
+|[lonathuruko](elarin.md#L9901)|/lo.na.θu.ˈɾu.ko/|village noticeboard|
+|[lonatitute](elarin.md#L9883)|/lo.na.ti.ˈtu.te/|village recycling center|
+|[loraentasosho](elarin.md#L9817)|/lo.ɾa.en.ta.ˈso.ʃo/|forest ranger|
+|[lukimavalite](elarin.md#L9878)|/lu.ki.ma.va.ˈli.te/|metal scrap|
+|[mavotivamive](elarin.md#L9820)|/ma.vo.ti.va.ˈmi.ve/|traffic warden|
+|[metuthatitute](elarin.md#L9882)|/me.tu.θa.ti.ˈtu.te/|neighborhood recycling center|
+|[mikorelthiloro](elarin.md#L9846)|/mi.ko.ɾel.θi.ˈlo.ɾo/|track maintenance|
+|[miluteshama](elarin.md#L9840)|/mi.lu.te.ˈʃa.ma/|tree removal|
+|[mirauntakama](elarin.md#L9876)|/mi.ɾa.un.ta.ˈka.ma/|storm debris|
+|[mirauntishoku](elarin.md#L9854)|/mi.ɾa.un.ti.ˈʃo.ku/|storm sewer|
+|[mirenvushore](elarin.md#L9875)|/mi.ɾen.vu.ˈʃo.ɾe/|hospital incinerator|
+|[narintholoki](elarin.md#L9863)|/na.ɾin.θo.ˈlo.ki/|oil pipeline|
+|[navaekori](elarin.md#L9838)|/na.va.e.ˈko.ɾi/|boat storage|
+|[navathulako](elarin.md#L9828)|/na.va.θu.ˈla.ko/|boat rental|
+|[navithasiro](elarin.md#L9825)|/na.vi.θa.ˈsi.ɾo/|chair upholstery|
+|[nevuthathuruko](elarin.md#L9904)|/ne.vu.θa.θu.ˈɾu.ko/|community noticeboard|
+|[nurinthiloro](elarin.md#L9845)|/nu.ɾin.θi.ˈlo.ɾo/|bridge maintenance|
+|[nuthevianima](elarin.md#L9894)|/nu.θe.vi.a.ˈni.ma/|garbage collection|
+|[nutheviteshama](elarin.md#L9843)|/nu.θe.vi.te.ˈʃa.ma/|waste removal|
+|[nuthevivushore](elarin.md#L9874)|/nu.θe.vi.vu.ˈʃo.ɾe/|waste incinerator|
+|[oroni](elarin.md#L6941)|/o.ˈɾo.ni/|locksmith|
+|[orosha](elarin.md#L6943)|/o.ˈɾo.ʃa/|barber|
+|[othuminthimumo](elarin.md#L9819)|/o.θu.min.θi.ˈmu.mo/|pool lifeguard|
+|[othumintirishe](elarin.md#L9815)|/o.θu.min.ti.ˈɾi.ʃe/|pool attendant|
+|[othuminurova](elarin.md#L9888)|/o.θu.mi.nu.ˈɾo.va/|pool locker|
+|[ranilothisome](elarin.md#L9853)|/ɾa.ni.lo.θi.ˈso.me/|electricity utility|
+|[relaitemaki](elarin.md#L9891)|/ɾe.lai̯.te.ˈma.ki/|station parcel pickup|
+|[relaithuruko](elarin.md#L9903)|/ɾe.lai̯.θu.ˈɾu.ko/|station noticeboard|
+|[relaitirishe](elarin.md#L9814)|/ɾe.lai̯.ti.ˈɾi.ʃe/|station attendant|
+|[relaiurova](elarin.md#L9884)|/ɾe.lai̯.u.ˈɾo.va/|station locker|
+|[romusilthulako](elarin.md#L9831)|/ɾo.mu.sil.θu.ˈla.ko/|tent rental|
+|[sairthushuthe](elarin.md#L9859)|/sai̯ɾ.θu.ˈʃu.θe/|fire hydrant|
+|[selaiartasosho](elarin.md#L9816)|/se.lai̯.aɾ.ta.ˈso.ʃo/|park ranger|
+|[selaiartokusha](elarin.md#L9812)|/se.lai̯.aɾ.to.ˈku.ʃa/|park caretaker|
+|[selaiarvamive](elarin.md#L9821)|/se.lai̯.aɾ.va.ˈmi.ve/|park warden|
+|[serathulthulako](elarin.md#L9834)|/se.ɾa.θul.θu.ˈla.ko/|van rental|
+|[serinthoreva](elarin.md#L9867)|/se.ɾin.θo.ˈɾe.va/|rooftop cistern|
+|[serinuruvu](elarin.md#L9856)|/se.ɾi.nu.ˈɾu.vu/|roof gutter|
+|[shosunilteshethi](elarin.md#L9892)|/ʃo.su.nil.te.ˈʃe.θi/|parcel dispatch|
+|[shosunilvethuro](elarin.md#L9898)|/ʃo.su.nil.ve.ˈθu.ɾo/|parcel drop-off|
+|[siranthushuthe](elarin.md#L9860)|/si.ɾan.θu.ˈʃu.θe/|street hydrant|
+|[siranuruvu](elarin.md#L9857)|/si.ɾa.nu.ˈɾu.vu/|street gutter|
+|[siranvethashe](elarin.md#L9822)|/si.ɾan.ve.ˈθa.ʃe/|street sweeper|
+|[sonutamthulako](elarin.md#L9833)|/so.nu.tam.θu.ˈla.ko/|equipment rental|
+|[sorekuanima](elarin.md#L9895)|/so.ɾe.ku.a.ˈni.ma/|recycling collection|
+|[sunalteshama](elarin.md#L9839)|/su.nal.te.ˈʃa.ma/|snow removal|
+|[takama](elarin.md#L6963)|/ta.ˈka.ma/|debris|
+|[takamateshama](elarin.md#L9842)|/ta.ka.ma.te.ˈʃa.ma/|debris removal|
+|[taluarututa](elarin.md#L9861)|/ta.lu.a.ɾu.ˈtu.ta/|stone aqueduct|
+|[tanino](elarin.md#L6960)|/ta.ˈni.no/|landfill|
+|[tasosho](elarin.md#L6938)|/ta.ˈso.ʃo/|ranger|
+|[temaki](elarin.md#L6968)|/te.ˈma.ki/|parcel pickup|
+|[teraenthilevo](elarin.md#L9870)|/te.ɾa.en.θi.ˈle.vo/|mountain reservoir|
+|[teshama](elarin.md#L6949)|/te.ˈʃa.ma/|removal (transport)|
+|[teshethi](elarin.md#L6969)|/te.ˈʃe.θi/|dispatch (delivery)|
+|[tevethe](elarin.md#L6967)|/te.ˈve.θe/|postmark|
+|[thakerothisome](elarin.md#L9852)|/θa.ke.ɾo.θi.ˈso.me/|gas utility|
+|[thakerotholoki](elarin.md#L9862)|/θa.ke.ɾo.θo.ˈlo.ki/|gas pipeline|
+|[thasiro](elarin.md#L6945)|/θa.ˈsi.ɾo/|upholstery|
+|[thelemo](elarin.md#L6946)|/θe.ˈle.mo/|laundry (service)|
+|[thelishu](elarin.md#L6962)|/θe.ˈli.ʃu/|litter (waste)|
+|[thelishuteshama](elarin.md#L9841)|/θe.li.ʃu.te.ˈʃa.ma/|litter removal|
+|[thilevo](elarin.md#L6958)|/θi.ˈle.vo/|reservoir|
+|[thiloro](elarin.md#L6950)|/θi.ˈlo.ɾo/|maintenance|
+|[thimumo](elarin.md#L6939)|/θi.ˈmu.mo/|lifeguard|
+|[thirovethulako](elarin.md#L9829)|/θi.ɾo.ve.θu.ˈla.ko/|kayak rental|
+|[thisome](elarin.md#L6951)|/θi.ˈso.me/|utility (public service)|
+|[thitheli](elarin.md#L6959)|/θi.ˈθe.li/|waterworks|
+|[tholoki](elarin.md#L6956)|/θo.ˈlo.ki/|pipeline|
+|[thoreva](elarin.md#L6957)|/θo.ˈɾe.va/|cistern|
+|[thoshalvalite](elarin.md#L9880)|/θo.ʃal.va.ˈli.te/|steel scrap|
+|[thulako](elarin.md#L6947)|/θu.ˈla.ko/|rental (service)|
+|[thuralothasiro](elarin.md#L9824)|/θu.ɾa.lo.θa.ˈsi.ɾo/|sofa upholstery|
+|[thuruko](elarin.md#L6973)|/θu.ˈɾu.ko/|noticeboard|
+|[thushuthe](elarin.md#L6954)|/θu.ˈʃu.θe/|hydrant|
+|[tinelimoro](elarin.md#L9899)|/ti.ne.li.ˈmo.ɾo/|phone booth|
+|[tiraenthoreva](elarin.md#L9865)|/ti.ɾa.en.θo.ˈɾe.va/|rainwater cistern|
+|[tiraenuruvu](elarin.md#L9858)|/ti.ɾa.e.nu.ˈɾu.vu/|rain gutter|
+|[tirathilevo](elarin.md#L9868)|/ti.ɾa.θi.ˈle.vo/|water reservoir|
+|[tirathisome](elarin.md#L9851)|/ti.ɾa.θi.ˈso.me/|water utility|
+|[tiratholoki](elarin.md#L9864)|/ti.ɾa.θo.ˈlo.ki/|water pipeline|
+|[tirathoreva](elarin.md#L9866)|/ti.ɾa.θo.ˈɾe.va/|water cistern|
+|[tirishe](elarin.md#L6937)|/ti.ˈɾi.ʃe/|attendant|
+|[tishoku](elarin.md#L6952)|/ti.ˈʃo.ku/|sewer|
+|[titotethulako](elarin.md#L9830)|/ti.to.te.θu.ˈla.ko/|ski rental|
+|[titute](elarin.md#L6965)|/ti.ˈtu.te/|recycling center|
+|[tokusha](elarin.md#L6936)|/to.ˈku.ʃa/|caretaker|
+|[tosune](elarin.md#L6944)|/to.ˈsu.ne/|dry cleaning|
+|[tukovithiloro](elarin.md#L9848)|/tu.ko.vi.θi.ˈlo.ɾo/|building maintenance|
+|[tukovitokusha](elarin.md#L9811)|/tu.ko.vi.to.ˈku.ʃa/|building caretaker|
+|[turanvethuro](elarin.md#L9897)|/tu.ɾan.ve.ˈθu.ɾo/|hotel drop-off|
+|[turanviketha](elarin.md#L9808)|/tu.ɾan.vi.ˈke.θa/|hotel concierge|
+|[ulirthiloro](elarin.md#L9850)|/u.liɾ.θi.ˈlo.ɾo/|fleet maintenance|
+|[urova](elarin.md#L6966)|/u.ˈɾo.va/|locker|
+|[uruvu](elarin.md#L6953)|/u.ˈɾu.vu/|gutter|
+|[ututa](elarin.md#L6955)|/u.ˈtu.ta/|aqueduct|
+|[valintanino](elarin.md#L9873)|/va.lin.ta.ˈni.no/|city landfill|
+|[valintevethe](elarin.md#L9889)|/va.lin.te.ˈve.θe/|city postmark|
+|[valinthitheli](elarin.md#L9871)|/va.lin.θi.ˈθe.li/|city waterworks|
+|[valintishoku](elarin.md#L9855)|/va.lin.ti.ˈʃo.ku/|city sewer|
+|[valintitute](elarin.md#L9881)|/va.lin.ti.ˈtu.te/|city recycling center|
+|[valite](elarin.md#L6964)|/va.ˈli.te/|scrap (material)|
+|[vamive](elarin.md#L6940)|/va.ˈmi.ve/|warden|
+|[varinvethuro](elarin.md#L9896)|/va.ɾin.ve.ˈθu.ɾo/|airport drop-off|
+|[varitethulako](elarin.md#L9835)|/va.ɾi.te.θu.ˈla.ko/|scooter rental|
+|[venashiurova](elarin.md#L9886)|/ve.na.ʃi.u.ˈɾo.va/|gym locker|
+|[verithasiro](elarin.md#L9823)|/ve.ɾi.θa.ˈsi.ɾo/|car upholstery|
+|[verithiloro](elarin.md#L9849)|/ve.ɾi.θi.ˈlo.ɾo/|vehicle maintenance|
+|[verithulako](elarin.md#L9827)|/ve.ɾi.θu.ˈla.ko/|car rental|
+|[vethashe](elarin.md#L6942)|/ve.ˈθa.ʃe/|sweeper (worker)|
+|[vethuro](elarin.md#L6971)|/ve.ˈθu.ɾo/|drop-off (service)|
+|[viathiloro](elarin.md#L9844)|/vi.a.θi.ˈlo.ɾo/|road maintenance|
+|[viketha](elarin.md#L6935)|/vi.ˈke.θa/|concierge|
+|[vokitathulako](elarin.md#L9832)|/vo.ki.ta.θu.ˈla.ko/|truck rental|
+|[vomiraviketha](elarin.md#L9809)|/vo.mi.ɾa.vi.ˈke.θa/|apartment concierge|
+|[vushore](elarin.md#L6961)|/vu.ˈʃo.ɾe/|incinerator|
+
+## Local transport
+
+|Word|Pronunciation|English|
+|---|---|---|
+|[ateme](elarin.md#L6905)|/a.ˈte.me/|cancellation|
+|[atholi](elarin.md#L6934)|/a.ˈθo.li/|license plate|
+|[emimo](elarin.md#L6890)|/e.ˈmi.mo/|commuter|
+|[eshero](elarin.md#L6920)|/e.ˈʃe.ɾo/|median (road)|
+|[evoriraso](elarin.md#L9714)|/e.vo.ɾi.ˈɾa.so/|freight siding|
+|[inalvolati](elarin.md#L9731)|/i.nal.vo.ˈla.ti/|mooring bollard|
+|[iraso](elarin.md#L6914)|/i.ˈɾa.so/|siding (rail)|
+|[isasu](elarin.md#L6882)|/i.ˈsa.su/|minibus|
+|[ishanuthomeva](elarin.md#L9752)|/i.ʃa.nu.θo.ˈme.va/|parking meter|
+|[ishanuvolati](elarin.md#L9733)|/i.ʃa.nu.vo.ˈla.ti/|parking bollard|
+|[islavumeme](elarin.md#L9705)|/is.la.vu.ˈme.me/|island stopover|
+|[kathetutoseri](elarin.md#L9691)|/ka.θe.tu.to.ˈse.ɾi/|tour operator|
+|[kavuruateme](elarin.md#L9698)|/ka.vu.ɾu.a.ˈte.me/|flight cancellation|
+|[kavurutetoto](elarin.md#L9706)|/ka.vu.ɾu.te.ˈto.to/|airplane boarding|
+|[kavuruvathusho](elarin.md#L9696)|/ka.vu.ɾu.va.ˈθu.ʃo/|flight waiting list|
+|[koshemateme](elarin.md#L9701)|/ko.ʃe.ma.ˈte.me/|reservation cancellation|
+|[kothanithushoso](elarin.md#L9742)|/ko.θa.ni.θu.ˈʃo.so/|harbor congestion|
+|[kovenavinimo](elarin.md#L9711)|/ko.ve.na.vi.ˈni.mo/|luggage compartment|
+|[kustelthirula](elarin.md#L9684)|/kus.tel.θi.ˈɾu.la/|taxi dispatcher|
+|[kustelthunuko](elarin.md#L9654)|/kus.tel.θu.ˈnu.ko/|taxi depot|
+|[kuvathalethi](elarin.md#L9709)|/ku.va.θa.ˈle.θi/|steam locomotive|
+|[larununoko](elarin.md#L9674)|/la.ɾu.nu.ˈno.ko/|monthly pass|
+|[lekasomuthele](elarin.md#L9719)|/le.ka.so.mu.ˈθe.le/|valley viaduct|
+|[liraenvukathe](elarin.md#L9721)|/li.ɾa.en.vu.ˈka.θe/|river embankment|
+|[lokiterotha](elarin.md#L9746)|/lo.ki.te.ˈɾo.θa/|bicycle collision|
+|[lokivinaru](elarin.md#L9754)|/lo.ki.vi.ˈna.ɾu/|bicycle headlight|
+|[lonathishuko](elarin.md#L9728)|/lo.na.θi.ˈʃu.ko/|village bypass|
+|[lonavomoshi](elarin.md#L9716)|/lo.na.vo.ˈmo.ʃi/|village level crossing|
+|[lotamevinale](elarin.md#L9664)|/lo.ta.me.vi.ˈna.le/|mall escalator|
+|[mavotithushoso](elarin.md#L9740)|/ma.vo.ti.θu.ˈʃo.so/|traffic congestion|
+|[mavotivolati](elarin.md#L9732)|/ma.vo.ti.vo.ˈla.ti/|traffic bollard|
+|[mesokuatholi](elarin.md#L9760)|/me.so.ku.a.ˈθo.li/|motorcycle license plate|
+|[mesokuvinaru](elarin.md#L9755)|/me.so.ku.vi.ˈna.ɾu/|motorcycle headlight|
+|[mishokunvaneru](elarin.md#L9710)|/mi.ʃo.kun.va.ˈne.ɾu/|passenger railcar|
+|[mothikaltomona](elarin.md#L9749)|/mo.θi.kal.to.ˈmo.na/|engine breakdown|
+|[navaterotha](elarin.md#L9745)|/na.va.te.ˈɾo.θa/|boat collision|
+|[nisulaateme](elarin.md#L9699)|/ni.su.la.a.ˈte.me/|ferry cancellation|
+|[nisulatetoto](elarin.md#L9707)|/ni.su.la.te.ˈto.to/|ferry boarding|
+|[nisulathosethu](elarin.md#L9646)|/ni.su.la.θo.ˈse.θu/|ferry terminus|
+|[nisulatoseri](elarin.md#L9687)|/ni.su.la.to.ˈse.ɾi/|ferry operator|
+|[nisulavathusho](elarin.md#L9695)|/ni.su.la.va.ˈθu.ʃo/|ferry waiting list|
+|[nokaoshushi](elarin.md#L9692)|/no.ka.o.ˈʃu.ʃi/|interval between buses|
+|[nokatasisi](elarin.md#L9682)|/no.ka.ta.ˈsi.si/|bus conductor|
+|[nokathirula](elarin.md#L9685)|/no.ka.θi.ˈɾu.la/|bus dispatcher|
+|[nokathomutu](elarin.md#L9665)|/no.ka.θo.ˈmu.tu/|bus fare zone|
+|[nokathosethu](elarin.md#L9643)|/no.ka.θo.ˈse.θu/|bus terminus|
+|[nokathunuko](elarin.md#L9652)|/no.ka.θu.ˈnu.ko/|bus depot|
+|[nokatomona](elarin.md#L9748)|/no.ka.to.ˈmo.na/|bus breakdown|
+|[nokatoseri](elarin.md#L9688)|/no.ka.to.ˈse.ɾi/|bus operator|
+|[nokatovetho](elarin.md#L9678)|/no.ka.to.ˈve.θo/|bus ticket machine|
+|[nokaunoko](elarin.md#L9668)|/no.ka.u.ˈno.ko/|bus pass|
+|[nokavukulo](elarin.md#L9648)|/no.ka.vu.ˈku.lo/|bus interchange|
+|[noravatuta](elarin.md#L9703)|/no.ɾa.va.ˈtu.ta/|overnight layover|
+|[nurinvitheri](elarin.md#L9739)|/nu.ɾin.vi.ˈθe.ɾi/|bridge roadworks|
+|[nurinvoshuno](elarin.md#L9734)|/nu.ɾin.vo.ˈʃu.no/|bridge guardrail|
+|[oshushi](elarin.md#L6903)|/o.ˈʃu.ʃi/|timetable interval|
+|[relaithokona](elarin.md#L9638)|/ɾe.lai̯.θo.ˈko.na/|station shuttle|
+|[relaithomevu](elarin.md#L9657)|/ɾe.lai̯.θo.ˈme.vu/|station concourse|
+|[relaivinale](elarin.md#L9663)|/ɾe.lai̯.vi.ˈna.le/|station escalator|
+|[rilushuthinola](elarin.md#L9660)|/ɾi.lu.ʃu.θi.ˈno.la/|stadium turnstile|
+|[selaiarthinola](elarin.md#L9661)|/se.lai̯.aɾ.θi.ˈno.la/|park turnstile|
+|[selaiarthokona](elarin.md#L9640)|/se.lai̯.aɾ.θo.ˈko.na/|park shuttle|
+|[selinunoko](elarin.md#L9675)|/se.li.nu.ˈno.ko/|student pass|
+|[shomaithinola](elarin.md#L9659)|/ʃo.mai̯.θi.ˈno.la/|subway turnstile|
+|[shomaithomevu](elarin.md#L9658)|/ʃo.mai̯.θo.ˈme.vu/|subway concourse|
+|[shomaithomutu](elarin.md#L9666)|/ʃo.mai̯.θo.ˈmu.tu/|subway fare zone|
+|[shomaitoseri](elarin.md#L9689)|/ʃo.mai̯.to.ˈse.ɾi/|subway operator|
+|[shomaitovetho](elarin.md#L9679)|/ʃo.mai̯.to.ˈve.θo/|subway ticket machine|
+|[shomaiunoko](elarin.md#L9671)|/ʃo.mai̯.u.ˈno.ko/|subway pass|
+|[shomaivukulo](elarin.md#L9649)|/ʃo.mai̯.vu.ˈku.lo/|subway interchange|
+|[shumerimthosethu](elarin.md#L9644)|/ʃu.me.ɾim.θo.ˈse.θu/|railway terminus|
+|[shumerimthunuko](elarin.md#L9653)|/ʃu.me.ɾim.θu.ˈnu.ko/|railway depot|
+|[shumerimtoseri](elarin.md#L9690)|/ʃu.me.ɾim.to.ˈse.ɾi/|railway operator|
+|[shumerimuthele](elarin.md#L9717)|/ʃu.me.ɾi.mu.ˈθe.le/|railway viaduct|
+|[shumerimvukathe](elarin.md#L9720)|/ʃu.me.ɾim.vu.ˈka.θe/|railway embankment|
+|[shumerimvukulo](elarin.md#L9650)|/ʃu.me.ɾim.vu.ˈku.lo/|rail interchange|
+|[sivureoshushi](elarin.md#L9694)|/si.vu.ɾe.o.ˈʃu.ʃi/|interval between trams|
+|[sivuretasisi](elarin.md#L9681)|/si.vu.ɾe.ta.ˈsi.si/|tram conductor|
+|[sivurethosethu](elarin.md#L9642)|/si.vu.ɾe.θo.ˈse.θu/|tram terminus|
+|[sivurethunuko](elarin.md#L9651)|/si.vu.ɾe.θu.ˈnu.ko/|tram depot|
+|[sivuretovetho](elarin.md#L9680)|/si.vu.ɾe.to.ˈve.θo/|tram ticket machine|
+|[sivureunoko](elarin.md#L9669)|/si.vu.ɾe.u.ˈno.ko/|tram pass|
+|[sulunoko](elarin.md#L9672)|/su.lu.ˈno.ko/|day pass|
+|[tasisi](elarin.md#L6900)|/ta.ˈsi.si/|conductor (transit)|
+|[tavinateme](elarin.md#L9700)|/ta.vi.na.ˈte.me/|train cancellation|
+|[tavinoshushi](elarin.md#L9693)|/ta.vi.no.ˈʃu.ʃi/|interval between trains|
+|[tavintasisi](elarin.md#L9683)|/ta.vin.ta.ˈsi.si/|train conductor|
+|[tavinterotha](elarin.md#L9744)|/ta.vin.te.ˈɾo.θa/|train collision|
+|[tavintetoto](elarin.md#L9708)|/ta.vin.te.ˈto.to/|train boarding|
+|[tavinthirula](elarin.md#L9686)|/ta.vin.θi.ˈɾu.la/|train dispatcher|
+|[tavintovetho](elarin.md#L9677)|/ta.vin.to.ˈve.θo/|train ticket machine|
+|[tavinunoko](elarin.md#L9670)|/ta.vi.nu.ˈno.ko/|train pass|
+|[tavinvathusho](elarin.md#L9697)|/ta.vin.va.ˈθu.ʃo/|train waiting list|
+|[tavinvinimo](elarin.md#L9712)|/ta.vin.vi.ˈni.mo/|train compartment|
+|[teraenthitheve](elarin.md#L9730)|/te.ɾa.en.θi.ˈθe.ve/|mountain hairpin bend|
+|[terotha](elarin.md#L6928)|/te.ˈɾo.θa/|collision|
+|[tesethe](elarin.md#L6930)|/te.ˈse.θe/|tow (vehicle recovery)|
+|[tetoto](elarin.md#L6908)|/te.ˈto.to/|boarding (transport)|
+|[tevanunoko](elarin.md#L9673)|/te.va.nu.ˈno.ko/|weekly pass|
+|[thakashoatholi](elarin.md#L9759)|/θa.ka.ʃo.a.ˈθo.li/|trailer license plate|
+|[thalethi](elarin.md#L6909)|/θa.ˈle.θi/|locomotive|
+|[thethema](elarin.md#L6919)|/θe.ˈθe.ma/|motorway interchange|
+|[thinola](elarin.md#L6895)|/θi.ˈno.la/|turnstile|
+|[thirula](elarin.md#L6901)|/θi.ˈɾu.la/|dispatcher|
+|[thishuko](elarin.md#L6922)|/θi.ˈʃu.ko/|bypass (road)|
+|[thitheve](elarin.md#L6923)|/θi.ˈθe.ve/|hairpin bend|
+|[thokona](elarin.md#L6881)|/θo.ˈko.na/|shuttle (transport)|
+|[tholoru](elarin.md#L6885)|/θo.ˈlo.ɾu/|funicular|
+|[tholoruthosethu](elarin.md#L9645)|/θo.lo.ɾu.θo.ˈse.θu/|funicular terminus|
+|[thomeva](elarin.md#L6931)|/θo.ˈme.va/|meter (parking)|
+|[thomevu](elarin.md#L6894)|/θo.ˈme.vu/|concourse|
+|[thomutu](elarin.md#L6897)|/θo.ˈmu.tu/|fare zone|
+|[thosethu](elarin.md#L6891)|/θo.ˈse.θu/|terminus|
+|[thosikueshero](elarin.md#L9723)|/θo.si.ku.e.ˈʃe.ɾo/|highway median|
+|[thosikuthishuko](elarin.md#L9729)|/θo.si.ku.θi.ˈʃu.ko/|highway bypass|
+|[thosikutukenu](elarin.md#L9726)|/θo.si.ku.tu.ˈke.nu/|highway shoulder|
+|[thosikuvitheri](elarin.md#L9738)|/θo.si.ku.vi.ˈθe.ɾi/|highway roadworks|
+|[thosikuvoshuno](elarin.md#L9736)|/θo.si.ku.vo.ˈʃu.no/|highway guardrail|
+|[thovume](elarin.md#L6889)|/θo.ˈvu.me/|carpool|
+|[thunuko](elarin.md#L6893)|/θu.ˈnu.ko/|depot (transport)|
+|[thunukoiraso](elarin.md#L9715)|/θu.nu.ko.i.ˈɾa.so/|depot siding|
+|[thushoso](elarin.md#L6927)|/θu.ˈʃo.so/|congestion (traffic)|
+|[thuvasha](elarin.md#L6933)|/θu.ˈva.ʃa/|bumper (vehicle)|
+|[timemu](elarin.md#L6915)|/ti.ˈme.mu/|points (rail)|
+|[tisuna](elarin.md#L6887)|/ti.ˈsu.na/|coach (bus)|
+|[titotethokona](elarin.md#L9639)|/ti.to.te.θo.ˈko.na/|ski shuttle|
+|[titoteunoko](elarin.md#L9676)|/ti.to.te.u.ˈno.ko/|ski pass|
+|[tomona](elarin.md#L6929)|/to.ˈmo.na/|breakdown (vehicle)|
+|[toseri](elarin.md#L6902)|/to.ˈse.ɾi/|operator (transport)|
+|[tovetho](elarin.md#L6899)|/to.ˈve.θo/|ticket machine|
+|[tukenu](elarin.md#L6921)|/tu.ˈke.nu/|shoulder (road)|
+|[turanthokona](elarin.md#L9637)|/tu.ɾan.θo.ˈko.na/|hotel shuttle|
+|[unoko](elarin.md#L6898)|/u.ˈno.ko/|pass (travel ticket)|
+|[usamu](elarin.md#L6911)|/u.ˈsa.mu/|sleeper (rail carriage)|
+|[usamuvinimo](elarin.md#L9713)|/u.sa.mu.vi.ˈni.mo/|sleeper compartment|
+|[uthele](elarin.md#L6917)|/u.ˈθe.le/|viaduct|
+|[valeku](elarin.md#L6888)|/va.ˈle.ku/|rickshaw|
+|[valinthishuko](elarin.md#L9727)|/va.lin.θi.ˈʃu.ko/|city bypass|
+|[valinthomutu](elarin.md#L9667)|/va.lin.θo.ˈmu.tu/|city fare zone|
+|[valinthushoso](elarin.md#L9741)|/va.lin.θu.ˈʃo.so/|urban congestion|
+|[valinvitheri](elarin.md#L9737)|/va.lin.vi.ˈθe.ɾi/|city roadworks|
+|[valinvumeme](elarin.md#L9704)|/va.lin.vu.ˈme.me/|city stopover|
+|[vaneru](elarin.md#L6910)|/va.ˈne.ɾu/|railcar|
+|[varinisasu](elarin.md#L9641)|/va.ɾi.ni.ˈsa.su/|airport minibus|
+|[varinthokona](elarin.md#L9636)|/va.ɾin.θo.ˈko.na/|airport shuttle|
+|[varinthomevu](elarin.md#L9656)|/va.ɾin.θo.ˈme.vu/|airport concourse|
+|[varinvatuta](elarin.md#L9702)|/va.ɾin.va.ˈtu.ta/|airport layover|
+|[varinvinale](elarin.md#L9662)|/va.ɾin.vi.ˈna.le/|airport escalator|
+|[vathusho](elarin.md#L6904)|/va.ˈθu.ʃo/|waiting list|
+|[vatuta](elarin.md#L6906)|/va.ˈtu.ta/|layover|
+|[veriatholi](elarin.md#L9758)|/ve.ɾi.a.ˈθo.li/|car license plate|
+|[veriterotha](elarin.md#L9743)|/ve.ɾi.te.ˈɾo.θa/|car collision|
+|[veritesethe](elarin.md#L9750)|/ve.ɾi.te.ˈse.θe/|car tow|
+|[verithuvasha](elarin.md#L9756)|/ve.ɾi.θu.ˈva.ʃa/|car bumper|
+|[veritomona](elarin.md#L9747)|/ve.ɾi.to.ˈmo.na/|car breakdown|
+|[verivinaru](elarin.md#L9753)|/ve.ɾi.vi.ˈna.ɾu/|car headlight|
+|[viaeshero](elarin.md#L9724)|/vi.a.e.ˈʃe.ɾo/|road median|
+|[viatukenu](elarin.md#L9725)|/vi.a.tu.ˈke.nu/|road shoulder|
+|[viauthele](elarin.md#L9718)|/vi.a.u.ˈθe.le/|road viaduct|
+|[viavoshuno](elarin.md#L9735)|/vi.a.vo.ˈʃu.no/|road guardrail|
+|[viavukathe](elarin.md#L9722)|/vi.a.vu.ˈka.θe/|road embankment|
+|[vinale](elarin.md#L6896)|/vi.ˈna.le/|escalator|
+|[vinaru](elarin.md#L6932)|/vi.ˈna.ɾu/|headlight|
+|[vinimo](elarin.md#L6912)|/vi.ˈni.mo/|compartment|
+|[viselu](elarin.md#L6913)|/vi.ˈse.lu/|caboose|
+|[vitathe](elarin.md#L6886)|/vi.ˈta.θe/|gondola (cable car)|
+|[vitheri](elarin.md#L6926)|/vi.ˈθe.ɾi/|roadworks|
+|[viveshe](elarin.md#L6884)|/vi.ˈve.ʃe/|monorail|
+|[viveshethosethu](elarin.md#L9647)|/vi.ve.ʃe.θo.ˈse.θu/|monorail terminus|
+|[vokitatesethe](elarin.md#L9751)|/vo.ki.ta.te.ˈse.θe/|truck tow|
+|[vokitathuvasha](elarin.md#L9757)|/vo.ki.ta.θu.ˈva.ʃa/|truck bumper|
+|[volati](elarin.md#L6924)|/vo.ˈla.ti/|bollard|
+|[vomeshu](elarin.md#L6883)|/vo.ˈme.ʃu/|trolleybus|
+|[vomeshuthunuko](elarin.md#L9655)|/vo.me.ʃu.θu.ˈnu.ko/|trolleybus depot|
+|[vomoshi](elarin.md#L6916)|/vo.ˈmo.ʃi/|level crossing|
+|[voshuno](elarin.md#L6925)|/vo.ˈʃu.no/|guardrail|
+|[vukathe](elarin.md#L6918)|/vu.ˈka.θe/|embankment|
+|[vukulo](elarin.md#L6892)|/vu.ˈku.lo/|interchange (transport)|
+|[vumeme](elarin.md#L6907)|/vu.ˈme.me/|stopover|
+
 ## Materials and industry
 
 |Word|Pronunciation|English|
@@ -3046,6 +5614,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[monithuthan](elarin.md#L5629)|/mo.ni.ˈθu.θan/|coal miner|
 |[monivokur](elarin.md#L5625)|/mo.ni.ˈvo.kuɾ/|coal mine|
 |[nuvarvusur](elarin.md#L5635)|/nu.vaɾ.ˈvu.suɾ/|marble quarry|
+|[rokishenvokur](elarin.md#L8865)|/ɾo.ki.ʃen.ˈvo.kuɾ/|dwarf mine|
 |[thishik](elarin.md#L3789)|/ˈθi.ʃik/|mortar (building)|
 |[thoshal](elarin.md#L3779)|/ˈθo.ʃal/|steel|
 |[thukek](elarin.md#L3791)|/ˈθu.kek/|dye (substance)|
@@ -3065,6 +5634,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 
 |Word|Pronunciation|English|
 |---|---|---|
+|[kamutorinan](elarin.md#L7182)|/ka.mu.to.ˈɾi.nan/|chicken drumstick|
 |[kashuvimnushom](elarin.md#L4762)|/ka.ʃu.vim.ˈnu.ʃom/|choral score|
 |[kashuvimserem](elarin.md#L4778)|/ka.ʃu.vim.ˈse.ɾem/|choral fugue|
 |[kimushalnirer](elarin.md#L4680)|/ki.mu.ʃal.ˈni.ɾeɾ/|violin string|
@@ -3122,6 +5692,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[renor](elarin.md#L3373)|/ˈɾe.noɾ/|cadence (music)|
 |[reshikuseken](elarin.md#L4756)|/ɾe.ʃi.ku.ˈse.ken/|vocal counterpoint|
 |[reshikusenam](elarin.md#L4721)|/ɾe.ʃi.ku.ˈse.nam/|vocal scale|
+|[rikasherinan](elarin.md#L7183)|/ɾi.ka.ʃe.ˈɾi.nan/|turkey drumstick|
 |[rilor](elarin.md#L3364)|/ˈɾi.loɾ/|plucking (music)|
 |[rinan](elarin.md#L3361)|/ˈɾi.nan/|drumstick|
 |[romil](elarin.md#L3335)|/ˈɾo.mil/|cello|
@@ -3201,9 +5772,11 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[arunarumekan](elarin.md#L4224)|/a.ɾu.na.ɾu.ˈme.kan/|morning fog|
 |[arunatiraen](elarin.md#L4216)|/a.ɾu.na.ti.ˈɾa.en/|morning rain|
 |[arunavukosem](elarin.md#L4205)|/a.ɾu.na.vu.ˈko.sem/|morning breeze|
+|[avetakili](elarin.md#L10000)|/a.ve.ta.ˈki.li/|irrigation canal|
 |[avunolonae](elarin.md#L4057)|/a.vu.no.lo.ˈna.e/|pear blossom|
 |[avunomalul](elarin.md#L4115)|/a.vu.no.ˈma.lul/|pear orchard|
 |[avunomilu](elarin.md#L1145)|/a.vu.no.ˈmi.lu/|pear tree|
+|[enuthukili](elarin.md#L10001)|/e.nu.θu.ˈki.li/|drainage canal|
 |[eshivumluraiar](elarin.md#L4101)|/e.ʃi.vum.lu.ˈɾai̯.aɾ/|lettuce seed|
 |[kaki](elarin.md#L3215)|/ˈka.ki/|snail|
 |[kakilanun](elarin.md#L4371)|/ka.ki.ˈla.nun/|snail slime trail|
@@ -3306,6 +5879,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[kivu](elarin.md#L3075)|/ˈki.vu/|pod|
 |[kokan](elarin.md#L3081)|/ˈko.kan/|pasture|
 |[koker](elarin.md#L3131)|/ˈko.keɾ/|ash (fire)|
+|[kokervalai](elarin.md#L9626)|/ko.keɾ.ˈva.lai̯/|ash cloud|
 |[kolisan](elarin.md#L2455)|/ko.ˈli.san/|wave (water)|
 |[kolul](elarin.md#L3134)|/ˈko.lul/|soot|
 |[konor](elarin.md#L3169)|/ˈko.noɾ/|eagle|
@@ -3354,17 +5928,21 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[lanun](elarin.md#L3236)|/ˈla.nun/|trail (animal)|
 |[lara](elarin.md#L3115)|/ˈla.ɾa/|slate|
 |[larkalia](elarin.md#L2725)|/laɾ.ka.ˈli.a/|pet|
+|[laruntiraen](elarin.md#L9623)|/la.ɾun.ti.ˈɾa.en/|monthly rainfall|
 |[lasunol](elarin.md#L2459)|/la.ˈsu.nol/|waterfall|
 |[lasunolmuke](elarin.md#L4134)|/la.su.nol.ˈmu.ke/|waterfall pool|
 |[lathel](elarin.md#L3212)|/ˈla.θel/|grasshopper|
 |[lathol](elarin.md#L3130)|/ˈla.θol/|smoke|
 |[latholmolur](elarin.md#L4227)|/la.θol.ˈmo.luɾ/|smoke haze|
+|[latholvalai](elarin.md#L9627)|/la.θol.ˈva.lai̯/|smoke cloud|
 |[lator](elarin.md#L3034)|/ˈla.toɾ/|sage|
 |[latorvesi](elarin.md#L4068)|/la.toɾ.ˈve.si/|sage leaf|
 |[lavel](elarin.md#L3092)|/ˈla.vel/|lagoon|
 |[lavol](elarin.md#L3050)|/ˈla.vol/|cotton|
 |[lavolsivalu](elarin.md#L4111)|/la.vol.si.ˈva.lu/|cotton field|
 |[lekasom](elarin.md#L2448)|/le.ˈka.som/|valley|
+|[lekasomliriun](elarin.md#L9632)|/le.ka.som.li.ˈɾi.un/|valley wind|
+|[lekasomrumekan](elarin.md#L9629)|/le.ka.som.ɾu.ˈme.kan/|valley fog|
 |[lekon](elarin.md#L3205)|/ˈle.kon/|fly (insect)|
 |[lekonlenal](elarin.md#L4365)|/le.kon.ˈle.nal/|swarm of flies|
 |[lekul](elarin.md#L3187)|/ˈle.kul/|snake|
@@ -3631,6 +6209,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[mulun](elarin.md#L3158)|/ˈmu.lun/|bull|
 |[mumersair](elarin.md#L4578)|/mu.ˈmeɾ.sai̯ɾ/|hearth fire|
 |[mumo](elarin.md#L3140)|/ˈmu.mo/|avalanche|
+|[mumokethun](elarin.md#L9449)|/mu.mo.ˈke.θun/|avalanche-prone slope|
 |[mumul](elarin.md#L3198)|/ˈmu.mul/|seal (animal)|
 |[murir](elarin.md#L3068)|/ˈmu.ɾiɾ/|petal|
 |[muroki](elarin.md#L2443)|/mu.ˈɾo.ki/|countryside|
@@ -3673,10 +6252,14 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[naveseri](elarin.md#L1143)|/na.ve.ˈse.ɾi/|seabird|
 |[naveshotina](elarin.md#L4152)|/na.ve.ʃo.ˈti.na/|sea cave|
 |[navetesuva](elarin.md#L4159)|/na.ve.te.ˈsu.va/|sea cliff|
+|[navithalseri](elarin.md#L8955)|/na.vi.θal.ˈse.ɾi/|origami bird|
+|[navusemitur](elarin.md#L8877)|/na.vu.se.ˈmi.tuɾ/|mermaid's tail|
 |[nesiliriun](elarin.md#L1136)|/ne.si.li.ˈɾi.un/|south wind|
 |[norakushu](elarin.md#L4237)|/no.ɾa.ˈku.ʃu/|night frost|
 |[norasunal](elarin.md#L4221)|/no.ɾa.ˈsu.nal/|night snow|
 |[noratiraen](elarin.md#L4215)|/no.ɾa.ti.ˈɾa.en/|night rain|
+|[nosunalmilu](elarin.md#L8998)|/no.su.nal.ˈmi.lu/|foreground tree|
+|[nushomevalai](elarin.md#L9625)|/nu.ʃo.me.ˈva.lai̯/|dust cloud|
 |[nuveshilonae](elarin.md#L2718)|/nu.ve.ʃi.lo.ˈna.e/|cherry blossom|
 |[nuveshimalul](elarin.md#L4116)|/nu.ve.ʃi.ˈma.lul/|cherry orchard|
 |[nuveshimilu](elarin.md#L2712)|/nu.ve.ʃi.ˈmi.lu/|cherry tree|
@@ -3697,6 +6280,8 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[rivethunkothun](elarin.md#L4288)|/ɾi.ve.θun.ˈko.θun/|rabbit fur|
 |[rivethunmokal](elarin.md#L4265)|/ɾi.ve.θun.ˈmo.kal/|rabbit burrow|
 |[rokanul](elarin.md#L2446)|/ɾo.ˈka.nul/|meadow|
+|[rokiramavel](elarin.md#L8856)|/ɾo.ki.ɾa.ˈma.vel/|giant's footprint|
+|[rovureshotina](elarin.md#L8868)|/ɾo.vu.ɾe.ʃo.ˈti.na/|troll cave|
 |[rukota](elarin.md#L2472)|/ɾu.ˈko.ta/|pet|
 |[rumekan](elarin.md#L2464)|/ɾu.ˈme.kan/|fog|
 |[rumikolvesi](elarin.md#L2720)|/ɾu.mi.kol.ˈve.si/|mint leaf|
@@ -3707,15 +6292,22 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[ruthoshimushel](elarin.md#L4247)|/ɾu.θo.ʃi.ˈmu.ʃel/|mud puddle|
 |[sair](elarin.md#L324)|/sai̯ɾ/|fire|
 |[sakurosivalu](elarin.md#L4105)|/sa.ku.ɾo.si.ˈva.lu/|cornfield|
+|[sanailiriun](elarin.md#L9633)|/sa.nai̯.li.ˈɾi.un/|lake wind|
+|[sanairumekan](elarin.md#L9630)|/sa.nai̯.ɾu.ˈme.kan/|lake fog|
 |[sanaisaraen](elarin.md#L2739)|/sa.nai̯.sa.ˈɾa.en/|lake ice|
 |[saraen](elarin.md#L323)|/sa.ˈɾa.en/|ice|
+|[saraenkethun](elarin.md#L9450)|/sa.ɾa.en.ˈke.θun/|icy slope|
 |[saraenkevar](elarin.md#L4162)|/sa.ɾa.en.ˈke.vaɾ/|ice ridge|
 |[saraenlamur](elarin.md#L4244)|/sa.ɾa.en.ˈla.muɾ/|ice pinnacle|
 |[saraenlovil](elarin.md#L5425)|/sa.ɾa.en.ˈlo.vil/|icebound strait|
 |[saraenmiraun](elarin.md#L1139)|/sa.ɾa.en.mi.ˈɾa.un/|ice storm|
 |[saraenshotina](elarin.md#L4150)|/sa.ɾa.en.ʃo.ˈti.na/|ice cave|
 |[sarialuraiar](elarin.md#L4102)|/sa.ɾi.a.lu.ˈɾai̯.aɾ/|carrot seed|
+|[sasaretaluar](elarin.md#L8947)|/sa.sa.ɾe.ta.ˈlu.aɾ/|lithographic stone|
+|[sekakiluso](elarin.md#L8879)|/se.ka.ki.ˈlu.so/|unicorn horn|
 |[selunsivalu](elarin.md#L4106)|/se.lun.si.ˈva.lu/|rice paddy|
+|[senashontoriar](elarin.md#L8552)|/se.na.ʃon.to.ˈɾi.aɾ/|carousel horse|
+|[seneloketar](elarin.md#L8853)|/se.ne.lo.ˈke.taɾ/|dragon wing|
 |[seri](elarin.md#L335)|/ˈse.ɾi/|bird|
 |[serilimun](elarin.md#L4348)|/se.ɾi.ˈli.mun/|bird nest|
 |[serovi](elarin.md#L2451)|/se.ˈɾo.vi/|desert|
@@ -3734,8 +6326,10 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[shumonel](elarin.md#L2481)|/ʃu.ˈmo.nel/|hen|
 |[sivalu](elarin.md#L2445)|/si.ˈva.lu/|field (farmland)|
 |[sivalulutur](elarin.md#L4147)|/si.va.lu.ˈlu.tuɾ/|field drainage ditch|
+|[sivinalshotina](elarin.md#L8860)|/si.vi.nal.ʃo.ˈti.na/|goblin cave|
 |[solaiar](elarin.md#L341)|/so.ˈlai̯.aɾ/|planet|
 |[soramilu](elarin.md#L1836)|/so.ɾa.ˈmi.lu/|family tree|
+|[sorantiraen](elarin.md#L9622)|/so.ɾan.ti.ˈɾa.en/|annual rainfall|
 |[sorikumir](elarin.md#L5521)|/so.ɾi.ˈku.miɾ/|east bank|
 |[soriliriun](elarin.md#L4199)|/so.ɾi.li.ˈɾi.un/|east wind|
 |[sunal](elarin.md#L320)|/ˈsu.nal/|snow|
@@ -3747,6 +6341,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[taluarmuke](elarin.md#L4145)|/ta.lu.aɾ.ˈmu.ke/|rock pool|
 |[tameson](elarin.md#L2447)|/ta.ˈme.son/|hill|
 |[tamesonlamur](elarin.md#L4132)|/ta.me.son.ˈla.muɾ/|hilltop|
+|[tamesonliriun](elarin.md#L9634)|/ta.me.son.li.ˈɾi.un/|hill wind|
 |[tarel](elarin.md#L344)|/ˈta.ɾel/|warm|
 |[tathisul](elarin.md#L2471)|/ta.ˈθi.sul/|windy|
 |[tavisivalu](elarin.md#L4119)|/ta.vi.si.ˈva.lu/|tea plantation|
@@ -3761,6 +6356,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[teraentiraen](elarin.md#L4217)|/te.ɾa.en.ti.ˈɾa.en/|mountain rain|
 |[teraenvirai](elarin.md#L1868)|/te.ɾa.en.ˈvi.ɾai̯/|mountain air|
 |[teren](elarin.md#L325)|/ˈte.ɾen/|soil|
+|[terenrumekan](elarin.md#L9631)|/te.ɾen.ɾu.ˈme.kan/|ground fog|
 |[tesuva](elarin.md#L2449)|/te.ˈsu.va/|cliff|
 |[thakoremlonae](elarin.md#L4060)|/θa.ko.ɾem.lo.ˈna.e/|plum blossom|
 |[thakoremmilu](elarin.md#L2714)|/θa.ko.ɾem.ˈmi.lu/|plum tree|
@@ -3777,6 +6373,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[tiraenmushel](elarin.md#L4246)|/ti.ɾa.en.ˈmu.ʃel/|rain puddle|
 |[tiraenvalai](elarin.md#L1142)|/ti.ɾa.en.ˈva.lai̯/|rain cloud|
 |[tirameren](elarin.md#L4210)|/ti.ɾa.ˈme.ɾen/|water ripple|
+|[titotekethun](elarin.md#L9448)|/ti.to.te.ˈke.θun/|ski slope|
 |[toraun](elarin.md#L330)|/to.ˈɾa.un/|grass|
 |[toraunkethel](elarin.md#L5499)|/to.ɾa.un.ˈke.θel/|grassy plain|
 |[toraunluraiar](elarin.md#L4100)|/to.ɾa.un.lu.ˈɾai̯.aɾ/|grass seed|
@@ -3788,6 +6385,8 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[torikeshon](elarin.md#L4347)|/to.ɾi.ˈke.ʃon/|fish scale|
 |[torilethavum](elarin.md#L4172)|/to.ɾi.le.ˈθa.vum/|fish pond|
 |[torilonel](elarin.md#L4346)|/to.ɾi.ˈlo.nel/|fish fin|
+|[tosimaliriun](elarin.md#L9635)|/to.si.ma.li.ˈɾi.un/|monsoon wind|
+|[tosimatiraen](elarin.md#L9621)|/to.si.ma.ti.ˈɾa.en/|monsoon rain|
 |[ukethilkushu](elarin.md#L4238)|/u.ke.θil.ˈku.ʃu/|spring frost|
 |[ukethilmiraun](elarin.md#L4233)|/u.ke.θil.mi.ˈɾa.un/|spring storm|
 |[ukethilsunal](elarin.md#L4220)|/u.ke.θil.ˈsu.nal/|spring snow|
@@ -3805,16 +6404,266 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[virai](elarin.md#L338)|/ˈvi.ɾai̯/|air|
 |[vonuma](elarin.md#L2465)|/vo.ˈnu.ma/|thunder|
 |[vonumamiraun](elarin.md#L4232)|/vo.nu.ma.mi.ˈɾa.un/|thunderstorm|
+|[vonumavalai](elarin.md#L9624)|/vo.nu.ma.ˈva.lai̯/|thundercloud|
 |[vosikam](elarin.md#L2452)|/vo.ˈsi.kam/|coast|
 |[vosikamlikol](elarin.md#L4156)|/vo.si.kam.ˈli.kol/|coastal marsh|
 |[vosikamliriun](elarin.md#L4200)|/vo.si.kam.li.ˈɾi.un/|coastal wind|
 |[vosikammiro](elarin.md#L5497)|/vo.si.kam.ˈmi.ɾo/|coastal dune|
+|[vosikamrumekan](elarin.md#L9628)|/vo.si.kam.ɾu.ˈme.kan/|coastal fog|
 |[votekakushu](elarin.md#L4239)|/vo.te.ka.ˈku.ʃu/|autumn frost|
 |[votekaliriun](elarin.md#L4203)|/vo.te.ka.li.ˈɾi.un/|autumn wind|
 |[votekamiraun](elarin.md#L4235)|/vo.te.ka.mi.ˈɾa.un/|autumn storm|
 |[votekatiraen](elarin.md#L4213)|/vo.te.ka.ti.ˈɾa.en/|autumn rain|
 |[vothinsivalu](elarin.md#L5706)|/vo.θin.si.ˈva.lu/|battlefield|
 |[vukosem](elarin.md#L2467)|/vu.ˈko.sem/|breeze|
+
+## Outdoor activities
+
+|Word|Pronunciation|English|
+|---|---|---|
+|[akivi](elarin.md#L6814)|/a.ˈki.vi/|catch (fish)|
+|[amure](elarin.md#L6779)|/a.ˈmu.ɾe/|catamaran|
+|[anumthishosi](elarin.md#L9272)|/a.num.θi.ˈʃo.si/|mast guy line|
+|[ashoreshuma](elarin.md#L9281)|/a.ʃo.ɾe.ˈʃu.ma/|wooden pack frame|
+|[ashorthaleli](elarin.md#L9364)|/a.ʃoɾ.θa.ˈle.li/|wooden paddle|
+|[ashoruroli](elarin.md#L9274)|/a.ʃo.ɾu.ˈɾo.li/|wooden tent peg|
+|[ashorviriva](elarin.md#L9423)|/a.ʃoɾ.vi.ˈɾi.va/|wooden snowshoe|
+|[ashorvishera](elarin.md#L9370)|/a.ʃoɾ.vi.ˈʃe.ɾa/|wooden surfboard|
+|[athile](elarin.md#L6818)|/a.ˈθi.le/|snowboard|
+|[athilethesothu](elarin.md#L9437)|/a.θi.le.θe.ˈso.θu/|freestyle snowboarding|
+|[ekino](elarin.md#L6775)|/e.ˈki.no/|insect repellent|
+|[enoki](elarin.md#L6756)|/e.ˈno.ki/|climber|
+|[eraro](elarin.md#L6747)|/e.ˈɾa.ɾo/|crampon|
+|[eshuma](elarin.md#L6766)|/e.ˈʃu.ma/|rucksack frame|
+|[eshuve](elarin.md#L6823)|/e.ˈʃu.ve/|slalom|
+|[eshuvetilika](elarin.md#L9432)|/e.ʃu.ve.ti.ˈli.ka/|slalom piste|
+|[ethoke](elarin.md#L6753)|/e.ˈθo.ke/|outcrop|
+|[ethusho](elarin.md#L6794)|/e.ˈθu.ʃo/|fender (boat)|
+|[evorthamuthe](elarin.md#L9267)|/e.voɾ.θa.ˈmu.θe/|cargo tarpaulin|
+|[ikasha](elarin.md#L6796)|/i.ˈka.ʃa/|life jacket|
+|[inalthonisi](elarin.md#L9358)|/i.nal.θo.ˈni.si/|mooring cleat|
+|[inono](elarin.md#L6758)|/i.ˈno.no/|guidebook|
+|[ishomteshera](elarin.md#L9260)|/i.ʃom.te.ˈʃe.ɾa/|summit bivouac|
+|[islathethuli](elarin.md#L9351)|/is.la.θe.ˈθu.li/|island breakwater|
+|[ithatha](elarin.md#L6770)|/i.ˈθa.θa/|kindling|
+|[ithesha](elarin.md#L6764)|/i.ˈθe.ʃa/|sleeping bag|
+|[kalenolusho](elarin.md#L9373)|/ka.le.no.ˈlu.ʃo/|beach surf|
+|[kalenthirore](elarin.md#L9378)|/ka.len.θi.ˈɾo.ɾe/|beach undertow|
+|[kerinethoke](elarin.md#L9247)|/ke.ɾi.ne.ˈθo.ke/|granite outcrop|
+|[kerintirevo](elarin.md#L9246)|/ke.ɾin.ti.ˈɾe.vo/|granite scree|
+|[keshinakivi](elarin.md#L9398)|/ke.ʃi.na.ˈki.vi/|salmon catch|
+|[keshinomame](elarin.md#L9401)|/ke.ʃi.no.ˈma.me/|salmon hatchery|
+|[keshinthutami](elarin.md#L9387)|/ke.ʃin.θu.ˈta.mi/|salmon lure|
+|[kethaninono](elarin.md#L9259)|/ke.θa.ni.ˈno.no/|museum guidebook|
+|[ketivishera](elarin.md#L9371)|/ke.ti.vi.ˈʃe.ɾa/|foam surfboard|
+|[kevarteshera](elarin.md#L9262)|/ke.vaɾ.te.ˈʃe.ɾa/|ridge bivouac|
+|[kinilvutivo](elarin.md#L9384)|/ki.nil.vu.ˈti.vo/|worm bait|
+|[kothanithethuli](elarin.md#L9350)|/ko.θa.ni.θe.ˈθu.li/|harbor breakwater|
+|[kutivisoka](elarin.md#L9290)|/ku.ti.vi.ˈso.ka/|oak firewood|
+|[lalurithatha](elarin.md#L9293)|/la.lu.ɾi.ˈθa.θa/|twig kindling|
+|[lekonthovune](elarin.md#L9393)|/le.kon.θo.ˈvu.ne/|fly fishing tackle|
+|[lekonthutami](elarin.md#L9388)|/le.kon.θu.ˈta.mi/|fly lure|
+|[lekontothimi](elarin.md#L9395)|/le.kon.to.ˈθi.mi/|fly reel|
+|[liraenthatoshe](elarin.md#L9377)|/li.ɾa.en.θa.ˈto.ʃe/|river eddy|
+|[liraenthirove](elarin.md#L9331)|/li.ɾa.en.θi.ˈɾo.ve/|river kayak|
+|[liraenuthavo](elarin.md#L9374)|/li.ɾa.e.nu.ˈθa.vo/|river rapids|
+|[liraenvothuthi](elarin.md#L9380)|/li.ɾa.en.vo.ˈθu.θi/|river angler|
+|[lishanulvokomo](elarin.md#L9354)|/li.ʃa.nul.vo.ˈko.mo/|sand ballast|
+|[lisuvethesheki](elarin.md#L9296)|/li.su.ve.θe.ˈʃe.ki/|camping fire pit|
+|[lisuvetunesa](elarin.md#L9284)|/li.su.ve.tu.ˈne.sa/|camping canteen|
+|[lisuveveveva](elarin.md#L9279)|/li.su.ve.ve.ˈve.va/|camping bedroll|
+|[lisuvevevuti](elarin.md#L9299)|/li.su.ve.ve.ˈvu.ti/|camping headlamp|
+|[livaveveva](elarin.md#L9280)|/li.va.ve.ˈve.va/|wool bedroll|
+|[lomutethirove](elarin.md#L9332)|/lo.mu.te.θi.ˈɾo.ve/|fishing kayak|
+|[lomutethovune](elarin.md#L9391)|/lo.mu.te.θo.ˈvu.ne/|fishing tackle|
+|[lomutetokosho](elarin.md#L9390)|/lo.mu.te.to.ˈko.ʃo/|fishing float|
+|[lomutetothimi](elarin.md#L9394)|/lo.mu.te.to.ˈθi.mi/|fishing reel|
+|[lomutevutatho](elarin.md#L9389)|/lo.mu.te.vu.ˈta.θo/|fishing weight|
+|[lonathuithesha](elarin.md#L9278)|/lo.na.θu.i.ˈθe.ʃa/|summer sleeping bag|
+|[losaakivi](elarin.md#L9397)|/lo.sa.a.ˈki.vi/|trout catch|
+|[losaomame](elarin.md#L9400)|/lo.sa.o.ˈma.me/|trout hatchery|
+|[losathutami](elarin.md#L9386)|/lo.sa.θu.ˈta.mi/|trout lure|
+|[losavothuthi](elarin.md#L9381)|/lo.sa.vo.ˈθu.θi/|trout angler|
+|[losavutivo](elarin.md#L9385)|/lo.sa.vu.ˈti.vo/|trout bait|
+|[loshorethoke](elarin.md#L9248)|/lo.ʃo.ɾe.ˈθo.ke/|limestone outcrop|
+|[loshortirevo](elarin.md#L9245)|/lo.ʃoɾ.ti.ˈɾe.vo/|limestone scree|
+|[loshunvisoka](elarin.md#L9289)|/lo.ʃun.vi.ˈso.ka/|birch firewood|
+|[lukavothishosi](elarin.md#L9271)|/lu.ka.vo.θi.ˈʃo.si/|awning guy line|
+|[lumontivelu](elarin.md#L9243)|/lu.mon.ti.ˈve.lu/|glacier crevasse|
+|[lunosinteshote](elarin.md#L9429)|/lu.no.sin.te.ˈʃo.te/|hockey skate|
+|[maseshunthekute](elarin.md#L9276)|/ma.se.ʃun.θe.ˈku.te/|picnic groundsheet|
+|[maseshunthikasi](elarin.md#L9285)|/ma.se.ʃun.θi.ˈka.si/|picnic cooler|
+|[mathirekino](elarin.md#L9305)|/ma.θi.ɾe.ˈki.no/|mosquito repellent|
+|[melirithatha](elarin.md#L9291)|/me.li.ɾi.ˈθa.θa/|pine kindling|
+|[melirvisoka](elarin.md#L9288)|/me.liɾ.vi.ˈso.ka/|pine firewood|
+|[mevorionaso](elarin.md#L9231)|/me.vo.ɾi.o.ˈna.so/|rope belay|
+|[mevorioshotu](elarin.md#L9241)|/me.vo.ɾi.o.ˈʃo.tu/|rope handhold|
+|[mirathatharu](elarin.md#L9427)|/mi.ɾa.θa.ˈθa.ɾu/|child's toboggan|
+|[miraunolusho](elarin.md#L9372)|/mi.ɾa.u.no.ˈlu.ʃo/|storm surf|
+|[mishokunamure](elarin.md#L9337)|/mi.ʃo.ku.na.ˈmu.ɾe/|passenger catamaran|
+|[mokivavasholi](elarin.md#L9229)|/mo.ki.va.va.ˈʃo.li/|climbing carabiner|
+|[mokivavevuti](elarin.md#L9298)|/mo.ki.va.ve.ˈvu.ti/|climbing headlamp|
+|[moranithatha](elarin.md#L9292)|/mo.ɾa.ni.ˈθa.θa/|tree bark kindling|
+|[moranuvuke](elarin.md#L9295)|/mo.ɾa.nu.ˈvu.ke/|bark tinder|
+|[navaethusho](elarin.md#L9360)|/na.va.e.ˈθu.ʃo/|boat fender|
+|[navateshuvu](elarin.md#L9343)|/na.va.te.ˈʃu.vu/|boat slipway|
+|[navathamuthe](elarin.md#L9268)|/na.va.θa.ˈmu.θe/|boat tarpaulin|
+|[navethirove](elarin.md#L9330)|/na.ve.θi.ˈɾo.ve/|sea kayak|
+|[navethovune](elarin.md#L9392)|/na.ve.θo.ˈvu.ne/|sea angling tackle|
+|[navevothuthi](elarin.md#L9382)|/na.ve.vo.ˈθu.θi/|sea angler|
+|[navitheritha](elarin.md#L9430)|/na.vi.θe.ˈɾi.θa/|chairlift|
+|[nisulathiromi](elarin.md#L9339)|/ni.su.la.θi.ˈɾo.mi/|ferry pontoon|
+|[olusho](elarin.md#L6802)|/o.ˈlu.ʃo/|surf (waves)|
+|[olushothirore](elarin.md#L9379)|/o.lu.ʃo.θi.ˈɾo.ɾe/|surf undertow|
+|[omame](elarin.md#L6815)|/o.ˈma.me/|hatchery|
+|[onaso](elarin.md#L6745)|/o.ˈna.so/|belay (climbing)|
+|[oraki](elarin.md#L6800)|/o.ˈɾa.ki/|goggles|
+|[osaku](elarin.md#L6791)|/o.ˈsa.ku/|boom (sail)|
+|[oshotu](elarin.md#L6750)|/o.ˈʃo.tu/|handhold|
+|[othumintanini](elarin.md#L9366)|/o.θu.min.ta.ˈni.ni/|pool lifebuoy|
+|[resukiithesha](elarin.md#L9277)|/ɾe.su.ki.i.ˈθe.ʃa/|winter sleeping bag|
+|[risunonthosise](elarin.md#L9346)|/ɾi.su.non.θo.ˈsi.se/|club boathouse|
+|[romusilthamuthe](elarin.md#L9269)|/ɾo.mu.sil.θa.ˈmu.θe/|tent tarpaulin|
+|[romusilthekute](elarin.md#L9275)|/ɾo.mu.sil.θe.ˈku.te/|tent groundsheet|
+|[romusilthishosi](elarin.md#L9270)|/ɾo.mu.sil.θi.ˈʃo.si/|tent guy line|
+|[runevolthatoshe](elarin.md#L9376)|/ɾu.ne.vol.θa.ˈto.ʃe/|tidal eddy|
+|[rushetiteshuvu](elarin.md#L9344)|/ɾu.ʃe.ti.te.ˈʃu.vu/|rescue boat slipway|
+|[rushetithatharu](elarin.md#L9426)|/ɾu.ʃe.ti.θa.ˈθa.ɾu/|rescue toboggan|
+|[rushetithosule](elarin.md#L9334)|/ɾu.ʃe.ti.θo.ˈsu.le/|rescue dinghy|
+|[rushetithusano](elarin.md#L9256)|/ɾu.ʃe.ti.θu.ˈsa.no/|mountain rescue climber|
+|[rushetivashiru](elarin.md#L9251)|/ɾu.ʃe.ti.va.ˈʃi.ɾu/|rescue rappel|
+|[rushetivasholi](elarin.md#L9227)|/ɾu.ʃe.ti.va.ˈʃo.li/|rescue carabiner|
+|[rushetivishuke](elarin.md#L9252)|/ɾu.ʃe.ti.vi.ˈʃu.ke/|rescue rope sling|
+|[rushetivulose](elarin.md#L9356)|/ɾu.ʃe.ti.vu.ˈlo.se/|rescue winch|
+|[sanaitisoti](elarin.md#L9342)|/sa.nai̯.ti.ˈso.ti/|lake marina|
+|[saraenenoki](elarin.md#L9254)|/sa.ɾa.e.ne.ˈno.ki/|ice climber|
+|[saraenonaso](elarin.md#L9232)|/sa.ɾa.e.no.ˈna.so/|ice belay|
+|[saraentakovi](elarin.md#L9238)|/sa.ɾa.en.ta.ˈko.vi/|ice ledge|
+|[saraenthisoko](elarin.md#L9234)|/sa.ɾa.en.θi.ˈso.ko/|ice piton|
+|[saraentovoli](elarin.md#L9240)|/sa.ɾa.en.to.ˈvo.li/|ice foothold|
+|[savirunthilove](elarin.md#L9347)|/sa.vi.ɾun.θi.ˈlo.ve/|boat repair yard|
+|[shotinatakovi](elarin.md#L9237)|/ʃo.ti.na.ta.ˈko.vi/|cave ledge|
+|[shotinavevuti](elarin.md#L9300)|/ʃo.ti.na.ve.ˈvu.ti/|caving headlamp|
+|[sulakivi](elarin.md#L9396)|/su.la.ˈki.vi/|day's catch|
+|[sunalvetheshe](elarin.md#L9301)|/su.nal.ve.ˈθe.ʃe/|snow gaiter|
+|[surenalteshera](elarin.md#L9261)|/su.ɾe.nal.te.ˈʃe.ɾa/|emergency bivouac|
+|[takovi](elarin.md#L6748)|/ta.ˈko.vi/|ledge|
+|[taluarethoke](elarin.md#L9249)|/ta.lu.a.ɾe.ˈθo.ke/|rock outcrop|
+|[taluaroshotu](elarin.md#L9242)|/ta.lu.a.ɾo.ˈʃo.tu/|rock handhold|
+|[taluarthesheki](elarin.md#L9297)|/ta.lu.aɾ.θe.ˈʃe.ki/|stone fire pit|
+|[taluarthethuli](elarin.md#L9349)|/ta.lu.aɾ.θe.ˈθu.li/|stone breakwater|
+|[taluartovoli](elarin.md#L9239)|/ta.lu.aɾ.to.ˈvo.li/|rock foothold|
+|[taluarvokomo](elarin.md#L9353)|/ta.lu.aɾ.vo.ˈko.mo/|stone ballast|
+|[tanini](elarin.md#L6797)|/ta.ˈni.ni/|lifebuoy|
+|[tarishe](elarin.md#L6798)|/ta.ˈɾi.ʃe/|snorkel|
+|[teraentirevo](elarin.md#L9244)|/te.ɾa.en.ti.ˈɾe.vo/|mountain scree|
+|[teraentitote](elarin.md#L9421)|/te.ɾa.en.ti.ˈto.te/|alpine ski|
+|[teshera](elarin.md#L6759)|/te.ˈʃe.ɾa/|bivouac|
+|[teshote](elarin.md#L6820)|/te.ˈʃo.te/|skate (ice)|
+|[teshuvu](elarin.md#L6782)|/te.ˈʃu.vu/|slipway|
+|[tesuvaenoki](elarin.md#L9255)|/te.su.va.e.ˈno.ki/|rock climber|
+|[tesuvatakovi](elarin.md#L9236)|/te.su.va.ta.ˈko.vi/|cliff ledge|
+|[tesuvavashiru](elarin.md#L9250)|/te.su.va.va.ˈʃi.ɾu/|cliff rappel|
+|[tetiktanini](elarin.md#L9367)|/te.tik.ta.ˈni.ni/|ship lifebuoy|
+|[tetikthilove](elarin.md#L9348)|/te.tik.θi.ˈlo.ve/|shipyard|
+|[thakashovulose](elarin.md#L9357)|/θa.ka.ʃo.vu.ˈlo.se/|trailer winch|
+|[thaleli](elarin.md#L6795)|/θa.ˈle.li/|paddle (boat)|
+|[thamuthe](elarin.md#L6760)|/θa.ˈmu.θe/|tarpaulin|
+|[thatharu](elarin.md#L6819)|/θa.ˈθa.ɾu/|toboggan|
+|[thatoshe](elarin.md#L6804)|/θa.ˈto.ʃe/|eddy (water)|
+|[thekeki](elarin.md#L6787)|/θe.ˈke.ki/|starboard side|
+|[thekute](elarin.md#L6763)|/θe.ˈku.te/|groundsheet|
+|[theleko](elarin.md#L6789)|/θe.ˈle.ko/|bilge|
+|[theminumathile](elarin.md#L9425)|/θe.mi.nu.ma.ˈθi.le/|racing snowboard|
+|[theminumteshote](elarin.md#L9428)|/θe.mi.num.te.ˈʃo.te/|speed skate|
+|[theminumtilika](elarin.md#L9433)|/θe.mi.num.ti.ˈli.ka/|racing piste|
+|[theminumvashina](elarin.md#L9336)|/θe.mi.num.va.ˈʃi.na/|racing yacht|
+|[theritha](elarin.md#L6821)|/θe.ˈɾi.θa/|lift (ski)|
+|[thesasonaso](elarin.md#L9230)|/θe.sa.so.ˈna.so/|anchored belay|
+|[thesasvishuke](elarin.md#L9253)|/θe.sas.vi.ˈʃu.ke/|anchor rope sling|
+|[thesasvulose](elarin.md#L9355)|/θe.sas.vu.ˈlo.se/|anchor winch|
+|[thesheki](elarin.md#L6772)|/θe.ˈʃe.ki/|fire pit|
+|[thesothu](elarin.md#L6824)|/θe.ˈso.θu/|freestyle (sport)|
+|[thesothuathile](elarin.md#L9424)|/θe.so.θu.a.ˈθi.le/|freestyle snowboard|
+|[thethuli](elarin.md#L6785)|/θe.ˈθu.li/|breakwater|
+|[thikasi](elarin.md#L6768)|/θi.ˈka.si/|cooler (box)|
+|[thilove](elarin.md#L6784)|/θi.ˈlo.ve/|boatyard|
+|[thiromi](elarin.md#L6780)|/θi.ˈɾo.mi/|pontoon|
+|[thirore](elarin.md#L6805)|/θi.ˈɾo.ɾe/|undertow|
+|[thirove](elarin.md#L6776)|/θi.ˈɾo.ve/|kayak|
+|[thiroveeshuve](elarin.md#L9434)|/θi.ɾo.ve.e.ˈʃu.ve/|kayak slalom|
+|[thiroveikasha](elarin.md#L9365)|/θi.ɾo.ve.i.ˈka.ʃa/|kayaking life jacket|
+|[thirovethaleli](elarin.md#L9362)|/θi.ɾo.ve.θa.ˈle.li/|kayak paddle|
+|[thishosi](elarin.md#L6761)|/θi.ˈʃo.si/|guy line|
+|[thishusamamure](elarin.md#L9338)|/θi.ʃu.sa.ma.ˈmu.ɾe/|sailing catamaran|
+|[thishusamthosule](elarin.md#L9333)|/θi.ʃu.sam.θo.ˈsu.le/|sailing dinghy|
+|[thishusamvashina](elarin.md#L9335)|/θi.ʃu.sam.va.ˈʃi.na/|sailing yacht|
+|[thisoko](elarin.md#L6746)|/θi.ˈso.ko/|piton|
+|[thivorethusho](elarin.md#L9361)|/θi.vo.ɾe.ˈθu.ʃo/|dock fender|
+|[thivorthiromi](elarin.md#L9340)|/θi.voɾ.θi.ˈɾo.mi/|docking pontoon|
+|[thonisi](elarin.md#L6793)|/θo.ˈni.si/|cleat (boat)|
+|[thoshaleraro](elarin.md#L9235)|/θo.ʃa.le.ˈɾa.ɾo/|steel crampon|
+|[thoshaleshuma](elarin.md#L9282)|/θo.ʃa.le.ˈʃu.ma/|steel pack frame|
+|[thoshalthisoko](elarin.md#L9233)|/θo.ʃal.θi.ˈso.ko/|steel piton|
+|[thoshaluroli](elarin.md#L9273)|/θo.ʃa.lu.ˈɾo.li/|steel tent peg|
+|[thoshalvasholi](elarin.md#L9228)|/θo.ʃal.va.ˈʃo.li/|steel carabiner|
+|[thosise](elarin.md#L6783)|/θo.ˈsi.se/|boathouse|
+|[thosule](elarin.md#L6777)|/θo.ˈsu.le/|dinghy|
+|[thovune](elarin.md#L6811)|/θo.ˈvu.ne/|tackle (fishing)|
+|[thusano](elarin.md#L6757)|/θu.ˈsa.no/|mountaineer|
+|[thutami](elarin.md#L6808)|/θu.ˈta.mi/|lure (fishing)|
+|[thuvemo](elarin.md#L6813)|/θu.ˈve.mo/|wader (boot)|
+|[tilika](elarin.md#L6822)|/ti.ˈli.ka/|piste|
+|[tiratitote](elarin.md#L9422)|/ti.ɾa.ti.ˈto.te/|water ski|
+|[tiratunesa](elarin.md#L9283)|/ti.ɾa.tu.ˈne.sa/|water canteen|
+|[tiravokomo](elarin.md#L9352)|/ti.ɾa.vo.ˈko.mo/|water ballast|
+|[tirevo](elarin.md#L6752)|/ti.ˈɾe.vo/|scree|
+|[tirimthonisi](elarin.md#L9359)|/ti.ɾim.θo.ˈni.si/|deck cleat|
+|[tisoti](elarin.md#L6781)|/ti.ˈso.ti/|marina|
+|[titote](elarin.md#L6816)|/ti.ˈto.te/|ski|
+|[titoteeshuve](elarin.md#L9435)|/ti.to.te.e.ˈʃu.ve/|ski slalom|
+|[titoteoraki](elarin.md#L9369)|/ti.to.te.o.ˈɾa.ki/|ski goggles|
+|[titotetheritha](elarin.md#L9431)|/ti.to.te.θe.ˈɾi.θa/|ski lift|
+|[titotethesothu](elarin.md#L9436)|/ti.to.te.θe.ˈso.θu/|freestyle skiing|
+|[tivelu](elarin.md#L6751)|/ti.ˈve.lu/|crevasse|
+|[tokeshi](elarin.md#L6799)|/to.ˈke.ʃi/|flipper (swimming)|
+|[tokosho](elarin.md#L6810)|/to.ˈko.ʃo/|bobber (fishing)|
+|[toraunuvuke](elarin.md#L9294)|/to.ɾa.u.nu.ˈvu.ke/|dry grass tinder|
+|[toriomame](elarin.md#L9399)|/to.ɾi.o.ˈma.me/|fish hatchery|
+|[torithikasi](elarin.md#L9286)|/to.ɾi.θi.ˈka.si/|fish cooler|
+|[torivutivo](elarin.md#L9383)|/to.ɾi.vu.ˈti.vo/|fish bait|
+|[totere](elarin.md#L6790)|/to.ˈte.ɾe/|rigging|
+|[tothimi](elarin.md#L6812)|/to.ˈθi.mi/|reel (fishing)|
+|[tovoli](elarin.md#L6749)|/to.ˈvo.li/|foothold|
+|[tunesa](elarin.md#L6767)|/tu.ˈne.sa/|canteen (bottle)|
+|[tuvikuthavo](elarin.md#L9375)|/tu.vi.ku.ˈθa.vo/|canyon rapids|
+|[uroli](elarin.md#L6762)|/u.ˈɾo.li/|tent peg|
+|[uthavo](elarin.md#L6803)|/u.ˈθa.vo/|rapids|
+|[uvuke](elarin.md#L6771)|/u.ˈvu.ke/|tinder|
+|[valininono](elarin.md#L9257)|/va.li.ni.ˈno.no/|city guidebook|
+|[vashenuoraki](elarin.md#L9368)|/va.ʃe.nu.o.ˈɾa.ki/|swimming goggles|
+|[vashina](elarin.md#L6778)|/va.ˈʃi.na/|yacht|
+|[vashinatisoti](elarin.md#L9341)|/va.ʃi.na.ti.ˈso.ti/|yacht marina|
+|[vashiru](elarin.md#L6754)|/va.ˈʃi.ɾu/|rappel (descent)|
+|[vasholi](elarin.md#L6744)|/va.ˈʃo.li/|carabiner|
+|[vathimthosise](elarin.md#L9345)|/va.θim.θo.ˈsi.se/|canoe boathouse|
+|[verithikasi](elarin.md#L9287)|/ve.ɾi.θi.ˈka.si/|car cooler|
+|[vetheshe](elarin.md#L6774)|/ve.ˈθe.ʃe/|gaiter|
+|[veveva](elarin.md#L6765)|/ve.ˈve.va/|bedroll|
+|[vevuti](elarin.md#L6773)|/ve.ˈvu.ti/|headlamp|
+|[vimusthaleli](elarin.md#L9363)|/vi.mus.θa.ˈle.li/|raft paddle|
+|[viriva](elarin.md#L6817)|/vi.ˈɾi.va/|snowshoe|
+|[vishera](elarin.md#L6801)|/vi.ˈʃe.ɾa/|surfboard|
+|[vishuke](elarin.md#L6755)|/vi.ˈʃu.ke/|rope sling|
+|[visoka](elarin.md#L6769)|/vi.ˈso.ka/|firewood|
+|[vokomo](elarin.md#L6788)|/vo.ˈko.mo/|ballast|
+|[vorevoinono](elarin.md#L9258)|/vo.ɾe.vo.i.ˈno.no/|hiking guidebook|
+|[vorevovetheshe](elarin.md#L9302)|/vo.ɾe.vo.ve.ˈθe.ʃe/|hiking gaiter|
+|[vothuthi](elarin.md#L6806)|/vo.ˈθu.θi/|angler|
+|[vulose](elarin.md#L6792)|/vu.ˈlo.se/|winch|
+|[vusili](elarin.md#L6786)|/vu.ˈsi.li/|port side|
+|[vutatho](elarin.md#L6809)|/vu.ˈta.θo/|sinker (fishing)|
+|[vutivo](elarin.md#L6807)|/vu.ˈti.vo/|bait|
 
 ## People
 
@@ -3833,6 +6682,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[kaliakiran](elarin.md#L805)|/ka.li.a.ˈki.ɾan/|veterinarian|
 |[kasemim](elarin.md#L2223)|/ka.ˈse.mim/|athlete|
 |[kashuvimsokeli](elarin.md#L4853)|/ka.ʃu.vim.so.ˈke.li/|chorister|
+|[kasithonemi](elarin.md#L7903)|/ka.si.θo.ˈne.mi/|adoptive parent|
 |[kavanmavul](elarin.md#L5582)|/ka.van.ˈma.vul/|blacksmith|
 |[kelarsorin](elarin.md#L1952)|/ke.laɾ.ˈso.ɾin/|work group|
 |[keli](elarin.md#L164)|/ˈke.li/|sister|
@@ -3849,12 +6699,16 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[kiran](elarin.md#L172)|/ˈki.ɾan/|doctor|
 |[kirimavul](elarin.md#L5622)|/ki.ɾi.ˈma.vul/|bladesmith|
 |[kishatenmaren](elarin.md#L4714)|/ki.ʃa.ten.ˈma.ɾen/|piano teacher|
+|[korakiran](elarin.md#L7881)|/ko.ɾa.ˈki.ɾan/|ear doctor|
 |[koturi](elarin.md#L1499)|/ko.ˈtu.ɾi/|therapist|
 |[kovishenatuthen](elarin.md#L5926)|/ko.vi.ʃe.na.ˈtu.θen/|chess champion|
 |[kustelrathelu](elarin.md#L1892)|/kus.tel.ɾa.ˈθe.lu/|taxi driver|
+|[larinlemi](elarin.md#L7884)|/la.ɾin.ˈle.mi/|school nurse|
 |[larinmaren](elarin.md#L817)|/la.ɾin.ˈma.ɾen/|schoolteacher|
 |[larinvesaku](elarin.md#L1985)|/la.ɾin.ve.ˈsa.ku/|school principal|
 |[larisorin](elarin.md#L2707)|/la.ɾi.ˈso.ɾin/|walking group|
+|[larlemi](elarin.md#L7885)|/laɾ.ˈle.mi/|home nurse|
+|[larthorashi](elarin.md#L7889)|/laɾ.θo.ˈɾa.ʃi/|home caregiver|
 |[lase](elarin.md#L3308)|/ˈla.se/|beekeeper|
 |[lavi](elarin.md#L167)|/ˈla.vi/|neighbor|
 |[lemi](elarin.md#L173)|/ˈle.mi/|nurse|
@@ -3878,9 +6732,12 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[maren](elarin.md#L170)|/ˈma.ɾen/|teacher|
 |[mathoshu](elarin.md#L1486)|/ma.ˈθo.ʃu/|clerk|
 |[mavul](elarin.md#L3306)|/ˈma.vul/|smith|
+|[meneranemi](elarin.md#L7902)|/me.ne.ɾa.ˈne.mi/|foster parent|
 |[merathi](elarin.md#L938)|/me.ˈɾa.θi/|employer|
 |[methelsorin](elarin.md#L4276)|/me.θel.ˈso.ɾin/|dolphin pod|
 |[mirakiran](elarin.md#L804)|/mi.ɾa.ˈki.ɾan/|pediatrician|
+|[mirathorashi](elarin.md#L7890)|/mi.ɾa.θo.ˈɾa.ʃi/|child caregiver|
+|[mirenlemi](elarin.md#L7886)|/mi.ɾen.ˈle.mi/|hospital nurse|
 |[miri](elarin.md#L162)|/ˈmi.ɾi/|daughter|
 |[mirimiri](elarin.md#L1832)|/mi.ɾi.ˈmi.ɾi/|daughter's daughter|
 |[mirisaira](elarin.md#L2658)|/mi.ɾi.ˈsai̯.ɾa/|daughter's partner|
@@ -3914,11 +6771,16 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[navethum](elarin.md#L1488)|/na.ˈve.θum/|courier|
 |[navirunutholi](elarin.md#L2810)|/na.vi.ɾu.nu.ˈθo.li/|embassy guard|
 |[nemi](elarin.md#L158)|/ˈne.mi/|parent|
+|[nemiseniar](elarin.md#L7891)|/ne.mi.se.ˈni.aɾ/|great-grandparent|
 |[nemisorin](elarin.md#L2666)|/ne.mi.ˈso.ɾin/|parent group|
 |[nisemo](elarin.md#L2202)|/ni.ˈse.mo/|acquaintance|
 |[nivuso](elarin.md#L2194)|/ni.ˈvu.so/|spouse|
+|[nivusokeli](elarin.md#L7915)|/ni.vu.so.ˈke.li/|spouse's sister|
+|[nivusonaro](elarin.md#L7917)|/ni.vu.so.ˈna.ɾo/|spouse's brother|
+|[nivusonemi](elarin.md#L7905)|/ni.vu.so.ˈne.mi/|parent-in-law|
 |[nokalinrathelu](elarin.md#L2881)|/no.ka.lin.ɾa.ˈθe.lu/|delivery driver|
 |[nokarathelu](elarin.md#L1879)|/no.ka.ɾa.ˈθe.lu/|bus driver|
+|[nosunalilan](elarin.md#L8996)|/no.su.na.ˈli.lan/|foreground figure|
 |[nulathem](elarin.md#L2196)|/nu.ˈla.θem/|wife|
 |[nutholi](elarin.md#L1508)|/nu.ˈθo.li/|guard|
 |[nuvaki](elarin.md#L940)|/nu.ˈva.ki/|mechanic|
@@ -3940,6 +6802,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[rinaisorin](elarin.md#L1206)|/ɾi.nai̯.ˈso.ɾin/|word group|
 |[rinkethira](elarin.md#L2948)|/ɾin.ke.ˈθi.ɾa/|language guide|
 |[rinmaren](elarin.md#L1204)|/ɾin.ˈma.ɾen/|language teacher|
+|[riseshonatuthen](elarin.md#L8564)|/ɾi.se.ʃo.na.ˈtu.θen/|hide-and-seek champion|
 |[risevom](elarin.md#L1495)|/ɾi.ˈse.vom/|tailor|
 |[rolashum](elarin.md#L2207)|/ɾo.ˈla.ʃum/|participant|
 |[rolinum](elarin.md#L2195)|/ɾo.ˈli.num/|husband|
@@ -3952,6 +6815,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[sairakeli](elarin.md#L2654)|/sai̯.ɾa.ˈke.li/|partner's sister|
 |[sairanaro](elarin.md#L2655)|/sai̯.ɾa.ˈna.ɾo/|partner's brother|
 |[sameku](elarin.md#L2224)|/sa.ˈme.ku/|player (sports)|
+|[sasavusavokun](elarin.md#L8699)|/sa.sa.vu.sa.ˈvo.kun/|switchboard operator|
 |[savi](elarin.md#L156)|/ˈsa.vi/|adult|
 |[savokun](elarin.md#L937)|/sa.ˈvo.kun/|employee|
 |[savulim](elarin.md#L2200)|/sa.ˈvu.lim/|roommate|
@@ -3959,11 +6823,14 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[selinsorin](elarin.md#L1984)|/se.lin.ˈso.ɾin/|student group|
 |[semova](elarin.md#L2199)|/se.ˈmo.va/|couple (partners)|
 |[seniar](elarin.md#L161)|/se.ˈni.aɾ/|grandparent|
+|[senonisameku](elarin.md#L8572)|/se.no.ni.sa.ˈme.ku/|checkers player|
 |[serainutholi](elarin.md#L2858)|/se.ɾai̯.nu.ˈθo.li/|store guard|
 |[seraisuvathi](elarin.md#L2852)|/se.ɾai̯.su.ˈva.θi/|shop cashier|
 |[seraithunorem](elarin.md#L2853)|/se.ɾai̯.θu.ˈno.ɾem/|shop owner|
 |[seraivesaku](elarin.md#L1935)|/se.ɾai̯.ve.ˈsa.ku/|store manager|
 |[shaloke](elarin.md#L2188)|/ʃa.ˈlo.ke/|twin|
+|[shalokekeli](elarin.md#L7914)|/ʃa.lo.ke.ˈke.li/|twin sister|
+|[shalokenaro](elarin.md#L7916)|/ʃa.lo.ke.ˈna.ɾo/|twin brother|
 |[shatose](elarin.md#L1505)|/ʃa.ˈto.se/|agent (representative)|
 |[shekiton](elarin.md#L2203)|/ʃe.ˈki.ton/|visitor|
 |[shevorthamoru](elarin.md#L4922)|/ʃe.voɾ.θa.ˈmo.ɾu/|ballet dancer|
@@ -3979,9 +6846,12 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[silashun](elarin.md#L1510)|/si.ˈla.ʃun/|inspector|
 |[silikiran](elarin.md#L1153)|/si.li.ˈki.ɾan/|eye doctor|
 |[siranthamoru](elarin.md#L4923)|/si.ɾan.θa.ˈmo.ɾu/|street dancer|
+|[sivurerathelu](elarin.md#L9789)|/si.vu.ɾe.ɾa.ˈθe.lu/|tram driver|
 |[sokeli](elarin.md#L925)|/so.ˈke.li/|singer|
 |[solsorin](elarin.md#L2750)|/sol.ˈso.ɾin/|star cluster|
 |[sonassokeli](elarin.md#L4851)|/so.nas.so.ˈke.li/|folk singer|
+|[sorakiran](elarin.md#L7880)|/so.ɾa.ˈki.ɾan/|family doctor|
+|[sorakoturi](elarin.md#L7888)|/so.ɾa.ko.ˈtu.ɾi/|family therapist|
 |[soralsavokun](elarin.md#L1962)|/so.ɾal.sa.ˈvo.kun/|office worker|
 |[soralvesaku](elarin.md#L2921)|/so.ɾal.ve.ˈsa.ku/|office manager|
 |[soriasorin](elarin.md#L2684)|/so.ɾi.a.ˈso.ɾin/|playgroup|
@@ -3990,9 +6860,13 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[soshila](elarin.md#L1494)|/so.ˈʃi.la/|hairdresser|
 |[sukarosavokun](elarin.md#L1925)|/su.ka.ɾo.sa.ˈvo.kun/|bank employee|
 |[sulika](elarin.md#L1501)|/su.ˈli.ka/|babysitter|
+|[sulitusaira](elarin.md#L8585)|/su.li.tu.ˈsai̯.ɾa/|bridge partner|
 |[sunarsorin](elarin.md#L1241)|/su.naɾ.ˈso.ɾin/|project team|
 |[sunarvesaku](elarin.md#L1966)|/su.naɾ.ve.ˈsa.ku/|project manager|
+|[sunerursameku](elarin.md#L8562)|/su.ne.ɾuɾ.sa.ˈme.ku/|tag player|
 |[sunussokeli](elarin.md#L4849)|/su.nus.so.ˈke.li/|opera singer|
+|[surenalkiran](elarin.md#L7883)|/su.ɾe.nal.ˈki.ɾan/|emergency doctor|
+|[surenallemi](elarin.md#L7887)|/su.ɾe.nal.ˈle.mi/|emergency nurse|
 |[surisorin](elarin.md#L2706)|/su.ɾi.ˈso.ɾin/|running club|
 |[sutunmaren](elarin.md#L4713)|/su.tun.ˈma.ɾen/|harp teacher|
 |[suvathi](elarin.md#L929)|/su.ˈva.θi/|cashier|
@@ -4007,6 +6881,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[taritari](elarin.md#L1835)|/ta.ɾi.ˈta.ɾi/|son's son|
 |[tavinrathelu](elarin.md#L2773)|/ta.vin.ɾa.ˈθe.lu/|train driver|
 |[teraenkethira](elarin.md#L5455)|/te.ɾa.en.ke.ˈθi.ɾa/|mountain guide|
+|[terathinnemi](elarin.md#L7904)|/te.ɾa.θin.ˈne.mi/|birth parent|
 |[tesuthil](elarin.md#L1493)|/te.ˈsu.θil/|gardener|
 |[thakelkenathum](elarin.md#L5758)|/θa.kel.ke.ˈna.θum/|council member|
 |[thalirem](elarin.md#L2229)|/θa.ˈli.ɾem/|reader (person)|
@@ -4026,7 +6901,9 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[thisilvekaso](elarin.md#L5456)|/θi.sil.ve.ˈka.so/|caravan leader|
 |[thisonam](elarin.md#L2228)|/θi.ˈso.nam/|performer|
 |[thivolem](elarin.md#L936)|/θi.ˈvo.lem/|colleague|
+|[thivumemsorin](elarin.md#L7953)|/θi.vu.mem.ˈso.ɾin/|support group|
 |[thorashi](elarin.md#L1500)|/θo.ˈɾa.ʃi/|caregiver|
+|[thorashisorin](elarin.md#L7954)|/θo.ɾa.ʃi.ˈso.ɾin/|caregiver group|
 |[thoshaki](elarin.md#L1492)|/θo.ˈʃa.ki/|cleaner (person)|
 |[thoshasen](elarin.md#L2191)|/θo.ˈʃa.sen/|uncle|
 |[thukalvekaso](elarin.md#L5608)|/θu.kal.ve.ˈka.so/|guild master|
@@ -4035,6 +6912,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[thunorem](elarin.md#L1504)|/θu.ˈno.ɾem/|owner|
 |[tiren](elarin.md#L169)|/ˈti.ɾen/|host|
 |[tishasorin](elarin.md#L5454)|/ti.ʃa.ˈso.ɾin/|scouting party|
+|[tisunarathelu](elarin.md#L9790)|/ti.su.na.ɾa.ˈθe.lu/|coach driver|
 |[tomelu](elarin.md#L927)|/to.ˈme.lu/|audience|
 |[toran](elarin.md#L160)|/ˈto.ɾan/|grandfather|
 |[torisorin](elarin.md#L4278)|/to.ɾi.ˈso.ɾin/|school of fish|
@@ -4055,6 +6933,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[vesakiran](elarin.md#L1154)|/ve.sa.ˈki.ɾan/|skin doctor|
 |[vesaku](elarin.md#L935)|/ve.ˈsa.ku/|manager|
 |[vetharnutholi](elarin.md#L5667)|/ve.θaɾ.nu.ˈθo.li/|palace guard|
+|[vethorkiran](elarin.md#L7882)|/ve.θoɾ.ˈki.ɾan/|lung doctor|
 |[vimoshe](elarin.md#L2201)|/vi.ˈmo.ʃe/|classmate|
 |[vinikkenathum](elarin.md#L5789)|/vi.nik.ke.ˈna.θum/|juror|
 |[vinosa](elarin.md#L2190)|/vi.ˈno.sa/|aunt|
@@ -4103,10 +6982,12 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[niraelnethan](elarin.md#L4983)|/ni.ɾa.el.ˈne.θan/|picture riddle|
 |[niren](elarin.md#L3472)|/ˈni.ɾen/|sonnet|
 |[niser](elarin.md#L3468)|/ˈni.seɾ/|rhyme (noun)|
+|[nisomiremal](elarin.md#L8180)|/ni.so.mi.ˈɾe.mal/|transcription symbol|
 |[nolis](elarin.md#L3497)|/ˈno.lis/|muse (inspiration)|
 |[nonem](elarin.md#L3494)|/ˈno.nem/|theme (art)|
 |[noshilsuthom](elarin.md#L4972)|/no.ʃil.ˈsu.θom/|funeral elegy|
 |[notul](elarin.md#L3487)|/ˈno.tul/|motto|
+|[nukuvonremal](elarin.md#L8417)|/nu.ku.von.ˈɾe.mal/|publisher’s imprint symbol|
 |[nurel](elarin.md#L3483)|/ˈnu.ɾel/|irony|
 |[nuris](elarin.md#L3489)|/ˈnu.ɾis/|inscription|
 |[nurivoretis](elarin.md#L4976)|/nu.ɾi.vo.ˈɾe.tis/|poetry recitation|
@@ -4125,6 +7006,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[rinainethan](elarin.md#L4981)|/ɾi.nai̯.ˈne.θan/|word riddle|
 |[rinaisuver](elarin.md#L4939)|/ɾi.nai̯.ˈsu.veɾ/|word repetition|
 |[rothes](elarin.md#L3499)|/ˈɾo.θes/|grace (elegance)|
+|[ruketerremal](elarin.md#L8092)|/ɾu.ke.teɾ.ˈɾe.mal/|diphthong symbol|
 |[rukotasuthom](elarin.md#L4973)|/ɾu.ko.ta.ˈsu.θom/|pet elegy|
 |[rulol](elarin.md#L3492)|/ˈɾu.lol/|rhyme (verb)|
 |[rulolnushal](elarin.md#L4969)|/ɾu.lol.ˈnu.ʃal/|rhyming couplet|
@@ -4134,6 +7016,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[salenniser](elarin.md#L4935)|/sa.len.ˈni.seɾ/|near rhyme|
 |[salisniser](elarin.md#L4931)|/sa.lis.ˈni.seɾ/|end rhyme|
 |[salisnushal](elarin.md#L4971)|/sa.lis.ˈnu.ʃal/|closing couplet|
+|[saninerremal](elarin.md#L8023)|/sa.ni.neɾ.ˈɾe.mal/|numeral sign|
 |[saninretis](elarin.md#L4977)|/sa.nin.ˈɾe.tis/|solo recitation|
 |[satun](elarin.md#L3495)|/ˈsa.tun/|motif|
 |[setin](elarin.md#L3496)|/ˈse.tin/|inspiration|
@@ -4144,6 +7027,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[shoshun](elarin.md#L3498)|/ˈʃo.ʃun/|beauty|
 |[siliniser](elarin.md#L4933)|/si.li.ˈni.seɾ/|eye rhyme|
 |[sitonnushal](elarin.md#L4970)|/si.ton.ˈnu.ʃal/|heroic couplet|
+|[sivisharemal](elarin.md#L8120)|/si.vi.ʃa.ˈɾe.mal/|ellipsis sign|
 |[soranonem](elarin.md#L5340)|/so.ɾa.ˈno.nem/|family theme|
 |[soranotul](elarin.md#L4999)|/so.ɾa.ˈno.tul/|family motto|
 |[sorinretis](elarin.md#L4975)|/so.ɾin.ˈɾe.tis/|group recitation|
@@ -4209,46 +7093,80 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 
 |Word|Pronunciation|English|
 |---|---|---|
+|[ithaklosuri](elarin.md#L8848)|/i.θak.lo.ˈsu.ɾi/|war orphan|
+|[kasitho](elarin.md#L6283)|/ka.ˈsi.θo/|adoption|
+|[kasithotileko](elarin.md#L7950)|/ka.si.θo.ti.ˈle.ko/|adoption ceremony|
 |[kolethu](elarin.md#L2244)|/ko.ˈle.θu/|romance|
 |[kotinen](elarin.md#L2239)|/ko.ˈti.nen/|marriage|
+|[kurave](elarin.md#L6286)|/ku.ˈɾa.ve/|guardianship|
 |[kushalsireshun](elarin.md#L5221)|/ku.ʃal.si.ˈɾe.ʃun/|lantern festival|
+|[larinmaseshun](elarin.md#L7935)|/la.ɾin.ma.ˈse.ʃun/|school picnic|
+|[larinthavito](elarin.md#L7925)|/la.ɾin.θa.ˈvi.to/|school reunion|
 |[laroshu](elarin.md#L2241)|/la.ˈɾo.ʃu/|divorce (noun)|
+|[lathushe](elarin.md#L6294)|/la.ˈθu.ʃe/|household|
 |[latushil](elarin.md#L2255)|/la.ˈtu.ʃil/|event|
+|[lavali](elarin.md#L6288)|/la.ˈva.li/|widow|
 |[lishusosireshun](elarin.md#L5212)|/li.ʃu.so.si.ˈɾe.ʃun/|film festival|
 |[litenu](elarin.md#L2233)|/li.ˈte.nu/|birthday|
+|[litenumaseshun](elarin.md#L7936)|/li.te.nu.ma.ˈse.ʃun/|birthday picnic|
 |[litenusakithu](elarin.md#L5325)|/li.te.nu.sa.ˈki.θu/|birthday gift|
 |[litenushosakun](elarin.md#L5345)|/li.te.nu.ʃo.ˈsa.kun/|birthday celebration|
+|[litenutuvola](elarin.md#L7926)|/li.te.nu.tu.ˈvo.la/|birthday party|
 |[lonaesireshun](elarin.md#L5220)|/lo.na.e.si.ˈɾe.ʃun/|flower festival|
 |[lonathusireshun](elarin.md#L5224)|/lo.na.θu.si.ˈɾe.ʃun/|summer festival|
+|[losuri](elarin.md#L6290)|/lo.ˈsu.ɾi/|orphan|
 |[lunesho](elarin.md#L2251)|/lu.ˈne.ʃo/|tradition|
+|[lushethu](elarin.md#L6285)|/lu.ˈʃe.θu/|custody (child)|
 |[lushinalsireshun](elarin.md#L5213)|/lu.ʃi.nal.si.ˈɾe.ʃun/|art festival|
 |[maseshun](elarin.md#L2258)|/ma.ˈse.ʃun/|picnic|
 |[mathushi](elarin.md#L2242)|/ma.ˈθu.ʃi/|friendship|
+|[menera](elarin.md#L6284)|/me.ˈne.ɾa/|foster care|
 |[menisireshun](elarin.md#L5219)|/me.ni.si.ˈɾe.ʃun/|food festival|
 |[meralsireshun](elarin.md#L5217)|/me.ɾal.si.ˈɾe.ʃun/|song festival|
+|[mevari](elarin.md#L6292)|/me.ˈva.ɾi/|triplet (sibling)|
 |[misanen](elarin.md#L2238)|/mi.ˈsa.nen/|death|
+|[mokali](elarin.md#L6289)|/mo.ˈka.li/|widower|
+|[moluvu](elarin.md#L6295)|/mo.ˈlu.vu/|kinship|
+|[monuni](elarin.md#L6293)|/mo.ˈnu.ni/|generation|
 |[murelsireshun](elarin.md#L5210)|/mu.ɾel.si.ˈɾe.ʃun/|music festival|
+|[mushila](elarin.md#L6287)|/mu.ˈʃi.la/|engagement (marriage)|
+|[mushilatileko](elarin.md#L7949)|/mu.ʃi.la.ti.ˈle.ko/|engagement ceremony|
+|[mushilatuvola](elarin.md#L7927)|/mu.ʃi.la.tu.ˈvo.la/|engagement party|
+|[muthose](elarin.md#L6291)|/mu.ˈθo.se/|godparent|
 |[nalissireshun](elarin.md#L5211)|/na.lis.si.ˈɾe.ʃun/|dance festival|
+|[namorillatushil](elarin.md#L8672)|/na.mo.ɾil.la.ˈtu.ʃil/|publicity event|
 |[nerukil](elarin.md#L2260)|/ne.ˈɾu.kil/|surprise (noun)|
+|[nerukiltuvola](elarin.md#L7932)|/ne.ɾu.kil.tu.ˈvo.la/|surprise party|
 |[nevutha](elarin.md#L2253)|/ne.ˈvu.θa/|community|
 |[nilevol](elarin.md#L2234)|/ni.ˈle.vol/|childhood|
 |[nurivosireshun](elarin.md#L5214)|/nu.ɾi.vo.si.ˈɾe.ʃun/|poetry festival|
 |[nutekashosakun](elarin.md#L5344)|/nu.te.ka.ʃo.ˈsa.kun/|victory celebration|
 |[rekamolsakithu](elarin.md#L5326)|/ɾe.ka.mol.sa.ˈki.θu/|farewell gift|
+|[rekamoltuvola](elarin.md#L7929)|/ɾe.ka.mol.tu.ˈvo.la/|farewell party|
 |[resukisireshun](elarin.md#L5222)|/ɾe.su.ki.si.ˈɾe.ʃun/|winter festival|
 |[retusin](elarin.md#L2252)|/ɾe.ˈtu.sin/|culture|
 |[risunon](elarin.md#L2254)|/ɾi.ˈsu.non/|club (organization)|
+|[rushikashitekom](elarin.md#L7947)|/ɾu.ʃi.ka.ʃi.ˈte.kom/|holiday gathering|
 |[sakithu](elarin.md#L2259)|/sa.ˈki.θu/|gift|
+|[saveltuvola](elarin.md#L7931)|/sa.vel.tu.ˈvo.la/|dinner party|
+|[senuvatuvola](elarin.md#L7930)|/se.nu.va.tu.ˈvo.la/|garden party|
 |[seshanul](elarin.md#L2261)|/se.ˈʃa.nul/|souvenir|
 |[shemakun](elarin.md#L2235)|/ʃe.ˈma.kun/|youth (life stage)|
 |[sheshansakithu](elarin.md#L5328)|/ʃe.ʃan.sa.ˈki.θu/|thank-you gift|
 |[shesuno](elarin.md#L2240)|/ʃe.ˈsu.no/|wedding|
 |[shesunosakithu](elarin.md#L5324)|/ʃe.su.no.sa.ˈki.θu/|wedding gift|
 |[shesunoshosakun](elarin.md#L5346)|/ʃe.su.no.ʃo.ˈsa.kun/|wedding celebration|
+|[shesunotileko](elarin.md#L7948)|/ʃe.su.no.ti.ˈle.ko/|wedding ceremony|
+|[shesunotuvola](elarin.md#L7928)|/ʃe.su.no.tu.ˈvo.la/|wedding party|
 |[shitekom](elarin.md#L2256)|/ʃi.ˈte.kom/|gathering|
 |[shosakun](elarin.md#L2248)|/ʃo.ˈsa.kun/|celebration|
+|[sikiresireshun](elarin.md#L8515)|/si.ki.ɾe.si.ˈɾe.ʃun/|kite festival|
 |[sireshun](elarin.md#L2250)|/si.ˈɾe.ʃun/|festival|
 |[sonassireshun](elarin.md#L5216)|/so.nas.si.ˈɾe.ʃun/|folk music festival|
+|[soramaseshun](elarin.md#L7934)|/so.ɾa.ma.ˈse.ʃun/|family picnic|
+|[sorashitekom](elarin.md#L7946)|/so.ɾa.ʃi.ˈte.kom/|family gathering|
+|[sorathavito](elarin.md#L7924)|/so.ɾa.θa.ˈvi.to/|family reunion|
+|[suliturisunon](elarin.md#L8586)|/su.li.tu.ɾi.ˈsu.non/|bridge club|
 |[tekashu](elarin.md#L2232)|/te.ˈka.ʃu/|age|
 |[telisireshun](elarin.md#L5218)|/te.li.si.ˈɾe.ʃun/|book festival|
 |[terathin](elarin.md#L2237)|/te.ˈɾa.θin/|birth|
@@ -4261,6 +7179,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[tusare](elarin.md#L2246)|/tu.ˈsa.ɾe/|anniversary|
 |[tusaresakithu](elarin.md#L5327)|/tu.sa.ɾe.sa.ˈki.θu/|anniversary gift|
 |[tusareshosakun](elarin.md#L5347)|/tu.sa.ɾe.ʃo.ˈsa.kun/|anniversary celebration|
+|[tusaretuvola](elarin.md#L7933)|/tu.sa.ɾe.tu.ˈvo.la/|anniversary party|
 |[tuvola](elarin.md#L2247)|/tu.ˈvo.la/|party (celebration)|
 |[ukethilsireshun](elarin.md#L5223)|/u.ke.θil.si.ˈɾe.ʃun/|spring festival|
 |[veserisunon](elarin.md#L5846)|/ve.se.ɾi.ˈsu.non/|debate club|
@@ -4268,6 +7187,111 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[votekasireshun](elarin.md#L5225)|/vo.te.ka.si.ˈɾe.ʃun/|autumn festival|
 |[vuthosim](elarin.md#L2245)|/vu.ˈθo.sim/|date (romantic)|
 |[vutolarisunon](elarin.md#L5904)|/vu.to.la.ɾi.ˈsu.non/|tennis club|
+
+## Rural services
+
+|Word|Pronunciation|English|
+|---|---|---|
+|[anivo](elarin.md#L6996)|/a.ˈni.vo/|trough|
+|[aveta](elarin.md#L6974)|/a.ˈve.ta/|irrigation|
+|[avetauniku](elarin.md#L9936)|/a.ve.ta.u.ˈni.ku/|irrigation weir|
+|[avetavimase](elarin.md#L9939)|/a.ve.ta.vi.ˈma.se/|irrigation sluice|
+|[enuthu](elarin.md#L6975)|/e.ˈnu.θu/|drainage|
+|[erave](elarin.md#L6994)|/e.ˈɾa.ve/|paddock|
+|[esite](elarin.md#L6991)|/e.ˈsi.te/|fertilizer|
+|[etire](elarin.md#L6979)|/e.ˈti.ɾe/|culvert|
+|[imatu](elarin.md#L6995)|/i.ˈma.tu/|pen (livestock)|
+|[imothe](elarin.md#L6988)|/i.ˈmo.θe/|mower|
+|[kethumoerave](elarin.md#L9978)|/ke.θu.mo.e.ˈɾa.ve/|cattle paddock|
+|[kethumoimatu](elarin.md#L9982)|/ke.θu.mo.i.ˈma.tu/|cattle pen|
+|[kethumotemamu](elarin.md#L9989)|/ke.θu.mo.te.ˈma.mu/|cattle fodder|
+|[kethumotovati](elarin.md#L9994)|/ke.θu.mo.to.ˈva.ti/|cattle herder|
+|[kilivimase](elarin.md#L9938)|/ki.li.vi.ˈma.se/|canal sluice|
+|[kinumaaveta](elarin.md#L9928)|/ki.nu.ma.a.ˈve.ta/|farm irrigation|
+|[kinumatatuvo](elarin.md#L9945)|/ki.nu.ma.ta.ˈtu.vo/|farm borehole|
+|[kinumathotheta](elarin.md#L9976)|/ki.nu.ma.θo.ˈθe.ta/|farm granary|
+|[kinumathushuto](elarin.md#L9952)|/ki.nu.ma.θu.ˈʃu.to/|farm tractor|
+|[kinumatothemi](elarin.md#L9986)|/ki.nu.ma.to.ˈθe.mi/|farm kennel|
+|[kinumavishono](elarin.md#L9950)|/ki.nu.ma.vi.ˈʃo.no/|farm terrace|
+|[kukertimaru](elarin.md#L9959)|/ku.keɾ.ti.ˈma.ɾu/|straw baler|
+|[letuntheshishi](elarin.md#L9934)|/le.tun.θe.ˈʃi.ʃi/|flood levee|
+|[liraentheshishi](elarin.md#L9933)|/li.ɾa.en.θe.ˈʃi.ʃi/|river levee|
+|[liraenuniku](elarin.md#L9935)|/li.ɾa.e.nu.ˈni.ku/|river weir|
+|[lishatuimatu](elarin.md#L9979)|/li.ʃa.tu.i.ˈma.tu/|sheep pen|
+|[lishatutemamu](elarin.md#L9991)|/li.ʃa.tu.te.ˈma.mu/|sheep fodder|
+|[lishatutovati](elarin.md#L9996)|/li.ʃa.tu.to.ˈva.ti/|sheep herder|
+|[lonaterike](elarin.md#L9987)|/lo.na.te.ˈɾi.ke/|village apiary|
+|[lonathotheta](elarin.md#L9975)|/lo.na.θo.ˈθe.ta/|village granary|
+|[loraenterike](elarin.md#L9988)|/lo.ɾa.en.te.ˈɾi.ke/|forest apiary|
+|[luturetire](elarin.md#L9943)|/lu.tu.ɾe.ˈti.ɾe/|ditch culvert|
+|[malulaveta](elarin.md#L9926)|/ma.lu.la.ˈve.ta/|orchard irrigation|
+|[malulthitari](elarin.md#L9966)|/ma.lul.θi.ˈta.ɾi/|orchard sprayer|
+|[malultuvuve](elarin.md#L9948)|/ma.lul.tu.ˈvu.ve/|orchard windbreak|
+|[manaruniku](elarin.md#L9937)|/ma.na.ɾu.ˈni.ku/|mill weir|
+|[manarvimase](elarin.md#L9940)|/ma.naɾ.vi.ˈma.se/|mill sluice|
+|[masenthithusha](elarin.md#L9969)|/ma.sen.θi.ˈθu.ʃa/|grain seeder|
+|[masentonete](elarin.md#L9957)|/ma.sen.to.ˈne.te/|grain thresher|
+|[masenutuno](elarin.md#L9972)|/ma.se.nu.ˈtu.no/|grain silo|
+|[milutuvuve](elarin.md#L9947)|/mi.lu.tu.ˈvu.ve/|tree windbreak|
+|[mivuimothe](elarin.md#L9965)|/mi.vu.i.ˈmo.θe/|hay mower|
+|[mivutimaru](elarin.md#L9958)|/mi.vu.ti.ˈma.ɾu/|hay baler|
+|[nakutothemi](elarin.md#L9985)|/na.ku.to.ˈθe.mi/|dog kennel|
+|[okuto](elarin.md#L6984)|/o.ˈku.to/|harrow|
+|[osharitonete](elarin.md#L9956)|/o.ʃa.ɾi.to.ˈne.te/|wheat thresher|
+|[osharivusuvo](elarin.md#L9962)|/o.ʃa.ɾi.vu.ˈsu.vo/|wheat harvester|
+|[remikalimatu](elarin.md#L9980)|/ɾe.mi.ka.li.ˈma.tu/|pig pen|
+|[resukitemamu](elarin.md#L9990)|/ɾe.su.ki.te.ˈma.mu/|winter fodder|
+|[sakurotekono](elarin.md#L9992)|/sa.ku.ɾo.te.ˈko.no/|corn silage|
+|[sakurothithusha](elarin.md#L9970)|/sa.ku.ɾo.θi.ˈθu.ʃa/|corn seeder|
+|[sakuroutuno](elarin.md#L9974)|/sa.ku.ɾo.u.ˈtu.no/|corn silo|
+|[sakurovusuvo](elarin.md#L9960)|/sa.ku.ɾo.vu.ˈsu.vo/|corn harvester|
+|[saliarvusuvo](elarin.md#L9963)|/sa.li.aɾ.vu.ˈsu.vo/|potato harvester|
+|[seluntonete](elarin.md#L9955)|/se.lun.to.ˈne.te/|rice thresher|
+|[selunvishono](elarin.md#L9949)|/se.lun.vi.ˈʃo.no/|rice terrace|
+|[selunvusuvo](elarin.md#L9961)|/se.lun.vu.ˈsu.vo/|rice harvester|
+|[senuvaaveta](elarin.md#L9927)|/se.nu.va.a.ˈve.ta/|garden irrigation|
+|[senuvaenuthu](elarin.md#L9932)|/se.nu.va.e.ˈnu.θu/|garden drainage|
+|[senuvaesite](elarin.md#L9971)|/se.nu.va.e.ˈsi.te/|garden fertilizer|
+|[senuvathitari](elarin.md#L9967)|/se.nu.va.θi.ˈta.ɾi/|garden sprayer|
+|[senuvathushuto](elarin.md#L9953)|/se.nu.va.θu.ˈʃu.to/|garden tractor|
+|[shumerimetire](elarin.md#L9942)|/ʃu.me.ɾi.me.ˈti.ɾe/|railway culvert|
+|[shuthokilanivo](elarin.md#L9984)|/ʃu.θo.ki.la.ˈni.vo/|feed trough|
+|[sivaluaveta](elarin.md#L9925)|/si.va.lu.a.ˈve.ta/|field irrigation|
+|[sivaluenuthu](elarin.md#L9929)|/si.va.lu.e.ˈnu.θu/|field drainage|
+|[sivalutuvuve](elarin.md#L9946)|/si.va.lu.tu.ˈvu.ve/|field windbreak|
+|[tatuvo](elarin.md#L6980)|/ta.ˈtu.vo/|borehole|
+|[tekono](elarin.md#L7000)|/te.ˈko.no/|silage|
+|[tekonoutuno](elarin.md#L9973)|/te.ko.no.u.ˈtu.no/|silage silo|
+|[temamu](elarin.md#L6999)|/te.ˈma.mu/|fodder|
+|[teraenvishono](elarin.md#L9951)|/te.ɾa.en.vi.ˈʃo.no/|mountain terrace|
+|[terenenuthu](elarin.md#L9931)|/te.ɾe.ne.ˈnu.θu/|soil drainage|
+|[terike](elarin.md#L6998)|/te.ˈɾi.ke/|apiary|
+|[thelokanimatu](elarin.md#L9981)|/θe.lo.ka.ni.ˈma.tu/|goat pen|
+|[thelokantovati](elarin.md#L9995)|/θe.lo.kan.to.ˈva.ti/|goat herder|
+|[theshishi](elarin.md#L6976)|/θe.ˈʃi.ʃi/|levee|
+|[thitari](elarin.md#L6989)|/θi.ˈta.ɾi/|sprayer|
+|[thithusha](elarin.md#L6990)|/θi.ˈθu.ʃa/|seeder|
+|[thotheta](elarin.md#L6993)|/θo.ˈθe.ta/|granary|
+|[thushuto](elarin.md#L6983)|/θu.ˈʃu.to/|tractor|
+|[thushutookuto](elarin.md#L9954)|/θu.ʃu.to.o.ˈku.to/|tractor harrow|
+|[thushutothitari](elarin.md#L9968)|/θu.ʃu.to.θi.ˈta.ɾi/|tractor sprayer|
+|[timaru](elarin.md#L6986)|/ti.ˈma.ɾu/|baler|
+|[tiraanivo](elarin.md#L9983)|/ti.ɾa.a.ˈni.vo/|water trough|
+|[tiratatuvo](elarin.md#L9944)|/ti.ɾa.ta.ˈtu.vo/|water borehole|
+|[tonete](elarin.md#L6985)|/to.ˈne.te/|thresher|
+|[toraunimothe](elarin.md#L9964)|/to.ɾa.u.ni.ˈmo.θe/|grass mower|
+|[torauntekono](elarin.md#L9993)|/to.ɾa.un.te.ˈko.no/|grass silage|
+|[toriarerave](elarin.md#L9977)|/to.ɾi.a.ɾe.ˈɾa.ve/|horse paddock|
+|[tothemi](elarin.md#L6997)|/to.ˈθe.mi/|kennel|
+|[tovati](elarin.md#L7001)|/to.ˈva.ti/|herder|
+|[tuvuve](elarin.md#L6981)|/tu.ˈvu.ve/|windbreak|
+|[uniku](elarin.md#L6977)|/u.ˈni.ku/|weir|
+|[utuno](elarin.md#L6992)|/u.ˈtu.no/|silo|
+|[viaenuthu](elarin.md#L9930)|/vi.a.e.ˈnu.θu/|road drainage|
+|[viaetire](elarin.md#L9941)|/vi.a.e.ˈti.ɾe/|road culvert|
+|[vimase](elarin.md#L6978)|/vi.ˈma.se/|sluice|
+|[vishono](elarin.md#L6982)|/vi.ˈʃo.no/|terrace (farmland)|
+|[vusuvo](elarin.md#L6987)|/vu.ˈsu.vo/|harvester (machine)|
 
 ## Seafaring
 
@@ -4277,6 +7301,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[anum](elarin.md#L3666)|/ˈa.num/|mast|
 |[emonulir](elarin.md#L5751)|/e.mo.ˈnu.liɾ/|enemy fleet|
 |[evortetik](elarin.md#L5350)|/e.voɾ.ˈte.tik/|cargo ship|
+|[evortirim](elarin.md#L9407)|/e.voɾ.ˈti.ɾim/|cargo deck|
 |[inal](elarin.md#L3687)|/ˈi.nal/|mooring|
 |[inaltomir](elarin.md#L5392)|/i.nal.ˈto.miɾ/|mooring buoy|
 |[ithaktetik](elarin.md#L5355)|/i.θak.ˈte.tik/|warship|
@@ -4286,11 +7311,15 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[kuvatetik](elarin.md#L5354)|/ku.va.ˈte.tik/|steamship|
 |[liraentuthar](elarin.md#L5371)|/li.ɾa.en.ˈtu.θaɾ/|river barge|
 |[lomuteulir](elarin.md#L5373)|/lo.mu.te.ˈu.liɾ/|fishing fleet|
+|[lomutevathim](elarin.md#L9405)|/lo.mu.te.ˈva.θim/|fishing canoe|
 |[miraunthesas](elarin.md#L5399)|/mi.ɾa.un.ˈθe.sas/|storm anchor|
 |[mirauntikam](elarin.md#L5363)|/mi.ɾa.un.ˈti.kam/|storm sail|
 |[mishokuntetik](elarin.md#L5351)|/mi.ʃo.kun.ˈte.tik/|passenger ship|
+|[mishokuntirim](elarin.md#L9406)|/mi.ʃo.kun.ˈti.ɾim/|passenger deck|
 |[monituthar](elarin.md#L5372)|/mo.ni.ˈtu.θaɾ/|coal barge|
 |[navathenem](elarin.md#L5381)|/na.va.ˈθe.nem/|boat crew|
+|[navathesas](elarin.md#L9409)|/na.va.ˈθe.sas/|boat anchor|
+|[navatirim](elarin.md#L9408)|/na.va.ˈti.ɾim/|boat deck|
 |[navethuril](elarin.md#L5385)|/na.ve.ˈθu.ɾil/|sea voyage|
 |[nisulaamam](elarin.md#L5376)|/ni.su.la.ˈa.mam/|ferry captain|
 |[nisulatirim](elarin.md#L5358)|/ni.su.la.ˈti.ɾim/|ferry deck|
@@ -4300,6 +7329,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[tetik](elarin.md#L3664)|/ˈte.tik/|ship|
 |[tetikamam](elarin.md#L5375)|/te.ti.ˈka.mam/|ship captain|
 |[tetikthenem](elarin.md#L5378)|/te.tik.ˈθe.nem/|ship's crew|
+|[tetikthesas](elarin.md#L9410)|/te.tik.ˈθe.sas/|ship anchor|
 |[tetiktirim](elarin.md#L5359)|/te.tik.ˈti.ɾim/|ship deck|
 |[tetiktotan](elarin.md#L5367)|/te.tik.ˈto.tan/|ship's hull|
 |[thelon](elarin.md#L3674)|/ˈθe.lon/|stern|
@@ -4333,6 +7363,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 
 |Word|Pronunciation|English|
 |---|---|---|
+|[ekorilisheval](elarin.md#L9913)|/e.ko.ɾi.li.ˈʃe.val/|storage fee|
 |[ishanulisheval](elarin.md#L2798)|/i.ʃa.nu.li.ˈʃe.val/|parking fee|
 |[ishanuruthaki](elarin.md#L2800)|/i.ʃa.nu.ɾu.ˈθa.ki/|parking fine|
 |[karelrushelim](elarin.md#L2893)|/ka.ɾel.ɾu.ˈʃe.lim/|card payment|
@@ -4345,9 +7376,11 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[kovenashiveso](elarin.md#L2769)|/ko.ve.na.ʃi.ˈve.so/|baggage counter|
 |[kovenateramu](elarin.md#L2768)|/ko.ve.na.te.ˈɾa.mu/|baggage size|
 |[kumalo](elarin.md#L1391)|/ku.ˈma.lo/|aisle|
+|[kusteltilesha](elarin.md#L9908)|/kus.tel.ti.ˈle.ʃa/|taxi service|
 |[larunlisheval](elarin.md#L2892)|/la.ɾun.li.ˈʃe.val/|monthly fee|
 |[leravom](elarin.md#L1426)|/le.ˈɾa.vom/|budget|
 |[levanu](elarin.md#L1413)|/le.ˈva.nu/|change (money returned)|
+|[liraertilesha](elarin.md#L9911)|/li.ɾa.eɾ.ti.ˈle.ʃa/|cleaning service|
 |[lisheval](elarin.md#L1416)|/li.ˈʃe.val/|fee|
 |[litokumashive](elarin.md#L2991)|/li.to.ku.ma.ˈʃi.ve/|app subscription|
 |[lukote](elarin.md#L1412)|/lu.ˈko.te/|banknote|
@@ -4366,33 +7399,51 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[narokuntilesha](elarin.md#L2867)|/na.ɾo.kun.ti.ˈle.ʃa/|customer service|
 |[nashuto](elarin.md#L1398)|/na.ˈʃu.to/|stock (inventory)|
 |[nasoshi](elarin.md#L1418)|/na.ˈso.ʃi/|deposit (security)|
+|[nasurolsivumo](elarin.md#L8599)|/na.su.ɾol.si.ˈvu.mo/|rook pair|
+|[natetulisheval](elarin.md#L8680)|/na.te.tu.li.ˈʃe.val/|telegram fee|
+|[navethumtilesha](elarin.md#L9905)|/na.ve.θum.ti.ˈle.ʃa/|courier service|
 |[nemoral](elarin.md#L1410)|/ne.ˈmo.ɾal/|warranty|
 |[neruso](elarin.md#L1421)|/ne.ˈɾu.so/|withdrawal (money)|
+|[nikishalteramu](elarin.md#L8485)|/ni.ki.ʃal.te.ˈɾa.mu/|font size|
 |[nisateramu](elarin.md#L2887)|/ni.sa.te.ˈɾa.mu/|shoe size|
+|[nisumonmuthove](elarin.md#L8132)|/ni.su.mon.mu.ˈθo.ve/|cognate set|
 |[nokalin](elarin.md#L1406)|/no.ˈka.lin/|delivery|
 |[nokalinlisheval](elarin.md#L2879)|/no.ka.lin.li.ˈʃe.val/|delivery fee|
+|[nokalintilesha](elarin.md#L9910)|/no.ka.lin.ti.ˈle.ʃa/|delivery service|
 |[nomuke](elarin.md#L1424)|/no.ˈmu.ke/|interest (financial)|
 |[notuvil](elarin.md#L1425)|/no.ˈtu.vil/|savings|
 |[nulasho](elarin.md#L1388)|/nu.ˈla.ʃo/|queue · line (waiting)|
+|[oronitilesha](elarin.md#L9907)|/o.ɾo.ni.ti.ˈle.ʃa/|locksmith service|
 |[osishiveso](elarin.md#L5438)|/o.si.ʃi.ˈve.so/|customs desk|
 |[relithon](elarin.md#L1434)|/ɾe.ˈli.θon/|membership|
+|[remomelsivumo](elarin.md#L8127)|/ɾe.mo.mel.si.ˈvu.mo/|pair of homonyms|
+|[remosharteramu](elarin.md#L8624)|/ɾe.mo.ʃaɾ.te.ˈɾa.mu/|deck size|
+|[renashateramu](elarin.md#L8429)|/ɾe.na.ʃa.te.ˈɾa.mu/|abstract length|
+|[rikinalteramu](elarin.md#L8737)|/ɾi.ki.nal.te.ˈɾa.mu/|attachment size|
 |[rilutal](elarin.md#L1429)|/ɾi.ˈlu.tal/|rent (payment)|
 |[rimavol](elarin.md#L1399)|/ɾi.ˈma.vol/|sample|
+|[riratinmuthove](elarin.md#L8590)|/ɾi.ɾa.tin.mu.ˈθo.ve/|mahjong set|
+|[risatelisheval](elarin.md#L8201)|/ɾi.sa.te.li.ˈʃe.val/|course fee|
 |[ritheka](elarin.md#L1428)|/ɾi.ˈθe.ka/|installment (payment)|
 |[rokule](elarin.md#L1420)|/ɾo.ˈku.le/|transfer (money)|
+|[rolushanlisheval](elarin.md#L8752)|/ɾo.lu.ʃan.li.ˈʃe.val/|subscriber fee|
 |[rumove](elarin.md#L1423)|/ɾu.ˈmo.ve/|debt|
 |[runamikumalo](elarin.md#L2863)|/ɾu.na.mi.ku.ˈma.lo/|supermarket aisle|
 |[runamimutiva](elarin.md#L2864)|/ɾu.na.mi.mu.ˈti.va/|supermarket checkout|
 |[runamitithuva](elarin.md#L2862)|/ɾu.na.mi.ti.ˈθu.va/|supermarket cart|
 |[rushelim](elarin.md#L1430)|/ɾu.ˈʃe.lim/|payment|
+|[rushetitilesha](elarin.md#L9912)|/ɾu.ʃe.ti.ti.ˈle.ʃa/|rescue service|
+|[rutevusivumo](elarin.md#L8125)|/ɾu.te.vu.si.ˈvu.mo/|pair of antonyms|
 |[ruthaki](elarin.md#L1431)|/ɾu.ˈθa.ki/|fine (penalty)|
 |[ruthasol](elarin.md#L1392)|/ɾu.ˈθa.sol/|product|
 |[ruthasolnemoral](elarin.md#L2897)|/ɾu.θa.sol.ne.ˈmo.ɾal/|product warranty|
 |[ruthasolrimavol](elarin.md#L2883)|/ɾu.θa.sol.ɾi.ˈma.vol/|product sample|
 |[ruthasolthosashe](elarin.md#L2882)|/ɾu.θa.sol.θo.ˈsa.ʃe/|product label|
+|[saluseteramu](elarin.md#L8342)|/sa.lu.se.te.ˈɾa.mu/|protractor size|
 |[sanirelisheval](elarin.md#L2812)|/sa.ni.ɾe.li.ˈʃe.val/|permit fee|
 |[savokunshiveso](elarin.md#L2918)|/sa.vo.kun.ʃi.ˈve.so/|staff service desk|
 |[serainashuto](elarin.md#L2856)|/se.ɾai̯.na.ˈʃu.to/|store inventory|
+|[setemimuthove](elarin.md#L8965)|/se.te.mi.mu.ˈθo.ve/|gouache set|
 |[sheramo](elarin.md#L1415)|/ʃe.ˈɾa.mo/|amount|
 |[sheriku](elarin.md#L1403)|/ʃe.ˈɾi.ku/|envelope|
 |[shiveso](elarin.md#L1387)|/ʃi.ˈve.so/|counter (service desk)|
@@ -4402,9 +7453,12 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[sivumo](elarin.md#L1400)|/si.ˈvu.mo/|pair|
 |[somenam](elarin.md#L1407)|/so.ˈme.nam/|order (purchase)|
 |[somenamthukosi](elarin.md#L2896)|/so.me.nam.θu.ˈko.si/|order total|
+|[sonitolteramu](elarin.md#L8500)|/so.ni.tol.te.ˈɾa.mu/|gutter size|
 |[soraleravom](elarin.md#L2667)|/so.ɾa.le.ˈɾa.vom/|family budget|
 |[soranmashive](elarin.md#L2891)|/so.ɾan.ma.ˈʃi.ve/|annual subscription|
 |[sorekushiveso](elarin.md#L2829)|/so.ɾe.ku.ʃi.ˈve.so/|recycling counter|
+|[sotasholsivumo](elarin.md#L8631)|/so.ta.ʃol.si.ˈvu.mo/|pair of aces|
+|[sukivulmuthove](elarin.md#L8570)|/su.ki.vul.mu.ˈθo.ve/|domino set|
 |[sunarleravom](elarin.md#L2924)|/su.naɾ.le.ˈɾa.vom/|project budget|
 |[surenaltilesha](elarin.md#L2834)|/su.ɾe.nal.ti.ˈle.ʃa/|emergency service|
 |[tekamo](elarin.md#L1422)|/te.ˈka.mo/|loan|
@@ -4415,16 +7469,21 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[thanotul](elarin.md#L1405)|/θa.ˈno.tul/|postage|
 |[thashoni](elarin.md#L1411)|/θa.ˈʃo.ni/|cash|
 |[thashonirushelim](elarin.md#L2894)|/θa.ʃo.ni.ɾu.ˈʃe.lim/|cash payment|
+|[thelemotilesha](elarin.md#L9906)|/θe.le.mo.ti.ˈle.ʃa/|laundry service|
 |[theshukshosunil](elarin.md#L5829)|/θe.ʃuk.ʃo.ˈsu.nil/|relief package|
+|[thilorolisheval](elarin.md#L9916)|/θi.lo.ɾo.li.ˈʃe.val/|maintenance fee|
+|[thokonatilesha](elarin.md#L9909)|/θo.ko.na.ti.ˈle.ʃa/|shuttle service|
 |[thoreklutevin](elarin.md#L2820)|/θo.ɾek.lu.ˈte.vin/|tax refund|
 |[thosashe](elarin.md#L1396)|/θo.ˈsa.ʃe/|label|
 |[thukosi](elarin.md#L1414)|/θu.ˈko.si/|total (sum)|
+|[thulakolisheval](elarin.md#L9914)|/θu.la.ko.li.ˈʃe.val/|rental fee|
 |[thumomleravom](elarin.md#L5782)|/θu.mom.le.ˈɾa.vom/|government budget|
 |[tilesha](elarin.md#L1386)|/ti.ˈle.ʃa/|service|
 |[tinellisheval](elarin.md#L2960)|/ti.nel.li.ˈʃe.val/|phone service fee|
 |[tithuva](elarin.md#L1390)|/ti.ˈθu.va/|cart (shopping) · trolley (shopping)|
 |[tumerthukosi](elarin.md#L5775)|/tu.meɾ.θu.ˈko.si/|vote tally|
 |[ustarilisheval](elarin.md#L2803)|/us.ta.ɾi.li.ˈʃe.val/|visa fee|
+|[varokulisheval](elarin.md#L9915)|/va.ɾo.ku.li.ˈʃe.val/|entrance fee|
 |[vaskulkinevum](elarin.md#L2890)|/vas.kul.ki.ˈne.vum/|discount coupon|
 |[vathushenulasho](elarin.md#L2840)|/va.θu.ʃe.nu.ˈla.ʃo/|post office queue|
 |[vathusheshiveso](elarin.md#L2839)|/va.θu.ʃe.ʃi.ˈve.so/|post office counter|
@@ -4541,6 +7600,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 
 |Word|Pronunciation|English|
 |---|---|---|
+|[athiletheminum](elarin.md#L9442)|/a.θi.le.θe.ˈmi.num/|snowboard race|
 |[elilthineru](elarin.md#L5452)|/e.lil.θi.ˈne.ɾu/|expedition team|
 |[emol](elarin.md#L3916)|/ˈe.mol/|arena|
 |[emor](elarin.md#L3938)|/ˈe.moɾ/|wrestling|
@@ -4560,6 +7620,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[kurithol](elarin.md#L2416)|/ku.ˈɾi.θol/|medal|
 |[leselkurithol](elarin.md#L5952)|/le.sel.ku.ˈɾi.θol/|bronze medal|
 |[lisuve](elarin.md#L2438)|/li.ˈsu.ve/|camping|
+|[lokitheminum](elarin.md#L9443)|/lo.ki.θe.ˈmi.num/|bicycle race|
 |[lomute](elarin.md#L2441)|/lo.ˈmu.te/|fishing|
 |[lonathuritavu](elarin.md#L5949)|/lo.na.θu.ɾi.ˈta.vu/|summer tournament|
 |[lunathol](elarin.md#L2436)|/lu.ˈna.θol/|cycling|
@@ -4577,6 +7638,9 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[neshisa](elarin.md#L2421)|/ne.ˈʃi.sa/|whistle (device)|
 |[nilotu](elarin.md#L2424)|/ni.ˈlo.tu/|volleyball|
 |[nituthe](elarin.md#L2415)|/ni.ˈtu.θe/|prize|
+|[nivukokomavem](elarin.md#L8168)|/ni.vu.ko.ko.ˈma.vem/|paraphrasing exercise|
+|[nolonunutire](elarin.md#L8601)|/no.lo.nu.nu.ˈti.ɾe/|knight puzzle|
+|[nukarursimenol](elarin.md#L8267)|/nu.ka.ɾuɾ.si.ˈme.nol/|benchmark score|
 |[nuteka](elarin.md#L2412)|/nu.ˈte.ka/|victory|
 |[nutire](elarin.md#L2430)|/nu.ˈti.ɾe/|puzzle|
 |[olom](elarin.md#L3928)|/ˈo.lom/|league|
@@ -4585,21 +7649,43 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[onil](elarin.md#L3934)|/ˈo.nil/|substitute (player)|
 |[osha](elarin.md#L3931)|/ˈo.ʃa/|penalty (sport)|
 |[oshos](elarin.md#L3933)|/ˈo.ʃos/|striker (soccer)|
+|[ranitirmeshola](elarin.md#L8551)|/ɾa.ni.tiɾ.me.ˈʃo.la/|trampoline competition|
+|[ranitirnarushol](elarin.md#L8549)|/ɾa.ni.tiɾ.na.ˈɾu.ʃol/|trampoline net|
+|[relavimeshola](elarin.md#L8520)|/ɾe.la.vi.me.ˈʃo.la/|yo-yo competition|
+|[rinivalkivamu](elarin.md#L8518)|/ɾi.ni.val.ki.ˈva.mu/|spinning top game|
 |[ritavu](elarin.md#L2407)|/ɾi.ˈta.vu/|tournament|
 |[ritavutulon](elarin.md#L5923)|/ɾi.ta.vu.ˈtu.lon/|tournament final|
 |[rokasi](elarin.md#L2411)|/ɾo.ˈka.si/|goal (sports)|
 |[rokasinarushol](elarin.md#L5940)|/ɾo.ka.si.na.ˈɾu.ʃol/|goal net|
+|[rolothanritavu](elarin.md#L8582)|/ɾo.lo.θan.ɾi.ˈta.vu/|poker tournament|
+|[roloverkivamu](elarin.md#L8308)|/ɾo.lo.veɾ.ki.ˈva.mu/|concentration game|
+|[roloverkomavem](elarin.md#L8307)|/ɾo.lo.veɾ.ko.ˈma.vem/|concentration exercise|
+|[rosikashivare](elarin.md#L8576)|/ɾo.si.ka.ʃi.ˈva.ɾe/|backgammon match|
+|[rosikathemokal](elarin.md#L8575)|/ɾo.si.ka.θe.ˈmo.kal/|backgammon dice|
+|[rovolersimenol](elarin.md#L8644)|/ɾo.vo.leɾ.si.ˈme.nol/|handicap score|
 |[rushitho](elarin.md#L2427)|/ɾu.ˈʃi.θo/|golf|
+|[rutevukivamu](elarin.md#L8126)|/ɾu.te.vu.ki.ˈva.mu/|antonym game|
 |[rutosha](elarin.md#L2417)|/ɾu.ˈto.ʃa/|ball|
 |[saraentoson](elarin.md#L5907)|/sa.ɾa.en.ˈto.son/|ice rink|
+|[senoniritavu](elarin.md#L8573)|/se.no.ni.ɾi.ˈta.vu/|checkers tournament|
+|[senonishivare](elarin.md#L8571)|/se.no.ni.ʃi.ˈva.ɾe/|checkers match|
 |[seshino](elarin.md#L2437)|/se.ˈʃi.no/|hiking|
 |[shivare](elarin.md#L2404)|/ʃi.ˈva.ɾe/|match (sport)|
 |[sholemul](elarin.md#L2440)|/ʃo.ˈle.mul/|skating|
+|[silolerthineru](elarin.md#L8565)|/si.lo.leɾ.θi.ˈne.ɾu/|charades team|
+|[silothonutire](elarin.md#L8604)|/si.lo.θo.nu.ˈti.ɾe/|checkmate puzzle|
 |[simenol](elarin.md#L2410)|/si.ˈme.nol/|score (noun)|
+|[sitanulnutire](elarin.md#L8607)|/si.ta.nul.nu.ˈti.ɾe/|stalemate puzzle|
+|[sonutortheminum](elarin.md#L8527)|/so.nu.toɾ.θe.ˈmi.num/|balloon race|
+|[sorisalnituthe](elarin.md#L8579)|/so.ɾi.sal.ni.ˈtu.θe/|bingo prize|
+|[sorutinkivamu](elarin.md#L8285)|/so.ɾu.tin.ki.ˈva.mu/|simulation game|
+|[sosunikivamu](elarin.md#L8523)|/so.su.ni.ki.ˈva.mu/|marble game|
 |[sulethin](elarin.md#L2422)|/su.ˈle.θin/|soccer|
 |[sulethinolom](elarin.md#L5921)|/su.le.θi.ˈno.lom/|soccer league|
 |[sulethinvenol](elarin.md#L5906)|/su.le.θin.ˈve.nol/|soccer pitch|
 |[sulethinvuvu](elarin.md#L5941)|/su.le.θin.ˈvu.vu/|soccer goalkeeper|
+|[sulituritavu](elarin.md#L8587)|/su.li.tu.ɾi.ˈta.vu/|bridge tournament|
+|[suvivinnutire](elarin.md#L8617)|/su.vi.vin.nu.ˈti.ɾe/|endgame puzzle|
 |[tesi](elarin.md#L3937)|/ˈte.si/|boxing|
 |[tesishivare](elarin.md#L5932)|/te.si.ʃi.ˈva.ɾe/|boxing bout|
 |[tevem](elarin.md#L3925)|/ˈte.vem/|hurdle|
@@ -4613,10 +7699,13 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[thineru](elarin.md#L2405)|/θi.ˈne.ɾu/|team|
 |[thinerumovisu](elarin.md#L5948)|/θi.ne.ɾu.mo.ˈvi.su/|team practice|
 |[thineruvilir](elarin.md#L5919)|/θi.ne.ɾu.ˈvi.liɾ/|team trophy|
+|[thirovetheminum](elarin.md#L9441)|/θi.ɾo.ve.θe.ˈmi.num/|kayak race|
 |[thosi](elarin.md#L3935)|/ˈθo.si/|archery|
 |[thukes](elarin.md#L3940)|/ˈθu.kes/|gymnastics|
+|[timistheminum](elarin.md#L9439)|/ti.mis.θe.ˈmi.num/|sled race|
 |[tisamo](elarin.md#L2439)|/ti.ˈsa.mo/|skiing|
 |[tishis](elarin.md#L3930)|/ˈti.ʃis/|foul (sport)|
+|[titotetheminum](elarin.md#L9438)|/ti.to.te.θe.ˈmi.num/|ski race|
 |[tokar](elarin.md#L3939)|/ˈto.kaɾ/|rowing (sport)|
 |[tokarthineru](elarin.md#L5934)|/to.kaɾ.θi.ˈne.ɾu/|rowing crew|
 |[toson](elarin.md#L3919)|/ˈto.son/|rink|
@@ -4627,6 +7716,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[vathertheminum](elarin.md#L5910)|/va.θeɾ.θe.ˈmi.num/|relay event|
 |[vatherthineru](elarin.md#L5912)|/va.θeɾ.θi.ˈne.ɾu/|relay team|
 |[vathertulin](elarin.md#L5911)|/va.θeɾ.ˈtu.lin/|relay baton|
+|[vathimtheminum](elarin.md#L9440)|/va.θim.θe.ˈmi.num/|canoe race|
 |[venol](elarin.md#L3918)|/ˈve.nol/|pitch (sports field)|
 |[venora](elarin.md#L2409)|/ve.ˈno.ɾa/|round (game)|
 |[vilir](elarin.md#L3927)|/ˈvi.liɾ/|trophy|
@@ -4644,9 +7734,16 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 
 |Word|Pronunciation|English|
 |---|---|---|
+|[amarurelo](elarin.md#L8825)|/a.ma.ɾu.ˈɾe.lo/|mother archetype|
+|[ashorrereru](elarin.md#L8861)|/a.ʃoɾ.ɾe.ˈɾe.ɾu/|wood elf|
+|[ashorsirothan](elarin.md#L8899)|/a.ʃoɾ.si.ˈɾo.θan/|wooden wand|
 |[esarashuson](elarin.md#L5034)|/e.sa.ɾa.ˈʃu.son/|creation myth|
+|[ithumnerinar](elarin.md#L8902)|/i.θum.ne.ˈɾi.naɾ/|royal prophecy|
+|[ithumriroto](elarin.md#L8845)|/i.θum.ɾi.ˈɾo.to/|false king|
 |[kalianosur](elarin.md#L5026)|/ka.li.a.ˈno.suɾ/|animal fable|
+|[kaliaririthan](elarin.md#L8839)|/ka.li.a.ɾi.ˈɾi.θan/|animal trickster|
 |[kashal](elarin.md#L3951)|/ˈka.ʃal/|detective|
+|[kashalsesolu](elarin.md#L8835)|/ka.ʃal.se.ˈso.lu/|detective's sidekick|
 |[kemoroniker](elarin.md#L5060)|/ke.mo.ɾo.ˈni.keɾ/|photo essay|
 |[kenes](elarin.md#L3943)|/ˈke.nes/|hyperbole|
 |[komivunniker](elarin.md#L5062)|/ko.mi.vun.ˈni.keɾ/|literary essay|
@@ -4656,56 +7753,128 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[lenasoses](elarin.md#L5055)|/le.na.ˈso.ses/|reading diary|
 |[lethes](elarin.md#L3957)|/ˈle.θes/|quotation (passage)|
 |[levim](elarin.md#L3948)|/ˈle.vim/|antihero|
+|[liraelnanashil](elarin.md#L8803)|/li.ɾa.el.na.ˈna.ʃil/|story premise|
+|[liraelnareler](elarin.md#L8808)|/li.ɾa.el.na.ˈɾe.leɾ/|story exposition|
+|[liraelnoluvil](elarin.md#L8815)|/li.ɾa.el.no.ˈlu.vil/|story digression|
 |[liraelrilem](elarin.md#L5046)|/li.ɾa.el.ˈɾi.lem/|story villain|
 |[liraelsiton](elarin.md#L5041)|/li.ɾa.el.ˈsi.ton/|story hero|
+|[liraelsoneku](elarin.md#L8830)|/li.ɾa.el.so.ˈne.ku/|story antagonist|
+|[liraelsuritar](elarin.md#L8798)|/li.ɾa.el.su.ˈɾi.taɾ/|story arc|
 |[liralalim](elarin.md#L5956)|/li.ɾa.ˈla.lim/|romantic subplot|
+|[lirarasake](elarin.md#L8883)|/li.ɾa.ɾa.ˈsa.ke/|love spell|
+|[liraratule](elarin.md#L8889)|/li.ɾa.ɾa.ˈtu.le/|love potion|
 |[lishusoloran](elarin.md#L5958)|/li.ʃu.so.ˈlo.ɾan/|film adaptation|
+|[lishusonanashil](elarin.md#L8804)|/li.ʃu.so.na.ˈna.ʃil/|film premise|
+|[lishusorarumon](elarin.md#L8814)|/li.ʃu.so.ɾa.ˈɾu.mon/|cinematic flashforward|
 |[lishusorilem](elarin.md#L5045)|/li.ʃu.so.ˈɾi.lem/|film villain|
+|[lishusosemamon](elarin.md#L8794)|/li.ʃu.so.se.ˈma.mon/|film genre|
 |[lishusositon](elarin.md#L5042)|/li.ʃu.so.ˈsi.ton/|film hero|
+|[lishusosoneku](elarin.md#L8831)|/li.ʃu.so.so.ˈne.ku/|film antagonist|
 |[litethorenar](elarin.md#L5048)|/li.te.θo.ˈɾe.naɾ/|plot twist|
+|[litethoriluvul](elarin.md#L8810)|/li.te.θo.ɾi.ˈlu.vul/|plot resolution|
 |[lomaneniker](elarin.md#L5063)|/lo.ma.ne.ˈni.keɾ/|personal essay|
 |[lonanashal](elarin.md#L5032)|/lo.na.ˈna.ʃal/|village legend|
+|[lonanuroshal](elarin.md#L8841)|/lo.na.nu.ˈɾo.ʃal/|village outcast|
 |[lonasiton](elarin.md#L5044)|/lo.na.ˈsi.ton/|village hero|
 |[lonasutham](elarin.md#L5065)|/lo.na.ˈsu.θam/|village storyteller|
 |[loraennosur](elarin.md#L5028)|/lo.ɾa.en.ˈno.suɾ/|forest fable|
+|[loraenreseshun](elarin.md#L8906)|/lo.ɾa.en.ɾe.ˈse.ʃun/|forest enchantment|
+|[loraensivinal](elarin.md#L8858)|/lo.ɾa.en.si.ˈvi.nal/|forest goblin|
 |[loran](elarin.md#L3954)|/ˈlo.ɾan/|adaptation (story)|
 |[loshateloran](elarin.md#L5959)|/lo.ʃa.te.ˈlo.ɾan/|stage adaptation|
 |[lunshuson](elarin.md#L5036)|/lun.ˈʃu.son/|moon myth|
+|[lushorririthan](elarin.md#L8838)|/lu.ʃoɾ.ɾi.ˈɾi.θan/|fox trickster|
 |[miraiarshuson](elarin.md#L5035)|/mi.ɾai̯.aɾ.ˈʃu.son/|sun myth|
 |[mirasiton](elarin.md#L5043)|/mi.ɾa.ˈsi.ton/|child hero|
 |[mokan](elarin.md#L3953)|/ˈmo.kan/|prequel|
 |[moshus](elarin.md#L3949)|/ˈmo.ʃus/|ghost|
+|[moshusresolul](elarin.md#L8910)|/mo.ʃus.ɾe.ˈso.lul/|ghostly apparition|
+|[murelsemamon](elarin.md#L8795)|/mu.ɾel.se.ˈma.mon/|music genre|
 |[muror](elarin.md#L3941)|/ˈmu.ɾoɾ/|allegory|
+|[nanashil](elarin.md#L6615)|/na.ˈna.ʃil/|premise (story)|
+|[nareler](elarin.md#L6616)|/na.ˈɾe.leɾ/|exposition (story)|
+|[naruvo](elarin.md#L6621)|/na.ˈɾu.vo/|callback (story)|
 |[nashal](elarin.md#L3502)|/ˈna.ʃal/|legend|
+|[navesetelon](elarin.md#L8870)|/na.ve.se.ˈte.lon/|sea witch|
 |[naveshuson](elarin.md#L5038)|/na.ve.ˈʃu.son/|sea myth|
+|[navuse](elarin.md#L6639)|/na.ˈvu.se/|mermaid|
+|[navusenashal](elarin.md#L8878)|/na.vu.se.ˈna.ʃal/|mermaid legend|
 |[nelam](elarin.md#L3534)|/ˈne.lam/|narrate|
 |[nemam](elarin.md#L3506)|/ˈne.mam/|saga|
+|[nerinar](elarin.md#L6647)|/ne.ˈɾi.naɾ/|prophecy|
 |[nerukilshulom](elarin.md#L5049)|/ne.ɾu.kil.ˈʃu.lom/|surprise ending|
+|[nikaruretorun](elarin.md#L8894)|/ni.ka.ɾu.ɾe.ˈto.ɾun/|lucky talisman|
 |[niker](elarin.md#L3532)|/ˈni.keɾ/|essay|
 |[nilevolrushol](elarin.md#L5057)|/ni.le.vol.ˈɾu.ʃol/|childhood memoir|
 |[nilinshulom](elarin.md#L5052)|/ni.lin.ˈʃu.lom/|tragic ending|
+|[nimarasake](elarin.md#L8882)|/ni.ma.ɾa.ˈsa.ke/|sleep spell|
+|[nimaratule](elarin.md#L8888)|/ni.ma.ɾa.ˈtu.le/|sleeping potion|
 |[ninir](elarin.md#L3524)|/ˈni.niɾ/|setting (story)|
 |[niraelshivon](elarin.md#L5068)|/ni.ɾa.el.ˈʃi.von/|illustrated biography|
 |[nisin](elarin.md#L3517)|/ˈni.sin/|climax (story)|
 |[noker](elarin.md#L3508)|/ˈno.keɾ/|narrator|
+|[noluvil](elarin.md#L6619)|/no.ˈlu.vil/|digression|
+|[nomevol](elarin.md#L6638)|/no.ˈme.vol/|wizard|
+|[nomevolsirothan](elarin.md#L8875)|/no.me.vol.si.ˈɾo.θan/|wizard’s wand|
+|[nomuvanaruvo](elarin.md#L8822)|/no.mu.va.na.ˈɾu.vo/|dialogue callback|
+|[noraresolul](elarin.md#L8909)|/no.ɾa.ɾe.ˈso.lul/|nighttime apparition|
+|[nosase](elarin.md#L6630)|/no.ˈsa.se/|fugitive|
 |[nosur](elarin.md#L3504)|/ˈno.suɾ/|fable|
+|[nuremu](elarin.md#L6648)|/nu.ˈɾe.mu/|oracle|
+|[nurinrovure](elarin.md#L8867)|/nu.ɾin.ɾo.ˈvu.ɾe/|bridge troll|
 |[nurivolethes](elarin.md#L5964)|/nu.ɾi.vo.ˈle.θes/|poetry quotation|
+|[nuroshal](elarin.md#L6628)|/nu.ˈɾo.ʃal/|outcast|
+|[nuselososes](elarin.md#L8291)|/nu.se.lo.ˈso.ses/|observation diary|
+|[rarumon](elarin.md#L6618)|/ɾa.ˈɾu.mon/|flashforward|
+|[rasake](elarin.md#L6641)|/ɾa.ˈsa.ke/|spell (magic)|
+|[ratule](elarin.md#L6643)|/ɾa.ˈtu.le/|potion|
+|[relalnuremu](elarin.md#L8903)|/ɾe.lal.nu.ˈɾe.mu/|temple oracle|
 |[relis](elarin.md#L3958)|/ˈɾe.lis/|prose|
 |[renar](elarin.md#L3521)|/ˈɾe.naɾ/|twist (plot)|
 |[renarshulom](elarin.md#L5050)|/ɾe.naɾ.ˈʃu.lom/|twist ending|
 |[renul](elarin.md#L3950)|/ˈɾe.nul/|fairy|
+|[renulsirothan](elarin.md#L8898)|/ɾe.nul.si.ˈɾo.θan/|fairy wand|
+|[rereru](elarin.md#L6634)|/ɾe.ˈɾe.ɾu/|elf (myth)|
+|[reseshun](elarin.md#L6649)|/ɾe.ˈse.ʃun/|enchantment|
+|[resolul](elarin.md#L6650)|/ɾe.ˈso.lul/|apparition|
+|[retorun](elarin.md#L6645)|/ɾe.ˈto.ɾun/|talisman|
+|[retothesirothan](elarin.md#L8529)|/ɾe.to.θe.si.ˈɾo.θan/|bubble wand|
 |[rikol](elarin.md#L3523)|/ˈɾi.kol/|sequel|
 |[rilem](elarin.md#L3511)|/ˈɾi.lem/|villain|
+|[riluvul](elarin.md#L6617)|/ɾi.ˈlu.vul/|resolution (story)|
 |[rinosamrilem](elarin.md#L5047)|/ɾi.no.sam.ˈɾi.lem/|comic book villain|
 |[riren](elarin.md#L3522)|/ˈɾi.ɾen/|flashback|
+|[ririthan](elarin.md#L6627)|/ɾi.ˈɾi.θan/|trickster|
+|[ririthanrurelo](elarin.md#L8826)|/ɾi.ɾi.θan.ɾu.ˈɾe.lo/|trickster archetype|
+|[riroto](elarin.md#L6629)|/ɾi.ˈɾo.to/|impostor|
 |[rishem](elarin.md#L3520)|/ˈɾi.ʃem/|epilogue|
 |[rishun](elarin.md#L3946)|/ˈɾi.ʃun/|cliffhanger|
+|[rokira](elarin.md#L6632)|/ɾo.ˈki.ɾa/|giant (myth)|
+|[rokishen](elarin.md#L6635)|/ɾo.ˈki.ʃen/|dwarf (myth)|
+|[ronerar](elarin.md#L6620)|/ɾo.ˈne.ɾaɾ/|revelation|
 |[rosher](elarin.md#L3515)|/ˈɾo.ʃeɾ/|conflict (story)|
+|[rosherriluvul](elarin.md#L8809)|/ɾo.ʃeɾ.ɾi.ˈlu.vul/|resolution of a story conflict|
 |[roshulilsuter](elarin.md#L5960)|/ɾo.ʃu.lil.ˈsu.teɾ/|trilogy of novels|
+|[rovure](elarin.md#L6636)|/ɾo.ˈvu.ɾe/|troll (myth)|
+|[rumuvunoker](elarin.md#L8413)|/ɾu.mu.vu.ˈno.keɾ/|audiobook narrator|
+|[runekol](elarin.md#L6642)|/ɾu.ˈne.kol/|curse (magic)|
+|[rurave](elarin.md#L6626)|/ɾu.ˈɾa.ve/|accomplice|
+|[rurelo](elarin.md#L6622)|/ɾu.ˈɾe.lo/|archetype|
 |[rushol](elarin.md#L3529)|/ˈɾu.ʃol/|memoir|
+|[sairsenelo](elarin.md#L8852)|/sai̯ɾ.se.ˈne.lo/|fire dragon|
+|[saluko](elarin.md#L6644)|/sa.ˈlu.ko/|amulet|
 |[sanainashal](elarin.md#L5031)|/sa.nai̯.ˈna.ʃal/|lake legend|
 |[sanil](elarin.md#L3519)|/ˈsa.nil/|prologue|
+|[saniso](elarin.md#L6614)|/sa.ˈni.so/|backstory|
+|[saraenrokira](elarin.md#L8857)|/sa.ɾa.en.ɾo.ˈki.ɾa/|ice giant|
+|[sarolun](elarin.md#L6623)|/sa.ˈɾo.lun/|stereotype|
+|[sekaki](elarin.md#L6640)|/se.ˈka.ki/|unicorn|
+|[sekakinashal](elarin.md#L8881)|/se.ka.ki.ˈna.ʃal/|unicorn legend|
+|[semamon](elarin.md#L6612)|/se.ˈma.mon/|genre|
+|[senelo](elarin.md#L6631)|/se.ˈne.lo/|dragon|
 |[serinosur](elarin.md#L5027)|/se.ɾi.ˈno.suɾ/|bird fable|
+|[sesolu](elarin.md#L6625)|/se.ˈso.lu/|sidekick|
+|[setelon](elarin.md#L6637)|/se.ˈte.lon/|witch|
 |[setil](elarin.md#L3527)|/ˈse.til/|fantasy (genre)|
 |[shamos](elarin.md#L3512)|/ˈʃa.mos/|protagonist|
 |[shatel](elarin.md#L3533)|/ˈʃa.tel/|anecdote|
@@ -4720,36 +7889,60 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[shulom](elarin.md#L3518)|/ˈʃu.lom/|ending (story)|
 |[shumir](elarin.md#L3516)|/ˈʃu.miɾ/|suspense|
 |[shuson](elarin.md#L3503)|/ˈʃu.son/|myth|
+|[silukonnoluvil](elarin.md#L8816)|/si.lu.kon.no.ˈlu.vil/|comic digression|
+|[silukonsesolu](elarin.md#L8834)|/si.lu.kon.se.ˈso.lu/|comic sidekick|
 |[silukonshulom](elarin.md#L5051)|/si.lu.kon.ˈʃu.lom/|comic ending|
 |[siransutham](elarin.md#L5064)|/si.ɾan.ˈsu.θam/|street storyteller|
+|[sirothan](elarin.md#L6646)|/si.ˈɾo.θan/|wand (magic)|
 |[sisim](elarin.md#L3944)|/ˈsi.sim/|personification (literature)|
 |[sisur](elarin.md#L3960)|/ˈsi.suɾ/|epigraph|
 |[sithas](elarin.md#L3525)|/ˈsi.θas/|perspective (narrative)|
 |[siton](elarin.md#L3510)|/ˈsi.ton/|hero|
 |[sitonnashal](elarin.md#L5033)|/si.ton.ˈna.ʃal/|heroic legend|
 |[sitonnemam](elarin.md#L5040)|/si.ton.ˈne.mam/|heroic saga|
+|[sitonrurelo](elarin.md#L8824)|/si.ton.ɾu.ˈɾe.lo/|hero archetype|
+|[sitonsesolu](elarin.md#L8833)|/si.ton.se.ˈso.lu/|hero's sidekick|
+|[sivinal](elarin.md#L6633)|/si.ˈvi.nal/|goblin|
 |[solshuson](elarin.md#L5037)|/sol.ˈʃu.son/|star myth|
 |[somum](elarin.md#L3956)|/ˈso.mum/|pseudonym|
+|[soneku](elarin.md#L6624)|/so.ˈne.ku/|antagonist|
 |[soranemam](elarin.md#L5039)|/so.ɾa.ˈne.mam/|family saga|
+|[soranuroshal](elarin.md#L8842)|/so.ɾa.nu.ˈɾo.ʃal/|family outcast|
+|[soraronerar](elarin.md#L8819)|/so.ɾa.ɾo.ˈne.ɾaɾ/|family revelation|
+|[sorarunekol](elarin.md#L8885)|/so.ɾa.ɾu.ˈne.kol/|family curse|
 |[sorarushol](elarin.md#L5059)|/so.ɾa.ˈɾu.ʃol/|family memoir|
+|[sorasaniso](elarin.md#L8801)|/so.ɾa.sa.ˈni.so/|family backstory|
+|[sorasarolun](elarin.md#L8828)|/so.ɾa.sa.ˈɾo.lun/|family stereotype|
 |[sorashatel](elarin.md#L5066)|/so.ɾa.ˈʃa.tel/|family anecdote|
 |[sorasuter](elarin.md#L5962)|/so.ɾa.ˈsu.teɾ/|family saga in three parts|
 |[soses](elarin.md#L3531)|/ˈso.ses/|diary|
 |[soshur](elarin.md#L3526)|/ˈso.ʃuɾ/|mystery (genre)|
 |[sotelilnashal](elarin.md#L5029)|/so.te.lil.ˈna.ʃal/|urban legend|
+|[suritar](elarin.md#L6613)|/su.ˈɾi.taɾ/|narrative arc|
 |[suter](elarin.md#L3955)|/ˈsu.teɾ/|trilogy|
 |[sutham](elarin.md#L3509)|/ˈsu.θam/|storyteller|
 |[talan](elarin.md#L3945)|/ˈta.lan/|foreshadowing|
+|[taluarretorun](elarin.md#L8896)|/ta.lu.aɾ.ɾe.ˈto.ɾun/|stone talisman|
 |[taman](elarin.md#L3959)|/ˈta.man/|soliloquy|
+|[tamolesaluko](elarin.md#L8891)|/ta.mo.le.sa.ˈlu.ko/|protective amulet|
 |[tavim](elarin.md#L3952)|/ˈta.vim/|novella|
+|[tekashusarolun](elarin.md#L8827)|/te.ka.ʃu.sa.ˈɾo.lun/|age stereotype|
 |[teraennashal](elarin.md#L5030)|/te.ɾa.en.ˈna.ʃal/|mountain legend|
+|[teraenrokira](elarin.md#L8855)|/te.ɾa.en.ɾo.ˈki.ɾa/|mountain giant|
+|[teraenrokishen](elarin.md#L8864)|/te.ɾa.en.ɾo.ˈki.ʃen/|mountain dwarf|
+|[tethonalsaniso](elarin.md#L8800)|/te.θo.nal.sa.ˈni.so/|character backstory|
+|[tethonalsuritar](elarin.md#L8797)|/te.θo.nal.su.ˈɾi.taɾ/|character arc|
 |[thimakelshivon](elarin.md#L5069)|/θi.ma.kel.ˈʃi.von/|artist biography|
+|[thunarimrarumon](elarin.md#L8813)|/θu.na.ɾim.ɾa.ˈɾu.mon/|dream flashforward|
 |[thunarimsoses](elarin.md#L5054)|/θu.na.ɾim.ˈso.ses/|dream diary|
+|[tithokemrurave](elarin.md#L8836)|/ti.θo.kem.ɾu.ˈɾa.ve/|secret accomplice|
 |[turon](elarin.md#L3942)|/ˈtu.ɾon/|allusion|
 |[vatironsisur](elarin.md#L5963)|/va.ti.ɾon.ˈsi.suɾ/|chapter epigraph|
+|[velsennoluvil](elarin.md#L8817)|/vel.sen.no.ˈlu.vil/|historical digression|
 |[votesalniker](elarin.md#L5061)|/vo.te.sal.ˈni.keɾ/|travel essay|
 |[votesalrushol](elarin.md#L5058)|/vo.te.sal.ˈɾu.ʃol/|travel memoir|
 |[votesalsoses](elarin.md#L5053)|/vo.te.sal.ˈso.ses/|travel diary|
+|[vushisaluko](elarin.md#L8893)|/vu.ʃi.sa.ˈlu.ko/|gold amulet|
 
 ## Technology
 
@@ -4783,8 +7976,10 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[osos](elarin.md#L3895)|/ˈo.sos/|generator (electric)|
 |[renaivethan](elarin.md#L5884)|/ɾe.nai̯.ˈve.θan/|computer keyboard|
 |[renaivotum](elarin.md#L5868)|/ɾe.nai̯.ˈvo.tum/|computer chip|
+|[reresenvethan](elarin.md#L8730)|/ɾe.ɾe.sen.ˈve.θan/|emoji keyboard|
 |[retamitevim](elarin.md#L5866)|/ɾe.ta.mi.ˈte.vim/|temperature sensor|
 |[rushetitheshos](elarin.md#L5870)|/ɾu.ʃe.ti.ˈθe.ʃos/|rescue drone|
+|[ruvuretulan](elarin.md#L8691)|/ɾu.vu.ɾe.ˈtu.lan/|fax machine|
 |[shesokultothak](elarin.md#L5869)|/ʃe.so.kul.ˈto.θak/|industrial robot|
 |[sirameme](elarin.md#L5886)|/si.ɾa.ˈme.me/|mail server|
 |[surenaivitak](elarin.md#L5872)|/su.ɾe.nai̯.ˈvi.tak/|weather satellite|
@@ -4834,14 +8029,17 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[mirnatun](elarin.md#L4907)|/miɾ.ˈna.tun/|lighting cue|
 |[murelnatun](elarin.md#L4908)|/mu.ɾel.ˈna.tun/|musical cue|
 |[nalisshetel](elarin.md#L4896)|/na.lis.ˈʃe.tel/|dance costume|
+|[nanorinshetel](elarin.md#L8511)|/na.no.ɾin.ˈʃe.tel/|teddy bear costume|
 |[natun](elarin.md#L3466)|/ˈna.tun/|cue (performance)|
 |[nelom](elarin.md#L3460)|/ˈne.lom/|mask (costume)|
 |[neman](elarin.md#L3457)|/ˈne.man/|understudy|
 |[nevil](elarin.md#L3451)|/ˈne.vil/|musical (play)|
 |[nilin](elarin.md#L3447)|/ˈni.lin/|tragedy|
 |[nishinroshan](elarin.md#L5298)|/ni.ʃin.ˈɾo.ʃan/|gesture of affection|
+|[nomevolshetel](elarin.md#L8874)|/no.me.vol.ˈʃe.tel/|wizard costume|
 |[nonos](elarin.md#L3459)|/ˈno.nos/|disguise (noun)|
 |[noror](elarin.md#L3449)|/ˈno.ɾoɾ/|satire|
+|[nosasenonos](elarin.md#L8851)|/no.sa.se.ˈno.nos/|fugitive's disguise|
 |[nothonnelom](elarin.md#L4897)|/no.θon.ˈne.lom/|carnival mask|
 |[notor](elarin.md#L3463)|/ˈno.toɾ/|prop (theater)|
 |[renur](elarin.md#L3450)|/ˈɾe.nuɾ/|parody|
@@ -4852,12 +8050,14 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[revumrikar](elarin.md#L4901)|/ɾe.vum.ˈɾi.kaɾ/|clown wig|
 |[revumshetel](elarin.md#L4894)|/ɾe.vum.ˈʃe.tel/|clown costume|
 |[rikar](elarin.md#L3461)|/ˈɾi.kaɾ/|wig|
+|[rirotonelom](elarin.md#L8846)|/ɾi.ɾo.to.ˈne.lom/|impostor's mask|
 |[riton](elarin.md#L3443)|/ˈɾi.ton/|puppet|
 |[rokul](elarin.md#L3455)|/ˈɾo.kul/|role (theater)|
 |[ronun](elarin.md#L3462)|/ˈɾo.nun/|makeup (cosmetics)|
 |[roshan](elarin.md#L3467)|/ˈɾo.ʃan/|gesture (noun)|
 |[rothar](elarin.md#L3435)|/ˈɾo.θaɾ/|tango|
 |[rotharshatis](elarin.md#L4919)|/ɾo.θaɾ.ˈʃa.tis/|tango step|
+|[ruraverokul](elarin.md#L8837)|/ɾu.ɾa.ve.ˈɾo.kul/|accomplice role|
 |[ruthim](elarin.md#L3442)|/ˈɾu.θim/|mime (performer)|
 |[shanam](elarin.md#L3464)|/ˈʃa.nam/|backdrop|
 |[shanar](elarin.md#L3453)|/ˈʃa.naɾ/|script (drama)|
@@ -4896,6 +8096,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[kutharon](elarin.md#L1093)|/ku.ˈθa.ɾon/|midnight|
 |[larinsoran](elarin.md#L1192)|/la.ɾin.ˈso.ɾan/|school year|
 |[larun](elarin.md#L350)|/ˈla.ɾun/|month|
+|[letunmeshuva](elarin.md#L9604)|/le.tun.me.ˈʃu.va/|flood season|
 |[lonathu](elarin.md#L1098)|/lo.ˈna.θu/|summer|
 |[lorin](elarin.md#L362)|/ˈlo.ɾin/|late|
 |[loshami](elarin.md#L1092)|/lo.ˈʃa.mi/|afternoon|
@@ -4904,14 +8105,20 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[meshuva](elarin.md#L1096)|/me.ˈʃu.va/|season|
 |[mikal](elarin.md#L361)|/ˈmi.kal/|early|
 |[miranai](elarin.md#L358)|/mi.ˈɾa.nai̯/|sunset|
+|[miraunmeshuva](elarin.md#L9606)|/mi.ɾa.un.me.ˈʃu.va/|storm season|
 |[nalen](elarin.md#L370)|/ˈna.len/|already|
 |[neni](elarin.md#L365)|/ˈne.ni/|never|
+|[nirilatenar](elarin.md#L8639)|/ni.ɾi.la.ˈte.naɾ/|turn timer|
 |[nokalinvelir](elarin.md#L2845)|/no.ka.lin.ˈve.liɾ/|delivery date|
+|[nukoshurvelir](elarin.md#L8659)|/nu.ko.ʃuɾ.ˈve.liɾ/|dispatch date|
+|[nuneravelir](elarin.md#L8665)|/nu.ne.ɾa.ˈve.liɾ/|press release date|
+|[oroshimeshuva](elarin.md#L9603)|/o.ɾo.ʃi.me.ˈʃu.va/|hurricane season|
 |[otaruvelir](elarin.md#L1976)|/o.ta.ɾu.ˈve.liɾ/|contract date|
 |[resuki](elarin.md#L1100)|/ɾe.ˈsu.ki/|winter|
 |[runevoltenar](elarin.md#L5428)|/ɾu.ne.vol.ˈte.naɾ/|tide clock|
 |[rushika](elarin.md#L1095)|/ɾu.ˈʃi.ka/|holiday|
 |[sairal](elarin.md#L363)|/ˈsai̯.ɾal/|soon|
+|[sairmeshuva](elarin.md#L9605)|/sai̯ɾ.me.ˈʃu.va/|wildfire season|
 |[saren](elarin.md#L353)|/ˈsa.ɾen/|minute|
 |[selan](elarin.md#L357)|/ˈse.lan/|dawn|
 |[sial](elarin.md#L366)|/ˈsi.al/|always|
@@ -4921,6 +8128,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[sorarushika](elarin.md#L1846)|/so.ɾa.ɾu.ˈʃi.ka/|family holiday|
 |[soteliltenar](elarin.md#L5575)|/so.te.lil.ˈte.naɾ/|town clock|
 |[sul](elarin.md#L348)|/sul/|day|
+|[suvumevelir](elarin.md#L8419)|/su.vu.me.ˈve.liɾ/|reprint date|
 |[tamushil](elarin.md#L1101)|/ta.ˈmu.ʃil/|century|
 |[tarentenar](elarin.md#L1103)|/ta.ɾen.ˈte.naɾ/|wall clock|
 |[tela](elarin.md#L372)|/ˈte.la/|before|
@@ -4932,7 +8140,9 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[tilan](elarin.md#L354)|/ˈti.lan/|second (time)|
 |[tinalvelir](elarin.md#L1246)|/ti.nal.ˈve.liɾ/|meeting date|
 |[tirael](elarin.md#L352)|/ti.ˈɾa.el/|hour|
+|[tiraenmeshuva](elarin.md#L9607)|/ti.ɾa.en.me.ˈʃu.va/|rainy season|
 |[tirenai](elarin.md#L367)|/ti.ˈɾe.nai̯/|often|
+|[tosimameshuva](elarin.md#L9602)|/to.si.ma.me.ˈʃu.va/|monsoon season|
 |[ukethil](elarin.md#L1097)|/u.ˈke.θil/|spring (season)|
 |[vairaen](elarin.md#L364)|/vai̯.ˈɾa.en/|later|
 |[velaen](elarin.md#L368)|/ve.ˈla.en/|sometimes|
@@ -4959,6 +8169,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[marthoru](elarin.md#L5560)|/maɾ.ˈθo.ɾu/|market stall|
 |[milutithim](elarin.md#L5549)|/mi.lu.ˈti.θim/|tree-lined avenue|
 |[navetothes](elarin.md#L5551)|/na.ve.ˈto.θes/|seaside promenade|
+|[nomevolteten](elarin.md#L8873)|/no.me.vol.ˈte.ten/|wizard's tower|
 |[nurinvoshor](elarin.md#L5541)|/nu.ɾin.ˈvo.ʃoɾ/|bridge arch|
 |[nutholiteten](elarin.md#L5535)|/nu.θo.li.ˈte.ten/|watchtower|
 |[nuvartovur](elarin.md#L5542)|/nu.vaɾ.ˈto.vuɾ/|marble column|
@@ -5065,6 +8276,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[setikokukim](elarin.md#L5977)|/se.ti.ko.ˈku.kim/|jacket lining|
 |[shiromannemen](elarin.md#L6001)|/ʃi.ɾo.man.ˈne.men/|bench clamp|
 |[shiromantorol](elarin.md#L5590)|/ʃi.ɾo.man.ˈto.ɾol/|bench vise|
+|[sinelorlosim](elarin.md#L8961)|/si.ne.loɾ.ˈlo.sim/|enamel pin|
 |[sisun](elarin.md#L3974)|/ˈsi.sun/|thimble|
 |[somakikokul](elarin.md#L5982)|/so.ma.ki.ˈko.kul/|belt buckle|
 |[sosim](elarin.md#L3976)|/ˈso.sim/|spool|
@@ -5164,6 +8376,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[selel](elarin.md#L3629)|/ˈse.lel/|toast (tribute)|
 |[shemutonirur](elarin.md#L5228)|/ʃe.mu.to.ˈni.ɾuɾ/|candlelight procession|
 |[shemutosakim](elarin.md#L5247)|/ʃe.mu.to.ˈsa.kim/|candlelight vigil|
+|[shesunonekis](elarin.md#L7944)|/ʃe.su.no.ˈne.kis/|wedding banquet|
 |[shesunonimun](elarin.md#L5259)|/ʃe.su.no.ˈni.mun/|wedding blessing|
 |[shesunonirur](elarin.md#L5226)|/ʃe.su.no.ˈni.ɾuɾ/|wedding procession|
 |[shesunonorus](elarin.md#L5234)|/ʃe.su.no.ˈno.ɾus/|wedding feast|
@@ -5190,6 +8403,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[terathinnimun](elarin.md#L5260)|/te.ɾa.θin.ˈni.mun/|birth blessing|
 |[tetalnirur](elarin.md#L5837)|/te.tal.ˈni.ɾuɾ/|torchlight procession|
 |[thothalrokun](elarin.md#L5747)|/θo.θal.ˈɾo.kun/|peace parade|
+|[tusarenekis](elarin.md#L7945)|/tu.sa.ɾe.ˈne.kis/|anniversary banquet|
 |[ulimrokun](elarin.md#L5712)|/u.lim.ˈɾo.kun/|military parade|
 |[ulimrukur](elarin.md#L5711)|/u.lim.ˈɾu.kuɾ/|army banner|
 |[vesisimor](elarin.md#L5272)|/ve.si.ˈsi.moɾ/|leaf wreath|
@@ -5204,27 +8418,38 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[ashoralkivo](elarin.md#L4178)|/a.ʃo.ɾal.ˈki.vo/|wooden gate|
 |[ashornurin](elarin.md#L4142)|/a.ʃoɾ.ˈnu.ɾin/|wooden bridge|
 |[aveshitenai](elarin.md#L2977)|/a.ve.ʃi.ˈte.nai̯/|site map|
+|[ekemrelai](elarin.md#L9612)|/e.kem.ˈɾe.lai̯/|radar station|
+|[elilromusil](elarin.md#L9308)|/e.lil.ɾo.ˈmu.sil/|expedition tent|
 |[elilshikuva](elarin.md#L5490)|/e.lil.ʃi.ˈku.va/|expedition camp|
 |[eliltukano](elarin.md#L5451)|/e.lil.tu.ˈka.no/|expedition route|
 |[emakshikuva](elarin.md#L5737)|/e.mak.ʃi.ˈku.va/|refugee camp|
+|[emimonoka](elarin.md#L9796)|/e.mi.mo.ˈno.ka/|commuter bus|
+|[emimotavin](elarin.md#L9791)|/e.mi.mo.ˈta.vin/|commuter train|
+|[emimotukano](elarin.md#L9778)|/e.mi.mo.tu.ˈka.no/|commuter route|
 |[emurin](elarin.md#L571)|/e.ˈmu.ɾin/|reception desk|
 |[enushi](elarin.md#L955)|/e.ˈnu.ʃi/|traffic light|
+|[ethatutenai](elarin.md#L9099)|/e.θa.tu.ˈte.nai̯/|trailhead map|
 |[evorlusavem](elarin.md#L5437)|/e.voɾ.lu.ˈsa.vem/|cargo warehouse|
+|[evorshithokul](elarin.md#L9804)|/e.voɾ.ʃi.ˈθo.kul/|loading ramp|
 |[evutashelim](elarin.md#L5692)|/e.vu.ta.ˈʃe.lim/|provincial capital|
 |[evuveshal](elarin.md#L5693)|/e.vu.ˈve.ʃal/|provincial border|
 |[ilokmothikal](elarin.md#L5894)|/i.lok.mo.ˈθi.kal/|rocket engine|
+|[isasulirenai](elarin.md#L9765)|/i.sa.su.li.ˈɾe.nai̯/|minibus ticket|
+|[isasulokesh](elarin.md#L9781)|/i.sa.su.ˈlo.keʃ/|minibus seat|
 |[ishanu](elarin.md#L951)|/i.ˈʃa.nu/|parking lot|
 |[ishomtukano](elarin.md#L5485)|/i.ʃom.tu.ˈka.no/|route to the summit|
 |[isla](elarin.md#L294)|/ˈis.la/|island|
 |[islakothani](elarin.md#L5420)|/is.la.ko.ˈθa.ni/|island harbor|
 |[islalona](elarin.md#L5525)|/is.la.ˈlo.na/|island village|
 |[isumtukano](elarin.md#L5913)|/i.sum.tu.ˈka.no/|marathon route|
+|[kalalurakon](elarin.md#L9787)|/ka.la.lu.ˈɾa.kon/|turn lane|
 |[kalen](elarin.md#L297)|/ˈka.len/|beach|
 |[karaserai](elarin.md#L1940)|/ka.ɾa.ˈse.ɾai̯/|butcher shop|
 |[karoserai](elarin.md#L810)|/ka.ɾo.ˈse.ɾai̯/|clothing store|
 |[kasheli](elarin.md#L945)|/ka.ˈʃe.li/|wheel|
 |[kasothu](elarin.md#L1549)|/ka.ˈso.θu/|distance|
 |[kathetu](elarin.md#L2499)|/ka.ˈθe.tu/|tour|
+|[kathetunoka](elarin.md#L9795)|/ka.θe.tu.ˈno.ka/|tour bus|
 |[kathivo](elarin.md#L959)|/ka.ˈθi.vo/|departure|
 |[kavanalkivo](elarin.md#L4482)|/ka.va.nal.ˈki.vo/|iron gate|
 |[kaviserai](elarin.md#L815)|/ka.vi.ˈse.ɾai̯/|coffee shop|
@@ -5254,12 +8479,14 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[koshem](elarin.md#L570)|/ˈko.ʃem/|reservation · booking|
 |[kothani](elarin.md#L964)|/ko.ˈθa.ni/|harbor|
 |[kothanimuleshol](elarin.md#L5568)|/ko.θa.ni.mu.ˈle.ʃol/|harbor district|
+|[kothanitenai](elarin.md#L9094)|/ko.θa.ni.ˈte.nai̯/|harbor map|
 |[kothanivaroku](elarin.md#L5419)|/ko.θa.ni.va.ˈɾo.ku/|harbor entrance|
 |[kovena](elarin.md#L564)|/ko.ˈve.na/|luggage · baggage|
 |[kukelthetira](elarin.md#L5599)|/ku.kel.θe.ˈti.ɾa/|leatherworking shop|
 |[kulosin](elarin.md#L1534)|/ku.ˈlo.sin/|attic|
 |[kushanlokesh](elarin.md#L2634)|/ku.ʃan.ˈlo.keʃ/|toilet seat|
 |[kustel](elarin.md#L552)|/ˈkus.tel/|taxi|
+|[kustellurakon](elarin.md#L9786)|/kus.tel.lu.ˈɾa.kon/|taxi lane|
 |[kustelrelai](elarin.md#L1893)|/kus.tel.ˈɾe.lai̯/|taxi stand|
 |[kuvamothikal](elarin.md#L5858)|/ku.va.mo.ˈθi.kal/|steam engine|
 |[lakeshun](elarin.md#L1523)|/la.ˈke.ʃun/|police station|
@@ -5271,6 +8498,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[larinmuneko](elarin.md#L1195)|/la.ɾin.mu.ˈne.ko/|school library|
 |[larinnoka](elarin.md#L770)|/la.ɾin.ˈno.ka/|school bus|
 |[larintenai](elarin.md#L1913)|/la.ɾin.ˈte.nai̯/|school map|
+|[larinurin](elarin.md#L9417)|/la.ɾi.ˈnu.ɾin/|footbridge|
 |[larinvesholim](elarin.md#L2932)|/la.ɾin.ve.ˈʃo.lim/|school hallway|
 |[larinviloku](elarin.md#L1194)|/la.ɾin.vi.ˈlo.ku/|school timetable|
 |[larvaroku](elarin.md#L1107)|/laɾ.va.ˈɾo.ku/|house entrance|
@@ -5283,6 +8511,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[lemaserai](elarin.md#L807)|/le.ma.ˈse.ɾai̯/|pharmacy|
 |[lesiram](elarin.md#L2497)|/le.ˈsi.ɾam/|cabin (hut)|
 |[lethalkasheli](elarin.md#L5593)|/le.θal.ka.ˈʃe.li/|potter's wheel|
+|[letunlareso](elarin.md#L9616)|/le.tun.la.ˈɾe.so/|flood shelter|
 |[likolisla](elarin.md#L4185)|/li.ko.ˈlis.la/|marsh island|
 |[limuvan](elarin.md#L1553)|/li.ˈmu.van/|ride (noun)|
 |[linonloraen](elarin.md#L4005)|/li.non.lo.ˈɾa.en/|cedar forest|
@@ -5293,21 +8522,28 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[lirenai](elarin.md#L299)|/li.ˈɾe.nai̯/|ticket|
 |[liriserai](elarin.md#L1941)|/li.ɾi.ˈse.ɾai̯/|cake shop|
 |[lishanulkalen](elarin.md#L4179)|/li.ʃa.nul.ˈka.len/|sandy beach|
+|[litashenrelai](elarin.md#L9774)|/li.ta.ʃen.ˈɾe.lai̯/|charging station|
 |[lithato](elarin.md#L1535)|/li.ˈθa.to/|porch|
 |[litokuserai](elarin.md#L2992)|/li.to.ku.ˈse.ɾai̯/|app store|
 |[lokesh](elarin.md#L566)|/ˈlo.keʃ/|seat|
 |[lokeshkoshem](elarin.md#L2772)|/lo.keʃ.ˈko.ʃem/|seat reservation|
 |[loki](elarin.md#L290)|/ˈlo.ki/|bicycle|
 |[lokiishanu](elarin.md#L1896)|/lo.ki.i.ˈʃa.nu/|bicycle parking area|
+|[lokikasheli](elarin.md#L9217)|/lo.ki.ka.ˈʃe.li/|bicycle wheel|
+|[lokikustel](elarin.md#L9799)|/lo.ki.ˈkus.tel/|bicycle taxi|
 |[lokilurakon](elarin.md#L2791)|/lo.ki.lu.ˈɾa.kon/|bike lane|
 |[lokinurin](elarin.md#L1188)|/lo.ki.ˈnu.ɾin/|bicycle bridge|
+|[lokiotharan](elarin.md#L9221)|/lo.ki.o.ˈθa.ɾan/|bicycle brake|
 |[lokiserai](elarin.md#L1942)|/lo.ki.ˈse.ɾai̯/|bicycle shop|
 |[lokishenoru](elarin.md#L1895)|/lo.ki.ʃe.ˈno.ɾu/|bicycle tire|
+|[lokithevino](elarin.md#L9802)|/lo.ki.θe.ˈvi.no/|bicycle parking space|
 |[lokitikamu](elarin.md#L1861)|/lo.ki.ti.ˈka.mu/|bicycle helmet|
+|[lokitukano](elarin.md#L9170)|/lo.ki.tu.ˈka.no/|cycling route|
 |[lomutekothani](elarin.md#L5421)|/lo.mu.te.ko.ˈθa.ni/|fishing harbor|
 |[lona](elarin.md#L276)|/ˈlo.na/|village|
 |[lonaesenuva](elarin.md#L1862)|/lo.na.e.se.ˈnu.va/|flower garden|
 |[lonaeserai](elarin.md#L812)|/lo.na.e.ˈse.ɾai̯/|flower shop|
+|[lonatenai](elarin.md#L9098)|/lo.na.ˈte.nai̯/|village map|
 |[lonathutovashil](elarin.md#L4886)|/lo.na.θu.to.ˈva.ʃil/|summer theater|
 |[lonatovashil](elarin.md#L4887)|/lo.na.to.ˈva.ʃil/|village theater|
 |[loraen](elarin.md#L296)|/lo.ˈɾa.en/|forest|
@@ -5327,6 +8563,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[marthuseran](elarin.md#L5569)|/maɾ.θu.ˈse.ɾan/|market square|
 |[mashilun](elarin.md#L2482)|/ma.ˈʃi.lun/|hometown|
 |[mashurol](elarin.md#L1515)|/ma.ˈʃu.ɾol/|kiosk|
+|[matiotharan](elarin.md#L9222)|/ma.ti.o.ˈθa.ɾan/|handbrake|
 |[matithon](elarin.md#L1555)|/ma.ˈti.θon/|steering wheel|
 |[maveron](elarin.md#L1512)|/ma.ˈve.ɾon/|laundromat · launderette|
 |[mavoshem](elarin.md#L2493)|/ma.ˈvo.ʃem/|backpack|
@@ -5338,22 +8575,30 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[meriil](elarin.md#L303)|/me.ˈɾi.il/|west|
 |[meshirisla](elarin.md#L4154)|/me.ʃi.ˈɾis.la/|coral island|
 |[mesoku](elarin.md#L943)|/me.ˈso.ku/|motorcycle|
+|[mesokukustel](elarin.md#L9798)|/me.so.ku.ˈkus.tel/|motorcycle taxi|
+|[mesokuthevino](elarin.md#L9801)|/me.so.ku.θe.ˈvi.no/|motorcycle parking space|
 |[metutha](elarin.md#L1527)|/me.ˈtu.θa/|neighborhood · neighbourhood|
 |[metuthatenai](elarin.md#L2851)|/me.tu.θa.ˈte.nai̯/|neighborhood map|
 |[mevorinurin](elarin.md#L5488)|/me.vo.ɾi.ˈnu.ɾin/|rope bridge|
 |[mikorel](elarin.md#L1541)|/mi.ˈko.ɾel/|track (rail)|
+|[miraunlareso](elarin.md#L9614)|/mi.ɾa.un.la.ˈɾe.so/|storm shelter|
 |[miren](elarin.md#L282)|/ˈmi.ɾen/|hospital|
 |[mishokun](elarin.md#L958)|/mi.ˈʃo.kun/|passenger|
+|[mishokuntavin](elarin.md#L9792)|/mi.ʃo.kun.ˈta.vin/|passenger train|
 |[mishurkalen](elarin.md#L4180)|/mi.ʃuɾ.ˈka.len/|pebble beach|
+|[mokivalarin](elarin.md#L9447)|/mo.ki.va.ˈla.ɾin/|climbing school|
+|[mokivatikamu](elarin.md#L9327)|/mo.ki.va.ti.ˈka.mu/|climbing helmet|
 |[mokuti](elarin.md#L2496)|/mo.ˈku.ti/|campfire|
 |[mothikal](elarin.md#L947)|/mo.ˈθi.kal/|engine|
 |[muleshol](elarin.md#L1528)|/mu.ˈle.ʃol/|district|
+|[mulesholtenai](elarin.md#L9093)|/mu.le.ʃol.ˈte.nai̯/|district map|
 |[muneko](elarin.md#L581)|/mu.ˈne.ko/|library|
 |[munekoviloku](elarin.md#L2849)|/mu.ne.ko.vi.ˈlo.ku/|library schedule|
 |[muthunsenuva](elarin.md#L4563)|/mu.θun.se.ˈnu.va/|rose garden|
 |[nai](elarin.md#L307)|/nai̯/|here|
 |[nalan](elarin.md#L309)|/ˈna.lan/|inside|
 |[namuro](elarin.md#L562)|/na.ˈmu.ɾo/|passport|
+|[nativulokesh](elarin.md#L8545)|/na.ti.vu.ˈlo.keʃ/|swing seat|
 |[natothi](elarin.md#L1546)|/na.ˈto.θi/|detour|
 |[navalirenai](elarin.md#L765)|/na.va.li.ˈɾe.nai̯/|boat ticket|
 |[nave](elarin.md#L291)|/ˈna.ve/|sea|
@@ -5363,6 +8608,8 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[neravu](elarin.md#L2488)|/ne.ˈɾa.vu/|club (nightlife)|
 |[nesi](elarin.md#L301)|/ˈne.si/|south|
 |[nevuthasenuva](elarin.md#L5806)|/ne.vu.θa.se.ˈnu.va/|community garden|
+|[nimamuserai](elarin.md#L8505)|/ni.ma.mu.ˈse.ɾai̯/|toy shop|
+|[nimiminsenuva](elarin.md#L8920)|/ni.mi.min.se.ˈnu.va/|miniature garden|
 |[nisale](elarin.md#L1525)|/ni.ˈsa.le/|daycare center|
 |[nisaserai](elarin.md#L811)|/ni.sa.ˈse.ɾai̯/|shoe store|
 |[nisula](elarin.md#L1538)|/ni.ˈsu.la/|ferry|
@@ -5391,9 +8638,12 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[nurin](elarin.md#L279)|/ˈnu.ɾin/|bridge|
 |[nusosha](elarin.md#L1559)|/nu.ˈso.ʃa/|horn (vehicle)|
 |[nuthevivokita](elarin.md#L1914)|/nu.θe.vi.vo.ˈki.ta/|garbage truck|
+|[oroniserai](elarin.md#L9921)|/o.ɾo.ni.ˈse.ɾai̯/|locksmith shop|
+|[oroshaserai](elarin.md#L9917)|/o.ɾo.ʃa.ˈse.ɾai̯/|barbershop|
 |[orshena](elarin.md#L966)|/oɾ.ˈʃe.na/|playground|
 |[oshan](elarin.md#L568)|/ˈo.ʃan/|delay|
 |[oshita](elarin.md#L575)|/o.ˈʃi.ta/|exit|
+|[oshitashithokul](elarin.md#L9806)|/o.ʃi.ta.ʃi.ˈθo.kul/|exit ramp|
 |[otharan](elarin.md#L949)|/o.ˈθa.ɾan/|brake (vehicle)|
 |[othumin](elarin.md#L970)|/o.ˈθu.min/|pool (swimming)|
 |[ovaresh](elarin.md#L559)|/o.ˈva.ɾeʃ/|sidewalk · pavement (pedestrian)|
@@ -5401,14 +8651,18 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[rala](elarin.md#L310)|/ˈɾa.la/|outside|
 |[ramuko](elarin.md#L567)|/ɾa.ˈmu.ko/|destination|
 |[ranserai](elarin.md#L809)|/ɾan.ˈse.ɾai̯/|bakery|
+|[rasesonlokesh](elarin.md#L8541)|/ɾa.se.son.ˈlo.keʃ/|seesaw seat|
 |[ravuto](elarin.md#L572)|/ɾa.ˈvu.to/|elevator · lift (elevator)|
 |[relai](elarin.md#L280)|/ˈɾe.lai̯/|station|
 |[relaithuseran](elarin.md#L5570)|/ɾe.lai̯.θu.ˈse.ɾan/|station square|
 |[renaeltukano](elarin.md#L5519)|/ɾe.na.el.tu.ˈka.no/|return route|
 |[renaiserai](elarin.md#L2957)|/ɾe.nai̯.ˈse.ɾai̯/|computer store|
+|[rererulona](elarin.md#L8863)|/ɾe.ɾe.ɾu.ˈlo.na/|elf village|
 |[resutho](elarin.md#L1522)|/ɾe.ˈsu.θo/|town hall|
 |[rilushu](elarin.md#L971)|/ɾi.ˈlu.ʃu/|stadium|
+|[rimishavaroku](elarin.md#L8557)|/ɾi.mi.ʃa.va.ˈɾo.ku/|maze entrance|
 |[rinlarin](elarin.md#L2947)|/ɾin.ˈla.ɾin/|language school|
+|[risevomserai](elarin.md#L9918)|/ɾi.se.vom.ˈse.ɾai̯/|tailor shop|
 |[rishosum](elarin.md#L2491)|/ɾi.ˈʃo.sum/|aquarium|
 |[ritoka](elarin.md#L557)|/ɾi.ˈto.ka/|corner|
 |[ritontovashil](elarin.md#L4884)|/ɾi.ton.to.ˈva.ʃil/|puppet theater|
@@ -5416,15 +8670,19 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[rumikolsenuva](elarin.md#L4562)|/ɾu.mi.kol.se.ˈnu.va/|mint garden|
 |[runami](elarin.md#L1513)|/ɾu.ˈna.mi/|supermarket|
 |[rushelsenuva](elarin.md#L4564)|/ɾu.ʃel.se.ˈnu.va/|berry garden|
+|[rushetirelai](elarin.md#L9613)|/ɾu.ʃe.ti.ˈɾe.lai̯/|rescue station|
+|[rushetiromusil](elarin.md#L9307)|/ɾu.ʃe.ti.ɾo.ˈmu.sil/|rescue tent|
 |[sairvokita](elarin.md#L2832)|/sai̯ɾ.vo.ˈki.ta/|fire engine|
 |[salen](elarin.md#L304)|/ˈsa.len/|near|
 |[sanai](elarin.md#L293)|/ˈsa.nai̯/|lake|
 |[sanaiisla](elarin.md#L4138)|/sa.nai̯.ˈis.la/|lake island|
+|[savirunserai](elarin.md#L9919)|/sa.vi.ɾun.ˈse.ɾai̯/|repair shop|
 |[selaiar](elarin.md#L285)|/se.ˈlai̯.aɾ/|park|
 |[selaiartenai](elarin.md#L1923)|/se.lai̯.aɾ.ˈte.nai̯/|park map|
 |[selaiarvaroku](elarin.md#L1226)|/se.lai̯.aɾ.va.ˈɾo.ku/|park entrance|
 |[selathi](elarin.md#L1547)|/se.ˈla.θi/|roundabout|
 |[semuno](elarin.md#L960)|/se.ˈmu.no/|transfer (transit)|
+|[senashonlirenai](elarin.md#L8554)|/se.na.ʃon.li.ˈɾe.nai̯/|carousel ticket|
 |[senuva](elarin.md#L965)|/se.ˈnu.va/|garden|
 |[senuvaalkivo](elarin.md#L1767)|/se.nu.va.al.ˈki.vo/|garden gate|
 |[serael](elarin.md#L315)|/se.ˈɾa.el/|in front of|
@@ -5441,6 +8699,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[shesokulvaroku](elarin.md#L2931)|/ʃe.so.kul.va.ˈɾo.ku/|factory entrance|
 |[shikuva](elarin.md#L963)|/ʃi.ˈku.va/|campsite|
 |[shiluthe](elarin.md#L1560)|/ʃi.ˈlu.θe/|accident|
+|[shineralvokita](elarin.md#L9924)|/ʃi.ne.ɾal.vo.ˈki.ta/|moving truck|
 |[shisema](elarin.md#L1543)|/ʃi.ˈse.ma/|toll|
 |[shithokul](elarin.md#L1544)|/ʃi.ˈθo.kul/|ramp|
 |[shitusam](elarin.md#L1554)|/ʃi.ˈtu.sam/|seat belt|
@@ -5475,6 +8734,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[soraltukovi](elarin.md#L2920)|/so.ɾal.tu.ˈko.vi/|office building|
 |[soralvaroku](elarin.md#L2919)|/so.ɾal.va.ˈɾo.ku/|office entrance|
 |[soralviloku](elarin.md#L1964)|/so.ɾal.vi.ˈlo.ku/|office hours|
+|[soraromusil](elarin.md#L9306)|/so.ɾa.ɾo.ˈmu.sil/|family tent|
 |[soravotesal](elarin.md#L2671)|/so.ɾa.vo.ˈte.sal/|family trip|
 |[sorekuvokita](elarin.md#L2830)|/so.ɾe.ku.vo.ˈki.ta/|recycling truck|
 |[sorevi](elarin.md#L2494)|/so.ˈɾe.vi/|compass|
@@ -5483,6 +8743,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[sukaro](elarin.md#L578)|/su.ˈka.ɾo/|bank (financial)|
 |[sunarviloku](elarin.md#L1967)|/su.naɾ.vi.ˈlo.ku/|project schedule|
 |[sunimthuniso](elarin.md#L4697)|/su.nim.θu.ˈni.so/|organ pedal|
+|[surenairelai](elarin.md#L9611)|/su.ɾe.nai̯.ˈɾe.lai̯/|weather station|
 |[surenallareso](elarin.md#L2833)|/su.ɾe.nal.la.ˈɾe.so/|emergency shelter|
 |[surenaloshita](elarin.md#L1230)|/su.ɾe.na.lo.ˈʃi.ta/|emergency exit|
 |[takelon](elarin.md#L1556)|/ta.ˈke.lon/|trunk (car) · boot (car)|
@@ -5492,6 +8753,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[taluarnurin](elarin.md#L4141)|/ta.lu.aɾ.ˈnu.ɾin/|stone bridge|
 |[tanevi](elarin.md#L1558)|/ta.ˈne.vi/|windshield · windscreen|
 |[tashelim](elarin.md#L2484)|/ta.ˈʃe.lim/|capital (city)|
+|[tatethatenai](elarin.md#L9089)|/ta.te.θa.ˈte.nai̯/|contour map|
 |[tavin](elarin.md#L287)|/ˈta.vin/|train|
 |[tavinkathivo](elarin.md#L1885)|/ta.vin.ka.ˈθi.vo/|train departure|
 |[tavinkoshem](elarin.md#L1883)|/ta.vin.ˈko.ʃem/|train reservation|
@@ -5506,16 +8768,21 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[tavinventuro](elarin.md#L1882)|/ta.vin.ven.ˈtu.ɾo/|train platform|
 |[tavinviloku](elarin.md#L1179)|/ta.vin.vi.ˈlo.ku/|train timetable|
 |[tavisenuva](elarin.md#L4565)|/ta.vi.se.ˈnu.va/|tea garden|
+|[tavushishithokul](elarin.md#L9803)|/ta.vu.ʃi.ʃi.ˈθo.kul/|wheelchair ramp|
 |[teliserai](elarin.md#L808)|/te.li.ˈse.ɾai̯/|bookshop|
 |[temuro](elarin.md#L576)|/te.ˈmu.ɾo/|restaurant|
 |[temurokoshem](elarin.md#L1949)|/te.mu.ɾo.ˈko.ʃem/|restaurant reservation|
 |[tenai](elarin.md#L298)|/ˈte.nai̯/|map|
 |[teraen](elarin.md#L295)|/te.ˈɾa.en/|mountain|
 |[teraenlareso](elarin.md#L5532)|/te.ɾa.en.la.ˈɾe.so/|mountain shelter|
+|[teraenromusil](elarin.md#L9309)|/te.ɾa.en.ɾo.ˈmu.sil/|mountain tent|
 |[teraensanai](elarin.md#L1138)|/te.ɾa.en.ˈsa.nai̯/|mountain lake|
 |[teraikesithu](elarin.md#L2971)|/te.ɾai̯.ke.ˈsi.θu/|internet speed|
 |[teraiserai](elarin.md#L1946)|/te.ɾai̯.ˈse.ɾai̯/|online store|
+|[tesethevokita](elarin.md#L9922)|/te.se.θe.vo.ˈki.ta/|tow truck|
 |[tetikthetira](elarin.md#L5396)|/te.tik.θe.ˈti.ɾa/|ship repair shop|
+|[thakashokasheli](elarin.md#L9218)|/θa.ka.ʃo.ka.ˈʃe.li/|trailer wheel|
+|[thakashootharan](elarin.md#L9224)|/θa.ka.ʃo.o.ˈθa.ɾan/|trailer brake|
 |[tharakalkivo](elarin.md#L5677)|/θa.ɾa.kal.ˈki.vo/|fortress gate|
 |[tharuniviloku](elarin.md#L2940)|/θa.ɾu.ni.vi.ˈlo.ku/|exam schedule|
 |[thekulo](elarin.md#L1516)|/θe.ˈku.lo/|salon (hair)|
@@ -5523,46 +8790,77 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[thevino](elarin.md#L1542)|/θe.ˈvi.no/|parking space|
 |[thikalvaroku](elarin.md#L5513)|/θi.kal.va.ˈɾo.ku/|hostel entrance|
 |[thikosisla](elarin.md#L5389)|/θi.ko.ˈsis.la/|island of wrecks|
+|[thirominurin](elarin.md#L9416)|/θi.ɾo.mi.ˈnu.ɾin/|pontoon bridge|
+|[thirovetikamu](elarin.md#L9329)|/θi.ɾo.ve.ti.ˈka.mu/|kayaking helmet|
+|[thishusamlarin](elarin.md#L9445)|/θi.ʃu.sam.ˈla.ɾin/|sailing school|
 |[thisiltukano](elarin.md#L5457)|/θi.sil.tu.ˈka.no/|caravan route|
+|[thokonalirenai](elarin.md#L9761)|/θo.ko.na.li.ˈɾe.nai̯/|shuttle ticket|
+|[thokonanoka](elarin.md#L9794)|/θo.ko.na.ˈno.ka/|shuttle bus|
+|[thokonatukano](elarin.md#L9775)|/θo.ko.na.tu.ˈka.no/|shuttle route|
+|[tholorulirenai](elarin.md#L9763)|/θo.lo.ɾu.li.ˈɾe.nai̯/|funicular ticket|
+|[tholorurelai](elarin.md#L9772)|/θo.lo.ɾu.ˈɾe.lai̯/|funicular station|
 |[thorertukano](elarin.md#L5518)|/θo.ɾeɾ.tu.ˈka.no/|merchant route|
 |[thoriktenai](elarin.md#L5679)|/θo.ɾik.ˈte.nai̯/|map of the kingdom|
 |[thoshalnurin](elarin.md#L5644)|/θo.ʃal.ˈnu.ɾin/|steel bridge|
 |[thosiku](elarin.md#L952)|/θo.ˈsi.ku/|highway|
+|[thosikushithokul](elarin.md#L9805)|/θo.si.ku.ʃi.ˈθo.kul/|highway ramp|
+|[thosikutenai](elarin.md#L9096)|/θo.si.ku.ˈte.nai̯/|highway map|
 |[thothartenai](elarin.md#L5524)|/θo.θaɾ.ˈte.nai̯/|map of the mainland|
+|[thovumelurakon](elarin.md#L9788)|/θo.vu.me.lu.ˈɾa.kon/|carpool lane|
+|[thovumetukano](elarin.md#L9779)|/θo.vu.me.tu.ˈka.no/|carpool route|
 |[thukeslarin](elarin.md#L5935)|/θu.kes.ˈla.ɾin/|gymnastics school|
 |[thumomtukovi](elarin.md#L5780)|/θu.mom.tu.ˈko.vi/|government building|
 |[thunel](elarin.md#L556)|/ˈθu.nel/|tunnel|
 |[thunelvaroku](elarin.md#L5529)|/θu.nel.va.ˈɾo.ku/|tunnel entrance|
 |[thuniso](elarin.md#L1557)|/θu.ˈni.so/|pedal|
+|[thunisootharan](elarin.md#L9223)|/θu.ni.so.o.ˈθa.ɾan/|pedal brake|
 |[thuraka](elarin.md#L956)|/θu.ˈɾa.ka/|crosswalk|
 |[thuriltenai](elarin.md#L5384)|/θu.ɾil.ˈte.nai̯/|voyage chart|
 |[thuseran](elarin.md#L1529)|/θu.ˈse.ɾan/|square (town)|
 |[thusholi](elarin.md#L2489)|/θu.ˈʃo.li/|bar (drinks)|
+|[thusuvitenai](elarin.md#L9090)|/θu.su.vi.ˈte.nai̯/|grid map|
 |[tikamu](elarin.md#L950)|/ti.ˈka.mu/|helmet|
 |[tinalviloku](elarin.md#L2928)|/ti.nal.vi.ˈlo.ku/|meeting schedule|
 |[tinelserai](elarin.md#L1943)|/ti.nel.ˈse.ɾai̯/|phone shop|
+|[tirakustel](elarin.md#L9797)|/ti.ɾa.ˈkus.tel/|water taxi|
+|[tiravokita](elarin.md#L9923)|/ti.ɾa.vo.ˈki.ta/|water truck|
+|[tisetitukano](elarin.md#L9171)|/ti.se.ti.tu.ˈka.no/|trekking route|
+|[tisunalirenai](elarin.md#L9764)|/ti.su.na.li.ˈɾe.nai̯/|coach ticket|
+|[tisunalokesh](elarin.md#L9780)|/ti.su.na.ˈlo.keʃ/|coach seat|
+|[tisunarelai](elarin.md#L9773)|/ti.su.na.ˈɾe.lai̯/|coach station|
+|[tisunatukano](elarin.md#L9777)|/ti.su.na.tu.ˈka.no/|coach route|
 |[titheso](elarin.md#L1530)|/ti.ˈθe.so/|alley|
+|[titotelarin](elarin.md#L9444)|/ti.to.te.ˈla.ɾin/|ski school|
+|[titotetikamu](elarin.md#L9328)|/ti.to.te.ti.ˈka.mu/|ski helmet|
+|[tivalolareso](elarin.md#L9615)|/ti.va.lo.la.ˈɾe.so/|tornado shelter|
+|[tivikatenai](elarin.md#L9092)|/ti.vi.ka.ˈte.nai̯/|boundary map|
 |[tivuson](elarin.md#L2490)|/ti.ˈvu.son/|zoo|
 |[toiur](elarin.md#L308)|/to.ˈi.uɾ/|there|
 |[tokinul](elarin.md#L2485)|/to.ˈki.nul/|region|
 |[toliralkivo](elarin.md#L5408)|/to.li.ɾal.ˈki.vo/|sluice gate|
 |[torael](elarin.md#L306)|/to.ˈɾa.el/|straight ahead|
 |[torel](elarin.md#L277)|/ˈto.ɾel/|country|
+|[tosuneserai](elarin.md#L9920)|/to.su.ne.ˈse.ɾai̯/|dry cleaning shop|
 |[totimlarin](elarin.md#L5785)|/to.tim.ˈla.ɾin/|law school|
 |[tovashil](elarin.md#L967)|/to.ˈva.ʃil/|theater|
 |[tovashillirenai](elarin.md#L1857)|/to.va.ʃil.li.ˈɾe.nai̯/|theater ticket|
 |[tukano](elarin.md#L560)|/tu.ˈka.no/|route|
+|[tukanotenai](elarin.md#L9095)|/tu.ka.no.ˈte.nai̯/|route map|
+|[tukasotenai](elarin.md#L9091)|/tu.ka.so.ˈte.nai̯/|elevation map|
 |[tukovi](elarin.md#L1531)|/tu.ˈko.vi/|building|
 |[turan](elarin.md#L284)|/ˈtu.ɾan/|hotel|
 |[tuvikvaroku](elarin.md#L5526)|/tu.vik.va.ˈɾo.ku/|canyon entrance|
 |[ulimshikuva](elarin.md#L5714)|/u.lim.ʃi.ˈku.va/|army camp|
 |[ulimvokita](elarin.md#L5715)|/u.lim.vo.ˈki.ta/|army truck|
 |[urikel](elarin.md#L565)|/u.ˈɾi.kel/|suitcase|
+|[usamulokesh](elarin.md#L9782)|/u.sa.mu.ˈlo.keʃ/|sleeper berth|
+|[ushurakasheli](elarin.md#L9219)|/u.ʃu.ɾa.ka.ˈʃe.li/|tricycle wheel|
 |[ustari](elarin.md#L563)|/us.ˈta.ɾi/|visa (travel)|
 |[uvorkasheli](elarin.md#L5459)|/u.voɾ.ka.ˈʃe.li/|wagon wheel|
 |[valin](elarin.md#L275)|/ˈva.lin/|city|
 |[valinalkivo](elarin.md#L5566)|/va.li.nal.ˈki.vo/|city gate|
 |[valinkethan](elarin.md#L5576)|/va.lin.ˈke.θan/|city museum|
+|[valinnoka](elarin.md#L9793)|/va.lin.ˈno.ka/|city bus|
 |[valinselaiar](elarin.md#L1921)|/va.lin.se.ˈlai̯.aɾ/|city park|
 |[valintenai](elarin.md#L768)|/va.lin.ˈte.nai̯/|city map|
 |[valoshin](elarin.md#L948)|/va.ˈlo.ʃin/|fuel|
@@ -5574,6 +8872,8 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[varintenai](elarin.md#L1887)|/va.ɾin.ˈte.nai̯/|airport map|
 |[varite](elarin.md#L1539)|/va.ˈɾi.te/|scooter|
 |[varoku](elarin.md#L574)|/va.ˈɾo.ku/|entrance|
+|[varokushithokul](elarin.md#L9807)|/va.ɾo.ku.ʃi.ˈθo.kul/|entrance ramp|
+|[vashenularin](elarin.md#L9446)|/va.ʃe.nu.ˈla.ɾin/|swimming school|
 |[vasi](elarin.md#L300)|/ˈva.si/|north|
 |[vathushe](elarin.md#L1511)|/va.ˈθu.ʃe/|post office|
 |[venashi](elarin.md#L969)|/ve.ˈna.ʃi/|gym|
@@ -5582,6 +8882,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[veriishanu](elarin.md#L1897)|/ve.ɾi.i.ˈʃa.nu/|car park|
 |[verimothikal](elarin.md#L1898)|/ve.ɾi.mo.ˈθi.kal/|car engine|
 |[verishenoru](elarin.md#L2795)|/ve.ɾi.ʃe.ˈno.ɾu/|car tire|
+|[verithevino](elarin.md#L9800)|/ve.ɾi.θe.ˈvi.no/|car parking space|
 |[veshal](elarin.md#L561)|/ˈve.ʃal/|border|
 |[vesholim](elarin.md#L1533)|/ve.ˈʃo.lim/|hallway · corridor|
 |[vetharalkivo](elarin.md#L5665)|/ve.θa.ɾal.ˈki.vo/|palace gate|
@@ -5591,11 +8892,17 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[vethilom](elarin.md#L1545)|/ve.ˈθi.lom/|curb (street) · kerb|
 |[viloku](elarin.md#L569)|/vi.ˈlo.ku/|schedule · timetable|
 |[vinotu](elarin.md#L1520)|/vi.ˈno.tu/|courthouse|
+|[viveshelirenai](elarin.md#L9762)|/vi.ve.ʃe.li.ˈɾe.nai̯/|monorail ticket|
+|[vivesherelai](elarin.md#L9771)|/vi.ve.ʃe.ˈɾe.lai̯/|monorail station|
 |[vokita](elarin.md#L944)|/vo.ˈki.ta/|truck|
 |[vokurthunel](elarin.md#L5632)|/vo.kuɾ.ˈθu.nel/|mine tunnel|
 |[vokurvaroku](elarin.md#L5631)|/vo.kuɾ.va.ˈɾo.ku/|mine entrance|
+|[vomeshulirenai](elarin.md#L9766)|/vo.me.ʃu.li.ˈɾe.nai̯/|trolleybus ticket|
+|[vomeshutukano](elarin.md#L9776)|/vo.me.ʃu.tu.ˈka.no/|trolleybus route|
+|[vorevotukano](elarin.md#L9169)|/vo.ɾe.vo.tu.ˈka.no/|hiking route|
 |[voshil](elarin.md#L579)|/ˈvo.ʃil/|pharmacy · drugstore|
 |[vosikamloraen](elarin.md#L4186)|/vo.si.kam.lo.ˈɾa.en/|coastal forest|
+|[vosikamtenai](elarin.md#L9097)|/vo.si.kam.ˈte.nai̯/|coastal map|
 |[votesal](elarin.md#L1551)|/vo.ˈte.sal/|journey · trip (journey)|
 |[vothintenai](elarin.md#L5707)|/vo.θin.ˈte.nai̯/|battle map|
 |[voveskasheli](elarin.md#L5597)|/vo.ves.ka.ˈʃe.li/|spinning wheel|
@@ -5607,62 +8914,607 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 
 |Word|Pronunciation|English|
 |---|---|---|
+|[ashornemokol](elarin.md#L8926)|/a.ʃoɾ.ne.ˈmo.kol/|wooden figurine|
+|[ashornonene](elarin.md#L8931)|/a.ʃoɾ.no.ˈne.ne/|wood assemblage|
 |[ashorrithir](elarin.md#L5192)|/a.ʃoɾ.ˈɾi.θiɾ/|wood carving|
 |[ashorsivam](elarin.md#L5189)|/a.ʃoɾ.ˈsi.vam/|woodcut print|
 |[ashorsokon](elarin.md#L5151)|/a.ʃoɾ.ˈso.kon/|wooden frame|
+|[ashorsonashir](elarin.md#L8913)|/a.ʃoɾ.so.ˈna.ʃiɾ/|wooden triptych|
+|[athikosirenun](elarin.md#L8929)|/a.θi.ko.si.ˈɾe.nun/|video installation|
+|[kalianemokol](elarin.md#L8925)|/ka.li.a.ne.ˈmo.kol/|animal figurine|
+|[kanasevamer](elarin.md#L8959)|/ka.na.se.ˈva.meɾ/|wax batik|
+|[kemoronoleti](elarin.md#L8915)|/ke.mo.ɾo.no.ˈle.ti/|photographic diptych|
 |[kemoroshevir](elarin.md#L5187)|/ke.mo.ɾo.ˈʃe.viɾ/|photomontage|
 |[kemorosokon](elarin.md#L5150)|/ke.mo.ɾo.ˈso.kon/|photo frame|
 |[keshironishor](elarin.md#L5183)|/ke.ʃi.ɾo.ˈni.ʃoɾ/|glass mosaic|
+|[keshirorasikur](elarin.md#L8944)|/ke.ʃi.ɾo.ɾa.ˈsi.kuɾ/|glass etching|
+|[kethannivasa](elarin.md#L8933)|/ke.θan.ni.ˈva.sa/|museum diorama|
 |[kisunarithir](elarin.md#L5194)|/ki.su.na.ˈɾi.θiɾ/|bone carving|
+|[kumonemokol](elarin.md#L8924)|/ku.mo.ne.ˈmo.kol/|clay figurine|
 |[lanainether](elarin.md#L5147)|/la.nai̯.ˈne.θeɾ/|color palette|
+|[lanainevuvi](elarin.md#L8975)|/la.nai̯.ne.ˈvu.vi/|color saturation|
+|[lanaisaliver](elarin.md#L8982)|/la.nai̯.sa.ˈli.veɾ/|color composition|
+|[lanaisasare](elarin.md#L8945)|/la.nai̯.sa.ˈsa.ɾe/|color lithograph|
+|[lanaisikomel](elarin.md#L8978)|/la.nai̯.si.ˈko.mel/|color contrast|
+|[larnuvina](elarin.md#L8937)|/laɾ.nu.ˈvi.na/|scale model of a house|
+|[leselrinolul](elarin.md#L8922)|/le.sel.ɾi.ˈno.lul/|bronze bust|
+|[lonaesulevi](elarin.md#L8985)|/lo.na.e.su.ˈle.vi/|floral symmetry|
 |[lonanetim](elarin.md#L5196)|/lo.na.ˈne.tim/|village pottery|
+|[lukimanonene](elarin.md#L8930)|/lu.ki.ma.no.ˈne.ne/|metal assemblage|
+|[lukimanoresil](elarin.md#L8940)|/lu.ki.ma.no.ˈɾe.sil/|metal mobile|
 |[lushinalsivam](elarin.md#L5190)|/lu.ʃi.nal.ˈsi.vam/|art print|
 |[matinetim](elarin.md#L5195)|/ma.ti.ˈne.tim/|handmade pottery|
 |[matisivam](elarin.md#L5191)|/ma.ti.ˈsi.vam/|handprint|
 |[meranishor](elarin.md#L5184)|/me.ɾa.ˈni.ʃoɾ/|floor mosaic|
 |[merasiman](elarin.md#L5208)|/me.ɾa.ˈsi.man/|standing easel|
+|[minarukethol](elarin.md#L8992)|/mi.na.ɾu.ˈke.θol/|facial contour|
 |[minashenos](elarin.md#L5161)|/mi.na.ˈʃe.nos/|facial sketch|
+|[mirsikomel](elarin.md#L8979)|/miɾ.si.ˈko.mel/|light contrast|
+|[mirsirenun](elarin.md#L8927)|/miɾ.si.ˈɾe.nun/|light installation|
+|[namelon](elarin.md#L6670)|/na.ˈme.lon/|lacquer|
+|[nanemrarilol](elarin.md#L8994)|/na.nem.ɾa.ˈɾi.lol/|ink hatching|
+|[nanulusokon](elarin.md#L8329)|/na.nu.lu.ˈso.kon/|chalkboard frame|
 |[nasham](elarin.md#L3575)|/ˈna.ʃam/|pastel (art stick)|
 |[nashun](elarin.md#L3583)|/ˈna.ʃun/|outline (shape)|
+|[naviasaveta](elarin.md#L8973)|/na.vi.a.sa.ˈve.ta/|blue hue|
+|[navithal](elarin.md#L6665)|/na.ˈvi.θal/|origami|
+|[nemokol](elarin.md#L6655)|/ne.ˈmo.kol/|figurine|
 |[nether](elarin.md#L3572)|/ˈne.θeɾ/|palette|
 |[netim](elarin.md#L3590)|/ˈne.tim/|pottery|
+|[nevuvi](elarin.md#L6672)|/ne.ˈvu.vi/|saturation (color)|
+|[nimimin](elarin.md#L6653)|/ni.ˈmi.min/|miniature (art)|
 |[ninur](elarin.md#L3578)|/ˈni.nuɾ/|mural|
+|[niraelsaliver](elarin.md#L8981)|/ni.ɾa.el.sa.ˈli.veɾ/|picture composition|
 |[niraelsokon](elarin.md#L5149)|/ni.ɾa.el.ˈso.kon/|picture frame|
 |[nirom](elarin.md#L3585)|/ˈni.ɾom/|perspective (drawing)|
 |[nishor](elarin.md#L3580)|/ˈni.ʃoɾ/|mosaic|
+|[nivasa](elarin.md#L6658)|/ni.ˈva.sa/|diorama|
+|[noleti](elarin.md#L6652)|/no.ˈle.ti/|diptych|
+|[noletisokon](elarin.md#L8916)|/no.le.ti.ˈso.kon/|diptych frame|
+|[nonene](elarin.md#L6657)|/no.ˈne.ne/|assemblage (art)|
+|[noresil](elarin.md#L6660)|/no.ˈɾe.sil/|mobile (sculpture)|
+|[norianamelon](elarin.md#L8970)|/no.ɾi.a.na.ˈme.lon/|black lacquer|
+|[noshirsonashir](elarin.md#L8914)|/no.ʃiɾ.so.ˈna.ʃiɾ/|altarpiece in three panels|
+|[nosunal](elarin.md#L6679)|/no.ˈsu.nal/|foreground|
 |[notem](elarin.md#L3589)|/ˈno.tem/|ceramic|
 |[nuvar](elarin.md#L3594)|/ˈnu.vaɾ/|marble (stone)|
+|[nuvarrinolul](elarin.md#L8921)|/nu.vaɾ.ɾi.ˈno.lul/|marble bust|
+|[nuvina](elarin.md#L6659)|/nu.ˈvi.na/|model (scale replica)|
+|[ranitirsokon](elarin.md#L8550)|/ɾa.ni.tiɾ.ˈso.kon/|trampoline frame|
+|[rarilol](elarin.md#L6678)|/ɾa.ˈɾi.lol/|hatching (drawing)|
+|[rasikur](elarin.md#L6661)|/ɾa.ˈsi.kuɾ/|etching|
+|[rilasaveta](elarin.md#L8972)|/ɾi.la.sa.ˈve.ta/|red hue|
 |[rilen](elarin.md#L3573)|/ˈɾi.len/|pigment|
+|[rinolul](elarin.md#L6654)|/ɾi.ˈno.lul/|bust (sculpture)|
 |[rishon](elarin.md#L3596)|/ˈɾi.ʃon/|embroidery|
+|[risiresokon](elarin.md#L8332)|/ɾi.si.ɾe.ˈso.kon/|whiteboard frame|
 |[ritakenether](elarin.md#L5148)|/ɾi.ta.ke.ˈne.θeɾ/|paint palette|
 |[rithir](elarin.md#L3592)|/ˈɾi.θiɾ/|carving (artwork)|
+|[roruril](elarin.md#L6680)|/ɾo.ˈɾu.ɾil/|background (picture)|
 |[rothis](elarin.md#L3579)|/ˈɾo.θis/|fresco|
+|[rukethol](elarin.md#L6677)|/ɾu.ˈke.θol/|contour|
 |[ruvar](elarin.md#L3587)|/ˈɾu.vaɾ/|engraving|
+|[saliver](elarin.md#L6674)|/sa.ˈli.veɾ/|composition (art)|
+|[salothirinolul](elarin.md#L8923)|/sa.lo.θi.ɾi.ˈno.lul/|portrait bust|
+|[sasare](elarin.md#L6662)|/sa.ˈsa.ɾe/|lithograph|
+|[sasaresivam](elarin.md#L8946)|/sa.sa.ɾe.ˈsi.vam/|lithographic print|
+|[saveta](elarin.md#L6671)|/sa.ˈve.ta/|hue|
 |[seles](elarin.md#L3597)|/ˈse.les/|weaving|
+|[selirarilol](elarin.md#L8995)|/se.li.ɾa.ˈɾi.lol/|pen hatching|
 |[selishenos](elarin.md#L5159)|/se.li.ˈʃe.nos/|pen sketch|
+|[setemi](elarin.md#L6668)|/se.ˈte.mi/|gouache|
+|[sevamer](elarin.md#L6666)|/se.ˈva.meɾ/|batik|
+|[severu](elarin.md#L6669)|/se.ˈve.ɾu/|acrylic paint|
 |[shenam](elarin.md#L3582)|/ˈʃe.nam/|silhouette|
 |[shenos](elarin.md#L3577)|/ˈʃe.nos/|sketch (noun)|
 |[shetelshenos](elarin.md#L5160)|/ʃe.tel.ˈʃe.nos/|costume sketch|
 |[shevir](elarin.md#L3581)|/ˈʃe.viɾ/|collage|
 |[shevos](elarin.md#L3574)|/ˈʃe.vos/|watercolor (paint)|
 |[sholasenishor](elarin.md#L5182)|/ʃo.la.se.ˈni.ʃoɾ/|tile mosaic|
+|[sholasrarilol](elarin.md#L8993)|/ʃo.las.ɾa.ˈɾi.lol/|pencil hatching|
 |[sholasshenos](elarin.md#L5157)|/ʃo.las.ˈʃe.nos/|pencil sketch|
 |[shovus](elarin.md#L3591)|/ˈʃo.vus/|glaze (ceramics)|
 |[shutor](elarin.md#L3595)|/ˈʃu.toɾ/|tapestry|
+|[sikomel](elarin.md#L6673)|/si.ˈko.mel/|contrast (art)|
+|[sikomelshenos](elarin.md#L8980)|/si.ko.mel.ˈʃe.nos/|contrast sketch|
 |[siman](elarin.md#L3571)|/ˈsi.man/|easel|
+|[simirar](elarin.md#L6664)|/si.ˈmi.ɾaɾ/|linocut|
+|[simirarsivam](elarin.md#L8951)|/si.mi.ɾaɾ.ˈsi.vam/|linocut print|
+|[sinelor](elarin.md#L6667)|/si.ˈne.loɾ/|enamel (art)|
+|[siralnoresil](elarin.md#L8939)|/si.ɾal.no.ˈɾe.sil/|paper mobile|
 |[siralshevir](elarin.md#L5186)|/si.ɾal.ˈʃe.viɾ/|paper collage|
+|[siralsorere](elarin.md#L8988)|/si.ɾal.so.ˈɾe.ɾe/|paper texture|
 |[sirar](elarin.md#L3593)|/ˈsi.ɾaɾ/|relief (sculpture)|
+|[sirenun](elarin.md#L6656)|/si.ˈɾe.nun/|installation (art)|
 |[sivam](elarin.md#L3588)|/ˈsi.vam/|print (artwork)|
 |[sokon](elarin.md#L3586)|/ˈso.kon/|frame (picture) · supporting frame (instrument)|
 |[sokun](elarin.md#L3576)|/ˈso.kun/|charcoal (drawing material)|
 |[sokunshenos](elarin.md#L5158)|/so.kun.ˈʃe.nos/|charcoal sketch|
+|[solitirsokon](elarin.md#L8347)|/so.li.tiɾ.ˈso.kon/|abacus frame|
+|[sonashir](elarin.md#L6651)|/so.ˈna.ʃiɾ/|triptych|
+|[soravansikomel](elarin.md#L8091)|/so.ɾa.van.si.ˈko.mel/|phoneme contrast|
+|[sorere](elarin.md#L6676)|/so.ˈɾe.ɾe/|texture (art)|
 |[sothul](elarin.md#L3584)|/ˈso.θul/|shading (art)|
+|[sulevi](elarin.md#L6675)|/su.ˈle.vi/|symmetry|
 |[susham](elarin.md#L3570)|/ˈsu.ʃam/|canvas|
+|[sutusa](elarin.md#L6663)|/su.ˈtu.sa/|screen printing|
+|[sutusasokon](elarin.md#L8949)|/su.tu.sa.ˈso.kon/|screen printing frame|
 |[taluarrithir](elarin.md#L5193)|/ta.lu.aɾ.ˈɾi.θiɾ/|stone carving|
 |[tarennishor](elarin.md#L5185)|/ta.ɾen.ˈni.ʃoɾ/|wall mosaic|
 |[tarenshutor](elarin.md#L5209)|/ta.ɾen.ˈʃu.toɾ/|wall tapestry|
+|[tavinnuvina](elarin.md#L8938)|/ta.vin.nu.ˈvi.na/|model train|
 |[telarsiman](elarin.md#L5207)|/te.laɾ.ˈsi.man/|tabletop easel|
+|[tetiknuvina](elarin.md#L8936)|/te.tik.nu.ˈvi.na/|scale model of a ship|
+|[umekosulevi](elarin.md#L8984)|/u.me.ko.su.ˈle.vi/|mirror symmetry|
 |[venutashevir](elarin.md#L5188)|/ve.nu.ta.ˈʃe.viɾ/|fabric collage|
+|[venutasorere](elarin.md#L8987)|/ve.nu.ta.so.ˈɾe.ɾe/|fabric texture|
+|[virelsirenun](elarin.md#L8928)|/vi.ɾel.si.ˈɾe.nun/|sound installation|
+|[vothinnivasa](elarin.md#L8934)|/vo.θin.ni.ˈva.sa/|battle diorama|
+
+## Walking and cycling
+
+|Word|Pronunciation|English|
+|---|---|---|
+|[aloli](elarin.md#L6725)|/a.ˈlo.li/|descent|
+|[ashushu](elarin.md#L6730)|/a.ˈʃu.ʃu/|rim (wheel)|
+|[eshile](elarin.md#L6734)|/e.ˈʃi.le/|mudguard|
+|[ethatu](elarin.md#L6719)|/e.ˈθa.tu/|trailhead|
+|[evorthakasho](elarin.md#L9210)|/e.voɾ.θa.ˈka.ʃo/|cargo trailer|
+|[evorushura](elarin.md#L9213)|/e.vo.ɾu.ˈʃu.ɾa/|cargo tricycle|
+|[inuthe](elarin.md#L6717)|/i.ˈnu.θe/|causeway|
+|[ishomethatu](elarin.md#L9137)|/i.ʃo.me.ˈθa.tu/|summit trailhead|
+|[ishomthevosha](elarin.md#L9157)|/i.ʃom.θe.ˈvo.ʃa/|summit ascent|
+|[ishomvorevo](elarin.md#L9151)|/i.ʃom.vo.ˈɾe.vo/|summit hike|
+|[kalentinuro](elarin.md#L9112)|/ka.len.ti.ˈnu.ɾo/|beach boardwalk|
+|[kasheliashushu](elarin.md#L9178)|/ka.ʃe.li.a.ˈʃu.ʃu/|wheel rim|
+|[kashelithivote](elarin.md#L9181)|/ka.ʃe.li.θi.ˈvo.te/|wheel hub|
+|[kashelithuvenu](elarin.md#L9177)|/ka.ʃe.li.θu.ˈve.nu/|wheel spoke|
+|[kathetuvaruke](elarin.md#L9216)|/ka.θe.tu.va.ˈɾu.ke/|touring tandem|
+|[kevarethatu](elarin.md#L9134)|/ke.va.ɾe.ˈθa.tu/|trailhead for the ridge|
+|[kevarthekivo](elarin.md#L9118)|/ke.vaɾ.θe.ˈki.vo/|ridge bridleway|
+|[kevarthevosha](elarin.md#L9159)|/ke.vaɾ.θe.ˈvo.ʃa/|ridge ascent|
+|[kevartitavo](elarin.md#L9165)|/ke.vaɾ.ti.ˈta.vo/|ridge traverse|
+|[kevarvorato](elarin.md#L9167)|/ke.vaɾ.vo.ˈɾa.to/|ridge scramble|
+|[kevarvorevo](elarin.md#L9149)|/ke.vaɾ.vo.ˈɾe.vo/|ridge hike|
+|[kilitelena](elarin.md#L9108)|/ki.li.te.ˈle.na/|canalside path|
+|[kinumathekivo](elarin.md#L9117)|/ki.nu.ma.θe.ˈki.vo/|farm bridleway|
+|[kovenathushele](elarin.md#L9196)|/ko.ve.na.θu.ˈʃe.le/|luggage rack|
+|[larintelena](elarin.md#L9111)|/la.ɾin.te.ˈle.na/|path to school|
+|[laritinishe](elarin.md#L9124)|/la.ɾi.ti.ˈni.ʃe/|pedestrian underpass|
+|[larivasoso](elarin.md#L9128)|/la.ɾi.va.ˈso.so/|pedestrian overpass|
+|[lasunoltevive](elarin.md#L9140)|/la.su.nol.te.ˈvi.ve/|waterfall lookout|
+|[lekasomaloli](elarin.md#L9163)|/le.ka.so.ma.ˈlo.li/|descent into the valley|
+|[lekasomtevive](elarin.md#L9141)|/le.ka.som.te.ˈvi.ve/|valley lookout|
+|[likoltinuro](elarin.md#L9113)|/li.kol.ti.ˈnu.ɾo/|marsh boardwalk|
+|[liraentinuro](elarin.md#L9114)|/li.ɾa.en.ti.ˈnu.ɾo/|riverside boardwalk|
+|[lisuvethakasho](elarin.md#L9212)|/li.su.ve.θa.ˈka.ʃo/|camping trailer|
+|[lokiashushu](elarin.md#L9179)|/lo.ki.a.ˈʃu.ʃu/|bicycle rim|
+|[lokieshile](elarin.md#L9188)|/lo.ki.e.ˈʃi.le/|bicycle mudguard|
+|[lokirthukite](elarin.md#L9133)|/lo.kiɾ.θu.ˈki.te/|ford stepping stone|
+|[lokitenose](elarin.md#L9184)|/lo.ki.te.ˈno.se/|bicycle sprocket|
+|[lokithakasho](elarin.md#L9208)|/lo.ki.θa.ˈka.ʃo/|bicycle trailer|
+|[lokitheteke](elarin.md#L9187)|/lo.ki.θe.ˈte.ke/|bicycle crank|
+|[lokithivote](elarin.md#L9182)|/lo.ki.θi.ˈvo.te/|bicycle hub|
+|[lokithushele](elarin.md#L9195)|/lo.ki.θu.ˈʃe.le/|bicycle rack|
+|[lokithushoru](elarin.md#L9193)|/lo.ki.θu.ˈʃo.ɾu/|bicycle kickstand|
+|[lokithuvenu](elarin.md#L9175)|/lo.ki.θu.ˈve.nu/|bicycle spoke|
+|[lokitinishe](elarin.md#L9123)|/lo.ki.ti.ˈni.ʃe/|bicycle underpass|
+|[lokitotushe](elarin.md#L9207)|/lo.ki.to.ˈtu.ʃe/|bicycle odometer|
+|[lokivasoso](elarin.md#L9129)|/lo.ki.va.ˈso.so/|bicycle overpass|
+|[lokivorane](elarin.md#L9201)|/lo.ki.vo.ˈɾa.ne/|bicycle reflector|
+|[lokivoshusa](elarin.md#L9191)|/lo.ki.vo.ˈʃu.sa/|bicycle pannier|
+|[lokivumosu](elarin.md#L9172)|/lo.ki.vu.ˈmo.su/|bicycle handlebar|
+|[lonatelena](elarin.md#L9107)|/lo.na.te.ˈle.na/|village footpath|
+|[loraenethatu](elarin.md#L9136)|/lo.ɾa.e.ne.ˈθa.tu/|forest trailhead|
+|[loraentelena](elarin.md#L9104)|/lo.ɾa.en.te.ˈle.na/|forest footpath|
+|[loraenthekivo](elarin.md#L9116)|/lo.ɾa.en.θe.ˈki.vo/|forest bridleway|
+|[loraenvashamu](elarin.md#L9145)|/lo.ɾa.en.va.ˈʃa.mu/|forest rest area|
+|[loraenvorevo](elarin.md#L9150)|/lo.ɾa.en.vo.ˈɾe.vo/|forest hike|
+|[lumontiseti](elarin.md#L9155)|/lu.mon.ti.ˈse.ti/|glacier trek|
+|[lumontitavo](elarin.md#L9164)|/lu.mon.ti.ˈta.vo/|glacier traverse|
+|[maseshunvashamu](elarin.md#L9144)|/ma.se.ʃun.va.ˈʃa.mu/|picnic rest area|
+|[mesokueshile](elarin.md#L9190)|/me.so.ku.e.ˈʃi.le/|motorcycle mudguard|
+|[mesokuvoshusa](elarin.md#L9192)|/me.so.ku.vo.ˈʃu.sa/|motorcycle pannier|
+|[mesokuvumosu](elarin.md#L9173)|/me.so.ku.vu.ˈmo.su/|motorcycle handlebar|
+|[mevorialoli](elarin.md#L9161)|/me.vo.ɾi.a.ˈlo.li/|rope descent|
+|[miraushura](elarin.md#L9214)|/mi.ɾa.u.ˈʃu.ɾa/|child's tricycle|
+|[mirotinuro](elarin.md#L9115)|/mi.ɾo.ti.ˈnu.ɾo/|dune boardwalk|
+|[natitholthukite](elarin.md#L9132)|/na.ti.θol.θu.ˈki.te/|stream crossing stone|
+|[navathakasho](elarin.md#L9209)|/na.va.θa.ˈka.ʃo/|boat trailer|
+|[norathevosha](elarin.md#L9160)|/no.ɾa.θe.ˈvo.ʃa/|night ascent|
+|[noravorevo](elarin.md#L9148)|/no.ɾa.vo.ˈɾe.vo/|night hike|
+|[resukithevosha](elarin.md#L9158)|/ɾe.su.ki.θe.ˈvo.ʃa/|winter ascent|
+|[resukitiseti](elarin.md#L9156)|/ɾe.su.ki.ti.ˈse.ti/|winter trek|
+|[rilamevusheno](elarin.md#L9120)|/ɾi.la.me.vu.ˈʃe.no/|ladder stile|
+|[runevolinuthe](elarin.md#L9131)|/ɾu.ne.vo.li.ˈnu.θe/|tidal causeway|
+|[sanaiethatu](elarin.md#L9135)|/sa.nai̯.e.ˈθa.tu/|trailhead for the lake|
+|[senuvatelena](elarin.md#L9109)|/se.nu.va.te.ˈle.na/|garden footpath|
+|[serinthushele](elarin.md#L9197)|/se.ɾin.θu.ˈʃe.le/|roof rack|
+|[serovitiseti](elarin.md#L9153)|/se.ɾo.vi.ti.ˈse.ti/|desert trek|
+|[shenoruteneni](elarin.md#L9200)|/ʃe.no.ɾu.te.ˈne.ni/|tire puncture|
+|[shumerimtinishe](elarin.md#L9125)|/ʃu.me.ɾim.ti.ˈni.ʃe/|railway underpass|
+|[shumerimvasoso](elarin.md#L9127)|/ʃu.me.ɾim.va.ˈso.so/|railway overpass|
+|[sivaluvusheno](elarin.md#L9121)|/si.va.lu.vu.ˈʃe.no/|field stile|
+|[sulvorevo](elarin.md#L9147)|/sul.vo.ˈɾe.vo/|day hike|
+|[taluarinuthe](elarin.md#L9130)|/ta.lu.a.ɾi.ˈnu.θe/|stone causeway|
+|[taluarvorato](elarin.md#L9168)|/ta.lu.aɾ.vo.ˈɾa.to/|rock scramble|
+|[taluarvusheno](elarin.md#L9119)|/ta.lu.aɾ.vu.ˈʃe.no/|stone stile|
+|[tamesontelena](elarin.md#L9110)|/ta.me.son.te.ˈle.na/|hill footpath|
+|[telena](elarin.md#L6710)|/te.ˈle.na/|footpath|
+|[teliatenose](elarin.md#L9185)|/te.li.a.te.ˈno.se/|drive sprocket|
+|[teneni](elarin.md#L6738)|/te.ˈne.ni/|puncture|
+|[tenose](elarin.md#L6732)|/te.ˈno.se/|sprocket|
+|[teraentesono](elarin.md#L9122)|/te.ɾa.en.te.ˈso.no/|mountain switchback|
+|[teraentevive](elarin.md#L9139)|/te.ɾa.en.te.ˈvi.ve/|mountain lookout|
+|[teraentiseti](elarin.md#L9154)|/te.ɾa.en.ti.ˈse.ti/|mountain trek|
+|[teraentitavo](elarin.md#L9166)|/te.ɾa.en.ti.ˈta.vo/|mountain traverse|
+|[tesono](elarin.md#L6714)|/te.ˈso.no/|switchback (road)|
+|[tesuvatelena](elarin.md#L9106)|/te.su.va.te.ˈle.na/|clifftop path|
+|[tesuvatevive](elarin.md#L9138)|/te.su.va.te.ˈvi.ve/|cliff lookout|
+|[tevive](elarin.md#L6720)|/te.ˈvi.ve/|lookout (viewpoint)|
+|[thakasho](elarin.md#L6741)|/θa.ˈka.ʃo/|trailer (vehicle)|
+|[thakashoeshile](elarin.md#L9189)|/θa.ka.ʃo.e.ˈʃi.le/|trailer mudguard|
+|[thakashothivote](elarin.md#L9183)|/θa.ka.ʃo.θi.ˈvo.te/|trailer hub|
+|[thakashovorane](elarin.md#L9205)|/θa.ka.ʃo.vo.ˈɾa.ne/|trailer reflector|
+|[thekivo](elarin.md#L6712)|/θe.ˈki.vo/|bridleway|
+|[theteke](elarin.md#L6733)|/θe.ˈte.ke/|crank|
+|[thevosha](elarin.md#L6724)|/θe.ˈvo.ʃa/|ascent|
+|[thivote](elarin.md#L6731)|/θi.ˈvo.te/|hub (wheel)|
+|[thoshalashushu](elarin.md#L9180)|/θo.ʃa.la.ˈʃu.ʃu/|steel rim|
+|[thosikuvashamu](elarin.md#L9143)|/θo.si.ku.va.ˈʃa.mu/|highway rest area|
+|[thosikuvasoso](elarin.md#L9126)|/θo.si.ku.va.ˈso.so/|highway overpass|
+|[thukite](elarin.md#L6718)|/θu.ˈki.te/|stepping stone|
+|[thunisotheteke](elarin.md#L9186)|/θu.ni.so.θe.ˈte.ke/|pedal crank|
+|[thunisovorane](elarin.md#L9203)|/θu.ni.so.vo.ˈɾa.ne/|pedal reflector|
+|[thushele](elarin.md#L6737)|/θu.ˈʃe.le/|rack (support)|
+|[thushoru](elarin.md#L6736)|/θu.ˈʃo.ɾu/|kickstand|
+|[thuvenu](elarin.md#L6729)|/θu.ˈve.nu/|spoke (wheel)|
+|[thuvenuvorane](elarin.md#L9202)|/θu.ve.nu.vo.ˈɾa.ne/|spoke reflector|
+|[tinishe](elarin.md#L6715)|/ti.ˈni.ʃe/|underpass|
+|[tinuro](elarin.md#L6711)|/ti.ˈnu.ɾo/|boardwalk|
+|[tiseti](elarin.md#L6723)|/ti.ˈse.ti/|trek|
+|[titavo](elarin.md#L6726)|/ti.ˈta.vo/|traverse (crossing)|
+|[titotealoli](elarin.md#L9162)|/ti.to.te.a.ˈlo.li/|ski descent|
+|[titotethushele](elarin.md#L9198)|/ti.to.te.θu.ˈʃe.le/|ski rack|
+|[toriarthakasho](elarin.md#L9211)|/to.ɾi.aɾ.θa.ˈka.ʃo/|horse trailer|
+|[totushe](elarin.md#L6740)|/to.ˈtu.ʃe/|odometer|
+|[ushura](elarin.md#L6742)|/u.ˈʃu.ɾa/|tricycle|
+|[uvorthuvenu](elarin.md#L9176)|/u.voɾ.θu.ˈve.nu/|wagon spoke|
+|[varitethushoru](elarin.md#L9194)|/va.ɾi.te.θu.ˈʃo.ɾu/|scooter kickstand|
+|[varitevumosu](elarin.md#L9174)|/va.ɾi.te.vu.ˈmo.su/|scooter handlebar|
+|[varuke](elarin.md#L6743)|/va.ˈɾu.ke/|tandem (bicycle)|
+|[vashamu](elarin.md#L6721)|/va.ˈʃa.mu/|rest area|
+|[vasoso](elarin.md#L6716)|/va.ˈso.so/|overpass|
+|[veritotushe](elarin.md#L9206)|/ve.ɾi.to.ˈtu.ʃe/|car odometer|
+|[viavaruke](elarin.md#L9215)|/vi.a.va.ˈɾu.ke/|road tandem|
+|[viavashamu](elarin.md#L9146)|/vi.a.va.ˈʃa.mu/|roadside rest area|
+|[viavorane](elarin.md#L9204)|/vi.a.vo.ˈɾa.ne/|road reflector|
+|[vorane](elarin.md#L6739)|/vo.ˈɾa.ne/|reflector|
+|[vorato](elarin.md#L6727)|/vo.ˈɾa.to/|scramble (climb)|
+|[vorevo](elarin.md#L6722)|/vo.ˈɾe.vo/|hike|
+|[voshusa](elarin.md#L6735)|/vo.ˈʃu.sa/|pannier|
+|[voshusathushele](elarin.md#L9199)|/vo.ʃu.sa.θu.ˈʃe.le/|pannier rack|
+|[vosikamtelena](elarin.md#L9105)|/vo.si.kam.te.ˈle.na/|coastal path|
+|[vosikamtevive](elarin.md#L9142)|/vo.si.kam.te.ˈvi.ve/|coastal lookout|
+|[vosikamvorevo](elarin.md#L9152)|/vo.si.kam.vo.ˈɾe.vo/|coastal hike|
+|[vumosu](elarin.md#L6728)|/vu.ˈmo.su/|handlebar|
+|[vusheno](elarin.md#L6713)|/vu.ˈʃe.no/|stile|
+
+## Wayfinding
+
+|Word|Pronunciation|English|
+|---|---|---|
+|[ethatuvituku](elarin.md#L9061)|/e.θa.tu.vi.ˈtu.ku/|trailhead signpost|
+|[ishomthithive](elarin.md#L9008)|/i.ʃom.θi.ˈθi.ve/|summit waypoint|
+|[ishomtukaso](elarin.md#L9034)|/i.ʃom.tu.ˈka.so/|summit elevation|
+|[ishomvituku](elarin.md#L9064)|/i.ʃom.vi.ˈtu.ku/|summit signpost|
+|[islathemusha](elarin.md#L9059)|/is.la.θe.ˈmu.ʃa/|island atlas|
+|[islavarisu](elarin.md#L9082)|/is.la.va.ˈɾi.su/|island circuit|
+|[kalathithive](elarin.md#L9006)|/ka.la.θi.ˈθi.ve/|turning point on a route|
+|[kasothuthothoki](elarin.md#L9029)|/ka.so.θu.θo.ˈθo.ki/|distance scale|
+|[kathetuthanishi](elarin.md#L9072)|/ka.θe.tu.θa.ˈni.ʃi/|tour itinerary|
+|[kinumativika](elarin.md#L9047)|/ki.nu.ma.ti.ˈvi.ka/|farm boundary|
+|[liraenumane](elarin.md#L9015)|/li.ɾa.e.nu.ˈma.ne/|course of a river|
+|[liraenvokenu](elarin.md#L9076)|/li.ɾa.en.vo.ˈke.nu/|river section of a route|
+|[liriunthokishe](elarin.md#L9066)|/li.ɾi.un.θo.ˈki.ʃe/|wind direction indicator|
+|[lomertukaso](elarin.md#L9035)|/lo.meɾ.tu.ˈka.so/|mountain pass elevation|
+|[lonatathuthe](elarin.md#L9084)|/lo.na.ta.ˈθu.θe/|village shortcut|
+|[lonathusate](elarin.md#L9050)|/lo.na.θu.ˈsa.te/|village plot|
+|[lonauthene](elarin.md#L9070)|/lo.na.u.ˈθe.ne/|village land register|
+|[lonavituku](elarin.md#L9063)|/lo.na.vi.ˈtu.ku/|village signpost|
+|[loraentathuthe](elarin.md#L9083)|/lo.ɾa.en.ta.ˈθu.θe/|forest shortcut|
+|[loraenthikeno](elarin.md#L9042)|/lo.ɾa.en.θi.ˈke.no/|forest survey|
+|[loraenvarisu](elarin.md#L9081)|/lo.ɾa.en.va.ˈɾi.su/|forest circuit|
+|[mikorelvulaso](elarin.md#L9052)|/mi.ko.ɾel.vu.ˈla.so/|rail alignment|
+|[mulesholtivika](elarin.md#L9046)|/mu.le.ʃol.ti.ˈvi.ka/|district boundary|
+|[natothivituku](elarin.md#L9062)|/na.to.θi.vi.ˈtu.ku/|detour signpost|
+|[navaumisa](elarin.md#L9014)|/na.va.u.ˈmi.sa/|boat heading|
+|[nurinthirere](elarin.md#L9069)|/nu.ɾin.θi.ˈɾe.ɾe/|bridge plaque|
+|[onirvakitha](elarin.md#L9031)|/o.niɾ.va.ˈki.θa/|trail marker key|
+|[relaitukaso](elarin.md#L9036)|/ɾe.lai̯.tu.ˈka.so/|station elevation|
+|[renaelumane](elarin.md#L9016)|/ɾe.na.e.lu.ˈma.ne/|return course|
+|[sanaivarisu](elarin.md#L9079)|/sa.nai̯.va.ˈɾi.su/|lake loop|
+|[selaiartivika](elarin.md#L9045)|/se.lai̯.aɾ.ti.ˈvi.ka/|park boundary|
+|[selaiarvarisu](elarin.md#L9080)|/se.lai̯.aɾ.va.ˈɾi.su/|park circuit|
+|[senuvathusate](elarin.md#L9048)|/se.nu.va.θu.ˈsa.te/|garden plot|
+|[shikuvatisoshe](elarin.md#L9019)|/ʃi.ku.va.ti.ˈso.ʃe/|campsite location|
+|[shonathunthanishi](elarin.md#L9073)|/ʃo.na.θun.θa.ˈni.ʃi/|excursion itinerary|
+|[shumerimthemusha](elarin.md#L9057)|/ʃu.me.ɾim.θe.ˈmu.ʃa/|railway atlas|
+|[shumerimvishotha](elarin.md#L9039)|/ʃu.me.ɾim.vi.ˈʃo.θa/|railway gradient|
+|[siranthirere](elarin.md#L9067)|/si.ɾan.θi.ˈɾe.ɾe/|street name plaque|
+|[siranvushata](elarin.md#L9087)|/si.ɾan.vu.ˈʃa.ta/|dead-end street|
+|[sivalutivika](elarin.md#L9044)|/si.va.lu.ti.ˈvi.ka/|field boundary|
+|[sorevithokishe](elarin.md#L9065)|/so.ɾe.vi.θo.ˈki.ʃe/|compass pointer|
+|[sorevitukata](elarin.md#L9009)|/so.ɾe.vi.tu.ˈka.ta/|compass bearing|
+|[soreviumisa](elarin.md#L9013)|/so.ɾe.vi.u.ˈmi.sa/|compass heading|
+|[soteliluthene](elarin.md#L9071)|/so.te.li.lu.ˈθe.ne/|town land register|
+|[surenaivakitha](elarin.md#L9032)|/su.ɾe.nai̯.va.ˈki.θa/|weather symbol key|
+|[surenalthithive](elarin.md#L9007)|/su.ɾe.nal.θi.ˈθi.ve/|emergency waypoint|
+|[tatetha](elarin.md#L6691)|/ta.ˈte.θa/|contour (map)|
+|[tathuthe](elarin.md#L6708)|/ta.ˈθu.θe/|shortcut|
+|[tavinthanishi](elarin.md#L9074)|/ta.vin.θa.ˈni.ʃi/|rail itinerary|
+|[telenatathuthe](elarin.md#L9085)|/te.le.na.ta.ˈθu.θe/|shortcut on foot|
+|[telenavishotha](elarin.md#L9038)|/te.le.na.vi.ˈʃo.θa/|footpath gradient|
+|[tenaithothoki](elarin.md#L9028)|/te.nai̯.θo.ˈθo.ki/|map scale|
+|[tenaithusuvi](elarin.md#L9025)|/te.nai̯.θu.ˈsu.vi/|map grid|
+|[tenaithuthusho](elarin.md#L9053)|/te.nai̯.θu.ˈθu.ʃo/|map orientation|
+|[tenaitotiku](elarin.md#L9023)|/te.nai̯.to.ˈti.ku/|map coordinate|
+|[tenaivakitha](elarin.md#L9030)|/te.nai̯.va.ˈki.θa/|map key|
+|[tenaivashuvi](elarin.md#L9055)|/te.nai̯.va.ˈʃu.vi/|map projection|
+|[teraenthekutho](elarin.md#L9004)|/te.ɾa.en.θe.ˈku.θo/|mountain landmark|
+|[teraenvokenu](elarin.md#L9077)|/te.ɾa.en.vo.ˈke.nu/|mountain stage|
+|[tetiktisoshe](elarin.md#L9018)|/te.tik.ti.ˈso.ʃe/|ship position|
+|[tetikumisa](elarin.md#L9012)|/te.ti.ku.ˈmi.sa/|ship heading|
+|[thamamthirere](elarin.md#L9068)|/θa.mam.θi.ˈɾe.ɾe/|monument plaque|
+|[thanishi](elarin.md#L6705)|/θa.ˈni.ʃi/|itinerary|
+|[thekutho](elarin.md#L6681)|/θe.ˈku.θo/|landmark|
+|[thekuthotukata](elarin.md#L9011)|/θe.ku.θo.tu.ˈka.ta/|landmark bearing|
+|[themusha](elarin.md#L6700)|/θe.ˈmu.ʃa/|atlas|
+|[thikeno](elarin.md#L6694)|/θi.ˈke.no/|survey (land)|
+|[thikenothusuvi](elarin.md#L9027)|/θi.ke.no.θu.ˈsu.vi/|survey grid|
+|[thikostisoshe](elarin.md#L9021)|/θi.kos.ti.ˈso.ʃe/|wreck position|
+|[thirere](elarin.md#L6703)|/θi.ˈɾe.ɾe/|plaque|
+|[thishusamumane](elarin.md#L9017)|/θi.ʃu.sa.mu.ˈma.ne/|sailing course|
+|[thithive](elarin.md#L6682)|/θi.ˈθi.ve/|waypoint|
+|[thithivetotiku](elarin.md#L9024)|/θi.θi.ve.to.ˈti.ku/|waypoint coordinate|
+|[thokishe](elarin.md#L6702)|/θo.ˈki.ʃe/|pointer (indicator)|
+|[thothoki](elarin.md#L6689)|/θo.ˈθo.ki/|scale (map)|
+|[thusate](elarin.md#L6696)|/θu.ˈsa.te/|plot (land)|
+|[thusuvi](elarin.md#L6688)|/θu.ˈsu.vi/|grid (map)|
+|[thusuvitotiku](elarin.md#L9022)|/θu.su.vi.to.ˈti.ku/|grid coordinate|
+|[thuthusho](elarin.md#L6698)|/θu.ˈθu.ʃo/|orientation (direction)|
+|[tisertukata](elarin.md#L9010)|/ti.seɾ.tu.ˈka.ta/|bearing of a beacon|
+|[tisoshe](elarin.md#L6686)|/ti.ˈso.ʃe/|position (navigation)|
+|[tithesotathuthe](elarin.md#L9086)|/ti.θe.so.ta.ˈθu.θe/|alley shortcut|
+|[tithesovushata](elarin.md#L9088)|/ti.θe.so.vu.ˈʃa.ta/|blind alley|
+|[tivika](elarin.md#L6695)|/ti.ˈvi.ka/|boundary (property)|
+|[tivikathikeno](elarin.md#L9041)|/ti.vi.ka.θi.ˈke.no/|boundary survey|
+|[tomirtisoshe](elarin.md#L9020)|/to.miɾ.ti.ˈso.ʃe/|buoy position|
+|[tothumvituku](elarin.md#L9060)|/to.θum.vi.ˈtu.ku/|junction signpost|
+|[totiku](elarin.md#L6687)|/to.ˈti.ku/|coordinate|
+|[tukanothikeno](elarin.md#L9043)|/tu.ka.no.θi.ˈke.no/|route survey|
+|[tukanothithive](elarin.md#L9005)|/tu.ka.no.θi.ˈθi.ve/|route waypoint|
+|[tukanovokenu](elarin.md#L9075)|/tu.ka.no.vo.ˈke.nu/|route segment|
+|[tukaso](elarin.md#L6692)|/tu.ˈka.so/|elevation (height)|
+|[tukasotatetha](elarin.md#L9033)|/tu.ka.so.ta.ˈte.θa/|elevation contour|
+|[tukata](elarin.md#L6683)|/tu.ˈka.ta/|bearing (navigation)|
+|[tukovithusate](elarin.md#L9049)|/tu.ko.vi.θu.ˈsa.te/|building plot|
+|[tukovithuthusho](elarin.md#L9054)|/tu.ko.vi.θu.ˈθu.ʃo/|building orientation|
+|[umane](elarin.md#L6685)|/u.ˈma.ne/|course (navigation)|
+|[umisa](elarin.md#L6684)|/u.ˈmi.sa/|heading (navigation)|
+|[uthene](elarin.md#L6704)|/u.ˈθe.ne/|land register|
+|[vakitha](elarin.md#L6690)|/va.ˈki.θa/|legend (map)|
+|[valinthekutho](elarin.md#L9003)|/va.lin.θe.ˈku.θo/|city landmark|
+|[valinthusuvi](elarin.md#L9026)|/va.lin.θu.ˈsu.vi/|city street grid|
+|[varisu](elarin.md#L6707)|/va.ˈɾi.su/|circuit (route)|
+|[vashuvi](elarin.md#L6699)|/va.ˈʃu.vi/|projection (map)|
+|[viathemusha](elarin.md#L9056)|/vi.a.θe.ˈmu.ʃa/|road atlas|
+|[viavishotha](elarin.md#L9037)|/vi.a.vi.ˈʃo.θa/|road gradient|
+|[viavulaso](elarin.md#L9051)|/vi.a.vu.ˈla.so/|road alignment|
+|[vishotha](elarin.md#L6693)|/vi.ˈʃo.θa/|gradient (slope)|
+|[vituku](elarin.md#L6701)|/vi.ˈtu.ku/|signpost|
+|[vokenu](elarin.md#L6706)|/vo.ˈke.nu/|segment (route)|
+|[vosikamthekutho](elarin.md#L9002)|/vo.si.kam.θe.ˈku.θo/|coastal landmark|
+|[vosikamthemusha](elarin.md#L9058)|/vo.si.kam.θe.ˈmu.ʃa/|coastal atlas|
+|[vosikamthikeno](elarin.md#L9040)|/vo.si.kam.θi.ˈke.no/|coastal survey|
+|[vosikamvokenu](elarin.md#L9078)|/vo.si.kam.vo.ˈke.nu/|coastal stage|
+|[vulaso](elarin.md#L6697)|/vu.ˈla.so/|alignment|
+|[vushata](elarin.md#L6709)|/vu.ˈʃa.ta/|dead end (road)|
+
+## Weather and hazards
+
+|Word|Pronunciation|English|
+|---|---|---|
+|[akisho](elarin.md#L6834)|/a.ˈki.ʃo/|squall|
+|[amotu](elarin.md#L6856)|/a.ˈmo.tu/|heat (weather)|
+|[arunatoseve](elarin.md#L9525)|/a.ɾu.na.to.ˈse.ve/|morning chill|
+|[arunavuthoshe](elarin.md#L9528)|/a.ɾu.na.vu.ˈθo.ʃe/|morning sunshine|
+|[arunavuvike](elarin.md#L9536)|/a.ɾu.na.vu.ˈvi.ke/|morning twilight|
+|[elashi](elarin.md#L6846)|/e.ˈla.ʃi/|snowdrift|
+|[enele](elarin.md#L6844)|/e.ˈne.le/|shower (rain)|
+|[eshithe](elarin.md#L6827)|/e.ˈʃi.θe/|humidity|
+|[ikuso](elarin.md#L6847)|/i.ˈku.so/|snowpack|
+|[islaoluvi](elarin.md#L9554)|/is.la.o.ˈlu.vi/|island evacuation|
+|[islathuthule](elarin.md#L9476)|/is.la.θu.ˈθu.le/|island climate|
+|[kalentaveto](elarin.md#L9547)|/ka.len.ta.ˈve.to/|beach erosion|
+|[kevarelashi](elarin.md#L9500)|/ke.va.ɾe.ˈla.ʃi/|ridge snowdrift|
+|[kumirtaveto](elarin.md#L9546)|/ku.miɾ.ta.ˈve.to/|riverbank erosion|
+|[larinoluvi](elarin.md#L9556)|/la.ɾi.no.ˈlu.vi/|school evacuation|
+|[larintemuto](elarin.md#L9571)|/la.ɾin.te.ˈmu.to/|school closure|
+|[laruntorini](elarin.md#L9467)|/la.ɾun.to.ˈɾi.ni/|monthly precipitation|
+|[lemothatuthevo](elarin.md#L9558)|/le.mo.θa.tu.ˈθe.vo/|warning siren|
+|[letunoluvi](elarin.md#L9551)|/le.tu.no.ˈlu.vi/|flood evacuation|
+|[letuntelivu](elarin.md#L9454)|/le.tun.te.ˈli.vu/|flood forecast|
+|[letunthusoti](elarin.md#L9574)|/le.tun.θu.ˈso.ti/|flood hazard|
+|[letuntuthevo](elarin.md#L9559)|/le.tun.tu.ˈθe.vo/|flood siren|
+|[letuntuthusi](elarin.md#L9617)|/le.tun.tu.ˈθu.si/|flood barricade|
+|[liriunorova](elarin.md#L9481)|/li.ɾi.u.no.ˈɾo.va/|gust of wind|
+|[liriuntaveto](elarin.md#L9548)|/li.ɾi.un.ta.ˈve.to/|wind erosion|
+|[liriuntelivu](elarin.md#L9452)|/li.ɾi.un.te.ˈli.vu/|wind forecast|
+|[liriuntoseve](elarin.md#L9526)|/li.ɾi.un.to.ˈse.ve/|wind chill|
+|[liriunvumishu](elarin.md#L9474)|/li.ɾi.un.vu.ˈmi.ʃu/|wind gauge|
+|[lomertemuto](elarin.md#L9569)|/lo.meɾ.te.ˈmu.to/|mountain pass closure|
+|[lonaoluvi](elarin.md#L9553)|/lo.na.o.ˈlu.vi/|village evacuation|
+|[lonathuamotu](elarin.md#L9520)|/lo.na.θu.a.ˈmo.tu/|summer heat|
+|[lonathuenele](elarin.md#L9497)|/lo.na.θu.e.ˈne.le/|summer shower|
+|[lonathuosate](elarin.md#L9512)|/lo.na.θu.o.ˈsa.te/|summer heat wave|
+|[lonathutathola](elarin.md#L9493)|/lo.na.θu.ta.ˈθo.la/|summer downpour|
+|[lonathutosima](elarin.md#L9491)|/lo.na.θu.to.ˈsi.ma/|summer monsoon|
+|[loshamitathola](elarin.md#L9495)|/lo.ʃa.mi.ta.ˈθo.la/|afternoon downpour|
+|[luranvuthoshe](elarin.md#L9529)|/lu.ɾan.vu.ˈθo.ʃe/|evening sunshine|
+|[luranvuvike](elarin.md#L9537)|/lu.ɾan.vu.ˈvi.ke/|evening twilight|
+|[miluvemusho](elarin.md#L9507)|/mi.lu.ve.ˈmu.ʃo/|rime on the trees|
+|[miraiaramotu](elarin.md#L9523)|/mi.ɾai̯.a.ɾa.ˈmo.tu/|heat of the sun|
+|[miraiarvulire](elarin.md#L9531)|/mi.ɾai̯.aɾ.vu.ˈli.ɾe/|sun glare|
+|[miranaitivethe](elarin.md#L9535)|/mi.ɾa.nai̯.ti.ˈve.θe/|sunset afterglow|
+|[mirauntelivu](elarin.md#L9455)|/mi.ɾa.un.te.ˈli.vu/|storm forecast|
+|[miraunushema](elarin.md#L9564)|/mi.ɾa.u.nu.ˈʃe.ma/|storm refuge|
+|[miraunvutheko](elarin.md#L9549)|/mi.ɾa.un.vu.ˈθe.ko/|storm surge|
+|[mirenoluvi](elarin.md#L9555)|/mi.ɾe.no.ˈlu.vi/|hospital evacuation|
+|[mumotelivu](elarin.md#L9460)|/mu.mo.te.ˈli.vu/|avalanche forecast|
+|[mumothusoti](elarin.md#L9576)|/mu.mo.θu.ˈso.ti/|avalanche hazard|
+|[mumoushema](elarin.md#L9565)|/mu.mo.u.ˈʃe.ma/|avalanche refuge|
+|[naveorova](elarin.md#L9482)|/na.ve.o.ˈɾo.va/|gust off the sea|
+|[navetelivu](elarin.md#L9457)|/na.ve.te.ˈli.vu/|marine forecast|
+|[navetenure](elarin.md#L9463)|/na.ve.te.ˈnu.ɾe/|visibility at sea|
+|[naveushimu](elarin.md#L9488)|/na.ve.u.ˈʃi.mu/|gale at sea|
+|[noratelumo](elarin.md#L9517)|/no.ɾa.te.ˈlu.mo/|overnight freeze|
+|[noratenure](elarin.md#L9462)|/no.ɾa.te.ˈnu.ɾe/|night visibility|
+|[noratoseve](elarin.md#L9524)|/no.ɾa.to.ˈse.ve/|night chill|
+|[noravemusho](elarin.md#L9508)|/no.ɾa.ve.ˈmu.ʃo/|overnight rime|
+|[nurintemuto](elarin.md#L9568)|/nu.ɾin.te.ˈmu.to/|bridge closure|
+|[oluvi](elarin.md#L6873)|/o.ˈlu.vi/|evacuation|
+|[omoso](elarin.md#L6829)|/o.ˈmo.so/|barometer|
+|[oroshi](elarin.md#L6840)|/o.ˈɾo.ʃi/|hurricane|
+|[orova](elarin.md#L6833)|/o.ˈɾo.va/|gust|
+|[osate](elarin.md#L6853)|/o.ˈsa.te/|heat wave|
+|[rasivetikile](elarin.md#L9489)|/ɾa.si.ve.ti.ˈki.le/|ocean cyclone|
+|[resukiikuso](elarin.md#L9502)|/ɾe.su.ki.i.ˈku.so/|winter snowpack|
+|[resukitelumo](elarin.md#L9519)|/ɾe.su.ki.te.ˈlu.mo/|winter freeze|
+|[resukitikile](elarin.md#L9490)|/ɾe.su.ki.ti.ˈki.le/|winter cyclone|
+|[resukitonavi](elarin.md#L9511)|/ɾe.su.ki.to.ˈna.vi/|midwinter thaw|
+|[resukitorini](elarin.md#L9469)|/ɾe.su.ki.to.ˈɾi.ni/|winter precipitation|
+|[resukitoseve](elarin.md#L9527)|/ɾe.su.ki.to.ˈse.ve/|winter chill|
+|[resukitosima](elarin.md#L9492)|/ɾe.su.ki.to.ˈsi.ma/|winter monsoon|
+|[resukiumive](elarin.md#L9505)|/ɾe.su.ki.u.ˈmi.ve/|winter blizzard|
+|[resukiushimu](elarin.md#L9486)|/ɾe.su.ki.u.ˈʃi.mu/|winter gale|
+|[resukivatiku](elarin.md#L9516)|/ɾe.su.ki.va.ˈti.ku/|winter cold snap|
+|[resukivuthoshe](elarin.md#L9530)|/ɾe.su.ki.vu.ˈθo.ʃe/|winter sunshine|
+|[runevolvumishu](elarin.md#L9472)|/ɾu.ne.vol.vu.ˈmi.ʃu/|tide gauge|
+|[runevolvutheko](elarin.md#L9550)|/ɾu.ne.vol.vu.ˈθe.ko/|tidal surge|
+|[rushetitekite](elarin.md#L9578)|/ɾu.ʃe.ti.te.ˈki.te/|rescue flare|
+|[sairoluvi](elarin.md#L9552)|/sai̯.ɾo.ˈlu.vi/|fire evacuation|
+|[sairthusoti](elarin.md#L9573)|/sai̯ɾ.θu.ˈso.ti/|fire hazard|
+|[sairtuthevo](elarin.md#L9560)|/sai̯ɾ.tu.ˈθe.vo/|fire siren|
+|[sanaiakisho](elarin.md#L9485)|/sa.nai̯.a.ˈki.ʃo/|lake squall|
+|[saraenthusoti](elarin.md#L9577)|/sa.ɾa.en.θu.ˈso.ti/|ice hazard|
+|[seroviamotu](elarin.md#L9521)|/se.ɾo.vi.a.ˈmo.tu/|desert heat|
+|[serovithuthule](elarin.md#L9479)|/se.ɾo.vi.θu.ˈθu.le/|desert climate|
+|[serovivenuru](elarin.md#L9538)|/se.ɾo.vi.ve.ˈnu.ɾu/|desert mirage|
+|[shivaltekite](elarin.md#L9579)|/ʃi.val.te.ˈki.te/|signal flare|
+|[sorantorini](elarin.md#L9468)|/so.ɾan.to.ˈɾi.ni/|annual precipitation|
+|[sulamotu](elarin.md#L9522)|/su.la.ˈmo.tu/|daytime heat|
+|[sultelivu](elarin.md#L9458)|/sul.te.ˈli.vu/|daily forecast|
+|[sunalakisho](elarin.md#L9484)|/su.na.la.ˈki.ʃo/|snow squall|
+|[sunalenele](elarin.md#L9498)|/su.na.le.ˈne.le/|snow shower|
+|[sunaltelivu](elarin.md#L9453)|/su.nal.te.ˈli.vu/|snow forecast|
+|[sunaltuthusi](elarin.md#L9618)|/su.nal.tu.ˈθu.si/|snow barricade|
+|[sunalvulire](elarin.md#L9532)|/su.nal.vu.ˈli.ɾe/|snow glare|
+|[sunalvumishu](elarin.md#L9471)|/su.nal.vu.ˈmi.ʃu/|snow depth gauge|
+|[surenaltekite](elarin.md#L9580)|/su.ɾe.nal.te.ˈki.te/|emergency flare|
+|[tasusu](elarin.md#L6839)|/ta.ˈsu.su/|typhoon|
+|[tathola](elarin.md#L6843)|/ta.ˈθo.la/|downpour|
+|[taveto](elarin.md#L6866)|/ta.ˈve.to/|erosion|
+|[tekite](elarin.md#L6880)|/te.ˈki.te/|flare (signal)|
+|[televo](elarin.md#L6863)|/te.ˈle.vo/|landslide|
+|[telivu](elarin.md#L6825)|/te.ˈli.vu/|forecast (weather)|
+|[telumo](elarin.md#L6855)|/te.ˈlu.mo/|freeze (weather)|
+|[temuto](elarin.md#L6877)|/te.ˈmu.to/|closure (access)|
+|[tenure](elarin.md#L6826)|/te.ˈnu.ɾe/|visibility (weather)|
+|[teraenikuso](elarin.md#L9501)|/te.ɾa.e.ni.ˈku.so/|mountain snowpack|
+|[teraentelevo](elarin.md#L9540)|/te.ɾa.en.te.ˈle.vo/|mountain landslide|
+|[teraentelivu](elarin.md#L9456)|/te.ɾa.en.te.ˈli.vu/|mountain weather forecast|
+|[teraenthuthule](elarin.md#L9478)|/te.ɾa.en.θu.ˈθu.le/|mountain climate|
+|[teraenumive](elarin.md#L9503)|/te.ɾa.e.nu.ˈmi.ve/|mountain blizzard|
+|[teraenvetuvu](elarin.md#L9506)|/te.ɾa.en.ve.ˈtu.vu/|mountain whiteout|
+|[terana](elarin.md#L6870)|/te.ˈɾa.na/|tremor (ground)|
+|[tereneshithe](elarin.md#L9466)|/te.ɾe.ne.ˈʃi.θe/|soil moisture|
+|[terentaveto](elarin.md#L9545)|/te.ɾen.ta.ˈve.to/|soil erosion|
+|[tesuvatokemi](elarin.md#L9542)|/te.su.va.to.ˈke.mi/|cliff rockfall|
+|[tethula](elarin.md#L6871)|/te.ˈθu.la/|tsunami|
+|[tethulatuthevo](elarin.md#L9562)|/te.θu.la.tu.ˈθe.vo/|tsunami siren|
+|[tevantelivu](elarin.md#L9459)|/te.van.te.ˈli.vu/|weekly forecast|
+|[teviru](elarin.md#L6841)|/te.ˈvi.ɾu/|downdraft|
+|[theluvo](elarin.md#L6842)|/θe.ˈlu.vo/|updraft|
+|[thileso](elarin.md#L6868)|/θi.ˈle.so/|wildfire|
+|[thilesothusoti](elarin.md#L9619)|/θi.le.so.θu.ˈso.ti/|wildfire hazard|
+|[tholiru](elarin.md#L6865)|/θo.ˈli.ɾu/|mudslide|
+|[thuneltemuto](elarin.md#L9572)|/θu.nel.te.ˈmu.to/|tunnel closure|
+|[thuruvo](elarin.md#L6830)|/θu.ˈɾu.vo/|anemometer|
+|[thusonu](elarin.md#L6867)|/θu.ˈso.nu/|sinkhole|
+|[thusoti](elarin.md#L6878)|/θu.ˈso.ti/|hazard|
+|[thuthule](elarin.md#L6832)|/θu.ˈθu.le/|climate|
+|[tikile](elarin.md#L6836)|/ti.ˈki.le/|cyclone|
+|[tiraenakisho](elarin.md#L9483)|/ti.ɾa.e.na.ˈki.ʃo/|rain squall|
+|[tiraentelivu](elarin.md#L9451)|/ti.ɾa.en.te.ˈli.vu/|rain forecast|
+|[tiraenvumishu](elarin.md#L9470)|/ti.ɾa.en.vu.ˈmi.ʃu/|rain gauge|
+|[tiravulire](elarin.md#L9533)|/ti.ɾa.vu.ˈli.ɾe/|glare off the water|
+|[tiravumishu](elarin.md#L9473)|/ti.ɾa.vu.ˈmi.ʃu/|water level gauge|
+|[tisashe](elarin.md#L6879)|/ti.ˈsa.ʃe/|lookout (watcher)|
+|[tishiki](elarin.md#L6845)|/ti.ˈʃi.ki/|snowflake|
+|[tivalo](elarin.md#L6837)|/ti.ˈva.lo/|tornado|
+|[tivalotuthevo](elarin.md#L9561)|/ti.va.lo.tu.ˈθe.vo/|tornado siren|
+|[tivethe](elarin.md#L6860)|/ti.ˈve.θe/|afterglow|
+|[tokemi](elarin.md#L6864)|/to.ˈke.mi/|rockfall|
+|[tonavi](elarin.md#L6852)|/to.ˈna.vi/|thaw (weather)|
+|[torini](elarin.md#L6828)|/to.ˈɾi.ni/|precipitation (weather)|
+|[toseve](elarin.md#L6857)|/to.ˈse.ve/|chill (weather)|
+|[tosima](elarin.md#L6838)|/to.ˈsi.ma/|monsoon|
+|[tosimatathola](elarin.md#L9494)|/to.si.ma.ta.ˈθo.la/|monsoon downpour|
+|[tuthevo](elarin.md#L6874)|/tu.ˈθe.vo/|siren|
+|[tuthusi](elarin.md#L6876)|/tu.ˈθu.si/|barricade|
+|[ukethilenele](elarin.md#L9496)|/u.ke.θi.le.ˈne.le/|spring shower|
+|[ukethiltelumo](elarin.md#L9518)|/u.ke.θil.te.ˈlu.mo/|spring freeze|
+|[ukethiltonavi](elarin.md#L9510)|/u.ke.θil.to.ˈna.vi/|spring thaw|
+|[ukethilumive](elarin.md#L9504)|/u.ke.θi.lu.ˈmi.ve/|spring blizzard|
+|[ukethilvatiku](elarin.md#L9514)|/u.ke.θil.va.ˈti.ku/|spring cold snap|
+|[umive](elarin.md#L6848)|/u.ˈmi.ve/|blizzard|
+|[ushema](elarin.md#L6875)|/u.ˈʃe.ma/|refuge (safe place)|
+|[ushimu](elarin.md#L6835)|/u.ˈʃi.mu/|gale|
+|[uvethi](elarin.md#L6851)|/u.ˈve.θi/|slush|
+|[valinosate](elarin.md#L9513)|/va.li.no.ˈsa.te/|urban heat wave|
+|[valinthuthule](elarin.md#L9480)|/va.lin.θu.ˈθu.le/|urban climate|
+|[valoshinvumishu](elarin.md#L9475)|/va.lo.ʃin.vu.ˈmi.ʃu/|fuel gauge|
+|[varintemuto](elarin.md#L9570)|/va.ɾin.te.ˈmu.to/|airport closure|
+|[varintenure](elarin.md#L9464)|/va.ɾin.te.ˈnu.ɾe/|airport visibility|
+|[vatiku](elarin.md#L6854)|/va.ˈti.ku/|cold snap|
+|[vemusho](elarin.md#L6850)|/ve.ˈmu.ʃo/|rime (frost)|
+|[venuru](elarin.md#L6862)|/ve.ˈnu.ɾu/|mirage|
+|[verukotuthevo](elarin.md#L9563)|/ve.ɾu.ko.tu.ˈθe.vo/|ambulance siren|
+|[vetuvu](elarin.md#L6849)|/ve.ˈtu.vu/|whiteout|
+|[viaelashi](elarin.md#L9499)|/vi.a.e.ˈla.ʃi/|roadside snowdrift|
+|[viatemuto](elarin.md#L9567)|/vi.a.te.ˈmu.to/|road closure|
+|[viatenure](elarin.md#L9461)|/vi.a.te.ˈnu.ɾe/|road visibility|
+|[viathusoti](elarin.md#L9575)|/vi.a.θu.ˈso.ti/|road hazard|
+|[viatuthusi](elarin.md#L9566)|/vi.a.tu.ˈθu.si/|road barricade|
+|[viauvethi](elarin.md#L9509)|/vi.a.u.ˈve.θi/|road slush|
+|[viavenuru](elarin.md#L9539)|/vi.a.ve.ˈnu.ɾu/|road mirage|
+|[vinaruvulire](elarin.md#L9534)|/vi.na.ɾu.vu.ˈli.ɾe/|headlight glare|
+|[viraieshithe](elarin.md#L9465)|/vi.ɾai̯.e.ˈʃi.θe/|air humidity|
+|[vokurtokemi](elarin.md#L9543)|/vo.kuɾ.to.ˈke.mi/|mine rockfall|
+|[vosikamoluvi](elarin.md#L9557)|/vo.si.ka.mo.ˈlu.vi/|coastal evacuation|
+|[vosikamtaveto](elarin.md#L9544)|/vo.si.kam.ta.ˈve.to/|coastal erosion|
+|[vosikamtelevo](elarin.md#L9541)|/vo.si.kam.te.ˈle.vo/|coastal landslide|
+|[vosikamthuthule](elarin.md#L9477)|/vo.si.kam.θu.ˈθu.le/|coastal climate|
+|[votekaushimu](elarin.md#L9487)|/vo.te.ka.u.ˈʃi.mu/|autumn gale|
+|[votekavatiku](elarin.md#L9515)|/vo.te.ka.va.ˈti.ku/|autumn cold snap|
+|[vulire](elarin.md#L6859)|/vu.ˈli.ɾe/|glare|
+|[vumishu](elarin.md#L6831)|/vu.ˈmi.ʃu/|gauge (instrument)|
+|[vutheko](elarin.md#L6872)|/vu.ˈθe.ko/|surge (water)|
+|[vuthoshe](elarin.md#L6858)|/vu.ˈθo.ʃe/|sunshine|
+|[vututha](elarin.md#L6869)|/vu.ˈtu.θa/|earthquake|
+|[vututhathusoti](elarin.md#L9620)|/vu.tu.θa.θu.ˈso.ti/|earthquake hazard|
+|[vuvike](elarin.md#L6861)|/vu.ˈvi.ke/|twilight|
 
 ## Work and study
 
@@ -5763,6 +9615,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[larunikano](elarin.md#L1973)|/la.ɾu.ni.ˈka.no/|monthly salary|
 |[lasirun](elarin.md#L1472)|/la.ˈsi.ɾun/|deadline|
 |[latesin](elarin.md#L1485)|/la.ˈte.sin/|detail|
+|[lathushetinal](elarin.md#L7951)|/la.θu.ʃe.ˈti.nal/|household meeting|
 |[lavan](elarin.md#L407)|/ˈla.van/|document|
 |[lavanmasher](elarin.md#L1975)|/la.van.ˈma.ʃeɾ/|document folder|
 |[lavuthimlanel](elarin.md#L4710)|/la.vu.θim.ˈla.nel/|guitar lesson|
@@ -5776,6 +9629,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[lirameral](elarin.md#L2701)|/li.ɾa.ˈme.ɾal/|love song|
 |[liranoral](elarin.md#L4952)|/li.ɾa.ˈno.ɾal/|love poem|
 |[liriel](elarin.md#L395)|/li.ˈɾi.el/|number|
+|[litenukarel](elarin.md#L7970)|/li.te.nu.ˈka.ɾel/|birthday card|
 |[lithesham](elarin.md#L1474)|/li.ˈθe.ʃam/|permission|
 |[litoku](elarin.md#L678)|/li.ˈto.ku/|app · application (software)|
 |[litokushirotu](elarin.md#L2990)|/li.to.ku.ʃi.ˈɾo.tu/|app policy|
@@ -5783,8 +9637,10 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[livar](elarin.md#L405)|/ˈli.vaɾ/|address|
 |[livarkuriton](elarin.md#L2823)|/li.vaɾ.ku.ˈɾi.ton/|proof of address|
 |[lokeshliriel](elarin.md#L1186)|/lo.keʃ.li.ˈɾi.el/|seat number|
+|[lomutetalir](elarin.md#L9411)|/lo.mu.te.ˈta.liɾ/|fishing line|
 |[lonatinal](elarin.md#L1228)|/lo.na.ˈti.nal/|village meeting|
 |[loraennoral](elarin.md#L4953)|/lo.ɾa.en.ˈno.ɾal/|forest poem|
+|[losurilirael](elarin.md#L8847)|/lo.su.ɾi.li.ˈɾa.el/|orphan's tale|
 |[lotilvirel](elarin.md#L4319)|/lo.til.ˈvi.ɾel/|wolf howl|
 |[lumurmeral](elarin.md#L4332)|/lu.muɾ.ˈme.ɾal/|cricket song|
 |[lunavo](elarin.md#L1479)|/lu.ˈna.vo/|complaint|
@@ -5802,6 +9658,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[matiumivan](elarin.md#L5132)|/ma.ti.u.ˈmi.van/|handwritten letter|
 |[matunvirel](elarin.md#L4320)|/ma.tun.ˈvi.ɾel/|owl hoot|
 |[mavotikinova](elarin.md#L1900)|/ma.vo.ti.ki.ˈno.va/|traffic report|
+|[meraikarel](elarin.md#L7973)|/me.ɾai̯.ˈka.ɾel/|thank you card|
 |[meral](elarin.md#L391)|/ˈme.ɾal/|song|
 |[merovunlanel](elarin.md#L4711)|/me.ɾo.vun.ˈla.nel/|flute lesson|
 |[merovunthalomi](elarin.md#L4750)|/me.ɾo.vun.θa.ˈlo.mi/|flute melody|
@@ -5821,6 +9678,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[moshuslirael](elarin.md#L5953)|/mo.ʃus.li.ˈɾa.el/|ghost story|
 |[motiven](elarin.md#L1468)|/mo.ˈti.ven/|record (official)|
 |[mulivirel](elarin.md#L4329)|/mu.li.ˈvi.ɾel/|crane call|
+|[mumokinova](elarin.md#L9608)|/mu.mo.ki.ˈno.va/|avalanche report|
 |[munekokarel](elarin.md#L1222)|/mu.ne.ko.ˈka.ɾel/|library card|
 |[munekolerai](elarin.md#L1916)|/mu.ne.ko.ˈle.ɾai̯/|library catalog|
 |[munekosoral](elarin.md#L2846)|/mu.ne.ko.ˈso.ɾal/|library office|
@@ -5829,53 +9687,124 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[murellanel](elarin.md#L824)|/mu.ɾel.ˈla.nel/|music lesson|
 |[murellitoku](elarin.md#L1219)|/mu.ɾel.li.ˈto.ku/|music app|
 |[murelverimu](elarin.md#L2704)|/mu.ɾel.ve.ˈɾi.mu/|music recording|
+|[mushilakemoro](elarin.md#L7981)|/mu.ʃi.la.ke.ˈmo.ɾo/|engagement photo|
 |[muthalin](elarin.md#L855)|/mu.ˈθa.lin/|rhythm|
 |[muvonvirel](elarin.md#L4322)|/mu.von.ˈvi.ɾel/|raven croak|
+|[nakeronsoneshi](elarin.md#L8749)|/na.ke.ɾon.so.ˈne.ʃi/|autoresponder reply|
+|[nakeronvalen](elarin.md#L8748)|/na.ke.ɾon.ˈva.len/|autoresponder message|
+|[nakonulrelan](elarin.md#L8210)|/na.ko.nul.ˈɾe.lan/|semester plan|
+|[nakoselerai](elarin.md#L8753)|/na.ko.se.ˈle.ɾai̯/|follower list|
+|[nakosharkinova](elarin.md#L8235)|/na.ko.ʃaɾ.ki.ˈno.va/|examiner's report|
 |[naliarlanel](elarin.md#L1852)|/na.li.aɾ.ˈla.nel/|swimming lesson|
 |[nalislanel](elarin.md#L1847)|/na.lis.ˈla.nel/|dance lesson|
 |[nalismeral](elarin.md#L4801)|/na.lis.ˈme.ɾal/|dance song|
 |[nalismurel](elarin.md#L1849)|/na.lis.ˈmu.ɾel/|dance music|
 |[nalismuthalin](elarin.md#L4740)|/na.lis.mu.ˈθa.lin/|dance rhythm|
 |[nalisunetha](elarin.md#L4746)|/na.li.su.ˈne.θa/|dance beat|
+|[namorilkemoro](elarin.md#L8670)|/na.mo.ɾil.ke.ˈmo.ɾo/|publicity photo|
+|[namorilnirael](elarin.md#L8671)|/na.mo.ɾil.ni.ˈɾa.el/|publicity image|
 |[namurokemoro](elarin.md#L1907)|/na.mu.ɾo.ke.ˈmo.ɾo/|passport photo|
 |[namuroliriel](elarin.md#L1908)|/na.mu.ɾo.li.ˈɾi.el/|passport number|
 |[namuroshunori](elarin.md#L2806)|/na.mu.ɾo.ʃu.ˈno.ɾi/|passport application|
 |[namurosoral](elarin.md#L1906)|/na.mu.ɾo.ˈso.ɾal/|passport office|
 |[namurothemason](elarin.md#L2807)|/na.mu.ɾo.θe.ˈma.son/|passport copy|
+|[nanashiltoral](elarin.md#L8805)|/na.na.ʃil.ˈto.ɾal/|question about the premise|
+|[nanorinnirael](elarin.md#L8512)|/na.no.ɾin.ni.ˈɾa.el/|teddy bear picture|
+|[nanululanel](elarin.md#L8330)|/na.nu.lu.ˈla.nel/|chalkboard lesson|
 |[narokunlerai](elarin.md#L1948)|/na.ɾo.kun.ˈle.ɾai̯/|customer list|
 |[narokunliriel](elarin.md#L2869)|/na.ɾo.kun.li.ˈɾi.el/|customer number|
 |[narokunlunavo](elarin.md#L2868)|/na.ɾo.kun.lu.ˈna.vo/|customer complaint|
 |[narokuntashum](elarin.md#L1947)|/na.ɾo.kun.ˈta.ʃum/|customer account|
+|[naruvotalir](elarin.md#L8823)|/na.ɾu.vo.ˈta.liɾ/|callback line|
 |[nashinlirael](elarin.md#L5682)|/na.ʃin.li.ˈɾa.el/|ancestral tale|
+|[natetuthemason](elarin.md#L8681)|/na.te.tu.θe.ˈma.son/|telegram copy|
+|[natetuvasinol](elarin.md#L8679)|/na.te.tu.va.ˈsi.nol/|telegram form|
+|[natikalshakelu](elarin.md#L8107)|/na.ti.kal.ʃa.ˈke.lu/|pause at a comma|
+|[natikalvoltek](elarin.md#L8108)|/na.ti.kal.ˈvol.tek/|comma error|
+|[natulaturetho](elarin.md#L8787)|/na.tu.la.tu.ˈɾe.θo/|disclosure rule|
+|[natulavasinol](elarin.md#L8786)|/na.tu.la.va.ˈsi.nol/|disclosure form|
 |[navameral](elarin.md#L4792)|/na.va.ˈme.ɾal/|boat song|
 |[navelirael](elarin.md#L5008)|/na.ve.li.ˈɾa.el/|sea story|
 |[navenoral](elarin.md#L4955)|/na.ve.ˈno.ɾal/|sea poem|
 |[navirulivar](elarin.md#L2809)|/na.vi.ɾu.ˈli.vaɾ/|embassy address|
+|[navithallanel](elarin.md#L8956)|/na.vi.θal.ˈla.nel/|origami lesson|
+|[navithalsiral](elarin.md#L8954)|/na.vi.θal.ˈsi.ɾal/|origami paper|
+|[navusemeral](elarin.md#L8876)|/na.vu.se.ˈme.ɾal/|mermaid's song|
 |[nelamnoral](elarin.md#L4959)|/ne.lam.ˈno.ɾal/|narrative poem|
+|[nemitinal](elarin.md#L7952)|/ne.mi.ˈti.nal/|parent meeting|
 |[nemoralthomuni](elarin.md#L2875)|/ne.mo.ɾal.θo.ˈmu.ni/|warranty term|
 |[nemoralthumosham](elarin.md#L2874)|/ne.mo.ɾal.θu.ˈmo.ʃam/|warranty certificate|
+|[nenatulshakelu](elarin.md#L8112)|/ne.na.tul.ʃa.ˈke.lu/|pause at a colon|
+|[nenatulturetho](elarin.md#L8110)|/ne.na.tul.tu.ˈɾe.θo/|colon usage rule|
+|[nerakuushiko](elarin.md#L8252)|/ne.ɾa.ku.u.ˈʃi.ko/|rubric score|
+|[nesimeturetho](elarin.md#L8144)|/ne.si.me.tu.ˈɾe.θo/|morphological rule|
 |[nesisliriel](elarin.md#L5097)|/ne.sis.li.ˈɾi.el/|edition number|
+|[neteresevamo](elarin.md#L8773)|/ne.te.ɾe.se.ˈva.mo/|request for clarification|
+|[neteretoral](elarin.md#L8774)|/ne.te.ɾe.ˈto.ɾal/|clarifying question|
+|[neterevalen](elarin.md#L8775)|/ne.te.ɾe.ˈva.len/|message of clarification|
+|[netetavoltek](elarin.md#L8040)|/ne.te.ta.ˈvol.tek/|tense error|
+|[nevuvitharuni](elarin.md#L8977)|/ne.vu.vi.θa.ˈɾu.ni/|saturation test|
+|[nikisutalir](elarin.md#L8558)|/ni.ki.su.ˈta.liɾ/|hopscotch line|
 |[nilavel](elarin.md#L1473)|/ni.ˈla.vel/|requirement|
 |[nimalirael](elarin.md#L1843)|/ni.ma.li.ˈɾa.el/|bedtime story|
 |[nimameral](elarin.md#L1842)|/ni.ma.ˈme.ɾal/|lullaby|
+|[nimematharuni](elarin.md#L8306)|/ni.me.ma.θa.ˈɾu.ni/|retention test|
+|[ninokituretho](elarin.md#L8176)|/ni.no.ki.tu.ˈɾe.θo/|transliteration rule|
+|[ninokivoltek](elarin.md#L8177)|/ni.no.ki.ˈvol.tek/|transliteration error|
 |[nirael](elarin.md#L393)|/ni.ˈɾa.el/|picture|
 |[niraelvalen](elarin.md#L831)|/ni.ɾa.el.ˈva.len/|picture message|
 |[niralumivan](elarin.md#L5131)|/ni.ɾa.lu.ˈmi.van/|printed letter|
 |[niralvoltek](elarin.md#L5139)|/ni.ɾal.ˈvol.tek/|printing error|
 |[niraun](elarin.md#L402)|/ni.ˈɾa.un/|screen|
+|[nirilalasirun](elarin.md#L8638)|/ni.ɾi.la.la.ˈsi.ɾun/|turn limit|
+|[nirilalerai](elarin.md#L8637)|/ni.ɾi.la.ˈle.ɾai̯/|turn list|
+|[nirolatarin](elarin.md#L8719)|/ni.ɾo.la.ˈta.ɾin/|comment page|
+|[niseleumivan](elarin.md#L8486)|/ni.se.le.u.ˈmi.van/|italic letter|
 |[nisulamara](elarin.md#L2760)|/ni.su.la.ˈma.ɾa/|ferry fare|
+|[nisumonlerai](elarin.md#L8131)|/ni.su.mon.ˈle.ɾai̯/|cognate list|
+|[nituseliriel](elarin.md#L8763)|/ni.tu.se.li.ˈɾi.el/|channel number|
 |[nokalinlivar](elarin.md#L2843)|/no.ka.lin.ˈli.vaɾ/|delivery address|
 |[nokalinvitoman](elarin.md#L2844)|/no.ka.lin.vi.ˈto.man/|delivery notification|
 |[nokaliriel](elarin.md#L1191)|/no.ka.li.ˈɾi.el/|bus number|
 |[nokamara](elarin.md#L1878)|/no.ka.ˈma.ɾa/|bus fare|
+|[noletinirael](elarin.md#L8917)|/no.le.ti.ni.ˈɾa.el/|diptych panel|
+|[nolorertharuni](elarin.md#L8315)|/no.lo.ɾeɾ.θa.ˈɾu.ni/|proficiency exam|
+|[nolosulerai](elarin.md#L8123)|/no.lo.su.ˈle.ɾai̯/|synonym list|
 |[nonemmeral](elarin.md#L4806)|/no.nem.ˈme.ɾal/|theme song|
 |[noral](elarin.md#L390)|/ˈno.ɾal/|poem|
+|[noriviliriel](elarin.md#L8701)|/no.ɾi.vi.li.ˈɾi.el/|phone extension number|
+|[norolollerai](elarin.md#L8641)|/no.ɾo.lol.ˈle.ɾai̯/|move list|
+|[norololliriel](elarin.md#L8642)|/no.ɾo.lol.li.ˈɾi.el/|move number|
+|[noromiamuki](elarin.md#L8216)|/no.ɾo.mi.a.ˈmu.ki/|supervisor's signature|
+|[noromikinova](elarin.md#L8215)|/no.ɾo.mi.ki.ˈno.va/|supervisor's report|
+|[norumatarin](elarin.md#L8663)|/no.ɾu.ma.ˈta.ɾin/|bulletin page|
+|[nosaselirael](elarin.md#L8850)|/no.sa.se.li.ˈɾa.el/|fugitive's tale|
+|[nosunallanai](elarin.md#L8997)|/no.su.nal.ˈla.nai̯/|foreground color|
+|[notakansunar](elarin.md#L8156)|/no.ta.kan.ˈsu.naɾ/|literacy project|
+|[noteseunavo](elarin.md#L8690)|/no.te.se.u.ˈna.vo/|voicemail password|
+|[notesevalen](elarin.md#L8688)|/no.te.se.ˈva.len/|voicemail message|
 |[notholreshiku](elarin.md#L5313)|/no.θol.ɾe.ˈʃi.ku/|singing voice|
+|[notisallanel](elarin.md#L8016)|/no.ti.sal.ˈla.nel/|lesson on articles|
+|[notisalturetho](elarin.md#L8014)|/no.ti.sal.tu.ˈɾe.θo/|article usage rule|
+|[notisalvoltek](elarin.md#L8015)|/no.ti.sal.ˈvol.tek/|article error|
+|[nukinumasher](elarin.md#L8739)|/nu.ki.nu.ˈma.ʃeɾ/|inbox folder|
+|[nukinuvalen](elarin.md#L8740)|/nu.ki.nu.ˈva.len/|inbox message|
 |[nukito](elarin.md#L698)|/nu.ˈki.to/|bill (payment)|
 |[nukitolivar](elarin.md#L2900)|/nu.ki.to.ˈli.vaɾ/|billing address|
+|[nulevolitoku](elarin.md#L8583)|/nu.le.vo.li.ˈto.ku/|solitaire app|
+|[nulevoturetho](elarin.md#L8584)|/nu.le.vo.tu.ˈɾe.θo/|solitaire rule|
+|[nunoshulvasinol](elarin.md#L8264)|/nu.no.ʃul.va.ˈsi.nol/|evaluation form|
+|[nurakaturetho](elarin.md#L8261)|/nu.ɾa.ka.tu.ˈɾe.θo/|assessment rule|
+|[nuremusivan](elarin.md#L8904)|/nu.ɾe.mu.ˈsi.van/|oracle's answer|
+|[nuroshallirael](elarin.md#L8843)|/nu.ɾo.ʃal.li.ˈɾa.el/|outcast's tale|
 |[nuroshi](elarin.md#L874)|/nu.ˈɾo.ʃi/|headphones|
+|[nuselerlusavi](elarin.md#L8704)|/nu.se.leɾ.lu.ˈsa.vi/|ringtone volume|
+|[nuselerthalomi](elarin.md#L8703)|/nu.se.leɾ.θa.ˈlo.mi/|ringtone melody|
+|[nuselokinova](elarin.md#L8290)|/nu.se.lo.ki.ˈno.va/|observation report|
+|[nutevultoral](elarin.md#L8240)|/nu.te.vul.ˈto.ɾal/|quiz question|
 |[nuvare](elarin.md#L683)|/nu.ˈva.ɾe/|camera|
 |[nuvaretevuko](elarin.md#L2001)|/nu.va.ɾe.te.ˈvu.ko/|camera battery|
+|[nuvevetoral](elarin.md#L8648)|/nu.ve.ve.ˈto.ɾal/|interview question|
 |[okelam](elarin.md#L854)|/o.ˈke.lam/|silence|
 |[okesvikusto](elarin.md#L5893)|/o.kes.vi.ˈkus.to/|database file|
 |[oranturetho](elarin.md#L5443)|/o.ɾan.tu.ˈɾe.θo/|freight tariff|
@@ -5891,14 +9820,26 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[rakasmeral](elarin.md#L4794)|/ɾa.kas.ˈme.ɾal/|marching song|
 |[rakasmuthalin](elarin.md#L4741)|/ɾa.kas.mu.ˈθa.lin/|march rhythm|
 |[rakasunetha](elarin.md#L4747)|/ɾa.ka.su.ˈne.θa/|marching beat|
+|[ralenintarin](elarin.md#L8439)|/ɾa.le.nin.ˈta.ɾin/|colophon page|
 |[ralialanel](elarin.md#L1850)|/ɾa.li.a.ˈla.nel/|singing lesson|
+|[ralolukarel](elarin.md#L8628)|/ɾa.lo.lu.ˈka.ɾel/|trump card|
+|[raloluturetho](elarin.md#L8629)|/ɾa.lo.lu.tu.ˈɾe.θo/|trump rule|
 |[ranilonukito](elarin.md#L2825)|/ɾa.ni.lo.nu.ˈki.to/|electricity bill|
+|[rasirinirael](elarin.md#L8728)|/ɾa.si.ɾi.ni.ˈɾa.el/|avatar picture|
+|[rasusartarin](elarin.md#L8657)|/ɾa.su.saɾ.ˈta.ɾin/|announcement page|
+|[ratelulturetho](elarin.md#L8117)|/ɾa.te.lul.tu.ˈɾe.θo/|apostrophe usage rule|
+|[ratelulvoltek](elarin.md#L8116)|/ɾa.te.lul.ˈvol.tek/|apostrophe error|
 |[ratumo](elarin.md#L693)|/ɾa.ˈtu.mo/|subject (study)|
+|[ravashorthemason](elarin.md#L8476)|/ɾa.va.ʃoɾ.θe.ˈma.son/|proof copy|
+|[ravathenshosanu](elarin.md#L8051)|/ɾa.va.θen.ʃo.ˈsa.nu/|gender agreement|
+|[ravevoverimu](elarin.md#L8195)|/ɾa.ve.vo.ve.ˈɾi.mu/|lecture recording|
 |[ravolokelam](elarin.md#L5310)|/ɾa.vo.lo.ˈke.lam/|awed silence|
 |[rekamolmeral](elarin.md#L4798)|/ɾe.ka.mol.ˈme.ɾal/|farewell song|
 |[relan](elarin.md#L377)|/ˈɾe.lan/|plan|
 |[relisnoral](elarin.md#L5957)|/ɾe.lis.ˈno.ɾal/|prose poem|
+|[reluvolerai](elarin.md#L8171)|/ɾe.lu.vo.ˈle.ɾai̯/|list of abbreviations|
 |[remisu](elarin.md#L1484)|/ɾe.ˈmi.su/|instruction|
+|[remototharuni](elarin.md#L8153)|/ɾe.mo.to.θa.ˈɾu.ni/|fluency test|
 |[renai](elarin.md#L401)|/ˈɾe.nai̯/|computer|
 |[renaietumo](elarin.md#L2952)|/ɾe.nai̯.e.ˈtu.mo/|computer network|
 |[renailanel](elarin.md#L2955)|/ɾe.nai̯.ˈla.nel/|computer lesson|
@@ -5908,17 +9849,32 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[renaitavoki](elarin.md#L2954)|/ɾe.nai̯.ta.ˈvo.ki/|computer speaker|
 |[renaitevuko](elarin.md#L1998)|/ɾe.nai̯.te.ˈvu.ko/|computer battery|
 |[renaiunavo](elarin.md#L1221)|/ɾe.nai̯.u.ˈna.vo/|computer password|
+|[renashalasirun](elarin.md#L8428)|/ɾe.na.ʃa.la.ˈsi.ɾun/|abstract submission deadline|
 |[renullirael](elarin.md#L5954)|/ɾe.nul.li.ˈɾa.el/|fairy tale|
+|[reresenlerai](elarin.md#L8731)|/ɾe.ɾe.sen.ˈle.ɾai̯/|emoji list|
+|[resalurturetho](elarin.md#L8105)|/ɾe.sa.luɾ.tu.ˈɾe.θo/|hyphenation rule|
+|[resalurvoltek](elarin.md#L8106)|/ɾe.sa.luɾ.ˈvol.tek/|hyphenation error|
+|[reseshunlirael](elarin.md#L8908)|/ɾe.se.ʃun.li.ˈɾa.el/|tale of enchantment|
+|[reseshunmeral](elarin.md#L8907)|/ɾe.se.ʃun.ˈme.ɾal/|song of enchantment|
 |[reshanu](elarin.md#L697)|/ɾe.ˈʃa.nu/|receipt|
 |[reshiku](elarin.md#L852)|/ɾe.ˈʃi.ku/|voice|
 |[reshikuthalomi](elarin.md#L4752)|/ɾe.ʃi.ku.θa.ˈlo.mi/|vocal melody|
 |[reshikuvalen](elarin.md#L1995)|/ɾe.ʃi.ku.ˈva.len/|voice message|
 |[resimtarin](elarin.md#L5093)|/ɾe.sim.ˈta.ɾin/|dedication page|
+|[resinolerai](elarin.md#L8173)|/ɾe.si.no.ˈle.ɾai̯/|list of acronyms|
 |[resukinoral](elarin.md#L4954)|/ɾe.su.ki.ˈno.ɾal/|winter poem|
 |[resuthotinal](elarin.md#L2850)|/ɾe.su.θo.ˈti.nal/|town hall meeting|
 |[retalimturetho](elarin.md#L5133)|/ɾe.ta.lim.tu.ˈɾe.θo/|grammar rule|
 |[retalimvoltek](elarin.md#L5137)|/ɾe.ta.lim.ˈvol.tek/|grammar mistake|
+|[retikavoltek](elarin.md#L8150)|/ɾe.ti.ka.ˈvol.tek/|intonation error|
+|[retilinlerai](elarin.md#L8733)|/ɾe.ti.lin.ˈle.ɾai̯/|hashtag list|
+|[retomonkinova](elarin.md#L8228)|/ɾe.to.mon.ki.ˈno.va/|lab partners' report|
+|[retomonlerai](elarin.md#L8229)|/ɾe.to.mon.ˈle.ɾai̯/|list of lab partners|
+|[revirortoral](elarin.md#L8297)|/ɾe.vi.ɾoɾ.ˈto.ɾal/|survey question|
 |[revishalirael](elarin.md#L5001)|/ɾe.vi.ʃa.li.ˈɾa.el/|adventure story|
+|[rikekunliriel](elarin.md#L8695)|/ɾi.ke.kun.li.ˈɾi.el/|hotline number|
+|[rilunotharuni](elarin.md#L8165)|/ɾi.lu.no.θa.ˈɾu.ni/|vocabulary test|
+|[rimisherremisu](elarin.md#L8237)|/ɾi.mi.ʃeɾ.ɾe.ˈmi.su/|invigilator's instruction|
 |[rinai](elarin.md#L382)|/ˈɾi.nai̯/|word|
 |[rinaikarel](elarin.md#L1988)|/ɾi.nai̯.ˈka.ɾel/|vocabulary card|
 |[rinailerai](elarin.md#L821)|/ɾi.nai̯.ˈle.ɾai̯/|word list|
@@ -5927,44 +9883,106 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[rinal](elarin.md#L383)|/ˈɾi.nal/|sentence|
 |[rinaltilusho](elarin.md#L5307)|/ɾi.nal.ti.ˈlu.ʃo/|sentence accent|
 |[rintharuni](elarin.md#L1977)|/ɾin.θa.ˈɾu.ni/|language exam|
+|[rinunimara](elarin.md#L8412)|/ɾi.nu.ni.ˈma.ɾa/|hardback price|
+|[ririthanlirael](elarin.md#L8840)|/ɾi.ɾi.θan.li.ˈɾa.el/|trickster story|
+|[rirotolirael](elarin.md#L8844)|/ɾi.ɾo.to.li.ˈɾa.el/|impostor story|
+|[riseshoturetho](elarin.md#L8563)|/ɾi.se.ʃo.tu.ˈɾe.θo/|hide-and-seek rule|
 |[risiltarin](elarin.md#L5092)|/ɾi.sil.ˈta.ɾin/|index page|
+|[risukonirael](elarin.md#L8675)|/ɾi.su.ko.ni.ˈɾa.el/|propaganda image|
 |[risunontinal](elarin.md#L5825)|/ɾi.su.non.ˈti.nal/|club meeting|
 |[rithalmeral](elarin.md#L4809)|/ɾi.θal.ˈme.ɾal/|prayer song|
 |[rivakon](elarin.md#L877)|/ɾi.ˈva.kon/|podcast|
 |[rivakonethunol](elarin.md#L3000)|/ɾi.va.ko.ne.ˈθu.nol/|podcast transcript|
+|[rokeshoneshavon](elarin.md#L8097)|/ɾo.ke.ʃo.ne.ˈʃa.von/|digraph spelling|
 |[rokima](elarin.md#L680)|/ɾo.ˈki.ma/|cable|
+|[rokurekinova](elarin.md#L8746)|/ɾo.ku.ɾe.ki.ˈno.va/|spam report|
+|[rokuremasher](elarin.md#L8744)|/ɾo.ku.ɾe.ˈma.ʃeɾ/|spam folder|
+|[rokureturetho](elarin.md#L8745)|/ɾo.ku.ɾe.tu.ˈɾe.θo/|spam rule|
+|[rolushanlerai](elarin.md#L8750)|/ɾo.lu.ʃan.ˈle.ɾai̯/|subscriber list|
+|[rolushanliriel](elarin.md#L8751)|/ɾo.lu.ʃan.li.ˈɾi.el/|subscriber number|
+|[romerolerai](elarin.md#L8723)|/ɾo.me.ɾo.ˈle.ɾai̯/|username list|
+|[romeroturetho](elarin.md#L8724)|/ɾo.me.ɾo.tu.ˈɾe.θo/|username rule|
+|[rorurillanai](elarin.md#L8999)|/ɾo.ɾu.ɾil.ˈla.nai̯/|background color|
+|[rorurillatesin](elarin.md#L9000)|/ɾo.ɾu.ɾil.la.ˈte.sin/|background detail|
+|[roteshivalen](elarin.md#L8684)|/ɾo.te.ʃi.ˈva.len/|postcard message|
+|[rovasetinal](elarin.md#L8232)|/ɾo.va.se.ˈti.nal/|alumni reunion|
+|[rovolerturetho](elarin.md#L8645)|/ɾo.vo.leɾ.tu.ˈɾe.θo/|handicap rule|
+|[rovotakuriton](elarin.md#L8765)|/ɾo.vo.ta.ku.ˈɾi.ton/|proof of an assertion|
+|[rovurelirael](elarin.md#L8869)|/ɾo.vu.ɾe.li.ˈɾa.el/|troll story|
+|[rukanelreshanu](elarin.md#L8781)|/ɾu.ka.nel.ɾe.ˈʃa.nu/|acknowledgment of receipt|
+|[rukanelsiram](elarin.md#L8780)|/ɾu.ka.nel.ˈsi.ɾam/|acknowledgment email|
 |[rukavo](elarin.md#L687)|/ɾu.ˈka.vo/|television · TV|
 |[rukavoshemur](elarin.md#L1235)|/ɾu.ka.vo.ˈʃe.muɾ/|television news|
+|[ruketerlerai](elarin.md#L8094)|/ɾu.ke.teɾ.ˈle.ɾai̯/|list of diphthongs|
+|[ruketholtalir](elarin.md#L8990)|/ɾu.ke.θol.ˈta.liɾ/|contour line|
+|[rukonilerai](elarin.md#L8443)|/ɾu.ko.ni.ˈle.ɾai̯/|list of endnotes|
+|[rukoniliriel](elarin.md#L8442)|/ɾu.ko.ni.li.ˈɾi.el/|endnote number|
 |[rumivonlanel](elarin.md#L2691)|/ɾu.mi.von.ˈla.nel/|drawing lesson|
+|[rumuvulitoku](elarin.md#L8415)|/ɾu.mu.vu.li.ˈto.ku/|audiobook app|
+|[runekollirael](elarin.md#L8887)|/ɾu.ne.kol.li.ˈɾa.el/|story of a curse|
+|[runekolrinai](elarin.md#L8886)|/ɾu.ne.kol.ˈɾi.nai̯/|word of a curse|
+|[runerellavan](elarin.md#L8651)|/ɾu.ne.ɾel.ˈla.van/|briefing document|
+|[runetuvoltek](elarin.md#L8449)|/ɾu.ne.tu.ˈvol.tek/|citation error|
 |[runevollerai](elarin.md#L5427)|/ɾu.ne.vol.ˈle.ɾai̯/|tide table|
 |[runevoltalir](elarin.md#L5426)|/ɾu.ne.vol.ˈta.liɾ/|high-water mark|
+|[ruresorsivan](elarin.md#L8246)|/ɾu.ɾe.soɾ.ˈsi.van/|worksheet answer|
+|[rurotevoltek](elarin.md#L8141)|/ɾu.ɾo.te.ˈvol.tek/|syntax error|
+|[rusaraturetho](elarin.md#L8630)|/ɾu.sa.ɾa.tu.ˈɾe.θo/|joker rule|
 |[rushelimkuriton](elarin.md#L2824)|/ɾu.ʃe.lim.ku.ˈɾi.ton/|proof of payment|
 |[rushelimlasirun](elarin.md#L2895)|/ɾu.ʃe.lim.la.ˈsi.ɾun/|payment deadline|
 |[rushetilirael](elarin.md#L5005)|/ɾu.ʃe.ti.li.ˈɾa.el/|rescue story|
 |[rushikameral](elarin.md#L4795)|/ɾu.ʃi.ka.ˈme.ɾal/|holiday song|
+|[rusisolturetho](elarin.md#L8636)|/ɾu.si.sol.tu.ˈɾe.θo/|shuffling rule|
+|[rutevulerai](elarin.md#L8124)|/ɾu.te.vu.ˈle.ɾai̯/|antonym list|
 |[ruthasollerai](elarin.md#L2885)|/ɾu.θa.sol.ˈle.ɾai̯/|product catalog|
 |[ruthasolliriel](elarin.md#L2884)|/ɾu.θa.sol.li.ˈɾi.el/|product number|
+|[ruvureliriel](elarin.md#L8692)|/ɾu.vu.ɾe.li.ˈɾi.el/|fax number|
+|[ruvurethemason](elarin.md#L8693)|/ɾu.vu.ɾe.θe.ˈma.son/|fax copy|
 |[saiummeral](elarin.md#L4797)|/sai̯.um.ˈme.ɾal/|welcome song|
+|[sakisorlitoku](elarin.md#L8350)|/sa.ki.soɾ.li.ˈto.ku/|calculator app|
+|[sakisortevuko](elarin.md#L8351)|/sa.ki.soɾ.te.ˈvu.ko/|calculator battery|
+|[sakithulerai](elarin.md#L7979)|/sa.ki.θu.ˈle.ɾai̯/|gift list|
+|[saliverturetho](elarin.md#L8983)|/sa.li.veɾ.tu.ˈɾe.θo/|composition rule|
+|[samomarkinova](elarin.md#L8207)|/sa.mo.maɾ.ki.ˈno.va/|term report|
+|[saninerlerai](elarin.md#L8025)|/sa.ni.neɾ.ˈle.ɾai̯/|numeral list|
 |[sanire](elarin.md#L1463)|/sa.ˈni.ɾe/|permit (document)|
 |[sanireshunori](elarin.md#L2811)|/sa.ni.ɾe.ʃu.ˈno.ɾi/|permit application|
 |[sarilanai](elarin.md#L1830)|/sa.ɾi.ˈla.nai̯/|hair color|
+|[satilalathiko](elarin.md#L8282)|/sa.ti.la.la.ˈθi.ko/|demonstration video|
+|[savekuvoltek](elarin.md#L8494)|/sa.ve.ku.ˈvol.tek/|indentation error|
 |[savokunkarel](elarin.md#L1959)|/sa.vo.kun.ˈka.ɾel/|employee ID card|
 |[savokunlerai](elarin.md#L1960)|/sa.vo.kun.ˈle.ɾai̯/|staff list|
 |[savokunliriel](elarin.md#L2916)|/sa.vo.kun.li.ˈɾi.el/|employee number|
 |[savokuntinal](elarin.md#L1961)|/sa.vo.kun.ˈti.nal/|staff meeting|
+|[sekakinirael](elarin.md#L8880)|/se.ka.ki.ni.ˈɾa.el/|unicorn picture|
+|[sekavueshavon](elarin.md#L8457)|/se.ka.vu.e.ˈʃa.von/|headword spelling|
+|[sekavulerai](elarin.md#L8456)|/se.ka.vu.ˈle.ɾai̯/|headword list|
+|[sekavuvasiku](elarin.md#L8458)|/se.ka.vu.va.ˈsi.ku/|headword pronunciation|
+|[sekorankarel](elarin.md#L8668)|/se.ko.ɾan.ˈka.ɾel/|press card|
+|[sekoransoral](elarin.md#L8669)|/se.ko.ɾan.ˈso.ɾal/|press office|
+|[sekorantinal](elarin.md#L8667)|/se.ko.ɾan.ˈti.nal/|press meeting|
+|[sekorulasirun](elarin.md#L8243)|/se.ko.ɾu.la.ˈsi.ɾun/|assignment deadline|
+|[selalonmasher](elarin.md#L8678)|/se.la.lon.ˈma.ʃeɾ/|correspondence folder|
 |[seli](elarin.md#L386)|/ˈse.li/|pen|
 |[selinkarel](elarin.md#L1199)|/se.lin.ˈka.ɾel/|student ID card|
 |[selinlerai](elarin.md#L2937)|/se.lin.ˈle.ɾai̯/|class roster|
 |[selinliriel](elarin.md#L2938)|/se.lin.li.ˈɾi.el/|student number|
 |[selinsoral](elarin.md#L2939)|/se.lin.ˈso.ɾal/|student office|
 |[selinvaskul](elarin.md#L1200)|/se.lin.ˈvas.kul/|student discount|
+|[senashonmurel](elarin.md#L8553)|/se.na.ʃon.ˈmu.ɾel/|carousel music|
 |[senirtarin](elarin.md#L5091)|/se.niɾ.ˈta.ɾin/|cover page|
 |[seraikarel](elarin.md#L2854)|/se.ɾai̯.ˈka.ɾel/|store card|
 |[serailerai](elarin.md#L2860)|/se.ɾai̯.ˈle.ɾai̯/|store directory|
 |[seraishirotu](elarin.md#L2857)|/se.ɾai̯.ʃi.ˈɾo.tu/|store policy|
 |[seraivaskul](elarin.md#L2855)|/se.ɾai̯.ˈvas.kul/|store discount|
 |[serimeral](elarin.md#L1872)|/se.ɾi.ˈme.ɾal/|birdsong|
+|[seserilerai](elarin.md#L8356)|/se.se.ɾi.ˈle.ɾai̯/|clipboard list|
+|[seserimasher](elarin.md#L8355)|/se.se.ɾi.ˈma.ʃeɾ/|clipboard folder|
+|[sesushetashum](elarin.md#L8760)|/se.su.ʃe.ˈta.ʃum/|administrator account|
 |[sevamo](elarin.md#L1480)|/se.ˈva.mo/|request (noun)|
+|[severulanai](elarin.md#L8968)|/se.ve.ɾu.ˈla.nai̯/|acrylic color|
+|[sevokutoral](elarin.md#L8300)|/se.vo.ku.ˈto.ɾal/|comprehension question|
+|[sevomareshavon](elarin.md#L8135)|/se.vo.ma.ɾe.ˈʃa.von/|loanword spelling|
 |[shakelu](elarin.md#L871)|/ʃa.ˈke.lu/|pause (speech)|
 |[shakori](elarin.md#L865)|/ʃa.ˈko.ɾi/|stress (pronunciation)|
 |[shathenlirael](elarin.md#L5002)|/ʃa.θen.li.ˈɾa.el/|horror story|
@@ -5973,6 +9991,8 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[sheminalasirun](elarin.md#L2943)|/ʃe.mi.na.la.ˈsi.ɾun/|homework deadline|
 |[shemur](elarin.md#L688)|/ˈʃe.muɾ/|news|
 |[sheshanmeral](elarin.md#L5336)|/ʃe.ʃan.ˈme.ɾal/|song of thanks|
+|[shesunokarel](elarin.md#L7971)|/ʃe.su.no.ˈka.ɾel/|wedding card|
+|[shesunokemoro](elarin.md#L7980)|/ʃe.su.no.ke.ˈmo.ɾo/|wedding photo|
 |[shesunomeral](elarin.md#L4796)|/ʃe.su.no.ˈme.ɾal/|wedding song|
 |[shesunonoral](elarin.md#L4958)|/ʃe.su.no.ˈno.ɾal/|wedding poem|
 |[shimethunoral](elarin.md#L4957)|/ʃi.me.θu.ˈno.ɾal/|praise poem|
@@ -5991,6 +10011,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[sililanai](elarin.md#L1831)|/si.li.ˈla.nai̯/|eye color|
 |[silimokelam](elarin.md#L5308)|/si.li.mo.ˈke.lam/|shamefaced silence|
 |[simenollerai](elarin.md#L5946)|/si.me.nol.ˈle.ɾai̯/|scoresheet|
+|[sinelorlanai](elarin.md#L8962)|/si.ne.loɾ.ˈla.nai̯/|enamel color|
 |[siral](elarin.md#L385)|/ˈsi.ɾal/|paper|
 |[siram](elarin.md#L406)|/ˈsi.ɾam/|email|
 |[siramamuki](elarin.md#L2980)|/si.ɾa.ma.ˈmu.ki/|email signature|
@@ -6005,13 +10026,26 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[siramvitoman](elarin.md#L2982)|/si.ɾam.vi.ˈto.man/|email notification|
 |[siravalen](elarin.md#L830)|/si.ɾa.ˈva.len/|written message|
 |[sireshunmeral](elarin.md#L4802)|/si.ɾe.ʃun.ˈme.ɾal/|festival song|
+|[siroshatharuni](elarin.md#L8270)|/si.ɾo.ʃa.θa.ˈɾu.ni/|dictation test|
 |[sirun](elarin.md#L409)|/ˈsi.ɾun/|language lesson|
+|[sirushinthumosham](elarin.md#L8321)|/si.ɾu.ʃin.θu.ˈmo.ʃam/|achievement certificate|
+|[sitanulturetho](elarin.md#L8608)|/si.ta.nul.tu.ˈɾe.θo/|stalemate rule|
 |[sithurmuthalin](elarin.md#L4742)|/si.θuɾ.mu.ˈθa.lin/|waltz rhythm|
 |[sivan](elarin.md#L381)|/ˈsi.van/|answer (noun)|
+|[sivikirliriel](elarin.md#L8452)|/si.vi.kiɾ.li.ˈɾi.el/|cross-reference number|
+|[sivisarvoltek](elarin.md#L8479)|/si.vi.saɾ.ˈvol.tek/|typesetting error|
+|[sokekemasher](elarin.md#L8742)|/so.ke.ke.ˈma.ʃeɾ/|outbox folder|
+|[sokekevalen](elarin.md#L8743)|/so.ke.ke.ˈva.len/|outbox message|
+|[sokinortharuni](elarin.md#L8312)|/so.ki.noɾ.θa.ˈɾu.ni/|aptitude test|
 |[sokiran](elarin.md#L859)|/so.ˈki.ɾan/|pitch (sound)|
+|[solitirlanel](elarin.md#L8348)|/so.li.tiɾ.ˈla.nel/|abacus lesson|
+|[solonutarin](elarin.md#L8376)|/so.lo.nu.ˈta.ɾin/|workbook page|
+|[solusonkinova](elarin.md#L8317)|/so.lu.son.ki.ˈno.va/|progress report|
+|[solusonmotiven](elarin.md#L8318)|/so.lu.son.mo.ˈti.ven/|progress record|
 |[somenamlatesin](elarin.md#L2878)|/so.me.nam.la.ˈte.sin/|order detail|
 |[somenamliriel](elarin.md#L2876)|/so.me.nam.li.ˈɾi.el/|order number|
 |[somenamvasinol](elarin.md#L2877)|/so.me.nam.va.ˈsi.nol/|order form|
+|[sonashirnirael](elarin.md#L8912)|/so.na.ʃiɾ.ni.ˈɾa.el/|triptych panel|
 |[sonasmeral](elarin.md#L4800)|/so.nas.ˈme.ɾal/|folk song|
 |[sonasthalomi](elarin.md#L4749)|/so.nas.θa.ˈlo.mi/|folk melody|
 |[soneshi](elarin.md#L1481)|/so.ˈne.ʃi/|reply (noun)|
@@ -6027,29 +10061,45 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[sorankinova](elarin.md#L1974)|/so.ɾan.ki.ˈno.va/|annual report|
 |[soratinal](elarin.md#L1170)|/so.ɾa.ˈti.nal/|family meeting|
 |[soriakarel](elarin.md#L2682)|/so.ɾi.a.ˈka.ɾel/|playing card|
+|[sorisalkarel](elarin.md#L8577)|/so.ɾi.sal.ˈka.ɾel/|bingo card|
+|[sorisalliriel](elarin.md#L8578)|/so.ɾi.sal.li.ˈɾi.el/|bingo number|
+|[sosathorturetho](elarin.md#L8618)|/so.sa.θoɾ.tu.ˈɾe.θo/|castling rule|
 |[soshumunetha](elarin.md#L4748)|/so.ʃu.mu.ˈne.θa/|metronome beat|
 |[soshurlirael](elarin.md#L5006)|/so.ʃuɾ.li.ˈɾa.el/|mystery story|
 |[sotakuvoltek](elarin.md#L5140)|/so.ta.ku.ˈvol.tek/|copying error|
 |[sovenmeral](elarin.md#L5333)|/so.ven.ˈme.ɾal/|song of mourning|
 |[sovenokelam](elarin.md#L5311)|/so.ve.no.ˈke.lam/|silence of mourning|
+|[sovovelrinai](elarin.md#L8490)|/so.vo.vel.ˈɾi.nai̯/|bold word|
 |[sukarokarel](elarin.md#L1233)|/su.ka.ɾo.ˈka.ɾel/|bank card|
 |[sukarotashum](elarin.md#L1232)|/su.ka.ɾo.ˈta.ʃum/|bank account|
+|[sukonivalen](elarin.md#L8757)|/su.ko.ni.ˈva.len/|moderator's message|
 |[sulameral](elarin.md#L4793)|/su.la.ˈme.ɾal/|drinking song|
+|[sulashikemoro](elarin.md#L8720)|/su.la.ʃi.ke.ˈmo.ɾo/|profile photo|
+|[sulashitarin](elarin.md#L8721)|/su.la.ʃi.ˈta.ɾin/|profile page|
 |[suletan](elarin.md#L878)|/su.ˈle.tan/|subtitle|
+|[sulevitalir](elarin.md#L8986)|/su.le.vi.ˈta.liɾ/|line of symmetry|
 |[sumavomeral](elarin.md#L5332)|/su.ma.vo.ˈme.ɾal/|song of joy|
+|[sumolosiram](elarin.md#L8778)|/su.mo.lo.ˈsi.ɾam/|confirmation email|
+|[sumometharuni](elarin.md#L8292)|/su.mo.me.θa.ˈɾu.ni/|hypothesis test|
 |[sunalai](elarin.md#L398)|/su.ˈna.lai̯/|coin|
+|[sunalkinova](elarin.md#L9609)|/su.nal.ki.ˈno.va/|snow report|
 |[sunar](elarin.md#L378)|/ˈsu.naɾ/|project|
 |[sunarkinova](elarin.md#L1243)|/su.naɾ.ki.ˈno.va/|project report|
 |[sunarlasirun](elarin.md#L2923)|/su.naɾ.la.ˈsi.ɾun/|project deadline|
 |[sunarlavan](elarin.md#L2925)|/su.naɾ.ˈla.van/|project document|
 |[sunarrelan](elarin.md#L1242)|/su.naɾ.ˈɾe.lan/|project plan|
 |[sunartinal](elarin.md#L1244)|/su.naɾ.ˈti.nal/|project meeting|
+|[sunerurturetho](elarin.md#L8561)|/su.ne.ɾuɾ.tu.ˈɾe.θo/|tag game rule|
 |[surenaikinova](elarin.md#L1236)|/su.ɾe.nai̯.ki.ˈno.va/|weather report|
 |[surenalliriel](elarin.md#L832)|/su.ɾe.nal.li.ˈɾi.el/|emergency number|
 |[surenalrelan](elarin.md#L1903)|/su.ɾe.nal.ˈɾe.lan/|emergency plan|
 |[surenalvalen](elarin.md#L1231)|/su.ɾe.nal.ˈva.len/|emergency message|
+|[susuthutharuni](elarin.md#L8303)|/su.su.θu.θa.ˈɾu.ni/|recall test|
 |[suthishaturetho](elarin.md#L5135)|/su.θi.ʃa.tu.ˈɾe.θo/|punctuation rule|
 |[suthishavoltek](elarin.md#L5138)|/su.θi.ʃa.ˈvol.tek/|punctuation mistake|
+|[sutiroturetho](elarin.md#L8113)|/su.ti.ɾo.tu.ˈɾe.θo/|semicolon usage rule|
+|[sutirovoltek](elarin.md#L8114)|/su.ti.ɾo.ˈvol.tek/|semicolon error|
+|[suvumelithesham](elarin.md#L8418)|/su.vu.me.li.ˈθe.ʃam/|reprint permission|
 |[talaenreshiku](elarin.md#L5315)|/ta.la.en.ɾe.ˈʃi.ku/|head voice|
 |[talir](elarin.md#L388)|/ˈta.liɾ/|line|
 |[tamithom](elarin.md#L1466)|/ta.ˈmi.θom/|identity document · ID|
@@ -6070,6 +10120,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[terainukito](elarin.md#L2969)|/te.ɾai̯.nu.ˈki.to/|internet bill|
 |[teraishival](elarin.md#L2967)|/te.ɾai̯.ˈʃi.val/|internet signal|
 |[terathinlirael](elarin.md#L5010)|/te.ɾa.θin.li.ˈɾa.el/|birth story|
+|[tesethetalir](elarin.md#L9413)|/te.se.θe.ˈta.liɾ/|tow line|
 |[tevankinova](elarin.md#L1972)|/te.van.ki.ˈno.va/|weekly report|
 |[tevuko](elarin.md#L679)|/te.ˈvu.ko/|battery|
 |[thakelsoral](elarin.md#L5757)|/θa.kel.ˈso.ɾal/|council office|
@@ -6087,6 +10138,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[themallirael](elarin.md#L5387)|/θe.mal.li.ˈɾa.el/|sailor's tale|
 |[themason](elarin.md#L1469)|/θe.ˈma.son/|copy (noun)|
 |[theminumliriel](elarin.md#L5918)|/θe.mi.num.li.ˈɾi.el/|race bib number|
+|[thesastalir](elarin.md#L9412)|/θe.sas.ˈta.liɾ/|anchor line|
 |[theshosnuvare](elarin.md#L5871)|/θe.ʃos.nu.ˈva.ɾe/|drone camera|
 |[thinerulerai](elarin.md#L5947)|/θi.ne.ɾu.ˈle.ɾai̯/|team roster|
 |[thiramshunori](elarin.md#L5831)|/θi.ɾam.ʃu.ˈno.ɾi/|scholarship application|
@@ -6144,6 +10196,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[turetho](elarin.md#L1475)|/tu.ˈɾe.θo/|rule|
 |[turimkinova](elarin.md#L5814)|/tu.ɾim.ki.ˈno.va/|committee report|
 |[turimtinal](elarin.md#L5813)|/tu.ɾim.ˈti.nal/|committee meeting|
+|[tusarekarel](elarin.md#L7972)|/tu.sa.ɾe.ˈka.ɾel/|anniversary card|
 |[ukethilmeral](elarin.md#L4805)|/u.ke.θil.ˈme.ɾal/|spring song|
 |[umivan](elarin.md#L870)|/u.ˈmi.van/|letter (alphabet)|
 |[unavo](elarin.md#L672)|/u.ˈna.vo/|password|
@@ -6155,6 +10208,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[ustarisoral](elarin.md#L2804)|/us.ta.ɾi.ˈso.ɾal/|visa office|
 |[valen](elarin.md#L403)|/ˈva.len/|message|
 |[valinsoral](elarin.md#L1924)|/va.lin.ˈso.ɾal/|city office|
+|[vaniarlerai](elarin.md#L7978)|/va.ni.aɾ.ˈle.ɾai̯/|guest list|
 |[vanimuthalin](elarin.md#L4744)|/va.ni.mu.ˈθa.lin/|speech rhythm|
 |[vanireshiku](elarin.md#L5312)|/va.ni.ɾe.ˈʃi.ku/|speaking voice|
 |[vasiku](elarin.md#L867)|/va.ˈsi.ku/|pronunciation|
@@ -6174,6 +10228,7 @@ Follow any form to its status and stable ID. Core words are grouped separately.
 |[verilumunetha](elarin.md#L4745)|/ve.ɾi.lu.mu.ˈne.θa/|drumbeat|
 |[verimu](elarin.md#L872)|/ve.ˈɾi.mu/|recording (audio)|
 |[veritevuko](elarin.md#L2792)|/ve.ɾi.te.ˈvu.ko/|car battery|
+|[viakinova](elarin.md#L9610)|/vi.a.ki.ˈno.va/|road conditions report|
 |[vikusto](elarin.md#L674)|/vi.ˈkus.to/|file (digital)|
 |[vikustokurota](elarin.md#L2987)|/vi.kus.to.ku.ˈɾo.ta/|file link|
 |[vikustolerai](elarin.md#L2986)|/vi.kus.to.ˈle.ɾai̯/|file list|

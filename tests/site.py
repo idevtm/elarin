@@ -31,6 +31,40 @@ with sync_playwright() as pw:
         find("[data-rate]").first.click()
         p.reload()
         assert "1 / 16" in find("#score").inner_text()
+        find('a[href="#start"]').click()
+        for choice in (0,1,0,1,1,0):
+            find(f'[data-answer="{1-choice}"]').click()
+            assert find("#nextFirst").is_hidden()
+            find(f'[data-answer="{choice}"]').click()
+            find("#nextFirst").click()
+        find("#restartFirst").wait_for()
+        find('nav a[href="#lessons"]').click()
+        find('a[href="#trial"]').click()
+        for index in range(2):
+            assert not find("#rubric").count()
+            find("[name=plan]").fill("Example <img> invitation")
+            find("#hideStory").click()
+            assert not find("#reading").count()
+            find("[name=story]").fill("Retelling")
+            find("#trial button").click()
+            assert not find(".verbatim img").count()
+            assert not find("#rubric").is_visible()
+            find("#revealRubric").click()
+            assert find("#rubric input").count()==8
+            find("#method").select_option("partner")
+            find("#rubric input").first.check()
+            assert "Meeting 1/4" in find("#points").inner_text()
+            find("#continueTrial").click()
+        with p.expect_download() as download:
+            find("#exportTrial").click()
+        import json
+        report=json.loads(download.value.path().read_text())
+        assert [x["round"] for x in report["attempts"]]==["A","B"]
+        assert all(x["method"]=="partner" for x in report["attempts"])
+        assert all(x["checks"][0]["met"] for x in report["attempts"])
+        assert "Retelling" not in p.evaluate("JSON.stringify(localStorage)")
+        find("#clearTrial").click()
+        assert not find("[name=plan]").input_value()
         find('a[href="#quiz"]').first.click()
         for i in range(5):
             find("[data-guess]").first.click()

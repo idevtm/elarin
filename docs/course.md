@@ -1,5 +1,7 @@
 # Learn Elarin in eight lessons
 
+If you're new, open [First words](../web/index.html#start) for six listening choices. No typing or dictionary needed. *Selai!* means hello. Answer with *Selai!* and you’ve had your first exchange. Save the meeting and story trial for after lesson 8.
+
 Work with a partner or record both roles yourself. For each lesson, read the model aloud, cover its English and change one detail. Translate the two numbered prompts in opposite directions, then perform the speaking task. Use the [pronunciation guide](start.md), [grammar](grammar.md) and [word lists](../generated/topics.md). The [English index](../generated/english.md) lists base forms.
 
 Score one point per translation if the meaning survives. Track any changes to person, number, time, negation and speech act. A different English article is fine. Check the [separate key](answers.md) only after attempting the lesson. Repeat a missed item with a different noun before moving on.
@@ -51,7 +53,7 @@ Score one point per translation if the meaning survives. Track any changes to pe
 
 ## 6 · Set a meeting
 
-**Goal** — agree on a date and time. *Lunae tirael oru saren lem vi lu reni* means “Tomorrow we’ll meet at 08:05.” Say year, month and day with labels *soran*, *larun*, *sul*. At *saren* start counting minutes from zero. See G23 and G25.
+**Goal** — agree on a date and time. *Lunae tirael oru saren lem vi lu reni* means “Tomorrow we’ll meet at 08:05.” Say year, month and day with labels *soran*, *larun*, *sul*. After *saren*, say the minute as a whole number. At 06:00 use *tirael sil saren nil* or just *tirael sil*. At 06:04 say *tirael sil saren kar*. Leave out the leading zero. Remember *nav* is seven and *nel* is nine. To invite someone put *li* before the whole time phrase and keep the place last. *Li lunae tirael sil saren kar vi lu reni en mar?* asks whether we will meet at the market tomorrow at 06:04. Use *relai* for a station and *tavinrelai* for a train station. See G23 and G25.
 
 11. *Tirael tu ten san saren lem ten nav tavin lu salia.*
 12. Tomorrow at 07:09 we’ll meet at the hospital.
@@ -69,7 +71,7 @@ Score one point per translation if the meaning survives. Track any changes to pe
 
 ## 8 · Tell a short story
 
-**Goal** — connect events across time. *Eran mi ra lena teli. Ira mi nu sira.* (Yesterday I read a book. Today I’m writing.) A manner word follows the object. Repeat a subject for each independent clause. Use *mi e ti* to name both participants explicitly. See G16–18 and G28.
+**Goal** — connect events across time. *Eran mi ra lena teli. Ira mi nu sira.* (Yesterday I read a book. Today I’m writing.) A manner word follows the object. Repeat a subject for each independent clause. Use *mi e ti* to name both participants explicitly. Set the scene in a separate clause. Bare *luran* means in the evening. Add *ira* to specify this evening. Repeat a name when the storyteller changes roles. To preserve a question, introduce the speaker (*Talo ra senia.*) and quote the original words, for example “*Rina, kai ti ra tala?*” Avoid adding a reason the story never gives. See G16–18 and G28.
 
 15. *Eran mi ra vena san sol ma ti ra vena ena sol.*
 16. Tomorrow you and I will read this book together.

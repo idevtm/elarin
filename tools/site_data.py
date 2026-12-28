@@ -41,7 +41,24 @@ def bundle():
             raise ValueError(f"Unknown tutor word {item}")
         if not set(item["rules"]) <= {r["id"] for r in rules}:
             raise ValueError("Unknown tutor rule")
-    content = dict(anthology=rows("anthology"),slots=slots,practice=practice,tutor=tutor,words=words,corpus=corpus,rules=rules,lessons=lessons,dialogues=rows("dialogues"),listening=rows("listening"))
+    trials = rows("trials")
+    stories = {item["id"] for item in rows("anthology")}
+    if [t["id"] for t in trials] != ["A","B"]:
+        raise ValueError("Both trial rounds are required")
+    corpus_by_id = {r["id"]:r for r in corpus}
+    for trial in trials:
+        if trial["story"] not in stories or len(trial["checks"]) != 8 or len(trial["meeting"])!=2 or not set(trial["meeting"]) <= ids:
+            raise ValueError(f'Incomplete trial {trial["id"]}')
+        for rid in trial["meeting"]:
+            time = re.search(r"\d{2}:\d{2}", corpus_by_id[rid]["english"])
+            if not time or time[0] not in trial["task"] or time[0] not in trial["checks"][1]:
+                raise ValueError(f"{rid} trial prompt and time disagree")
+    first = rows("first-steps")
+    playable = {w["id"] for w in words} | {t.split()[1] for d in rows("dialogues") for t in d["turns"]}
+    for card in first:
+        if card["id"] not in playable or card["correct"] not in range(len(card["options"])):
+            raise ValueError(f'Invalid beginner card {card["id"]}')
+    content = dict(first=first,trials=trials,anthology=rows("anthology"),slots=slots,practice=practice,tutor=tutor,words=words,corpus=corpus,rules=rules,lessons=lessons,dialogues=rows("dialogues"),listening=rows("listening"))
     return "const DATA="+json.dumps(content,ensure_ascii=False,separators=(",",":"))+";\n"
 
 

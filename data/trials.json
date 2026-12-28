@@ -1,0 +1,12 @@
+[
+  {
+    "id":"A","task":"Invite a friend to the library tomorrow at 07:09. Write the invitation as a yes/no question and a complete confirmation from your friend.",
+    "meeting":["D3227","D3228"],"story":"B03",
+    "checks":["Tomorrow","07:09 with the correct hour and minute","At the library","A question followed by a full confirmation","Grandmother washes three cups","The narrator counts two chairs","One cup stays empty","A door opens and the guest has a choice"]
+  },
+  {
+    "id":"B","task":"Invite a friend to the train station tomorrow at 09:07. Write the invitation as a yes/no question and a complete confirmation from your friend.",
+    "meeting":["D3229","D3230"],"story":"B04",
+    "checks":["Tomorrow","09:07 with the correct hour and minute","At the train station","A question followed by a full confirmation","The night was foggy","Father rang a bell at the harbor","The narrator rowed and heard the bell despite the darkness","Today father rows and the narrator rings the bell"]
+  }
+]

@@ -40,7 +40,7 @@ view.addEventListener("click",event=>{
 });
 function dictionary(id){
  heading("Dictionary");
- view.innerHTML='<div class="tools"><input type="search" aria-label="Search" placeholder="Search Elarin or English…"><select aria-label="Topic" id="topic"><option value="">All topics</option>'+
+ view.innerHTML='<p><a href="#start">New to Elarin? Start with one word →</a></p><div class="tools"><input type="search" aria-label="Search" placeholder="Search Elarin or English…"><select aria-label="Topic" id="topic"><option value="">All topics</option>'+
  [...new Set(sorted.map(topic))].sort().map(t=>'<option>'+safe(t)+'</option>').join("")+
  '</select><select id="group" aria-label="Family"><option value="">All entries</option><option value="compound">Compounds</option><option value="core">Core</option><option value="unresolved">Unresolved</option></select></div><p id="count" class="muted" aria-live="polite"></p><div class="grid"><div class="list"></div><article class="panel"></article></div>';
  const search=$("input"), list=$(".list"), detail=$("article");
@@ -99,7 +99,7 @@ function lessons(){
  heading("Lessons");
  const n=state.lesson,l=DATA.lessons[n];
  const score=()=>Object.values(state.scores).filter(Boolean).length;
- view.innerHTML='<div class="grid" style="margin-top:22px"><div class="list">'+DATA.lessons.map((item,i)=>'<button data-lesson="'+i+'" class="'+(n===i?"selected":"")+'">'+(i+1)+'. '+safe(item.title)+'</button>').join("")+'</div><article class="panel"><small id="score"></small><h2>'+safe(l.title)+'</h2><p>'+rich(l.goal)+'</p>'+
+ view.innerHTML='<div class="links"><a href="#start">Start here · Six easy listening steps</a><a href="#trial">After lesson 8 · Learning trial</a></div><div class="grid" style="margin-top:22px"><div class="list">'+DATA.lessons.map((item,i)=>'<button data-lesson="'+i+'" class="'+(n===i?"selected":"")+'">'+(i+1)+'. '+safe(item.title)+'</button>').join("")+'</div><article class="panel"><small id="score"></small><h2>'+safe(l.title)+'</h2><p>'+rich(l.goal)+'</p>'+
  l.exercises.map(([q,a],i)=>'<hr><label>'+rich(q)+'<textarea placeholder="Your translation"></textarea></label><details><summary>Compare answer</summary><p>'+rich(a)+'</p><button data-rate="1" data-i="'+i+'">Got it</button> <button data-rate="0" data-i="'+i+'">Try again</button></details><p class="muted" id="result'+i+'"></p>').join("")+
  '<hr><small>Speak</small><p>'+safe(l.speak)+'</p><button id="next" class="primary">'+(n===7?"Return to lesson 1":"Next lesson")+'</button></article></div>';
  function update(){
@@ -140,7 +140,7 @@ function render(){
  view.querySelector("audio")?.pause();
  stop();
  const name=location.hash.slice(1)||"dictionary";
- const pages={dictionary,grammar,lessons,quiz,review,listening,tutor,reader,script:scriptPage};
+ const pages={dictionary,grammar,lessons,quiz,review,listening,tutor,reader,start:firstSteps,trial:trialPage,script:scriptPage};
  const route=Object.hasOwn(pages,name)?name:"dictionary";
  document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+route?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
  pages[route](words.has(name)?name:null);

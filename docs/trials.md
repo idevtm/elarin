@@ -99,3 +99,17 @@ The first readers identified literal meanings but hesitated over a figurative th
 The lexical review compared three independently curated fields, reconciled 61 duplicated core meanings and replaced 49 overlapping formations with distinct proposals and examples. Many examples reuse a teaching frame within a topic. They are editorial demonstrations rather than evidence of natural usage. Four possible spelling splits are documented in G34. The index distinguishes a supporting frame from a picture frame and a physical instrument key from tonality. Counts are 3,000 proposed core entries, 3,000 proposed compounds, one unresolved entry and zero accepted lexical entries.
 
 The browser reviewer tested all nine pieces at 320, 360, 761 and 1280 pixels. Replaying a selected word could overlap the accompaniment. Starting either player now pauses the other. The browser regression test covers this interaction. *Row together* and *Sleep, little one* have original instrumental backing from Sound, with quiet tails trimmed and faded. Lyrics are written for listeners to sing. No vocal track is included.
+
+## M15 · Learning trial pilots
+
+The first pilot used three independent AI readers. One composed a correct 09:06 statement but was unsure about zero padding. Another put the time at the end of a meeting question and omitted the fog in the harbor retelling. A third kept the numbers and the open ending of *San lomi* but was unsure how to reintroduce a speaker.
+
+Lessons 6 and 8 now contrast whole hours with single-digit minutes, put *li* before the time, and show how to open a scene and switch speakers. The follow-up included a correctly ordered 09:07 invitation and confirmation. A retelling restored the fog and distinguished the two rowers. These observations informed edits to the course. They cannot establish a human success rate.
+
+The [trial protocol](human-trials.md) separates initial responses from self or partner review. Both tasks run locally. First-attempt text is excluded from version control. The time values in the prompts, model conversations and assessments are checked against G25.
+
+A second repeat used the revised lesson to form the 07:09 library question and preserved the fog, the harbor and the change of roles in B04. Browser tests exercised both rounds, hidden source text, first-attempt locking, the local report and clearing a session.
+
+**Human feedback.** One person reported that the combined meeting and retelling task was too difficult to attempt. It remains unscored. The same person correctly recognized a greeting in a single multiple-choice retry. This is evidence for an easier entry point only. Human completion of both rounds remains outstanding. The new First words path starts with familiar audio and short choices, gives hints and allows retries without typing.
+
+A browser reviewer checked both rounds at phone and desktop sizes and found a possible clue for the partner. The checklist now stays hidden until requested. A separate tester completed all six introductory cards at 360 pixels with normal and slow audio. Lesson 6 also distinguishes a generic station from a train station. The vocabulary review revised English articles, replaced unnatural collision instructions and varied a repetitive set of grammar examples. The checkpoint has 4,000 proposed bases, 6,000 proposed compounds and one unresolved entry. No lexical entries were marked accepted at M15.

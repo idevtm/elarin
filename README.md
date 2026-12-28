@@ -3,9 +3,9 @@
 Elarin is a constructed language built around reusable roots and predictable speech.
 Its proposed name joins *ela* (thought) and *rin* (language).
 
-[Start the eight-lesson course](docs/course.md) · [Conversation practice](generated/dialogue.md) · [Dictionary](generated/elarin.md)
+[First words · no typing](web/index.html#start) · [Eight lessons](docs/course.md) · [Conversation practice](generated/dialogue.md) · [Dictionary](generated/elarin.md)
 
-The current edition has **3,000 proposed core words, 3,000 proposed compounds and one unresolved entry**, with 3,243 corpus records and 36 grammar rules. No lexical entries have owner approval yet.
+The current edition has **4,000 proposed core words, 6,000 proposed compounds and one unresolved entry**, with 6,252 corpus records and 36 grammar rules. No lexical entries have owner approval yet.
 
 [Open the local studio](web/index.html) · [Practice conversation](web/index.html#tutor) · [Read Three cups](web/index.html#reader)
 
@@ -67,6 +67,4 @@ The [M9–M20 roadmap](docs/roadmap.md) targets **10,000 core words** and **30,0
 
 **M14 · Literature and culture.** Open [the reading room](web/index.html#reader) locally to explore two stories, two poems, two songs with instrumental tracks and three idioms. Switch on English or Orbit and select a word for pronunciation. For a text-only challenge start with [the blind reader](generated/reader.md) before consulting [the parallel edition](generated/anthology.md).
 
-## Next review
-
-M15 calls for human learning trials. See the [early translation checks](docs/reader-results.md) and [later independent AI trials](docs/trials.md). Human comprehension and handwriting remain untested. All 6,001 dictionary entries have modeled audio and IPA.
+**M15 · Learning trials.** Start with [six short choices](web/index.html#start). After the course try [the two-round trial](web/index.html#trial). See the [protocol](docs/human-trials.md), [results](docs/trials.md) and [coverage report](generated/coverage.md).

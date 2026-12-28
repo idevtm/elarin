@@ -67,3 +67,8 @@ header{margin-bottom:15px}.hero small{position:relative;z-index:1}
 .pager{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:#f2f0e9;border-bottom:1px solid var(--line);font-size:14px}
 .list .pager button{width:auto;border:0;background:transparent;padding:12px}
 .pager button:hover{text-decoration:underline}
+
+#rubric label{display:block;padding:9px 0}
+#rubric input{accent-color:var(--ink);width:18px;height:18px;vertical-align:middle}
+.verbatim{white-space:pre-wrap}
+@media(max-height:700px){body:has(a[href="#lessons"]) .hero:has(+ #notice + #view #nextFirst){display:none}}
