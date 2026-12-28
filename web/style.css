@@ -41,3 +41,4 @@ header .shell{display:block}.brand{display:block;padding:12px 0 0}nav{gap:10px;j
 .list{max-height:205px}.tools select{min-width:0;flex:1}.tools input{flex-basis:100%}
 header{margin-bottom:15px}.hero small{position:relative;z-index:1}
 }
+@media(max-width:520px){nav{display:grid;grid-template-columns:repeat(4,1fr);gap:0 10px}nav a{text-align:center}}

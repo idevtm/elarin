@@ -1,4 +1,5 @@
 """Run from the repository root with Python 3."""
+from listening import manifest
 from families import audit
 from site_data import bundle
 from course import check_course
@@ -198,6 +199,7 @@ def check():
             require("|" + "|".join(cells) + "|" in edition, sid, "parallel edition differs")
     verify(list(corpus.values()), list(lex.values()))
     require(Path("web/data.js").read_text(encoding="utf8") == bundle(), "web/data.js", "run python3 tools/site_data.py")
+    require(Path("web/audio.json").read_text(encoding="utf8")==manifest(), "web/audio", "stale recording or transcription")
     output = pages(lex.values(), corpus.values())
     require(output == pages(reversed(list(lex.values())), corpus.values()), "generated/", "unstable order")
     for path, text in output.items():

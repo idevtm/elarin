@@ -34,6 +34,19 @@ with sync_playwright() as pw:
             find("[data-guess]").first.click()
             find("#advance").click()
         find("#againQuiz").wait_for()
+        find('a[href="#listening"]').first.click()
+        find('[data-audio="tea"]').first.click()
+        p.wait_for_function("player && player.currentTime > 0")
+        find('#pair [data-slow]').click()
+        p.wait_for_function("player.playbackRate===0.75 && player.currentTime>0")
+        find("#pair [data-stop]").click()
+        assert p.evaluate("player===null")
+        for _ in range(10):
+            find("#pair [data-audio]").first.click()
+            find('[data-pick]').first.click()
+            find('#another').click()
+        find("#restart").click()
+        assert find("[data-pick]").first.is_disabled()
         find('a[href="#script"]').first.click()
         find(".keyboard").wait_for()
         a,b=find("textarea").all()
@@ -45,7 +58,7 @@ with sync_playwright() as pw:
         b.fill("broken")
         p.get_by_role("button",name="a",exact=True).click()
         assert b.input_value()=="broken"
-        for anchor in ["dictionary","grammar","lessons","quiz","review","script"]:
+        for anchor in ["dictionary","grammar","lessons","quiz","review","listening","script"]:
             find(f'nav a[href="#{anchor}"]').click()
             p.wait_for_url("**#"+anchor)
             find(f'nav a[href="#{anchor}"][aria-current]').wait_for()

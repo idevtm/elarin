@@ -5,6 +5,8 @@ Its proposed name joins *ela* (thought) and *rin* (language).
 
 [Start the eight-lesson course](docs/course.md) · [Conversation practice](generated/dialogue.md) · [Dictionary](generated/elarin.md)
 
+The current edition has **1,000 proposed core words, 250 proposed compounds and one unresolved entry**, with 379 corpus records and 28 grammar rules. No lexical entries have owner approval yet.
+
 **M1 · Speakable core.** Start with [the pronunciation guide and dialogue](docs/start.md). See the [three owner decisions](docs/decisions.md). Verb invariance is approved. Other grammatical extensions and individual entries remain under review.
 
 | Evidence | Elarin | English |
@@ -45,7 +47,7 @@ See [contributing](CONTRIBUTING.md) for editing conventions.
 
 **M7 · Everyday conversation.** Rehearse [five short dialogues](generated/dialogue.md), change a detail, and check the linked analyses. G25–G28 cover calendar dates, 24-hour times, prices, feelings, choices and requests.
 
-**M8 · Independent study.** Work through the [eight lessons](docs/course.md), [transfer test](docs/transfer.md) and blind passage before opening the [key](docs/answers.md). The working edition contains 551 entries, 132 corpus records and 28 rules.
+**M8 · Independent study.** Work through the [eight lessons](docs/course.md), [transfer test](docs/transfer.md) and blind passage before opening the [key](docs/answers.md). At M8 the working edition contained 551 entries, 132 corpus records and 28 rules.
 
 ## Roadmap
 
@@ -58,3 +60,5 @@ Four fresh AI readers completed the [translation trials and blind readings](docs
 **M9 · Elarin Orbit.** Download [fonts and tracing sheets](script/README.md#m9--elarin-orbit) or open `script/keyboard.html` locally. The [family audit](docs/trials.md#m9--families-and-writing) distinguishes proposals from accepted vocabulary.
 
 **M10 · Language studio.** Open [web/index.html](web/index.html) from a local checkout. For stable browser storage run `python3 -m http.server 8765 --bind 127.0.0.1` at the repository root and visit [the local studio](http://127.0.0.1:8765/web/). All pages use local assets. Review schedules, quiz best score and self-marked lesson progress stay in browser storage. Clearing site data removes them. No accounts or external services are used.
+
+**M11 · Spoken Elarin.** Open [the listening room](web/index.html#listening) locally for a conversational recording, separated words, ten contrast drills and five role-play dialogues. All 1,251 entries have modeled audio and IPA. See [voice sources and limitations](docs/listening.md) and [test results](docs/trials.md#m11--listening).

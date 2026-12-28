@@ -13,7 +13,30 @@ let state={cards:{},scores:{},lesson:0};
 function warn(){ $("#notice").textContent="Browser storage unavailable. Progress lasts for this session." }
 try{Object.assign(state,JSON.parse(localStorage.getItem("elarin.v1")||"{}"))}catch{warn()}
 function save(){try{localStorage.setItem("elarin.v1",JSON.stringify(state))}catch{warn()}}
-function listen(id){return ""}
+let player;
+function stop(){
+ if(player){player.pause();player=null}
+}
+function listen(id){
+ return '<div class="links"><button data-audio="'+id+'">▶ Listen</button><button data-audio="'+id+'" data-slow>▶ Slow</button><button data-stop>Stop</button></div>';
+}
+async function play(id,slow,button){
+ stop();
+ const current=player=new Audio("audio/"+id+".mp3");
+ current.playbackRate=slow?0.75:1;
+ try{
+   await current.play();
+   const pair=button.closest("#pair");
+   if(player===current&&pair&&!pair.dataset.answered)
+     pair.querySelectorAll("[data-pick]").forEach(b=>b.disabled=false);
+ }
+ catch{if(current===player)$("#notice").textContent="Audio could not play. Check your local audio files."}
+}
+view.addEventListener("click",event=>{
+ const button=event.target.closest("[data-audio]");
+ if(event.target.closest("[data-stop]"))stop();
+ if(button)play(button.dataset.audio,button.hasAttribute("data-slow"),button);
+});
 function dictionary(id){
  heading("Dictionary");
  view.innerHTML='<div class="tools"><input type="search" aria-label="Search" placeholder="Search Elarin or English…"><select aria-label="Topic" id="topic"><option value="">All topics</option>'+
@@ -21,6 +44,7 @@ function dictionary(id){
  '</select><select id="group" aria-label="Family"><option value="">All entries</option><option value="compound">Compounds</option><option value="core">Core</option><option value="unresolved">Unresolved</option></select></div><p id="count" class="muted" aria-live="polite"></p><div class="grid"><div class="list"></div><article class="panel"></article></div>';
  const search=$("input"), list=$(".list"), detail=$("article");
  function show(w){
+   stop();
    list.querySelector(".selected")?.classList.remove("selected");
    if(!w){detail.textContent="No match. Try another word or clear your filters.";return}
    list.querySelector('[data-id="'+w.id+'"]')?.classList.add("selected");
@@ -104,8 +128,9 @@ function scriptPage(){
  keyboard($(".keyboard"));
 }
 function render(){
+ stop();
  const name=location.hash.slice(1)||"dictionary";
- const pages={dictionary,grammar,lessons,quiz,review,script:scriptPage};
+ const pages={dictionary,grammar,lessons,quiz,review,listening,script:scriptPage};
  const route=Object.hasOwn(pages,name)?name:"dictionary";
  document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+route?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
  pages[route](words.has(name)?name:null);
@@ -153,4 +178,50 @@ function quiz(){
    };
  }
  step();
+}
+
+function listening(){
+ heading("Listening room");
+ const story=DATA.listening.story;
+ view.innerHTML=wrap('<small>Conversation · Tea for two</small><h2>Listen for the order</h2>'+
+   '<p>What happened yesterday? What is the speaker making today?</p>'+listen("tea")+
+   '<details><summary>Read along</summary>'+story.map(example).join("")+
+   '<p>In fast speech <em>mi ra</em> (I + past) can sound like <em>mira</em> (child). Listen for two separate beats.</p>'+
+   '<button data-audio="separated">▶ Word by word</button> <button data-stop>Stop</button></details>'+
+   '<h3>Which word did you hear?</h3><div id="pair"></div><hr><h3>Practice both roles</h3>'+
+   DATA.dialogues.map(d=>'<details><summary>'+safe(d.title)+'</summary>'+d.turns.map(turn=>{
+     const [speaker,id]=turn.split(" "),r=records.get(id);
+     return '<p><b>'+speaker+'</b> · '+safe(r.text)+'<br>'+safe(r.english)+'</p>'+listen(id)
+   }).join("")+'</details>').join("")+
+   '<p class="muted">The opening recording uses a generated conversational voice. Isolated words and role practice use a phonetic synthesizer. Follow the IPA for stress and vowel boundaries.</p>');
+ const pairs=DATA.listening.pairs;
+ let index=0,score=0;
+ function trial(){
+   stop();
+   if(index===pairs.length){
+     $("#pair").innerHTML='<p>'+score+' / '+index+' correct</p><button id="restart">Practice again</button>';
+     $("#restart").onclick=()=>{
+       index=score=0;trial();$("#pair").scrollIntoView({block:"center"});
+     };
+     return;
+   }
+   const pair=pairs[index],id=pair[Math.floor(Math.random()*2)];
+   $("#pair").innerHTML='<small>Contrast '+(index+1)+' / '+pairs.length+'</small>'+listen(id)+
+    '<div class="links">'+pair.map(k=>'<button data-pick="'+k+'">'+safe(words.get(k).form)+'</button>').join("")+'</div>'+
+    '<p role="status" id="verdict"></p><button hidden id="another">Continue</button>';
+   delete $("#pair").dataset.answered;
+   const choices=view.querySelectorAll("[data-pick]");
+   choices.forEach(b=>b.disabled=true);
+   for(const choice of choices)choice.onclick=()=>{
+     $("#pair").dataset.answered="yes";
+     for(const el of choices)el.disabled=true;
+     const right=id===choice.dataset.pick;
+     if(right)score++;
+     const target=words.get(id);
+     $("#verdict").textContent=(right?"Correct. ":"Listen again. ")+target.form+" "+target.ipa+" — "+target.senses[0];
+     $("#another").hidden=false;
+   };
+   $("#another").onclick=()=>{index++;trial()};
+ }
+ trial();
 }

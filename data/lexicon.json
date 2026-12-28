@@ -12212,5 +12212,6055 @@
     ],
     "family": "compound",
     "topic": "Compounds"
+  },
+  {
+    "id": "L852",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "reshiku",
+    "kind": "word",
+    "senses": [
+      "voice"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L853",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vathuna",
+    "kind": "word",
+    "senses": [
+      "noise"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L854",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "okelam",
+    "kind": "word",
+    "senses": [
+      "silence"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L855",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "muthalin",
+    "kind": "word",
+    "senses": [
+      "rhythm"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L856",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "unetha",
+    "kind": "word",
+    "senses": [
+      "beat (music)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L857",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "karumo",
+    "kind": "word",
+    "senses": [
+      "tempo"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L858",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "thalomi",
+    "kind": "word",
+    "senses": [
+      "melody"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L859",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sokiran",
+    "kind": "word",
+    "senses": [
+      "pitch (sound)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L860",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lusavi",
+    "kind": "word",
+    "senses": [
+      "volume (sound)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L861",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rinaku",
+    "kind": "word",
+    "senses": [
+      "echo"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L862",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "eshalul",
+    "kind": "word",
+    "senses": [
+      "syllable"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L863",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kemuta",
+    "kind": "word",
+    "senses": [
+      "vowel"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L864",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "orivan",
+    "kind": "word",
+    "senses": [
+      "consonant"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L865",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "shakori",
+    "kind": "word",
+    "senses": [
+      "stress (pronunciation)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L866",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tilusho",
+    "kind": "word",
+    "senses": [
+      "accent (speech)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L867",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vasiku",
+    "kind": "word",
+    "senses": [
+      "pronunciation"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L868",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "eshavon",
+    "kind": "word",
+    "senses": [
+      "spelling"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L869",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "toniru",
+    "kind": "word",
+    "senses": [
+      "alphabet"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L870",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "umivan",
+    "kind": "word",
+    "senses": [
+      "letter (alphabet)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L871",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "shakelu",
+    "kind": "word",
+    "senses": [
+      "pause (speech)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L872",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "verimu",
+    "kind": "word",
+    "senses": [
+      "recording (audio)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L873",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "metashu",
+    "kind": "word",
+    "senses": [
+      "microphone"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L874",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nuroshi",
+    "kind": "word",
+    "senses": [
+      "headphones"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L875",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tavoki",
+    "kind": "word",
+    "senses": [
+      "loudspeaker"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L876",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ashlemi",
+    "kind": "word",
+    "senses": [
+      "audio"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L877",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rivakon",
+    "kind": "word",
+    "senses": [
+      "podcast"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L878",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "suletan",
+    "kind": "word",
+    "senses": [
+      "subtitle"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L879",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ethunol",
+    "kind": "word",
+    "senses": [
+      "transcript"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L880",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kavoshi",
+    "kind": "word",
+    "senses": [
+      "translation"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L881",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mokaru",
+    "kind": "word",
+    "senses": [
+      "meaning"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L882",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "shusari",
+    "kind": "word",
+    "senses": [
+      "whisper"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L883",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vokana",
+    "kind": "word",
+    "senses": [
+      "shout"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L884",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "athiru",
+    "kind": "word",
+    "senses": [
+      "pronounce"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L885",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kimula",
+    "kind": "word",
+    "senses": [
+      "spell (a word)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L886",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lanukon",
+    "kind": "word",
+    "senses": [
+      "translate"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L887",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "veshirom",
+    "kind": "word",
+    "senses": [
+      "record (audio)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L888",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "oshakun",
+    "kind": "word",
+    "senses": [
+      "mute (audio)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L889",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kurethim",
+    "kind": "word",
+    "senses": [
+      "replay"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L890",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "thesavi",
+    "kind": "word",
+    "senses": [
+      "interrupt"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L891",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nosikul",
+    "kind": "word",
+    "senses": [
+      "chat"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L892",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "remutan",
+    "kind": "word",
+    "senses": [
+      "describe"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L893",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nivashu",
+    "kind": "word",
+    "senses": [
+      "introduce (a person)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L894",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "suthalem",
+    "kind": "word",
+    "senses": [
+      "greet"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L895",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "okasom",
+    "kind": "word",
+    "senses": [
+      "thank (verb)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L896",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lushemin",
+    "kind": "word",
+    "senses": [
+      "apologize"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L897",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "uthoki",
+    "kind": "word",
+    "senses": [
+      "forgive"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L898",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sakumi",
+    "kind": "word",
+    "senses": [
+      "invite"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L899",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "minavo",
+    "kind": "word",
+    "senses": [
+      "agree"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L900",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rometha",
+    "kind": "word",
+    "senses": [
+      "refuse"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L901",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nushalim",
+    "kind": "word",
+    "senses": [
+      "promise (verb)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L902",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "talokul",
+    "kind": "word",
+    "senses": [
+      "suggest"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L903",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "oshevi",
+    "kind": "word",
+    "senses": [
+      "warn"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L904",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "viramu",
+    "kind": "word",
+    "senses": [
+      "remind"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L905",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "thekura",
+    "kind": "word",
+    "senses": [
+      "advise"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L906",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sunokin",
+    "kind": "word",
+    "senses": [
+      "complain"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L907",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "emeshi",
+    "kind": "word",
+    "senses": [
+      "compare"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L908",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "aluken",
+    "kind": "word",
+    "senses": [
+      "decide"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L909",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nevatho",
+    "kind": "word",
+    "senses": [
+      "guess (verb)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L910",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kushira",
+    "kind": "word",
+    "senses": [
+      "recognize"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L911",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "thamurol",
+    "kind": "word",
+    "senses": [
+      "notice (verb)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L912",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rilokan",
+    "kind": "word",
+    "senses": [
+      "check (verify)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L913",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tamivo",
+    "kind": "word",
+    "senses": [
+      "count"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L914",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kevashi",
+    "kind": "word",
+    "senses": [
+      "calculate"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L915",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ovitun",
+    "kind": "word",
+    "senses": [
+      "measure"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L916",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "shurakol",
+    "kind": "word",
+    "senses": [
+      "weigh (verb)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L917",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kuthali",
+    "kind": "word",
+    "senses": [
+      "practice (verb)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L918",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rumivon",
+    "kind": "word",
+    "senses": [
+      "draw (a picture)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L919",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sotaku",
+    "kind": "word",
+    "senses": [
+      "copy (verb)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L920",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nisharo",
+    "kind": "word",
+    "senses": [
+      "save (a file)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L921",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "arkuni",
+    "kind": "word",
+    "senses": [
+      "delete"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Actions"
+  },
+  {
+    "id": "L922",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "morashan",
+    "kind": "word",
+    "senses": [
+      "speaker (person)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L923",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ithaku",
+    "kind": "word",
+    "senses": [
+      "listener"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L924",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lethuna",
+    "kind": "word",
+    "senses": [
+      "interpreter"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L925",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sokeli",
+    "kind": "word",
+    "senses": [
+      "singer"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L926",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ukashil",
+    "kind": "word",
+    "senses": [
+      "musician"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L927",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tomelu",
+    "kind": "word",
+    "senses": [
+      "audience"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L928",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "narokun",
+    "kind": "word",
+    "senses": [
+      "customer"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L929",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "suvathi",
+    "kind": "word",
+    "senses": [
+      "cashier"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L930",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "elushin",
+    "kind": "word",
+    "senses": [
+      "waiter"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L931",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "venokul",
+    "kind": "word",
+    "senses": [
+      "chef"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L932",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rathelu",
+    "kind": "word",
+    "senses": [
+      "driver"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L933",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "limokun",
+    "kind": "word",
+    "senses": [
+      "pilot"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L934",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kethira",
+    "kind": "word",
+    "senses": [
+      "guide (person)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L935",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vesaku",
+    "kind": "word",
+    "senses": [
+      "manager"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L936",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "thivolem",
+    "kind": "word",
+    "senses": [
+      "colleague"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L937",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "savokun",
+    "kind": "word",
+    "senses": [
+      "employee"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L938",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "merathi",
+    "kind": "word",
+    "senses": [
+      "employer"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L939",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "utashon",
+    "kind": "word",
+    "senses": [
+      "patient (medical)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L940",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nuvaki",
+    "kind": "word",
+    "senses": [
+      "mechanic"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L941",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sholavi",
+    "kind": "word",
+    "senses": [
+      "plumber"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "People"
+  },
+  {
+    "id": "L942",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kavuru",
+    "kind": "word",
+    "senses": [
+      "airplane"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L943",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mesoku",
+    "kind": "word",
+    "senses": [
+      "motorcycle"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L944",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vokita",
+    "kind": "word",
+    "senses": [
+      "truck"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L945",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kasheli",
+    "kind": "word",
+    "senses": [
+      "wheel"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L946",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "shenoru",
+    "kind": "word",
+    "senses": [
+      "tire (vehicle)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L947",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mothikal",
+    "kind": "word",
+    "senses": [
+      "engine"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L948",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "valoshin",
+    "kind": "word",
+    "senses": [
+      "fuel"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L949",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "otharan",
+    "kind": "word",
+    "senses": [
+      "brake (vehicle)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L950",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tikamu",
+    "kind": "word",
+    "senses": [
+      "helmet"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L951",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ishanu",
+    "kind": "word",
+    "senses": [
+      "parking lot"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L952",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "thosiku",
+    "kind": "word",
+    "senses": [
+      "highway"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L953",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lurakon",
+    "kind": "word",
+    "senses": [
+      "lane (road)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L954",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mavoti",
+    "kind": "word",
+    "senses": [
+      "traffic"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L955",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "enushi",
+    "kind": "word",
+    "senses": [
+      "traffic light"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L956",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "thuraka",
+    "kind": "word",
+    "senses": [
+      "crosswalk"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L957",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "luretha",
+    "kind": "word",
+    "senses": [
+      "sign (road)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L958",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mishokun",
+    "kind": "word",
+    "senses": [
+      "passenger"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L959",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kathivo",
+    "kind": "word",
+    "senses": [
+      "departure"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L960",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "semuno",
+    "kind": "word",
+    "senses": [
+      "transfer (transit)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L961",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "akuron",
+    "kind": "word",
+    "senses": [
+      "stop (transit)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L962",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nolikal",
+    "kind": "word",
+    "senses": [
+      "lobby"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L963",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "shikuva",
+    "kind": "word",
+    "senses": [
+      "campsite"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L964",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kothani",
+    "kind": "word",
+    "senses": [
+      "harbor"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L965",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "senuva",
+    "kind": "word",
+    "senses": [
+      "garden"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L966",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "orshena",
+    "kind": "word",
+    "senses": [
+      "playground"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L967",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tovashil",
+    "kind": "word",
+    "senses": [
+      "theater"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L968",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lekuma",
+    "kind": "word",
+    "senses": [
+      "cinema"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L969",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "venashi",
+    "kind": "word",
+    "senses": [
+      "gym"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L970",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "othumin",
+    "kind": "word",
+    "senses": [
+      "pool (swimming)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L971",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rilushu",
+    "kind": "word",
+    "senses": [
+      "stadium"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L972",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kunaril",
+    "kind": "word",
+    "senses": [
+      "lip"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L973",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mavushu",
+    "kind": "word",
+    "senses": [
+      "jaw"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L974",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "itholem",
+    "kind": "word",
+    "senses": [
+      "chin"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L975",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nusaku",
+    "kind": "word",
+    "senses": [
+      "cheek"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L976",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lethomi",
+    "kind": "word",
+    "senses": [
+      "forehead"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L977",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vomakun",
+    "kind": "word",
+    "senses": [
+      "gum (mouth)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L978",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ashunil",
+    "kind": "word",
+    "senses": [
+      "rib"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L979",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tokasham",
+    "kind": "word",
+    "senses": [
+      "hip"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L980",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ruthemo",
+    "kind": "word",
+    "senses": [
+      "heel"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L981",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nikulem",
+    "kind": "word",
+    "senses": [
+      "toe"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L982",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "thesokun",
+    "kind": "word",
+    "senses": [
+      "liver"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L983",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "omethun",
+    "kind": "word",
+    "senses": [
+      "kidney"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L984",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tisaku",
+    "kind": "word",
+    "senses": [
+      "pulse"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L985",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "maruthon",
+    "kind": "word",
+    "senses": [
+      "swelling"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L986",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "shumavi",
+    "kind": "word",
+    "senses": [
+      "burn (injury)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L987",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "karoshun",
+    "kind": "word",
+    "senses": [
+      "bruise"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L988",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vushito",
+    "kind": "word",
+    "senses": [
+      "fracture"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L989",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nimora",
+    "kind": "word",
+    "senses": [
+      "itch (noun)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L990",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "theviku",
+    "kind": "word",
+    "senses": [
+      "flu"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L991",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lumathil",
+    "kind": "word",
+    "senses": [
+      "sneeze (noun)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L992",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "arusho",
+    "kind": "word",
+    "senses": [
+      "cramp"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L993",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kelothu",
+    "kind": "word",
+    "senses": [
+      "asthma"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L994",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "runavin",
+    "kind": "word",
+    "senses": [
+      "surgery"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L995",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mikora",
+    "kind": "word",
+    "senses": [
+      "vaccine"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L996",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "olerun",
+    "kind": "word",
+    "senses": [
+      "clinic"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L997",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tavushi",
+    "kind": "word",
+    "senses": [
+      "wheelchair"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L998",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "oshamu",
+    "kind": "word",
+    "senses": [
+      "crutch"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L999",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "thukena",
+    "kind": "word",
+    "senses": [
+      "plaster cast"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L1000",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "naveshu",
+    "kind": "word",
+    "senses": [
+      "thermometer"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L1001",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rukashom",
+    "kind": "word",
+    "senses": [
+      "mask (protective)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L1002",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vomira",
+    "kind": "word",
+    "senses": [
+      "apartment"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1003",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "thikoru",
+    "kind": "word",
+    "senses": [
+      "balcony"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1004",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kivuta",
+    "kind": "word",
+    "senses": [
+      "garage"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1005",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "oshanum",
+    "kind": "word",
+    "senses": [
+      "basement"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1006",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mariku",
+    "kind": "word",
+    "senses": [
+      "fence"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1007",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "silokul",
+    "kind": "word",
+    "senses": [
+      "yard"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1008",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kelamu",
+    "kind": "word",
+    "senses": [
+      "bin (trash)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1009",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nuthevi",
+    "kind": "word",
+    "senses": [
+      "trash"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1010",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "soreku",
+    "kind": "word",
+    "senses": [
+      "recycling"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1011",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mashoni",
+    "kind": "word",
+    "senses": [
+      "broom"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1012",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tishelu",
+    "kind": "word",
+    "senses": [
+      "mop"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1013",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ethakun",
+    "kind": "word",
+    "senses": [
+      "sponge"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1014",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sivarul",
+    "kind": "word",
+    "senses": [
+      "detergent"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1015",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "onthira",
+    "kind": "word",
+    "senses": [
+      "laundry"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1016",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "maroshel",
+    "kind": "word",
+    "senses": [
+      "washing machine"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1017",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ulashom",
+    "kind": "word",
+    "senses": [
+      "iron (appliance)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1018",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nomakul",
+    "kind": "word",
+    "senses": [
+      "kettle"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1019",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vimaro",
+    "kind": "word",
+    "senses": [
+      "freezer"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1020",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "shetoki",
+    "kind": "word",
+    "senses": [
+      "lid"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1021",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "thelanu",
+    "kind": "word",
+    "senses": [
+      "tray"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1022",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rekuvan",
+    "kind": "word",
+    "senses": [
+      "napkin"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1023",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tasumil",
+    "kind": "word",
+    "senses": [
+      "straw (drinking)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1024",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "oketha",
+    "kind": "word",
+    "senses": [
+      "container"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1025",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mukelo",
+    "kind": "word",
+    "senses": [
+      "basket"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1026",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "shirova",
+    "kind": "word",
+    "senses": [
+      "umbrella"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1027",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "venathin",
+    "kind": "word",
+    "senses": [
+      "scarf"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1028",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kamuri",
+    "kind": "word",
+    "senses": [
+      "glove"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1029",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "teshikul",
+    "kind": "word",
+    "senses": [
+      "sleeve"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1030",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "uloma",
+    "kind": "word",
+    "senses": [
+      "pocket"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1031",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "somaki",
+    "kind": "word",
+    "senses": [
+      "belt"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Home"
+  },
+  {
+    "id": "L1032",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nusheli",
+    "kind": "word",
+    "senses": [
+      "snack"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1033",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tarukim",
+    "kind": "word",
+    "senses": [
+      "dessert"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1034",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sevikon",
+    "kind": "word",
+    "senses": [
+      "menu"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1035",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lorushi",
+    "kind": "word",
+    "senses": [
+      "recipe"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1036",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "namethin",
+    "kind": "word",
+    "senses": [
+      "ingredient"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1037",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kovasun",
+    "kind": "word",
+    "senses": [
+      "portion"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1038",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rumathon",
+    "kind": "word",
+    "senses": [
+      "leftovers"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1039",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "katemu",
+    "kind": "word",
+    "senses": [
+      "dough"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1040",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ishuro",
+    "kind": "word",
+    "senses": [
+      "yeast"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1041",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "velashil",
+    "kind": "word",
+    "senses": [
+      "vinegar"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1042",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "turinav",
+    "kind": "word",
+    "senses": [
+      "cinnamon"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1043",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mathesu",
+    "kind": "word",
+    "senses": [
+      "ginger (spice)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1044",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rumikol",
+    "kind": "word",
+    "senses": [
+      "mint (herb)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1045",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "toshuna",
+    "kind": "word",
+    "senses": [
+      "basil"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1046",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "eshivum",
+    "kind": "word",
+    "senses": [
+      "lettuce"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1047",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vilatho",
+    "kind": "word",
+    "senses": [
+      "spinach"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1048",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lothikum",
+    "kind": "word",
+    "senses": [
+      "broccoli"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1049",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nishumi",
+    "kind": "word",
+    "senses": [
+      "pea"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1050",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kashuton",
+    "kind": "word",
+    "senses": [
+      "pumpkin"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1051",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "uthelo",
+    "kind": "word",
+    "senses": [
+      "olive"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1052",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "miroka",
+    "kind": "word",
+    "senses": [
+      "peach"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1053",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "eshakum",
+    "kind": "word",
+    "senses": [
+      "melon"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1054",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nuveshi",
+    "kind": "word",
+    "senses": [
+      "cherry"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1055",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "thakorem",
+    "kind": "word",
+    "senses": [
+      "plum"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1056",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lothamu",
+    "kind": "word",
+    "senses": [
+      "strawberry"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1057",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "uvoshi",
+    "kind": "word",
+    "senses": [
+      "pineapple"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1058",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kethulom",
+    "kind": "word",
+    "senses": [
+      "peanut"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1059",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "monashin",
+    "kind": "word",
+    "senses": [
+      "shrimp"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1060",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ruveton",
+    "kind": "word",
+    "senses": [
+      "sausage"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1061",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sukavil",
+    "kind": "word",
+    "senses": [
+      "jam (fruit)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1062",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kusheta",
+    "kind": "word",
+    "senses": [
+      "embarrassed"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1063",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "motharun",
+    "kind": "word",
+    "senses": [
+      "jealous"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1064",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "torushil",
+    "kind": "word",
+    "senses": [
+      "grateful"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1065",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ineshu",
+    "kind": "word",
+    "senses": [
+      "relieved"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1066",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kushovi",
+    "kind": "word",
+    "senses": [
+      "disappointed"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1067",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sinuka",
+    "kind": "word",
+    "senses": [
+      "impatient"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1068",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "valothil",
+    "kind": "word",
+    "senses": [
+      "confident"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1069",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "eshomu",
+    "kind": "word",
+    "senses": [
+      "cheerful"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1070",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "thirakun",
+    "kind": "word",
+    "senses": [
+      "serious"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1071",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "shiroken",
+    "kind": "word",
+    "senses": [
+      "generous"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1072",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mikathu",
+    "kind": "word",
+    "senses": [
+      "stubborn"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1073",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "volashin",
+    "kind": "word",
+    "senses": [
+      "lazy"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1074",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lonuki",
+    "kind": "word",
+    "senses": [
+      "careful"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1075",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nikaru",
+    "kind": "word",
+    "senses": [
+      "lucky"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1076",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tenushil",
+    "kind": "word",
+    "senses": [
+      "popular"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1077",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "moveku",
+    "kind": "word",
+    "senses": [
+      "famous"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1078",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nerokan",
+    "kind": "word",
+    "senses": [
+      "familiar"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1079",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "shavuti",
+    "kind": "word",
+    "senses": [
+      "strange"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1080",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kimoran",
+    "kind": "word",
+    "senses": [
+      "clear (easy to understand)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1081",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "thulavi",
+    "kind": "word",
+    "senses": [
+      "unclear (speech)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1082",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "votamul",
+    "kind": "word",
+    "senses": [
+      "audible"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1083",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "karithu",
+    "kind": "word",
+    "senses": [
+      "high-pitched"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1084",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "neshuvo",
+    "kind": "word",
+    "senses": [
+      "low-pitched"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1085",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lothivan",
+    "kind": "word",
+    "senses": [
+      "hoarse"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1086",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rukethan",
+    "kind": "word",
+    "senses": [
+      "fluent"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1087",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "thakivu",
+    "kind": "word",
+    "senses": [
+      "noisy"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1088",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "erusha",
+    "kind": "word",
+    "senses": [
+      "asleep"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1089",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nolashil",
+    "kind": "word",
+    "senses": [
+      "awake"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1090",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vesotu",
+    "kind": "word",
+    "senses": [
+      "fresh (food)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1091",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "oluthe",
+    "kind": "word",
+    "senses": [
+      "ripe"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Feelings and qualities"
+  },
+  {
+    "id": "L1092",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "loshami",
+    "kind": "word",
+    "senses": [
+      "afternoon"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L1093",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kutharon",
+    "kind": "word",
+    "senses": [
+      "midnight"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L1094",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sinovu",
+    "kind": "word",
+    "senses": [
+      "weekend"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L1095",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rushika",
+    "kind": "word",
+    "senses": [
+      "holiday"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L1096",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "meshuva",
+    "kind": "word",
+    "senses": [
+      "season"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L1097",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ukethil",
+    "kind": "word",
+    "senses": [
+      "spring (season)"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L1098",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lonathu",
+    "kind": "word",
+    "senses": [
+      "summer"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L1099",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "voteka",
+    "kind": "word",
+    "senses": [
+      "autumn"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L1100",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "resuki",
+    "kind": "word",
+    "senses": [
+      "winter"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L1101",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tamushil",
+    "kind": "word",
+    "senses": [
+      "century"
+    ],
+    "parts": null,
+    "family": "core",
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L1102",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "telisovika",
+    "kind": "compound",
+    "senses": [
+      "bookshelf"
+    ],
+    "parts": [
+      "L093",
+      "L619"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1103",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tarentenar",
+    "kind": "compound",
+    "senses": [
+      "wall clock"
+    ],
+    "parts": [
+      "L212",
+      "L360"
+    ],
+    "family": "compound",
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L1104",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "telarnorai",
+    "kind": "compound",
+    "senses": [
+      "table lamp"
+    ],
+    "parts": [
+      "L215",
+      "L222"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1105",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ishennorai",
+    "kind": "compound",
+    "senses": [
+      "ceiling light"
+    ],
+    "parts": [
+      "L625",
+      "L222"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1106",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "luraimeri",
+    "kind": "compound",
+    "senses": [
+      "bath towel"
+    ],
+    "parts": [
+      "L221",
+      "L232"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1107",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "larvaroku",
+    "kind": "compound",
+    "senses": [
+      "house entrance"
+    ],
+    "parts": [
+      "L056",
+      "L574"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1108",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "omakuroniku",
+    "kind": "compound",
+    "senses": [
+      "shower curtain"
+    ],
+    "parts": [
+      "L613",
+      "L623"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1109",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "marenaishokal",
+    "kind": "compound",
+    "senses": [
+      "kitchen sink"
+    ],
+    "parts": [
+      "L220",
+      "L614"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1110",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "marenaimeri",
+    "kind": "compound",
+    "senses": [
+      "kitchen towel"
+    ],
+    "parts": [
+      "L220",
+      "L232"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1111",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nisaveshko",
+    "kind": "compound",
+    "senses": [
+      "shoe brush"
+    ],
+    "parts": [
+      "L236",
+      "L618"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1112",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sariveshko",
+    "kind": "compound",
+    "senses": [
+      "hairbrush"
+    ],
+    "parts": [
+      "L188",
+      "L618"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1113",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "karoturi",
+    "kind": "compound",
+    "senses": [
+      "garment bag"
+    ],
+    "parts": [
+      "L238",
+      "L224"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1114",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tiranamiku",
+    "kind": "compound",
+    "senses": [
+      "water bottle"
+    ],
+    "parts": [
+      "L066",
+      "L631"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1115",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "karotorin",
+    "kind": "compound",
+    "senses": [
+      "dressing room"
+    ],
+    "parts": [
+      "L238",
+      "L209"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1116",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "larliriel",
+    "kind": "compound",
+    "senses": [
+      "house number"
+    ],
+    "parts": [
+      "L056",
+      "L395"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1117",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kamutosenae",
+    "kind": "compound",
+    "senses": [
+      "chicken soup"
+    ],
+    "parts": [
+      "L642",
+      "L069"
+    ],
+    "family": "compound",
+    "topic": "Compounds"
+  },
+  {
+    "id": "L1118",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lukisenae",
+    "kind": "compound",
+    "senses": [
+      "onion soup"
+    ],
+    "parts": [
+      "L260",
+      "L069"
+    ],
+    "family": "compound",
+    "topic": "Compounds"
+  },
+  {
+    "id": "L1119",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "urishisenae",
+    "kind": "compound",
+    "senses": [
+      "mushroom soup"
+    ],
+    "parts": [
+      "L645",
+      "L069"
+    ],
+    "family": "compound",
+    "topic": "Compounds"
+  },
+  {
+    "id": "L1120",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "melilenoku",
+    "kind": "compound",
+    "senses": [
+      "tomato sauce"
+    ],
+    "parts": [
+      "L261",
+      "L658"
+    ],
+    "family": "compound",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1121",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kitavotashiro",
+    "kind": "compound",
+    "senses": [
+      "garlic butter"
+    ],
+    "parts": [
+      "L656",
+      "L647"
+    ],
+    "family": "compound",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1122",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "saliarvarushi",
+    "kind": "compound",
+    "senses": [
+      "potato salad"
+    ],
+    "parts": [
+      "L259",
+      "L659"
+    ],
+    "family": "compound",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1123",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "maraivarushi",
+    "kind": "compound",
+    "senses": [
+      "fruit salad"
+    ],
+    "parts": [
+      "L248",
+      "L659"
+    ],
+    "family": "compound",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1124",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lenaunsukira",
+    "kind": "compound",
+    "senses": [
+      "egg sandwich"
+    ],
+    "parts": [
+      "L253",
+      "L668"
+    ],
+    "family": "compound",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1125",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "silusukira",
+    "kind": "compound",
+    "senses": [
+      "cheese sandwich"
+    ],
+    "parts": [
+      "L254",
+      "L668"
+    ],
+    "family": "compound",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1126",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "temokuliri",
+    "kind": "compound",
+    "senses": [
+      "chocolate cake"
+    ],
+    "parts": [
+      "L666",
+      "L265"
+    ],
+    "family": "compound",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1127",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "thurinoran",
+    "kind": "compound",
+    "senses": [
+      "banana bread"
+    ],
+    "parts": [
+      "L660",
+      "L067"
+    ],
+    "family": "compound",
+    "topic": "Compounds"
+  },
+  {
+    "id": "L1128",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "omistamaliun",
+    "kind": "compound",
+    "senses": [
+      "orange juice"
+    ],
+    "parts": [
+      "L661",
+      "L247"
+    ],
+    "family": "compound",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1129",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "shoviantavi",
+    "kind": "compound",
+    "senses": [
+      "lemon tea"
+    ],
+    "parts": [
+      "L662",
+      "L245"
+    ],
+    "family": "compound",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1130",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kiretumaliun",
+    "kind": "compound",
+    "senses": [
+      "grape juice"
+    ],
+    "parts": [
+      "L663",
+      "L247"
+    ],
+    "family": "compound",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1131",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "selunmeluko",
+    "kind": "compound",
+    "senses": [
+      "rice flour"
+    ],
+    "parts": [
+      "L250",
+      "L646"
+    ],
+    "family": "compound",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1132",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "loraensair",
+    "kind": "compound",
+    "senses": [
+      "forest fire"
+    ],
+    "parts": [
+      "L296",
+      "L324"
+    ],
+    "family": "compound",
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L1133",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "toraunsair",
+    "kind": "compound",
+    "senses": [
+      "grass fire"
+    ],
+    "parts": [
+      "L330",
+      "L324"
+    ],
+    "family": "compound",
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L1134",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "naveliriun",
+    "kind": "compound",
+    "senses": [
+      "sea breeze"
+    ],
+    "parts": [
+      "L291",
+      "L321"
+    ],
+    "family": "compound",
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L1135",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vasiliriun",
+    "kind": "compound",
+    "senses": [
+      "north wind"
+    ],
+    "parts": [
+      "L300",
+      "L321"
+    ],
+    "family": "compound",
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L1136",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nesiliriun",
+    "kind": "compound",
+    "senses": [
+      "south wind"
+    ],
+    "parts": [
+      "L301",
+      "L321"
+    ],
+    "family": "compound",
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L1137",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sanaitira",
+    "kind": "compound",
+    "senses": [
+      "lake water"
+    ],
+    "parts": [
+      "L293",
+      "L066"
+    ],
+    "family": "compound",
+    "topic": "Compounds"
+  },
+  {
+    "id": "L1138",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "teraensanai",
+    "kind": "compound",
+    "senses": [
+      "mountain lake"
+    ],
+    "parts": [
+      "L295",
+      "L293"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1139",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "saraenmiraun",
+    "kind": "compound",
+    "senses": [
+      "ice storm"
+    ],
+    "parts": [
+      "L323",
+      "L322"
+    ],
+    "family": "compound",
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L1140",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "navetori",
+    "kind": "compound",
+    "senses": [
+      "sea fish"
+    ],
+    "parts": [
+      "L291",
+      "L251"
+    ],
+    "family": "compound",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1141",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "milulomir",
+    "kind": "compound",
+    "senses": [
+      "tree shade"
+    ],
+    "parts": [
+      "L327",
+      "L340"
+    ],
+    "family": "compound",
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L1142",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tiraenvalai",
+    "kind": "compound",
+    "senses": [
+      "rain cloud"
+    ],
+    "parts": [
+      "L319",
+      "L318"
+    ],
+    "family": "compound",
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L1143",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "naveseri",
+    "kind": "compound",
+    "senses": [
+      "seabird"
+    ],
+    "parts": [
+      "L291",
+      "L335"
+    ],
+    "family": "compound",
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L1144",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "liraentori",
+    "kind": "compound",
+    "senses": [
+      "river fish"
+    ],
+    "parts": [
+      "L292",
+      "L251"
+    ],
+    "family": "compound",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1145",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "avunomilu",
+    "kind": "compound",
+    "senses": [
+      "pear tree"
+    ],
+    "parts": [
+      "L665",
+      "L327"
+    ],
+    "family": "compound",
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L1146",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "omistamilu",
+    "kind": "compound",
+    "senses": [
+      "orange tree"
+    ],
+    "parts": [
+      "L661",
+      "L327"
+    ],
+    "family": "compound",
+    "topic": "Nature and weather"
+  },
+  {
+    "id": "L1147",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "toraensuren",
+    "kind": "compound",
+    "senses": [
+      "sore throat"
+    ],
+    "parts": [
+      "L199",
+      "L200"
+    ],
+    "family": "compound",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L1148",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "unashisuren",
+    "kind": "compound",
+    "senses": [
+      "neck pain"
+    ],
+    "parts": [
+      "L582",
+      "L200"
+    ],
+    "family": "compound",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L1149",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "toshensuren",
+    "kind": "compound",
+    "senses": [
+      "chest pain"
+    ],
+    "parts": [
+      "L590",
+      "L200"
+    ],
+    "family": "compound",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L1150",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "keshaisuren",
+    "kind": "compound",
+    "senses": [
+      "knee pain"
+    ],
+    "parts": [
+      "L588",
+      "L200"
+    ],
+    "family": "compound",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L1151",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "okamisuren",
+    "kind": "compound",
+    "senses": [
+      "muscle pain"
+    ],
+    "parts": [
+      "L594",
+      "L200"
+    ],
+    "family": "compound",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L1152",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rotikasuren",
+    "kind": "compound",
+    "senses": [
+      "shoulder pain"
+    ],
+    "parts": [
+      "L583",
+      "L200"
+    ],
+    "family": "compound",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L1153",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "silikiran",
+    "kind": "compound",
+    "senses": [
+      "eye doctor"
+    ],
+    "parts": [
+      "L182",
+      "L172"
+    ],
+    "family": "compound",
+    "topic": "People"
+  },
+  {
+    "id": "L1154",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vesakiran",
+    "kind": "compound",
+    "senses": [
+      "skin doctor"
+    ],
+    "parts": [
+      "L196",
+      "L172"
+    ],
+    "family": "compound",
+    "topic": "People"
+  },
+  {
+    "id": "L1155",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "moraenkiran",
+    "kind": "compound",
+    "senses": [
+      "heart specialist"
+    ],
+    "parts": [
+      "L193",
+      "L172"
+    ],
+    "family": "compound",
+    "topic": "People"
+  },
+  {
+    "id": "L1156",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "shunailema",
+    "kind": "compound",
+    "senses": [
+      "cough medicine"
+    ],
+    "parts": [
+      "L595",
+      "L201"
+    ],
+    "family": "compound",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L1157",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "surenlema",
+    "kind": "compound",
+    "senses": [
+      "pain medicine"
+    ],
+    "parts": [
+      "L200",
+      "L201"
+    ],
+    "family": "compound",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L1158",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "oshenulema",
+    "kind": "compound",
+    "senses": [
+      "allergy medicine"
+    ],
+    "parts": [
+      "L599",
+      "L201"
+    ],
+    "family": "compound",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L1159",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "menioshenu",
+    "kind": "compound",
+    "senses": [
+      "food allergy"
+    ],
+    "parts": [
+      "L239",
+      "L599"
+    ],
+    "family": "compound",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L1160",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "koraekuvo",
+    "kind": "compound",
+    "senses": [
+      "ear infection"
+    ],
+    "parts": [
+      "L183",
+      "L598"
+    ],
+    "family": "compound",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L1161",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vesaekuvo",
+    "kind": "compound",
+    "senses": [
+      "skin infection"
+    ],
+    "parts": [
+      "L196",
+      "L598"
+    ],
+    "family": "compound",
+    "topic": "Body and health"
+  },
+  {
+    "id": "L1162",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "miramira",
+    "kind": "compound",
+    "senses": [
+      "grandchild"
+    ],
+    "parts": [
+      "L053",
+      "L053"
+    ],
+    "family": "compound",
+    "topic": "Compounds"
+  },
+  {
+    "id": "L1163",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kelimiri",
+    "kind": "compound",
+    "senses": [
+      "sister's daughter"
+    ],
+    "parts": [
+      "L164",
+      "L162"
+    ],
+    "family": "compound",
+    "topic": "People"
+  },
+  {
+    "id": "L1164",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kelitari",
+    "kind": "compound",
+    "senses": [
+      "sister's son"
+    ],
+    "parts": [
+      "L164",
+      "L163"
+    ],
+    "family": "compound",
+    "topic": "People"
+  },
+  {
+    "id": "L1165",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "naromiri",
+    "kind": "compound",
+    "senses": [
+      "brother's daughter"
+    ],
+    "parts": [
+      "L165",
+      "L162"
+    ],
+    "family": "compound",
+    "topic": "People"
+  },
+  {
+    "id": "L1166",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "narotari",
+    "kind": "compound",
+    "senses": [
+      "brother's son"
+    ],
+    "parts": [
+      "L165",
+      "L163"
+    ],
+    "family": "compound",
+    "topic": "People"
+  },
+  {
+    "id": "L1167",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sorakemoro",
+    "kind": "compound",
+    "senses": [
+      "family photo"
+    ],
+    "parts": [
+      "L055",
+      "L684"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1168",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "soralar",
+    "kind": "compound",
+    "senses": [
+      "family home"
+    ],
+    "parts": [
+      "L055",
+      "L056"
+    ],
+    "family": "compound",
+    "topic": "Compounds"
+  },
+  {
+    "id": "L1169",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sorasavel",
+    "kind": "compound",
+    "senses": [
+      "family dinner"
+    ],
+    "parts": [
+      "L055",
+      "L243"
+    ],
+    "family": "compound",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1170",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "soratinal",
+    "kind": "compound",
+    "senses": [
+      "family meeting"
+    ],
+    "parts": [
+      "L055",
+      "L376"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1171",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "soralirael",
+    "kind": "compound",
+    "senses": [
+      "family story"
+    ],
+    "parts": [
+      "L055",
+      "L389"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1172",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sorarena",
+    "kind": "compound",
+    "senses": [
+      "family friend"
+    ],
+    "parts": [
+      "L055",
+      "L054"
+    ],
+    "family": "compound",
+    "topic": "Compounds"
+  },
+  {
+    "id": "L1173",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "linimeni",
+    "kind": "compound",
+    "senses": [
+      "baby food"
+    ],
+    "parts": [
+      "L157",
+      "L239"
+    ],
+    "family": "compound",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1174",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "linimilai",
+    "kind": "compound",
+    "senses": [
+      "baby blanket"
+    ],
+    "parts": [
+      "L157",
+      "L218"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1175",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lininamiku",
+    "kind": "compound",
+    "senses": [
+      "baby bottle"
+    ],
+    "parts": [
+      "L157",
+      "L631"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1176",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mirateli",
+    "kind": "compound",
+    "senses": [
+      "children's book"
+    ],
+    "parts": [
+      "L053",
+      "L093"
+    ],
+    "family": "compound",
+    "topic": "Compounds"
+  },
+  {
+    "id": "L1177",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nokatukano",
+    "kind": "compound",
+    "senses": [
+      "bus route"
+    ],
+    "parts": [
+      "L288",
+      "L560"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1178",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nokaviloku",
+    "kind": "compound",
+    "senses": [
+      "bus timetable"
+    ],
+    "parts": [
+      "L288",
+      "L569"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1179",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tavinviloku",
+    "kind": "compound",
+    "senses": [
+      "train timetable"
+    ],
+    "parts": [
+      "L287",
+      "L569"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1180",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tavinoshan",
+    "kind": "compound",
+    "senses": [
+      "train delay"
+    ],
+    "parts": [
+      "L287",
+      "L568"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1181",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "shomairelai",
+    "kind": "compound",
+    "senses": [
+      "subway station"
+    ],
+    "parts": [
+      "L553",
+      "L280"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1182",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "shomaitenai",
+    "kind": "compound",
+    "senses": [
+      "subway map"
+    ],
+    "parts": [
+      "L553",
+      "L298"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1183",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "shomailirenai",
+    "kind": "compound",
+    "senses": [
+      "subway ticket"
+    ],
+    "parts": [
+      "L553",
+      "L299"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1184",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "varinnoka",
+    "kind": "compound",
+    "senses": [
+      "airport bus"
+    ],
+    "parts": [
+      "L286",
+      "L288"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1185",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "varinalkivo",
+    "kind": "compound",
+    "senses": [
+      "airport gate"
+    ],
+    "parts": [
+      "L286",
+      "L555"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1186",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lokeshliriel",
+    "kind": "compound",
+    "senses": [
+      "seat number"
+    ],
+    "parts": [
+      "L566",
+      "L395"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1187",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tavinthunel",
+    "kind": "compound",
+    "senses": [
+      "railway tunnel"
+    ],
+    "parts": [
+      "L287",
+      "L556"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1188",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lokinurin",
+    "kind": "compound",
+    "senses": [
+      "bicycle bridge"
+    ],
+    "parts": [
+      "L290",
+      "L279"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1189",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kustelmara",
+    "kind": "compound",
+    "senses": [
+      "taxi fare"
+    ],
+    "parts": [
+      "L552",
+      "L397"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1190",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "noratavin",
+    "kind": "compound",
+    "senses": [
+      "night train"
+    ],
+    "parts": [
+      "L085",
+      "L287"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1191",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nokaliriel",
+    "kind": "compound",
+    "senses": [
+      "bus number"
+    ],
+    "parts": [
+      "L288",
+      "L395"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1192",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "larinsoran",
+    "kind": "compound",
+    "senses": [
+      "school year"
+    ],
+    "parts": [
+      "L281",
+      "L351"
+    ],
+    "family": "compound",
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L1193",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "larinlirun",
+    "kind": "compound",
+    "senses": [
+      "school lunch"
+    ],
+    "parts": [
+      "L281",
+      "L242"
+    ],
+    "family": "compound",
+    "topic": "Food and drink"
+  },
+  {
+    "id": "L1194",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "larinviloku",
+    "kind": "compound",
+    "senses": [
+      "school timetable"
+    ],
+    "parts": [
+      "L281",
+      "L569"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1195",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "larinmuneko",
+    "kind": "compound",
+    "senses": [
+      "school library"
+    ],
+    "parts": [
+      "L281",
+      "L581"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1196",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "larinkaro",
+    "kind": "compound",
+    "senses": [
+      "school uniform"
+    ],
+    "parts": [
+      "L281",
+      "L238"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1197",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "laneltorin",
+    "kind": "compound",
+    "senses": [
+      "classroom"
+    ],
+    "parts": [
+      "L379",
+      "L209"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1198",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lanelrelan",
+    "kind": "compound",
+    "senses": [
+      "lesson plan"
+    ],
+    "parts": [
+      "L379",
+      "L377"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1199",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "selinkarel",
+    "kind": "compound",
+    "senses": [
+      "student ID card"
+    ],
+    "parts": [
+      "L171",
+      "L399"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1200",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "selinvaskul",
+    "kind": "compound",
+    "senses": [
+      "student discount"
+    ],
+    "parts": [
+      "L171",
+      "L699"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1201",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tharunitoral",
+    "kind": "compound",
+    "senses": [
+      "exam question"
+    ],
+    "parts": [
+      "L690",
+      "L380"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1202",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tharuniushiko",
+    "kind": "compound",
+    "senses": [
+      "exam grade"
+    ],
+    "parts": [
+      "L690",
+      "L691"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1203",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tharunivelir",
+    "kind": "compound",
+    "senses": [
+      "exam date"
+    ],
+    "parts": [
+      "L690",
+      "L359"
+    ],
+    "family": "compound",
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L1204",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rinmaren",
+    "kind": "compound",
+    "senses": [
+      "language teacher"
+    ],
+    "parts": [
+      "L011",
+      "L170"
+    ],
+    "family": "compound",
+    "topic": "People"
+  },
+  {
+    "id": "L1205",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "meralteli",
+    "kind": "compound",
+    "senses": [
+      "songbook"
+    ],
+    "parts": [
+      "L391",
+      "L093"
+    ],
+    "family": "compound",
+    "topic": "Compounds"
+  },
+  {
+    "id": "L1206",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rinaisorin",
+    "kind": "compound",
+    "senses": [
+      "word group"
+    ],
+    "parts": [
+      "L382",
+      "L176"
+    ],
+    "family": "compound",
+    "topic": "People"
+  },
+  {
+    "id": "L1207",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tineltevuko",
+    "kind": "compound",
+    "senses": [
+      "phone battery"
+    ],
+    "parts": [
+      "L400",
+      "L679"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1208",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tinelnuvare",
+    "kind": "compound",
+    "senses": [
+      "phone camera"
+    ],
+    "parts": [
+      "L400",
+      "L683"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1209",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tinelshival",
+    "kind": "compound",
+    "senses": [
+      "phone signal"
+    ],
+    "parts": [
+      "L400",
+      "L681"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1210",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tinelnukito",
+    "kind": "compound",
+    "senses": [
+      "phone bill"
+    ],
+    "parts": [
+      "L400",
+      "L698"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1211",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "siramtashum",
+    "kind": "compound",
+    "senses": [
+      "email account"
+    ],
+    "parts": [
+      "L406",
+      "L673"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1212",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "siramunavo",
+    "kind": "compound",
+    "senses": [
+      "email password"
+    ],
+    "parts": [
+      "L406",
+      "L672"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1213",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sirammasher",
+    "kind": "compound",
+    "senses": [
+      "email folder"
+    ],
+    "parts": [
+      "L406",
+      "L675"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1214",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "aveshilivar",
+    "kind": "compound",
+    "senses": [
+      "website address"
+    ],
+    "parts": [
+      "L676",
+      "L405"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1215",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "aveshitarin",
+    "kind": "compound",
+    "senses": [
+      "web page"
+    ],
+    "parts": [
+      "L676",
+      "L387"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1216",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "athikovikusto",
+    "kind": "compound",
+    "senses": [
+      "video file"
+    ],
+    "parts": [
+      "L685",
+      "L674"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1217",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "athikovalen",
+    "kind": "compound",
+    "senses": [
+      "video message"
+    ],
+    "parts": [
+      "L685",
+      "L403"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1218",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kemoromasher",
+    "kind": "compound",
+    "senses": [
+      "photo folder"
+    ],
+    "parts": [
+      "L684",
+      "L675"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1219",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "murellitoku",
+    "kind": "compound",
+    "senses": [
+      "music app"
+    ],
+    "parts": [
+      "L392",
+      "L678"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1220",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "etumorokima",
+    "kind": "compound",
+    "senses": [
+      "network cable"
+    ],
+    "parts": [
+      "L682",
+      "L680"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1221",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "renaiunavo",
+    "kind": "compound",
+    "senses": [
+      "computer password"
+    ],
+    "parts": [
+      "L401",
+      "L672"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1222",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "munekokarel",
+    "kind": "compound",
+    "senses": [
+      "library card"
+    ],
+    "parts": [
+      "L581",
+      "L399"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1223",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "munekoteli",
+    "kind": "compound",
+    "senses": [
+      "library book"
+    ],
+    "parts": [
+      "L581",
+      "L093"
+    ],
+    "family": "compound",
+    "topic": "Compounds"
+  },
+  {
+    "id": "L1224",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kethanlirenai",
+    "kind": "compound",
+    "senses": [
+      "museum ticket"
+    ],
+    "parts": [
+      "L580",
+      "L299"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1225",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kethanvaniar",
+    "kind": "compound",
+    "senses": [
+      "museum visitor"
+    ],
+    "parts": [
+      "L580",
+      "L168"
+    ],
+    "family": "compound",
+    "topic": "People"
+  },
+  {
+    "id": "L1226",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "selaiarvaroku",
+    "kind": "compound",
+    "senses": [
+      "park entrance"
+    ],
+    "parts": [
+      "L285",
+      "L574"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1227",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "valinmar",
+    "kind": "compound",
+    "senses": [
+      "city market"
+    ],
+    "parts": [
+      "L275",
+      "L064"
+    ],
+    "family": "compound",
+    "topic": "Compounds"
+  },
+  {
+    "id": "L1228",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lonatinal",
+    "kind": "compound",
+    "senses": [
+      "village meeting"
+    ],
+    "parts": [
+      "L276",
+      "L376"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1229",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sirannorai",
+    "kind": "compound",
+    "senses": [
+      "streetlamp"
+    ],
+    "parts": [
+      "L278",
+      "L222"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1230",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "surenaloshita",
+    "kind": "compound",
+    "senses": [
+      "emergency exit"
+    ],
+    "parts": [
+      "L550",
+      "L575"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1231",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "surenalvalen",
+    "kind": "compound",
+    "senses": [
+      "emergency message"
+    ],
+    "parts": [
+      "L550",
+      "L403"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1232",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sukarotashum",
+    "kind": "compound",
+    "senses": [
+      "bank account"
+    ],
+    "parts": [
+      "L578",
+      "L673"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1233",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sukarokarel",
+    "kind": "compound",
+    "senses": [
+      "bank card"
+    ],
+    "parts": [
+      "L578",
+      "L399"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1234",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "voleshshemur",
+    "kind": "compound",
+    "senses": [
+      "radio news"
+    ],
+    "parts": [
+      "L686",
+      "L688"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1235",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "rukavoshemur",
+    "kind": "compound",
+    "senses": [
+      "television news"
+    ],
+    "parts": [
+      "L687",
+      "L688"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1236",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "surenaikinova",
+    "kind": "compound",
+    "senses": [
+      "weather report"
+    ],
+    "parts": [
+      "L339",
+      "L689"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1237",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kelarotaru",
+    "kind": "compound",
+    "senses": [
+      "employment contract"
+    ],
+    "parts": [
+      "L374",
+      "L695"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1238",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kelarviloku",
+    "kind": "compound",
+    "senses": [
+      "work schedule"
+    ],
+    "parts": [
+      "L374",
+      "L569"
+    ],
+    "family": "compound",
+    "topic": "Travel and places"
+  },
+  {
+    "id": "L1239",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kelarsul",
+    "kind": "compound",
+    "senses": [
+      "workday"
+    ],
+    "parts": [
+      "L374",
+      "L348"
+    ],
+    "family": "compound",
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L1240",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kelartirael",
+    "kind": "compound",
+    "senses": [
+      "working hour"
+    ],
+    "parts": [
+      "L374",
+      "L352"
+    ],
+    "family": "compound",
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L1241",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sunarsorin",
+    "kind": "compound",
+    "senses": [
+      "project team"
+    ],
+    "parts": [
+      "L378",
+      "L176"
+    ],
+    "family": "compound",
+    "topic": "People"
+  },
+  {
+    "id": "L1242",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sunarrelan",
+    "kind": "compound",
+    "senses": [
+      "project plan"
+    ],
+    "parts": [
+      "L378",
+      "L377"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1243",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sunarkinova",
+    "kind": "compound",
+    "senses": [
+      "project report"
+    ],
+    "parts": [
+      "L378",
+      "L689"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1244",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sunartinal",
+    "kind": "compound",
+    "senses": [
+      "project meeting"
+    ],
+    "parts": [
+      "L378",
+      "L376"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1245",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tinallerai",
+    "kind": "compound",
+    "senses": [
+      "meeting agenda"
+    ],
+    "parts": [
+      "L376",
+      "L408"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1246",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tinalvelir",
+    "kind": "compound",
+    "senses": [
+      "meeting date"
+    ],
+    "parts": [
+      "L376",
+      "L359"
+    ],
+    "family": "compound",
+    "topic": "Time and calendar"
+  },
+  {
+    "id": "L1247",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "soralselar",
+    "kind": "compound",
+    "senses": [
+      "office key"
+    ],
+    "parts": [
+      "L375",
+      "L223"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1248",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "soralnavi",
+    "kind": "compound",
+    "senses": [
+      "office chair"
+    ],
+    "parts": [
+      "L375",
+      "L216"
+    ],
+    "family": "compound",
+    "topic": "Home"
+  },
+  {
+    "id": "L1249",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "soraltinel",
+    "kind": "compound",
+    "senses": [
+      "office phone"
+    ],
+    "parts": [
+      "L375",
+      "L400"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1250",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sorallivar",
+    "kind": "compound",
+    "senses": [
+      "office address"
+    ],
+    "parts": [
+      "L375",
+      "L405"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
+  },
+  {
+    "id": "L1251",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "soralrenai",
+    "kind": "compound",
+    "senses": [
+      "office computer"
+    ],
+    "parts": [
+      "L375",
+      "L401"
+    ],
+    "family": "compound",
+    "topic": "Work and study"
   }
 ]

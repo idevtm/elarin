@@ -27,7 +27,7 @@ def bundle():
         rid = rule["id"]
         line = grammar.split(f'id="{rid}"></a>')[1].splitlines()[0]
         rule["text"] = line.replace("**","")[len(rid):].strip(" |").split(" | ")[0]
-    content = dict(words=words,corpus=corpus,rules=rules,lessons=lessons,dialogues=rows("dialogues"))
+    content = dict(words=words,corpus=corpus,rules=rules,lessons=lessons,dialogues=rows("dialogues"),listening=rows("listening"))
     return "const DATA="+json.dumps(content,ensure_ascii=False,separators=(",",":"))+";\n"
 
 

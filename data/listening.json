@@ -1,0 +1,13 @@
+{
+  "story": [
+    {"text":"Selai, rena!", "english":"Hello, friend!"},
+    {"text":"Eran mi ra kira tu lomi.", "english":"Yesterday I bought two cups."},
+    {"text":"Ira mi nu sava tavi.", "english":"Today I’m making tea."},
+    {"text":"Ti vela tavi ale kavi?", "english":"Would you like tea or coffee?"}
+  ],
+  "pairs": [
+    ["L245","L246"], ["L087","L031"], ["L146","L148"],
+    ["L1175","L1114"], ["L1164","L1163"], ["L034","L035"],
+    ["L024","L026"], ["L066","L319"], ["L053","L410"], ["L170","L220"]
+  ]
+}
