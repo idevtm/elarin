@@ -37,4 +37,4 @@ See [contributing](CONTRIBUTING.md) for editing conventions.
 
 ## Next review
 
-Capture the independent translations, blind reading of B01 and timed handwriting samples. Review ambiguous cases before accepting new entries or committing to a script.
+Four fresh AI readers completed the [translation trials and blind readings](docs/reader-results.md). Try the exercises before opening the results. Human reader feedback and timed handwriting samples remain open.

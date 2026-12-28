@@ -103,8 +103,23 @@ def plate():
 
 def artifacts(corpus):
     examples = {r["id"]: encode(r["text"]) for r in corpus}
-    examples["B01"] = encode("\n".join(line[2:].rstrip() for line in
-        Path("docs/blind.md").read_text(encoding="utf8").splitlines() if line.startswith("> ")))
+    passages = {}
+    current = None
+    for line in Path("docs/blind.md").read_text(encoding="utf8").splitlines():
+        if line.startswith("## "):
+            current = line.split()[1]
+            if current in passages:
+                raise ValueError(f"duplicate passage {current}")
+            passages[current] = []
+        elif line.startswith("> "):
+            passages[current].append(line[2:].rstrip())
+    for name in ("B01", "B02"):
+        if len(passages[name]) != 3:
+            raise ValueError(f"expected three lines in {name}")
+        text = "\n".join(passages[name])
+        examples[name] = encode(text)
+        if decode(examples[name]) != text:
+            raise ValueError(f"script mismatch {name}")
     for sample in SAMPLES:
         examples[sample] = [SYLL[s] for s in sample.split()]
     return {"script/examples.json": json.dumps(examples, indent=2)+"\n", "script/plate.svg": plate()}
