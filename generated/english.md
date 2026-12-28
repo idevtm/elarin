@@ -1,9 +1,10 @@
 # English → Elarin · review edition
 
+Look up words regardless of case. Source capitals are preserved. In sentences, capitalize the first word and names.
+
 |Sense|Form|Entry|
 |---|---|---|
 |A memory, literally *light of the past*|Velmir|[L020](elarin.md#L020)|
-|ALL|ta|[L058](elarin.md#L058)|
 |am|es|[L030](elarin.md#L030)|
 |and|e|[L100](elarin.md#L100)|
 |apple|malu|[L068](elarin.md#L068)|
@@ -25,9 +26,9 @@
 |carry|talae|[L115](elarin.md#L115)|
 |change|vaira|[L119](elarin.md#L119)|
 |child|mira|[L053](elarin.md#L053)|
-|COP|es|[L030](elarin.md#L030)|
 |creation|esara|[L116](elarin.md#L116)|
 |Darkness|Nor|[L006](elarin.md#L006)|
+|destination marker|ta|[L058](elarin.md#L058)|
 |disappear|thira|[L125](elarin.md#L125)|
 |drink|sula|[L071](elarin.md#L071)|
 |Earth|Ter|[L003](elarin.md#L003)|
@@ -42,9 +43,7 @@
 |forward|soraen|[L130](elarin.md#L130)|
 |friend|rena|[L054](elarin.md#L054)|
 |from|su|[L059](elarin.md#L059)|
-|FUT|lu|[L080](elarin.md#L080)|
 |future|lu|[L080](elarin.md#L080)|
-|GEN|na|[L044](elarin.md#L044)|
 |gently|seni|[L127](elarin.md#L127)|
 |give|tava|[L072](elarin.md#L072)|
 |go|tala|[L028](elarin.md#L028)|
@@ -71,7 +70,6 @@
 |Life in darkness|Norvir|[L021](elarin.md#L021)|
 |Light|Mir|[L005](elarin.md#L005)|
 |listen|sorae|[L107](elarin.md#L107)|
-|LOC|en|[L057](elarin.md#L057)|
 |love|lira|[L025](elarin.md#L025)|
 |make|sava|[L092](elarin.md#L092)|
 |many|min|[L078](elarin.md#L078)|
@@ -83,20 +81,19 @@
 |mother|ama|[L050](elarin.md#L050)|
 |Movement|Tal|[L010](elarin.md#L010)|
 |name|nara|[L043](elarin.md#L043)|
-|NEG|ne|[L027](elarin.md#L027)|
 |night|nora|[L085](elarin.md#L085)|
 |no|ne|[L027](elarin.md#L027)|
+|not|ne|[L027](elarin.md#L027)|
 |now|velan|[L086](elarin.md#L086)|
 |of|na|[L044](elarin.md#L044)|
 |one|ena|[L075](elarin.md#L075)|
 |past|ra|[L079](elarin.md#L079)|
 |path|via|[L060](elarin.md#L060)|
 |please|lai|[L074](elarin.md#L074)|
-|PST|ra|[L079](elarin.md#L079)|
-|Q|Li|[L033](elarin.md#L033)|
 |quietly|silen|[L112](elarin.md#L112)|
 |read|lena|[L088](elarin.md#L088)|
 |Reasoning|Elatal|[L018](elarin.md#L018)|
+|recipient marker|ta|[L058](elarin.md#L058)|
 |remain|sera|[L118](elarin.md#L118)|
 |return|renael|[L105](elarin.md#L105)|
 |right|tora|[L062](elarin.md#L062)|

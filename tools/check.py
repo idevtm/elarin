@@ -115,6 +115,8 @@ def check():
             if name == "lexicon":
                 senses = row.get("senses")
                 require(strings(senses) and senses, where, "missing senses")
+                require(not set(senses).intersection({"GEN", "LOC", "ALL", "PST", "FUT", "COP", "NEG", "Q"}),
+                        where, "keep gloss abbreviations out of English senses")
                 form = key(row["form"])
                 if form in spellings:
                     print(f"Warning {where}: same spelling as {spellings[form]}")

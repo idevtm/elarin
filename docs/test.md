@@ -16,4 +16,4 @@ Use [the guide](start.md), [rules](grammar.md) and [both](../generated/english.m
 - A learner could read *vela* only as a verb introducing another verb. G07 now also permits a noun, as in D24.
 - *Sena* covers understanding a person and knowing information. Accept either when context permits. *Vi* leaves inclusion of the listener open.
 
-Independent responses pending. Record each attempt, guide revision, ambiguity and proposed repair here before retesting with new prompts.
+[First attempts and review notes](reader-results.md#m2) contain answers. Open them after completing the trial.

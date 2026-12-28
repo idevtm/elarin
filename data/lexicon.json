@@ -405,7 +405,7 @@
     "form": "ne",
     "kind": "particle",
     "senses": [
-      "NEG",
+      "not",
       "no"
     ],
     "parts": null
@@ -448,7 +448,6 @@
     "form": "es",
     "kind": "word",
     "senses": [
-      "COP",
       "be",
       "is",
       "am",
@@ -492,7 +491,6 @@
     "form": "Li",
     "kind": "particle",
     "senses": [
-      "Q",
       "yes/no marker"
     ],
     "parts": null
@@ -648,7 +646,6 @@
     "form": "na",
     "kind": "word",
     "senses": [
-      "GEN",
       "of"
     ],
     "parts": null
@@ -806,7 +803,6 @@
     "form": "en",
     "kind": "word",
     "senses": [
-      "LOC",
       "in",
       "at"
     ],
@@ -820,8 +816,9 @@
     "form": "ta",
     "kind": "word",
     "senses": [
-      "ALL",
-      "to"
+      "to",
+      "destination marker",
+      "recipient marker"
     ],
     "parts": null
   },
@@ -1074,7 +1071,6 @@
     "form": "ra",
     "kind": "word",
     "senses": [
-      "PST",
       "past"
     ],
     "parts": null
@@ -1087,7 +1083,6 @@
     "form": "lu",
     "kind": "word",
     "senses": [
-      "FUT",
       "future"
     ],
     "parts": null

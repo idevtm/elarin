@@ -1,6 +1,7 @@
 # Analyzed examples · review edition
 
-GEN marks the owner, LOC a location and ALL a goal. PST and FUT mark tense.
+GEN marks possession, LOC a location and ALL a destination or recipient. PST marks past and FUT future.
+COP links a subject to a description or identity. NEG negates a predicate. Q marks a yes/no question.
 SG and PL distinguish singular and plural. Numbers indicate person.
 
 ### U01 · sketch

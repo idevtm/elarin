@@ -2,6 +2,8 @@
 
 Status applies to the analysis. Only the owner can approve entries.
 
+Look up words regardless of case. Source capitals are preserved. In sentences, capitalize the first word and names.
+
 |Form|Reading|Senses|ID|Status|
 |---|---|---|---|---|
 |<a id="L004"></a>Aer|/ˈa.eɾ/|Sky|L004|proposed|
@@ -20,10 +22,10 @@ Status applies to the analysis. Only the owner can approve entries.
 |<a id="L019"></a>Elarin|/e.ˈla.ɾin/|Language of thought|L019|proposed|
 |<a id="L018"></a>Elatal|/e.ˈla.tal/|Reasoning|L018|proposed|
 |<a id="L121"></a>elunai|/e.ˈlu.nai̯/|together|L121|proposed|
-|<a id="L057"></a>en|/en/|LOC · in · at|L057|proposed|
+|<a id="L057"></a>en|/en/|in · at|L057|proposed|
 |<a id="L075"></a>ena|/ˈe.na/|one|L075|proposed|
 |<a id="L082"></a>eran|/ˈe.ɾan/|yesterday|L082|proposed|
-|<a id="L030"></a>es|/es/|COP · be · is · am · are|L030|proposed|
+|<a id="L030"></a>es|/es/|be · is · am · are|L030|proposed|
 |<a id="L116"></a>esara|/e.ˈsa.ɾa/|creation|L116|proposed|
 |<a id="L123"></a>eternai|/e.ˈteɾ.nai̯/|eternity|L123|proposed|
 |<a id="L081"></a>ira|/ˈi.ɾa/|today|L081|proposed|
@@ -36,9 +38,9 @@ Status applies to the analysis. Only the owner can approve entries.
 |<a id="L074"></a>lai|/lai̯/|please|L074|proposed|
 |<a id="L056"></a>lar|/laɾ/|home · house|L056|proposed|
 |<a id="L088"></a>lena|/ˈle.na/|read|L088|proposed|
-|<a id="L033"></a>Li|/li/|Q · yes/no marker|L033|proposed|
+|<a id="L033"></a>Li|/li/|yes/no marker|L033|proposed|
 |<a id="L025"></a>lira|/ˈli.ɾa/|love|L025|proposed|
-|<a id="L080"></a>lu|/lu/|FUT · future|L080|proposed|
+|<a id="L080"></a>lu|/lu/|future|L080|proposed|
 |<a id="L126"></a>luma|/ˈlu.ma/|shine|L126|proposed|
 |<a id="L097"></a>lumi|/ˈlu.mi/|bright|L097|proposed|
 |<a id="L002"></a>Lun|/lun/|Moon|L002|proposed|
@@ -56,18 +58,18 @@ Status applies to the analysis. Only the owner can approve entries.
 |<a id="L053"></a>mira|/ˈmi.ɾa/|child|L053|proposed|
 |<a id="L113"></a>miran|/ˈmi.ɾan/|illuminate|L113|proposed|
 |<a id="L039"></a>mora|/ˈmo.ɾa/|more|L039|proposed|
-|<a id="L044"></a>na|/na/|GEN · of|L044|proposed|
+|<a id="L044"></a>na|/na/|of|L044|proposed|
 |<a id="L120"></a>nali|/ˈna.li/|belong|L120|proposed|
 |<a id="L043"></a>nara|/ˈna.ɾa/|name|L043|proposed|
 |<a id="L065"></a>nava|/ˈna.va/|boat|L065|proposed|
-|<a id="L027"></a>ne|/ne/|NEG · no|L027|proposed|
+|<a id="L027"></a>ne|/ne/|not · no|L027|proposed|
 |<a id="L052"></a>neli|/ˈne.li/|sibling|L052|proposed|
 |<a id="L091"></a>nima|/ˈni.ma/|sleep|L091|proposed|
 |<a id="L006"></a>Nor|/noɾ/|Darkness|L006|proposed|
 |<a id="L085"></a>nora|/ˈno.ɾa/|night|L085|proposed|
 |<a id="L114"></a>noren|/ˈno.ɾen/|void|L114|proposed|
 |<a id="L021"></a>Norvir|/ˈnoɾ.viɾ/|Life in darkness|L021|proposed|
-|<a id="L079"></a>ra|/ɾa/|PST · past|L079|proposed|
+|<a id="L079"></a>ra|/ɾa/|past|L079|proposed|
 |<a id="L067"></a>ran|/ɾan/|bread|L067|proposed|
 |<a id="L054"></a>rena|/ˈɾe.na/|friend|L054|proposed|
 |<a id="L105"></a>renael|/ɾe.ˈna.el/|return|L105|proposed|
@@ -102,7 +104,7 @@ Status applies to the analysis. Only the owner can approve entries.
 |<a id="L130"></a>soraen|/so.ˈɾa.en/|forward|L130|proposed|
 |<a id="L059"></a>su|/su/|from|L059|proposed|
 |<a id="L071"></a>sula|/ˈsu.la/|drink|L071|proposed|
-|<a id="L058"></a>ta|/ta/|ALL · to|L058|proposed|
+|<a id="L058"></a>ta|/ta/|to · destination marker · recipient marker|L058|proposed|
 |<a id="L010"></a>Tal|/tal/|Movement|L010|proposed|
 |<a id="L028"></a>tala|/ˈta.la/|go|L028|proposed|
 |<a id="L115"></a>talae|/ta.ˈla.e/|carry|L115|proposed|

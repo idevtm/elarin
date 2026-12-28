@@ -26,6 +26,8 @@ Build a statement with subject, unchanged verb and optional object. Swap *mi* (I
 
 ## Build a new sentence
 
+Capitalize names and the first word of each sentence. Dictionary capitals sometimes follow the original sketch. Write *sol* for “a star” or “the star” in the middle of a sentence. Elarin has no separate words for English articles. Context supplies them.
+
 Use *nara na mi* for “my name” (name of me). Place *tu* before a noun to count two. Mark a destination with *ta* and a location with *en*. In a where-question omit the whole place phrase and put *ka* first. Use *eran* at the start for yesterday and *ra* before the verb for past time. Look up unchanged base forms such as “see” for “saw”.
 
 [Elarin → English](../generated/elarin.md) · [English → Elarin](../generated/english.md) · [Try the reader trial](test.md)

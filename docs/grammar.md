@@ -66,7 +66,7 @@ For alignment, split on whitespace and strip surrounding ASCII punctuation. Coun
 
 <a id="G13"></a>**G13** Begin a command with the bare verb, optionally preceded by *lai*. *Sela* and *tora* follow *kala* directly. Compare *Kala sela* with *Ti kala sela*.
 
-<a id="G14"></a>**G14** Before a noun put a pointer (*sai* near, *toi* far), then a quantity. Put a property after the noun. *Tu sol* means two stars and *tu sol sali* two small stars. Bare nouns leave number open. Use *ena* to insist on one.
+<a id="G14"></a>**G14** Before a noun put a pointer (*sai* near, *toi* far), then a quantity. Put a property after the noun. *Tu sol* means two stars and *tu sol sali* two small stars. Omit English articles. A bare noun leaves number and definiteness open. *Mi vena nava* can mean “I see a boat,” “I see the boat” or “I see boats.” Use *ena* to insist on one. Use *sai* or *toi* to point out a particular referent when distance is relevant.
 
 <a id="G15"></a>**G15** Place a time expression first, then subject, tense (*ra* past or *lu* future), negation and verb. *Ra* and *lu* are optional when time is clear. *Eran mi ra tala* contrasts with *Lunae mi lu tala*. In questions put *li* or *ka* before the time expression.
 
@@ -74,4 +74,4 @@ For alignment, split on whitespace and strip surrounding ASCII punctuation. Coun
 
 <a id="G17"></a>**G17** A manner or direction word follows the verb (*vira silen*, *tala soraen*). *Nali* takes *ta* for affiliation. *Saiar* introduces a limit surpassed. In verse or parallel prose allow rhythmic fragments and clauses separated by commas. In ordinary prose give fragments a predicate, e.g. *Vi es elunai* for *Elunai*.
 
-<a id="G18"></a>**G18** After *sena* use *kai* for an embedded why-question and *ke* for a statement of fact. Compare *Mi sena ke ti tala* (I know that you go) and *Mi sena kai ti tala* (I know why you go). Initial *ke* retains its how reading. To ask how inside reported speech, use a separate direct question for now.
+<a id="G18"></a>**G18** With a person as object, prefer “understand” for *sena* in conversation. *Mi sena ti* can still mean “I know you” in a discussion of acquaintances. With a fact, prefer “know.” After *sena* use *kai* for an embedded why-question and *ke* for a statement of fact. Compare *Mi sena ke ti tala* (I know that you go) and *Mi sena kai ti tala* (I know why you go). Initial *ke* retains its how reading. To ask how inside reported speech, use a separate direct question for now.

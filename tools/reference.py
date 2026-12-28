@@ -6,10 +6,11 @@ from speech import ipa
 
 def pages(entries, corpus):
     ordered = sorted(entries, key=lambda x: (x["form"].casefold(), x["id"]))
+    spelling = "Look up words regardless of case. Source capitals are preserved. In sentences, capitalize the first word and names."
     forward = ["# Elarin → English · review edition", "",
-               "Status applies to the analysis. Only the owner can approve entries.", "",
+               "Status applies to the analysis. Only the owner can approve entries.", "", spelling, "",
                "|Form|Reading|Senses|ID|Status|", "|---|---|---|---|---|"]
-    reverse = ["# English → Elarin · review edition", "", "|Sense|Form|Entry|", "|---|---|---|"]
+    reverse = ["# English → Elarin · review edition", "", spelling, "", "|Sense|Form|Entry|", "|---|---|---|"]
     senses = []
     for row in ordered:
         if row["status"] == "retired":
@@ -21,7 +22,8 @@ def pages(entries, corpus):
     for sense, form, rid in sorted(senses, key=lambda x: (x[0].casefold(), x[1].casefold(), x[2])):
         reverse.append(f"|{sense}|{form}|[{rid}](elarin.md#{rid})|")
     examples = ["# Analyzed examples · review edition", "",
-                "GEN marks the owner, LOC a location and ALL a goal. PST and FUT mark tense.",
+                "GEN marks possession, LOC a location and ALL a destination or recipient. PST marks past and FUT future.",
+                "COP links a subject to a description or identity. NEG negates a predicate. Q marks a yes/no question.",
                 "SG and PL distinguish singular and plural. Numbers indicate person.", ""]
     for row in corpus:
         if "words" not in row:
