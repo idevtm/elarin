@@ -1,4 +1,5 @@
 """Run from the repository root with Python 3."""
+from families import audit
 from course import check_course
 from quantities import check_quantities
 from speech import ipa
@@ -153,6 +154,7 @@ def check():
     check_course(lex)
     check_quantities(corpus)
     compounds(lex)
+    audit(lex, corpus)
     for entry in lex.values():
         ipa(entry["form"])
     for form, expected in {"Elarin": "/e.ˈla.ɾin/", "Vaelen": "/va.ˈe.len/",

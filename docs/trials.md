@@ -53,3 +53,9 @@ A fresh reader attempted all 16 numbered items without the key. All intended mea
 A separate reader recovered the six transfer meanings. Their first English reading of the final message was “Yesterday I bought two cups. Today I’m making tea. Tomorrow you and I will drink tea together.” They inferred size before color in *teli sali rila*. G14 now states that order. The reader also questioned why someone unable to arrive should repeat a date. The revised condition and request concern a learner seeking help. Lesson 7 now pairs misunderstanding with repetition.
 
 A third reader, without either earlier response or the key, retried lesson items 5, 11, 13 and 14 and transfer items 1, 5 and 6. All seven matched. They correctly recovered the 23:57 arrival and produced *tirael tu ten san saren nav* for 23:07.
+
+## M9 · Families and writing
+
+A fresh reader found only three of ten listed compounds had linked usage. D116–D122 now illustrate the remaining seven. The 540 proposed core IDs include 12 roots, two name examples and separately listed words and particles. This is a counting classification. A null parts field still means unknown internal structure. The ten documented compounds include *tavinrelai*. C10 *Soltala* is the single unresolved item. No lexical IDs have been accepted. The full audit runs in the standard check.
+
+A second tester checked all three font maps and bounds, keyboard fitting at 320 pixels and cross-language conversion. The Python encoder now rejects the Kelvin symbol instead of silently turning it into K. On-screen keys respect the native selection and leave malformed pasted text available for repair. Desktop and phone previews passed. Actual handwriting trials remain open.

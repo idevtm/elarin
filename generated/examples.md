@@ -418,7 +418,7 @@ I read with a friend.
 2SG · learn · language.of.thought  
 You learn Elarin.
 
-[G01](../docs/grammar.md#G01)
+[G01](../docs/grammar.md#G01) [G08](../docs/grammar.md#G08)
 
 ### D39 · new
 
@@ -426,7 +426,7 @@ You learn Elarin.
 Q · 2PL · speak · language.of.thought  
 Do you all speak Elarin?
 
-[G06](../docs/grammar.md#G06) [G11](../docs/grammar.md#G11)
+[G06](../docs/grammar.md#G06) [G11](../docs/grammar.md#G11) [G08](../docs/grammar.md#G08)
 
 ### D40 · new
 
@@ -554,7 +554,7 @@ Many stars light the void,
 and · 3PL · carry · memory · GEN · creation  
 and they carry the memory of creation.
 
-[G10](../docs/grammar.md#G10) [G16](../docs/grammar.md#G16) [G17](../docs/grammar.md#G17)
+[G10](../docs/grammar.md#G10) [G16](../docs/grammar.md#G16) [G17](../docs/grammar.md#G17) [G08](../docs/grammar.md#G08)
 
 ### D56 · new
 
@@ -1035,3 +1035,59 @@ train · arrive · slowly
 The train arrives slowly.
 
 [G17](../docs/grammar.md#G17)
+
+### D116 · new
+
+[Solmir](elarin.md#L013) [miran](elarin.md#L113) [tira.](elarin.md#L066)  
+starlight · illuminate · water  
+Starlight illuminates the water.
+
+[G01](../docs/grammar.md#G01) [G08](../docs/grammar.md#G08)
+
+### D117 · new
+
+[Mi](elarin.md#L023) [vena](elarin.md#L087) [aertal](elarin.md#L014) [na](elarin.md#L044) [seri.](elarin.md#L335)  
+1SG · see · flight · GEN · bird  
+I see the bird’s flight.
+
+[G01](../docs/grammar.md#G01) [G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D118 · new
+
+[Maren](elarin.md#L170) [leria](elarin.md#L497) [velsen.](elarin.md#L015)  
+teacher · teach · history  
+The teacher teaches history.
+
+[G01](../docs/grammar.md#G01) [G08](../docs/grammar.md#G08)
+
+### D119 · new
+
+[Vi](elarin.md#L026) [senael](elarin.md#L108) [virsen](elarin.md#L016) [en](elarin.md#L057) [larin.](elarin.md#L281)  
+1PL · learn · biology · LOC · school  
+We learn biology at school.
+
+[G08](../docs/grammar.md#G08) [G12](../docs/grammar.md#G12)
+
+### D120 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [vela](elarin.md#L031) [senael](elarin.md#L108) [solsen?](elarin.md#L017)  
+Q · 2SG · want · learn · astronomy  
+Do you want to learn astronomy?
+
+[G06](../docs/grammar.md#G06) [G07](../docs/grammar.md#G07) [G08](../docs/grammar.md#G08)
+
+### D121 · new
+
+[Mi](elarin.md#L023) [sena](elarin.md#L038) [elatal](elarin.md#L018) [na](elarin.md#L044) [ti.](elarin.md#L024)  
+1SG · understand · reasoning · GEN · 2SG  
+I understand your reasoning.
+
+[G01](../docs/grammar.md#G01) [G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D122 · new
+
+[Vi](elarin.md#L026) [savia](elarin.md#L490) [norvir.](elarin.md#L021)  
+1PL · search.for · life.in.darkness  
+We search for life in darkness.
+
+[G01](../docs/grammar.md#G01) [G08](../docs/grammar.md#G08)

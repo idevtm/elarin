@@ -11,7 +11,8 @@
     "senses": [
       "Star"
     ],
-    "parts": []
+    "parts": [],
+    "family": "core"
   },
   {
     "id": "L002",
@@ -25,7 +26,8 @@
     "senses": [
       "Moon"
     ],
-    "parts": []
+    "parts": [],
+    "family": "core"
   },
   {
     "id": "L003",
@@ -39,7 +41,8 @@
     "senses": [
       "Earth"
     ],
-    "parts": []
+    "parts": [],
+    "family": "core"
   },
   {
     "id": "L004",
@@ -54,7 +57,8 @@
       "Sky",
       "sky (compound root)"
     ],
-    "parts": []
+    "parts": [],
+    "family": "core"
   },
   {
     "id": "L005",
@@ -68,7 +72,8 @@
     "senses": [
       "Light"
     ],
-    "parts": []
+    "parts": [],
+    "family": "core"
   },
   {
     "id": "L006",
@@ -82,7 +87,8 @@
     "senses": [
       "Darkness"
     ],
-    "parts": []
+    "parts": [],
+    "family": "core"
   },
   {
     "id": "L007",
@@ -96,7 +102,8 @@
     "senses": [
       "Knowledge"
     ],
-    "parts": []
+    "parts": [],
+    "family": "core"
   },
   {
     "id": "L008",
@@ -110,7 +117,8 @@
     "senses": [
       "Life"
     ],
-    "parts": []
+    "parts": [],
+    "family": "core"
   },
   {
     "id": "L009",
@@ -124,7 +132,8 @@
     "senses": [
       "Time"
     ],
-    "parts": []
+    "parts": [],
+    "family": "core"
   },
   {
     "id": "L010",
@@ -138,7 +147,8 @@
     "senses": [
       "Movement"
     ],
-    "parts": []
+    "parts": [],
+    "family": "core"
   },
   {
     "id": "L011",
@@ -152,7 +162,8 @@
     "senses": [
       "Language"
     ],
-    "parts": []
+    "parts": [],
+    "family": "core"
   },
   {
     "id": "L012",
@@ -166,7 +177,8 @@
     "senses": [
       "Thought"
     ],
-    "parts": []
+    "parts": [],
+    "family": "core"
   },
   {
     "id": "L013",
@@ -183,7 +195,8 @@
     "parts": [
       "L001",
       "L005"
-    ]
+    ],
+    "family": "compound"
   },
   {
     "id": "L014",
@@ -200,7 +213,8 @@
     "parts": [
       "L004",
       "L010"
-    ]
+    ],
+    "family": "compound"
   },
   {
     "id": "L015",
@@ -217,7 +231,8 @@
     "parts": [
       "L009",
       "L007"
-    ]
+    ],
+    "family": "compound"
   },
   {
     "id": "L016",
@@ -234,7 +249,8 @@
     "parts": [
       "L008",
       "L007"
-    ]
+    ],
+    "family": "compound"
   },
   {
     "id": "L017",
@@ -251,7 +267,8 @@
     "parts": [
       "L001",
       "L007"
-    ]
+    ],
+    "family": "compound"
   },
   {
     "id": "L018",
@@ -268,7 +285,8 @@
     "parts": [
       "L012",
       "L010"
-    ]
+    ],
+    "family": "compound"
   },
   {
     "id": "L019",
@@ -285,7 +303,8 @@
     "parts": [
       "L012",
       "L011"
-    ]
+    ],
+    "family": "compound"
   },
   {
     "id": "L020",
@@ -302,7 +321,8 @@
     "parts": [
       "L009",
       "L005"
-    ]
+    ],
+    "family": "compound"
   },
   {
     "id": "L021",
@@ -319,7 +339,8 @@
     "parts": [
       "L006",
       "L008"
-    ]
+    ],
+    "family": "compound"
   },
   {
     "id": "L022",
@@ -333,7 +354,8 @@
     "senses": [
       "Interstellar travel"
     ],
-    "parts": null
+    "parts": null,
+    "family": "unresolved"
   },
   {
     "id": "L023",
@@ -349,7 +371,8 @@
       "I",
       "me"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L024",
@@ -364,7 +387,8 @@
     "senses": [
       "you"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L025",
@@ -378,7 +402,8 @@
     "senses": [
       "love"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L026",
@@ -394,7 +419,8 @@
       "we",
       "us"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L027",
@@ -409,7 +435,8 @@
       "not",
       "no"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L028",
@@ -423,7 +450,8 @@
     "senses": [
       "go"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L029",
@@ -437,7 +465,8 @@
     "senses": [
       "sky (standalone noun)"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L030",
@@ -454,7 +483,8 @@
       "am",
       "are"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L031",
@@ -468,7 +498,8 @@
     "senses": [
       "want"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L032",
@@ -482,7 +513,8 @@
     "senses": [
       "beautiful"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L033",
@@ -494,7 +526,8 @@
     "senses": [
       "yes/no marker"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L034",
@@ -508,7 +541,8 @@
     "senses": [
       "hello"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L035",
@@ -522,7 +556,8 @@
     "senses": [
       "goodbye"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L036",
@@ -536,7 +571,8 @@
     "senses": [
       "thank you"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L037",
@@ -550,7 +586,8 @@
     "senses": [
       "yes"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L038",
@@ -566,7 +603,8 @@
       "understand",
       "know"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L039",
@@ -580,7 +618,8 @@
     "senses": [
       "more"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L040",
@@ -594,7 +633,8 @@
     "senses": [
       "where"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L041",
@@ -609,7 +649,8 @@
       "how",
       "that (clause)"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L042",
@@ -623,7 +664,8 @@
     "senses": [
       "fare"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L043",
@@ -637,7 +679,8 @@
     "senses": [
       "name"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L044",
@@ -649,7 +692,8 @@
     "senses": [
       "of"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L045",
@@ -661,7 +705,8 @@
     "senses": [
       "what"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L046",
@@ -673,7 +718,8 @@
     "senses": [
       "well"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L047",
@@ -685,7 +731,8 @@
     "senses": [
       "they (one person)"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L048",
@@ -697,7 +744,8 @@
     "senses": [
       "they (group)"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L049",
@@ -709,7 +757,8 @@
     "senses": [
       "you (plural)"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L050",
@@ -721,7 +770,8 @@
     "senses": [
       "mother"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L051",
@@ -733,7 +783,8 @@
     "senses": [
       "father"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L052",
@@ -745,7 +796,8 @@
     "senses": [
       "sibling"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L053",
@@ -757,7 +809,8 @@
     "senses": [
       "child"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L054",
@@ -769,7 +822,8 @@
     "senses": [
       "friend"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L055",
@@ -781,7 +835,8 @@
     "senses": [
       "family"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L056",
@@ -794,7 +849,8 @@
       "home",
       "house"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L057",
@@ -807,7 +863,8 @@
       "in",
       "at"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L058",
@@ -821,7 +878,8 @@
       "destination marker",
       "recipient marker"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L059",
@@ -833,7 +891,8 @@
     "senses": [
       "from"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L060",
@@ -846,7 +905,8 @@
       "road",
       "path"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L061",
@@ -858,7 +918,8 @@
     "senses": [
       "left"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L062",
@@ -870,7 +931,8 @@
     "senses": [
       "right"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L063",
@@ -882,7 +944,8 @@
     "senses": [
       "turn"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L064",
@@ -894,7 +957,8 @@
     "senses": [
       "market"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L065",
@@ -906,7 +970,8 @@
     "senses": [
       "boat"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L066",
@@ -918,7 +983,8 @@
     "senses": [
       "water"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L067",
@@ -930,7 +996,8 @@
     "senses": [
       "bread"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L068",
@@ -942,7 +1009,8 @@
     "senses": [
       "apple"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L069",
@@ -954,7 +1022,8 @@
     "senses": [
       "soup"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L070",
@@ -966,7 +1035,8 @@
     "senses": [
       "eat"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L071",
@@ -978,7 +1048,8 @@
     "senses": [
       "drink"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L072",
@@ -990,7 +1061,8 @@
     "senses": [
       "give"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L073",
@@ -1002,7 +1074,8 @@
     "senses": [
       "buy"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L074",
@@ -1014,7 +1087,8 @@
     "senses": [
       "please"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L075",
@@ -1026,7 +1100,8 @@
     "senses": [
       "one"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L076",
@@ -1038,7 +1113,8 @@
     "senses": [
       "two"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L077",
@@ -1050,7 +1126,8 @@
     "senses": [
       "three"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L078",
@@ -1062,7 +1139,8 @@
     "senses": [
       "many"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L079",
@@ -1074,7 +1152,8 @@
     "senses": [
       "past"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L080",
@@ -1087,7 +1166,8 @@
       "future",
       "will (future)"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L081",
@@ -1099,7 +1179,8 @@
     "senses": [
       "today"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L082",
@@ -1111,7 +1192,8 @@
     "senses": [
       "yesterday"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L083",
@@ -1123,7 +1205,8 @@
     "senses": [
       "tomorrow"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L084",
@@ -1135,7 +1218,8 @@
     "senses": [
       "morning"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L085",
@@ -1147,7 +1231,8 @@
     "senses": [
       "night"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L086",
@@ -1159,7 +1244,8 @@
     "senses": [
       "now"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L087",
@@ -1171,7 +1257,8 @@
     "senses": [
       "see"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L088",
@@ -1183,7 +1270,8 @@
     "senses": [
       "read"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L089",
@@ -1195,7 +1283,8 @@
     "senses": [
       "write"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L090",
@@ -1207,7 +1296,8 @@
     "senses": [
       "work"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L091",
@@ -1219,7 +1309,8 @@
     "senses": [
       "sleep"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L092",
@@ -1231,7 +1322,8 @@
     "senses": [
       "make"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L093",
@@ -1243,7 +1335,8 @@
     "senses": [
       "book"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L094",
@@ -1255,7 +1348,8 @@
     "senses": [
       "letter"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L095",
@@ -1267,7 +1361,8 @@
     "senses": [
       "small"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L096",
@@ -1279,7 +1374,8 @@
     "senses": [
       "large"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L097",
@@ -1291,7 +1387,8 @@
     "senses": [
       "bright"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L098",
@@ -1303,7 +1400,8 @@
     "senses": [
       "this"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L099",
@@ -1315,7 +1413,8 @@
     "senses": [
       "that"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L100",
@@ -1327,7 +1426,8 @@
     "senses": [
       "and"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L101",
@@ -1339,7 +1439,8 @@
     "senses": [
       "but"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L102",
@@ -1351,7 +1452,8 @@
     "senses": [
       "with"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L103",
@@ -1363,7 +1465,8 @@
     "senses": [
       "Rina"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L104",
@@ -1375,7 +1478,8 @@
     "senses": [
       "Talo"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L105",
@@ -1387,7 +1491,8 @@
     "senses": [
       "return"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L106",
@@ -1399,7 +1504,8 @@
     "senses": [
       "take"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L107",
@@ -1411,7 +1517,8 @@
     "senses": [
       "listen"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L108",
@@ -1423,7 +1530,8 @@
     "senses": [
       "learn"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L109",
@@ -1435,7 +1543,8 @@
     "senses": [
       "speak"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L110",
@@ -1449,7 +1558,8 @@
     "senses": [
       "universe"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L111",
@@ -1463,7 +1573,8 @@
     "senses": [
       "breathe"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L112",
@@ -1477,7 +1588,8 @@
     "senses": [
       "quietly"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L113",
@@ -1491,7 +1603,8 @@
     "senses": [
       "illuminate"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L114",
@@ -1503,7 +1616,8 @@
     "senses": [
       "void"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L115",
@@ -1515,7 +1629,8 @@
     "senses": [
       "carry"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L116",
@@ -1527,7 +1642,8 @@
     "senses": [
       "creation"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L117",
@@ -1539,7 +1655,8 @@
     "senses": [
       "everything"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L118",
@@ -1553,7 +1670,8 @@
     "senses": [
       "remain"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L119",
@@ -1565,7 +1683,8 @@
     "senses": [
       "change"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L120",
@@ -1577,7 +1696,8 @@
     "senses": [
       "belong"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L121",
@@ -1591,7 +1711,8 @@
     "senses": [
       "together"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L122",
@@ -1603,7 +1724,8 @@
     "senses": [
       "beyond"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L123",
@@ -1617,7 +1739,8 @@
     "senses": [
       "eternity"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L124",
@@ -1629,7 +1752,8 @@
     "senses": [
       "stand"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L125",
@@ -1643,7 +1767,8 @@
     "senses": [
       "disappear"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L126",
@@ -1655,7 +1780,8 @@
     "senses": [
       "shine"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L127",
@@ -1667,7 +1793,8 @@
     "senses": [
       "gently"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L128",
@@ -1679,7 +1806,8 @@
     "senses": [
       "why"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L129",
@@ -1693,7 +1821,8 @@
     "senses": [
       "exist"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L130",
@@ -1705,7 +1834,8 @@
     "senses": [
       "forward"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L131",
@@ -1719,7 +1849,8 @@
     "senses": [
       "thinker"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L132",
@@ -1733,7 +1864,8 @@
     "senses": [
       "spark"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L133",
@@ -1745,7 +1877,8 @@
     "senses": [
       "plural marker"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L134",
@@ -1757,7 +1890,8 @@
     "senses": [
       "ongoing action"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L135",
@@ -1769,7 +1903,8 @@
     "senses": [
       "completed action"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L136",
@@ -1782,7 +1917,8 @@
       "can",
       "be able to"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L137",
@@ -1795,7 +1931,8 @@
       "must",
       "have to"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L138",
@@ -1807,7 +1944,8 @@
     "senses": [
       "if"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L139",
@@ -1819,7 +1957,8 @@
     "senses": [
       "who"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L140",
@@ -1831,7 +1970,8 @@
     "senses": [
       "when"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L141",
@@ -1843,7 +1983,8 @@
     "senses": [
       "how many"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L142",
@@ -1855,7 +1996,8 @@
     "senses": [
       "zero"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L143",
@@ -1867,7 +2009,8 @@
     "senses": [
       "four"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L144",
@@ -1879,7 +2022,8 @@
     "senses": [
       "five"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L145",
@@ -1891,7 +2035,8 @@
     "senses": [
       "six"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L146",
@@ -1903,7 +2048,8 @@
     "senses": [
       "seven"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L147",
@@ -1915,7 +2061,8 @@
     "senses": [
       "eight"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L148",
@@ -1927,7 +2074,8 @@
     "senses": [
       "nine"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L149",
@@ -1939,7 +2087,8 @@
     "senses": [
       "ten"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L150",
@@ -1951,7 +2100,8 @@
     "senses": [
       "hundred"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L151",
@@ -1963,7 +2113,8 @@
     "senses": [
       "thousand"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L152",
@@ -1975,7 +2126,8 @@
     "senses": [
       "liter"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L153",
@@ -1987,7 +2139,8 @@
     "senses": [
       "meter"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L154",
@@ -1999,7 +2152,8 @@
     "senses": [
       "kilogram"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L155",
@@ -2012,7 +2166,8 @@
       "person"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L156",
@@ -2025,7 +2180,8 @@
       "adult"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L157",
@@ -2038,7 +2194,8 @@
       "baby"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L158",
@@ -2051,7 +2208,8 @@
       "parent"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L159",
@@ -2064,7 +2222,8 @@
       "grandmother"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L160",
@@ -2077,7 +2236,8 @@
       "grandfather"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L161",
@@ -2090,7 +2250,8 @@
       "grandparent"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L162",
@@ -2103,7 +2264,8 @@
       "daughter"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L163",
@@ -2116,7 +2278,8 @@
       "son"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L164",
@@ -2129,7 +2292,8 @@
       "sister"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L165",
@@ -2142,7 +2306,8 @@
       "brother"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L166",
@@ -2155,7 +2320,8 @@
       "partner"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L167",
@@ -2168,7 +2334,8 @@
       "neighbor"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L168",
@@ -2181,7 +2348,8 @@
       "guest"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L169",
@@ -2194,7 +2362,8 @@
       "host"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L170",
@@ -2207,7 +2376,8 @@
       "teacher"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L171",
@@ -2220,7 +2390,8 @@
       "student"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L172",
@@ -2233,7 +2404,8 @@
       "doctor"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L173",
@@ -2246,7 +2418,8 @@
       "nurse"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L174",
@@ -2259,7 +2432,8 @@
       "stranger"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L175",
@@ -2272,7 +2446,8 @@
       "cousin"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L176",
@@ -2285,7 +2460,8 @@
       "group"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L177",
@@ -2298,7 +2474,8 @@
       "traveler"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L178",
@@ -2311,7 +2488,8 @@
       "helper"
     ],
     "parts": null,
-    "topic": "People"
+    "topic": "People",
+    "family": "core"
   },
   {
     "id": "L179",
@@ -2324,7 +2502,8 @@
       "body"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L180",
@@ -2337,7 +2516,8 @@
       "head"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L181",
@@ -2350,7 +2530,8 @@
       "face"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L182",
@@ -2363,7 +2544,8 @@
       "eye"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L183",
@@ -2376,7 +2558,8 @@
       "ear"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L184",
@@ -2389,7 +2572,8 @@
       "nose"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L185",
@@ -2402,7 +2586,8 @@
       "mouth"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L186",
@@ -2415,7 +2600,8 @@
       "tooth"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L187",
@@ -2428,7 +2614,8 @@
       "tongue"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L188",
@@ -2441,7 +2628,8 @@
       "hair"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L189",
@@ -2454,7 +2642,8 @@
       "hand"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L190",
@@ -2467,7 +2656,8 @@
       "arm"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L191",
@@ -2480,7 +2670,8 @@
       "leg"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L192",
@@ -2493,7 +2684,8 @@
       "foot"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L193",
@@ -2506,7 +2698,8 @@
       "heart"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L194",
@@ -2519,7 +2712,8 @@
       "breath"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L195",
@@ -2532,7 +2726,8 @@
       "blood"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L196",
@@ -2545,7 +2740,8 @@
       "skin"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L197",
@@ -2558,7 +2754,8 @@
       "back (body)"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L198",
@@ -2571,7 +2768,8 @@
       "stomach"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L199",
@@ -2584,7 +2782,8 @@
       "throat"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L200",
@@ -2597,7 +2796,8 @@
       "pain"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L201",
@@ -2610,7 +2810,8 @@
       "medicine"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L202",
@@ -2624,7 +2825,8 @@
       "ill"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L203",
@@ -2637,7 +2839,8 @@
       "healthy"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L204",
@@ -2650,7 +2853,8 @@
       "tired"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L205",
@@ -2663,7 +2867,8 @@
       "hurt"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L206",
@@ -2676,7 +2881,8 @@
       "rest"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L207",
@@ -2689,7 +2895,8 @@
       "fever"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L208",
@@ -2702,7 +2909,8 @@
       "wash"
     ],
     "parts": null,
-    "topic": "Body and health"
+    "topic": "Body and health",
+    "family": "core"
   },
   {
     "id": "L209",
@@ -2715,7 +2923,8 @@
       "room"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L210",
@@ -2728,7 +2937,8 @@
       "door"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L211",
@@ -2741,7 +2951,8 @@
       "window"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L212",
@@ -2754,7 +2965,8 @@
       "wall"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L213",
@@ -2767,7 +2979,8 @@
       "floor"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L214",
@@ -2780,7 +2993,8 @@
       "roof"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L215",
@@ -2793,7 +3007,8 @@
       "table"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L216",
@@ -2806,7 +3021,8 @@
       "chair"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L217",
@@ -2819,7 +3035,8 @@
       "bed"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L218",
@@ -2832,7 +3049,8 @@
       "blanket"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L219",
@@ -2845,7 +3063,8 @@
       "pillow"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L220",
@@ -2858,7 +3077,8 @@
       "kitchen"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L221",
@@ -2871,7 +3091,8 @@
       "bathroom"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L222",
@@ -2884,7 +3105,8 @@
       "lamp"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L223",
@@ -2897,7 +3119,8 @@
       "key"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L224",
@@ -2910,7 +3133,8 @@
       "bag"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L225",
@@ -2923,7 +3147,8 @@
       "box"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L226",
@@ -2937,7 +3162,8 @@
       "cupful"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L227",
@@ -2950,7 +3176,8 @@
       "plate"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L228",
@@ -2963,7 +3190,8 @@
       "spoon"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L229",
@@ -2976,7 +3204,8 @@
       "knife"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L230",
@@ -2989,7 +3218,8 @@
       "fork"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L231",
@@ -3002,7 +3232,8 @@
       "bowl"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L232",
@@ -3015,7 +3246,8 @@
       "towel"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L233",
@@ -3028,7 +3260,8 @@
       "soap"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L234",
@@ -3041,7 +3274,8 @@
       "shirt"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L235",
@@ -3054,7 +3288,8 @@
       "coat"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L236",
@@ -3067,7 +3302,8 @@
       "shoe"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L237",
@@ -3080,7 +3316,8 @@
       "hat"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L238",
@@ -3093,7 +3330,8 @@
       "clothing"
     ],
     "parts": null,
-    "topic": "Home"
+    "topic": "Home",
+    "family": "core"
   },
   {
     "id": "L239",
@@ -3106,7 +3344,8 @@
       "food"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L240",
@@ -3119,7 +3358,8 @@
       "meal"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L241",
@@ -3132,7 +3372,8 @@
       "breakfast"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L242",
@@ -3145,7 +3386,8 @@
       "lunch"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L243",
@@ -3158,7 +3400,8 @@
       "dinner"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L244",
@@ -3171,7 +3414,8 @@
       "milk"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L245",
@@ -3184,7 +3428,8 @@
       "tea"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L246",
@@ -3197,7 +3442,8 @@
       "coffee"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L247",
@@ -3210,7 +3456,8 @@
       "juice"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L248",
@@ -3223,7 +3470,8 @@
       "fruit"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L249",
@@ -3236,7 +3484,8 @@
       "vegetable"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L250",
@@ -3249,7 +3498,8 @@
       "rice"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L251",
@@ -3262,7 +3512,8 @@
       "fish"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L252",
@@ -3275,7 +3526,8 @@
       "meat"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L253",
@@ -3288,7 +3540,8 @@
       "egg"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L254",
@@ -3301,7 +3554,8 @@
       "cheese"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L255",
@@ -3314,7 +3568,8 @@
       "salt"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L256",
@@ -3327,7 +3582,8 @@
       "sugar"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L257",
@@ -3340,7 +3596,8 @@
       "honey"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L258",
@@ -3353,7 +3610,8 @@
       "oil"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L259",
@@ -3366,7 +3624,8 @@
       "potato"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L260",
@@ -3379,7 +3638,8 @@
       "onion"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L261",
@@ -3392,7 +3652,8 @@
       "tomato"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L262",
@@ -3405,7 +3666,8 @@
       "carrot"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L263",
@@ -3418,7 +3680,8 @@
       "bean"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L264",
@@ -3431,7 +3694,8 @@
       "nut"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L265",
@@ -3444,7 +3708,8 @@
       "cake"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L266",
@@ -3457,7 +3722,8 @@
       "sweet"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L267",
@@ -3470,7 +3736,8 @@
       "sour"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L268",
@@ -3483,7 +3750,8 @@
       "hot"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L269",
@@ -3496,7 +3764,8 @@
       "cold"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L270",
@@ -3509,7 +3778,8 @@
       "hungry"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L271",
@@ -3522,7 +3792,8 @@
       "thirsty"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L272",
@@ -3535,7 +3806,8 @@
       "cook"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L273",
@@ -3548,7 +3820,8 @@
       "cut"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L274",
@@ -3561,7 +3834,8 @@
       "taste"
     ],
     "parts": null,
-    "topic": "Food and drink"
+    "topic": "Food and drink",
+    "family": "core"
   },
   {
     "id": "L275",
@@ -3574,7 +3848,8 @@
       "city"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L276",
@@ -3587,7 +3862,8 @@
       "village"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L277",
@@ -3600,7 +3876,8 @@
       "country"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L278",
@@ -3613,7 +3890,8 @@
       "street"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L279",
@@ -3626,7 +3904,8 @@
       "bridge"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L280",
@@ -3639,7 +3918,8 @@
       "station"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L281",
@@ -3652,7 +3932,8 @@
       "school"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L282",
@@ -3665,7 +3946,8 @@
       "hospital"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L283",
@@ -3678,7 +3960,8 @@
       "shop"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L284",
@@ -3691,7 +3974,8 @@
       "hotel"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L285",
@@ -3704,7 +3988,8 @@
       "park"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L286",
@@ -3717,7 +4002,8 @@
       "airport"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L287",
@@ -3730,7 +4016,8 @@
       "train"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L288",
@@ -3743,7 +4030,8 @@
       "bus"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L289",
@@ -3756,7 +4044,8 @@
       "car"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L290",
@@ -3769,7 +4058,8 @@
       "bicycle"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L291",
@@ -3782,7 +4072,8 @@
       "sea"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L292",
@@ -3795,7 +4086,8 @@
       "river"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L293",
@@ -3808,7 +4100,8 @@
       "lake"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L294",
@@ -3821,7 +4114,8 @@
       "island"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L295",
@@ -3834,7 +4128,8 @@
       "mountain"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L296",
@@ -3847,7 +4142,8 @@
       "forest"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L297",
@@ -3860,7 +4156,8 @@
       "beach"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L298",
@@ -3873,7 +4170,8 @@
       "map"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L299",
@@ -3886,7 +4184,8 @@
       "ticket"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L300",
@@ -3899,7 +4198,8 @@
       "north"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L301",
@@ -3912,7 +4212,8 @@
       "south"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L302",
@@ -3925,7 +4226,8 @@
       "east"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L303",
@@ -3938,7 +4240,8 @@
       "west"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L304",
@@ -3951,7 +4254,8 @@
       "near"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L305",
@@ -3964,7 +4268,8 @@
       "far"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L306",
@@ -3977,7 +4282,8 @@
       "straight ahead"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L307",
@@ -3990,7 +4296,8 @@
       "here"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L308",
@@ -4003,7 +4310,8 @@
       "there"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L309",
@@ -4016,7 +4324,8 @@
       "inside"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L310",
@@ -4029,7 +4338,8 @@
       "outside"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L311",
@@ -4042,7 +4352,8 @@
       "above"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L312",
@@ -4055,7 +4366,8 @@
       "below"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L313",
@@ -4068,7 +4380,8 @@
       "between"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L314",
@@ -4081,7 +4394,8 @@
       "behind"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L315",
@@ -4094,7 +4408,8 @@
       "in front of"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L316",
@@ -4107,7 +4422,8 @@
       "beside"
     ],
     "parts": null,
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "core"
   },
   {
     "id": "L317",
@@ -4120,7 +4436,8 @@
       "sun"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L318",
@@ -4133,7 +4450,8 @@
       "cloud"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L319",
@@ -4146,7 +4464,8 @@
       "rain"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L320",
@@ -4159,7 +4478,8 @@
       "snow"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L321",
@@ -4172,7 +4492,8 @@
       "wind"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L322",
@@ -4185,7 +4506,8 @@
       "storm"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L323",
@@ -4198,7 +4520,8 @@
       "ice"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L324",
@@ -4211,7 +4534,8 @@
       "fire"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L325",
@@ -4224,7 +4548,8 @@
       "soil"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L326",
@@ -4237,7 +4562,8 @@
       "stone"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L327",
@@ -4250,7 +4576,8 @@
       "tree"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L328",
@@ -4263,7 +4590,8 @@
       "flower"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L329",
@@ -4276,7 +4604,8 @@
       "leaf"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L330",
@@ -4289,7 +4618,8 @@
       "grass"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L331",
@@ -4302,7 +4632,8 @@
       "seed"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L332",
@@ -4315,7 +4646,8 @@
       "animal"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L333",
@@ -4328,7 +4660,8 @@
       "cat"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L334",
@@ -4341,7 +4674,8 @@
       "dog"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L335",
@@ -4354,7 +4688,8 @@
       "bird"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L336",
@@ -4367,7 +4702,8 @@
       "horse"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L337",
@@ -4380,7 +4716,8 @@
       "insect"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L338",
@@ -4393,7 +4730,8 @@
       "air"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L339",
@@ -4406,7 +4744,8 @@
       "weather"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L340",
@@ -4419,7 +4758,8 @@
       "shadow"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L341",
@@ -4432,7 +4772,8 @@
       "planet"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L342",
@@ -4445,7 +4786,8 @@
       "orbit"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L343",
@@ -4458,7 +4800,8 @@
       "outer space"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L344",
@@ -4471,7 +4814,8 @@
       "warm"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L345",
@@ -4484,7 +4828,8 @@
       "cool"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L346",
@@ -4497,7 +4842,8 @@
       "dry"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L347",
@@ -4510,7 +4856,8 @@
       "wet"
     ],
     "parts": null,
-    "topic": "Nature and weather"
+    "topic": "Nature and weather",
+    "family": "core"
   },
   {
     "id": "L348",
@@ -4523,7 +4870,8 @@
       "day"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L349",
@@ -4536,7 +4884,8 @@
       "week"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L350",
@@ -4549,7 +4898,8 @@
       "month"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L351",
@@ -4562,7 +4912,8 @@
       "year"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L352",
@@ -4575,7 +4926,8 @@
       "hour"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L353",
@@ -4588,7 +4940,8 @@
       "minute"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L354",
@@ -4601,7 +4954,8 @@
       "second (time)"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L355",
@@ -4614,7 +4968,8 @@
       "noon"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L356",
@@ -4627,7 +4982,8 @@
       "evening"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L357",
@@ -4640,7 +4996,8 @@
       "dawn"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L358",
@@ -4653,7 +5010,8 @@
       "sunset"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L359",
@@ -4666,7 +5024,8 @@
       "date (calendar)"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L360",
@@ -4679,7 +5038,8 @@
       "clock"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L361",
@@ -4692,7 +5052,8 @@
       "early"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L362",
@@ -4705,7 +5066,8 @@
       "late"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L363",
@@ -4718,7 +5080,8 @@
       "soon"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L364",
@@ -4731,7 +5094,8 @@
       "later"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L365",
@@ -4744,7 +5108,8 @@
       "never"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L366",
@@ -4757,7 +5122,8 @@
       "always"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L367",
@@ -4770,7 +5136,8 @@
       "often"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L368",
@@ -4783,7 +5150,8 @@
       "sometimes"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L369",
@@ -4796,7 +5164,8 @@
       "again"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L370",
@@ -4809,7 +5178,8 @@
       "already"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L371",
@@ -4822,7 +5192,8 @@
       "still (continuing)"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L372",
@@ -4835,7 +5206,8 @@
       "before"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L373",
@@ -4848,7 +5220,8 @@
       "after"
     ],
     "parts": null,
-    "topic": "Time and calendar"
+    "topic": "Time and calendar",
+    "family": "core"
   },
   {
     "id": "L374",
@@ -4861,7 +5234,8 @@
       "job"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L375",
@@ -4874,7 +5248,8 @@
       "office"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L376",
@@ -4887,7 +5262,8 @@
       "meeting"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L377",
@@ -4900,7 +5276,8 @@
       "plan"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L378",
@@ -4913,7 +5290,8 @@
       "project"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L379",
@@ -4926,7 +5304,8 @@
       "lesson"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L380",
@@ -4939,7 +5318,8 @@
       "question"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L381",
@@ -4952,7 +5332,8 @@
       "answer (noun)"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L382",
@@ -4965,7 +5346,8 @@
       "word"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L383",
@@ -4978,7 +5360,8 @@
       "sentence"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L384",
@@ -4991,7 +5374,8 @@
       "sound"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L385",
@@ -5004,7 +5388,8 @@
       "paper"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L386",
@@ -5017,7 +5402,8 @@
       "pen"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L387",
@@ -5030,7 +5416,8 @@
       "page"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L388",
@@ -5043,7 +5430,8 @@
       "line"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L389",
@@ -5056,7 +5444,8 @@
       "story"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L390",
@@ -5069,7 +5458,8 @@
       "poem"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L391",
@@ -5082,7 +5472,8 @@
       "song"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L392",
@@ -5095,7 +5486,8 @@
       "music"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L393",
@@ -5108,7 +5500,8 @@
       "picture"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L394",
@@ -5121,7 +5514,8 @@
       "color"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L395",
@@ -5134,7 +5528,8 @@
       "number"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L396",
@@ -5147,7 +5542,8 @@
       "money"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L397",
@@ -5160,7 +5556,8 @@
       "price"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L398",
@@ -5173,7 +5570,8 @@
       "coin"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L399",
@@ -5186,7 +5584,8 @@
       "card"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L400",
@@ -5199,7 +5598,8 @@
       "phone"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L401",
@@ -5212,7 +5612,8 @@
       "computer"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L402",
@@ -5225,7 +5626,8 @@
       "screen"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L403",
@@ -5238,7 +5640,8 @@
       "message"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L404",
@@ -5251,7 +5654,8 @@
       "internet"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L405",
@@ -5264,7 +5668,8 @@
       "address"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L406",
@@ -5277,7 +5682,8 @@
       "email"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L407",
@@ -5290,7 +5696,8 @@
       "document"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L408",
@@ -5303,7 +5710,8 @@
       "list"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L409",
@@ -5316,7 +5724,8 @@
       "language lesson"
     ],
     "parts": null,
-    "topic": "Work and study"
+    "topic": "Work and study",
+    "family": "core"
   },
   {
     "id": "L410",
@@ -5329,7 +5738,8 @@
       "happy"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L411",
@@ -5342,7 +5752,8 @@
       "sad"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L412",
@@ -5355,7 +5766,8 @@
       "angry"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L413",
@@ -5368,7 +5780,8 @@
       "afraid"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L414",
@@ -5381,7 +5794,8 @@
       "calm"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L415",
@@ -5394,7 +5808,8 @@
       "excited"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L416",
@@ -5407,7 +5822,8 @@
       "worried"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L417",
@@ -5420,7 +5836,8 @@
       "lonely"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L418",
@@ -5433,7 +5850,8 @@
       "surprised"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L419",
@@ -5446,7 +5864,8 @@
       "proud"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L420",
@@ -5459,7 +5878,8 @@
       "bored"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L421",
@@ -5472,7 +5892,8 @@
       "sorry"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L422",
@@ -5485,7 +5906,8 @@
       "kind"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L423",
@@ -5498,7 +5920,8 @@
       "friendly"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L424",
@@ -5511,7 +5934,8 @@
       "good"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L425",
@@ -5524,7 +5948,8 @@
       "bad"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L426",
@@ -5537,7 +5962,8 @@
       "new"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L427",
@@ -5550,7 +5976,8 @@
       "old"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L428",
@@ -5563,7 +5990,8 @@
       "young"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L429",
@@ -5576,7 +6004,8 @@
       "long"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L430",
@@ -5589,7 +6018,8 @@
       "short"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L431",
@@ -5602,7 +6032,8 @@
       "tall"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L432",
@@ -5615,7 +6046,8 @@
       "low"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L433",
@@ -5628,7 +6060,8 @@
       "fast"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L434",
@@ -5641,7 +6074,8 @@
       "slow"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L435",
@@ -5654,7 +6088,8 @@
       "easy"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L436",
@@ -5667,7 +6102,8 @@
       "difficult"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L437",
@@ -5680,7 +6116,8 @@
       "strong"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L438",
@@ -5693,7 +6130,8 @@
       "weak"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L439",
@@ -5706,7 +6144,8 @@
       "heavy"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L440",
@@ -5719,7 +6158,8 @@
       "light (weight)"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L441",
@@ -5732,7 +6172,8 @@
       "full"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L442",
@@ -5745,7 +6186,8 @@
       "empty"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L443",
@@ -5758,7 +6200,8 @@
       "clean"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L444",
@@ -5771,7 +6214,8 @@
       "dirty"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L445",
@@ -5784,7 +6228,8 @@
       "safe"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L446",
@@ -5797,7 +6242,8 @@
       "dangerous"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L447",
@@ -5810,7 +6256,8 @@
       "open (state)"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L448",
@@ -5823,7 +6270,8 @@
       "closed"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L449",
@@ -5836,7 +6284,8 @@
       "ready"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L450",
@@ -5849,7 +6298,8 @@
       "important"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L451",
@@ -5862,7 +6312,8 @@
       "true"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L452",
@@ -5875,7 +6326,8 @@
       "false"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L453",
@@ -5888,7 +6340,8 @@
       "correct"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L454",
@@ -5901,7 +6354,8 @@
       "wrong"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L455",
@@ -5914,7 +6368,8 @@
       "red"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L456",
@@ -5927,7 +6382,8 @@
       "blue"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L457",
@@ -5940,7 +6396,8 @@
       "green"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L458",
@@ -5953,7 +6410,8 @@
       "yellow"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L459",
@@ -5966,7 +6424,8 @@
       "white"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L460",
@@ -5979,7 +6438,8 @@
       "black"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L461",
@@ -5992,7 +6452,8 @@
       "quiet"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L462",
@@ -6005,7 +6466,8 @@
       "loud"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L463",
@@ -6018,7 +6480,8 @@
       "expensive"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L464",
@@ -6031,7 +6494,8 @@
       "cheap"
     ],
     "parts": null,
-    "topic": "Feelings and qualities"
+    "topic": "Feelings and qualities",
+    "family": "core"
   },
   {
     "id": "L465",
@@ -6044,7 +6508,8 @@
       "walk"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L466",
@@ -6057,7 +6522,8 @@
       "run"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L467",
@@ -6070,7 +6536,8 @@
       "swim"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L468",
@@ -6083,7 +6550,8 @@
       "fly"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L469",
@@ -6096,7 +6564,8 @@
       "drive"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L470",
@@ -6109,7 +6578,8 @@
       "sit"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L471",
@@ -6122,7 +6592,8 @@
       "lie down"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L472",
@@ -6135,7 +6606,8 @@
       "rise"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L473",
@@ -6148,7 +6620,8 @@
       "enter"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L474",
@@ -6161,7 +6634,8 @@
       "leave"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L475",
@@ -6174,7 +6648,8 @@
       "arrive"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L476",
@@ -6187,7 +6662,8 @@
       "wait"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L477",
@@ -6201,7 +6677,8 @@
       "meet each other"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L478",
@@ -6214,7 +6691,8 @@
       "follow"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L479",
@@ -6227,7 +6705,8 @@
       "stop"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L480",
@@ -6240,7 +6719,8 @@
       "bring"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L481",
@@ -6253,7 +6733,8 @@
       "send"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L482",
@@ -6266,7 +6747,8 @@
       "receive"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L483",
@@ -6279,7 +6761,8 @@
       "carry by hand"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L484",
@@ -6292,7 +6775,8 @@
       "open"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L485",
@@ -6305,7 +6789,8 @@
       "close (shut)"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L486",
@@ -6318,7 +6803,8 @@
       "put"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L487",
@@ -6331,7 +6817,8 @@
       "hold"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L488",
@@ -6344,7 +6831,8 @@
       "find"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L489",
@@ -6357,7 +6845,8 @@
       "lose"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L490",
@@ -6370,7 +6859,8 @@
       "search for"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L491",
@@ -6383,7 +6873,8 @@
       "help"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L492",
@@ -6396,7 +6887,8 @@
       "try"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L493",
@@ -6409,7 +6901,8 @@
       "need"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L494",
@@ -6422,7 +6915,8 @@
       "choose"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L495",
@@ -6435,7 +6929,8 @@
       "pay"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L496",
@@ -6448,7 +6943,8 @@
       "sell"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L497",
@@ -6461,7 +6957,8 @@
       "teach"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L498",
@@ -6474,7 +6971,8 @@
       "ask"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L499",
@@ -6487,7 +6985,8 @@
       "answer (verb)"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L500",
@@ -6500,7 +6999,8 @@
       "say"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L501",
@@ -6513,7 +7013,8 @@
       "tell"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L502",
@@ -6526,7 +7027,8 @@
       "explain"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L503",
@@ -6539,7 +7041,8 @@
       "show"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L504",
@@ -6552,7 +7055,8 @@
       "hear"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L505",
@@ -6565,7 +7069,8 @@
       "look at"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L506",
@@ -6578,7 +7083,8 @@
       "think"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L507",
@@ -6591,7 +7097,8 @@
       "remember"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L508",
@@ -6604,7 +7111,8 @@
       "forget"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L509",
@@ -6617,7 +7125,8 @@
       "believe"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L510",
@@ -6630,7 +7139,8 @@
       "hope"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L511",
@@ -6643,7 +7153,8 @@
       "feel"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L512",
@@ -6656,7 +7167,8 @@
       "laugh"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L513",
@@ -6669,7 +7181,8 @@
       "cry"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L514",
@@ -6682,7 +7195,8 @@
       "sing"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L515",
@@ -6695,7 +7209,8 @@
       "dance"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L516",
@@ -6708,7 +7223,8 @@
       "play"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L517",
@@ -6721,7 +7237,8 @@
       "start"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L518",
@@ -6734,7 +7251,8 @@
       "finish"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L519",
@@ -6747,7 +7265,8 @@
       "use"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L520",
@@ -6760,7 +7279,8 @@
       "build"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L521",
@@ -6773,7 +7293,8 @@
       "break"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L522",
@@ -6786,7 +7307,8 @@
       "repair"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L523",
@@ -6799,7 +7321,8 @@
       "clean (verb)"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L524",
@@ -6812,7 +7335,8 @@
       "wake up"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L525",
@@ -6825,7 +7349,8 @@
       "sleep briefly"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L526",
@@ -6838,7 +7363,8 @@
       "write down"
     ],
     "parts": null,
-    "topic": "Actions"
+    "topic": "Actions",
+    "family": "core"
   },
   {
     "id": "L527",
@@ -6851,7 +7377,8 @@
       "or"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L528",
@@ -6864,7 +7391,8 @@
       "because"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L529",
@@ -6877,7 +7405,8 @@
       "also"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L530",
@@ -6890,7 +7419,8 @@
       "only"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L531",
@@ -6903,7 +7433,8 @@
       "very"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L532",
@@ -6916,7 +7447,8 @@
       "enough"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L533",
@@ -6929,7 +7461,8 @@
       "each"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L534",
@@ -6942,7 +7475,8 @@
       "all"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L535",
@@ -6955,7 +7489,8 @@
       "someone"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L536",
@@ -6968,7 +7503,8 @@
       "something"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L537",
@@ -6981,7 +7517,8 @@
       "another"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L538",
@@ -6994,7 +7531,8 @@
       "same"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L539",
@@ -7007,7 +7545,8 @@
       "different"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L540",
@@ -7020,7 +7559,8 @@
       "which"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L541",
@@ -7033,7 +7573,8 @@
       "how much"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L542",
@@ -7046,7 +7587,8 @@
       "maybe"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L543",
@@ -7059,7 +7601,8 @@
       "certainly"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L544",
@@ -7072,7 +7615,8 @@
       "welcome"
     ],
     "parts": null,
-    "topic": "Connections"
+    "topic": "Connections",
+    "family": "core"
   },
   {
     "id": "L545",
@@ -7088,7 +7632,8 @@
       "L287",
       "L280"
     ],
-    "topic": "Travel and places"
+    "topic": "Travel and places",
+    "family": "compound"
   },
   {
     "id": "L546",
@@ -7100,7 +7645,8 @@
     "senses": [
       "unit of money"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L547",
@@ -7112,7 +7658,8 @@
     "senses": [
       "repeat"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L548",
@@ -7124,7 +7671,8 @@
     "senses": [
       "you’re welcome"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L549",
@@ -7136,7 +7684,8 @@
     "senses": [
       "excuse me"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L550",
@@ -7148,7 +7697,8 @@
     "senses": [
       "emergency"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   },
   {
     "id": "L551",
@@ -7160,6 +7710,7 @@
     "senses": [
       "slowly"
     ],
-    "parts": null
+    "parts": null,
+    "family": "core"
   }
 ]

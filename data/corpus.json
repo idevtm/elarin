@@ -1243,7 +1243,8 @@
       "language.of.thought"
     ],
     "rules": [
-      "G01"
+      "G01",
+      "G08"
     ]
   },
   {
@@ -1267,7 +1268,8 @@
     ],
     "rules": [
       "G06",
-      "G11"
+      "G11",
+      "G08"
     ]
   },
   {
@@ -1673,7 +1675,8 @@
     "rules": [
       "G10",
       "G16",
-      "G17"
+      "G17",
+      "G08"
     ]
   },
   {
@@ -3247,6 +3250,179 @@
     ],
     "rules": [
       "G17"
+    ]
+  },
+  {
+    "id": "D116",
+    "origin": "new",
+    "sources": [],
+    "text": "Solmir miran tira.",
+    "english": "Starlight illuminates the water.",
+    "status": "proposed",
+    "words": [
+      "L013",
+      "L113",
+      "L066"
+    ],
+    "gloss": [
+      "starlight",
+      "illuminate",
+      "water"
+    ],
+    "rules": [
+      "G01",
+      "G08"
+    ]
+  },
+  {
+    "id": "D117",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi vena aertal na seri.",
+    "english": "I see the bird’s flight.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L087",
+      "L014",
+      "L044",
+      "L335"
+    ],
+    "gloss": [
+      "1SG",
+      "see",
+      "flight",
+      "GEN",
+      "bird"
+    ],
+    "rules": [
+      "G01",
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D118",
+    "origin": "new",
+    "sources": [],
+    "text": "Maren leria velsen.",
+    "english": "The teacher teaches history.",
+    "status": "proposed",
+    "words": [
+      "L170",
+      "L497",
+      "L015"
+    ],
+    "gloss": [
+      "teacher",
+      "teach",
+      "history"
+    ],
+    "rules": [
+      "G01",
+      "G08"
+    ]
+  },
+  {
+    "id": "D119",
+    "origin": "new",
+    "sources": [],
+    "text": "Vi senael virsen en larin.",
+    "english": "We learn biology at school.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L108",
+      "L016",
+      "L057",
+      "L281"
+    ],
+    "gloss": [
+      "1PL",
+      "learn",
+      "biology",
+      "LOC",
+      "school"
+    ],
+    "rules": [
+      "G08",
+      "G12"
+    ]
+  },
+  {
+    "id": "D120",
+    "origin": "new",
+    "sources": [],
+    "text": "Li ti vela senael solsen?",
+    "english": "Do you want to learn astronomy?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L024",
+      "L031",
+      "L108",
+      "L017"
+    ],
+    "gloss": [
+      "Q",
+      "2SG",
+      "want",
+      "learn",
+      "astronomy"
+    ],
+    "rules": [
+      "G06",
+      "G07",
+      "G08"
+    ]
+  },
+  {
+    "id": "D121",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi sena elatal na ti.",
+    "english": "I understand your reasoning.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L038",
+      "L018",
+      "L044",
+      "L024"
+    ],
+    "gloss": [
+      "1SG",
+      "understand",
+      "reasoning",
+      "GEN",
+      "2SG"
+    ],
+    "rules": [
+      "G01",
+      "G08",
+      "G10"
+    ]
+  },
+  {
+    "id": "D122",
+    "origin": "new",
+    "sources": [],
+    "text": "Vi savia norvir.",
+    "english": "We search for life in darkness.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L490",
+      "L021"
+    ],
+    "gloss": [
+      "1PL",
+      "search.for",
+      "life.in.darkness"
+    ],
+    "rules": [
+      "G01",
+      "G08"
     ]
   }
 ]

@@ -14,7 +14,7 @@ SAMPLES = ["e la rin", "se lai", "va e len", "sol mir"]
 def encode(text):
     result = []
     for c in text:
-        if c == "^" or c.lower() not in ALPHA:
+        if c == "^" or c.lower() not in ALPHA or c not in (c.lower(), c.lower().upper()):
             raise ValueError(f"unsupported character {c!r}")
         if c.isupper():
             result.append(ALPHA["^"])

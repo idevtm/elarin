@@ -54,3 +54,5 @@ The [M9–M20 roadmap](docs/roadmap.md) targets **10,000 core words** and **30,0
 ## Next review
 
 Four fresh AI readers completed the [translation trials and blind readings](docs/reader-results.md). Try the exercises before opening the results. Human reader feedback and timed handwriting samples remain open.
+
+**M9 · Elarin Orbit.** Download [fonts and tracing sheets](script/README.md#m9--elarin-orbit) or open `script/keyboard.html` locally. The [family audit](docs/trials.md#m9--families-and-writing) distinguishes proposals from accepted vocabulary.

@@ -1,0 +1,10 @@
+@font-face{font-family:Orbit;src:url(fonts/ElarinOrbit.woff2)}
+.orbit{font-family:Orbit,sans-serif;font-size:1.55rem}
+.keyboard{max-width:720px;margin:auto}
+.keyboard textarea{box-sizing:border-box;display:block;width:100%;margin:8px 0 16px;padding:12px;border:1px solid #aeb9bd;border-radius:8px;color:#183541;background:white}
+.keys>div{display:flex;gap:4px;margin:4px 0}
+.keys button{flex:1;padding:0;min-width:0}
+.keyboard button{min-height:44px;background:#224854;color:white;border:0;border-radius:6px;cursor:pointer}
+.keyboard button[aria-pressed=true]{background:#98472e}
+.keyboard [data-copy],.keyboard [data-clear]{margin-top:12px;padding:10px 20px}
+@media(max-width:520px){.keys>div:nth-child(3){display:grid;grid-template-columns:repeat(5,1fr)}}
