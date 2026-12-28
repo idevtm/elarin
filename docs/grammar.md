@@ -71,3 +71,7 @@ For alignment, split on whitespace and strip surrounding ASCII punctuation. Coun
 <a id="G15"></a>**G15** Place a time expression first, then subject, tense (*ra* past or *lu* future), negation and verb. *Pa* and *lu* are optional when time is clear. *Eran mi ra tala* contrasts with *Lunae mi lu tala*. In questions put *li* or *ka* before the time expression.
 
 <a id="G16"></a>**G16** Use *e* for addition and *ma* for contrast. Join nouns directly. Repeat the subject for separate clauses. Compare *lun e sol* with *Lun es lumi ma sol es sali*.
+
+<a id="G17"></a>**G17** A manner or direction word follows the verb (*vira silen*, *tala soraen*). *Nali* takes *ta* for affiliation. *Saiar* introduces a limit surpassed. In verse or parallel prose allow rhythmic fragments and clauses separated by commas. In ordinary prose give fragments a predicate, e.g. *Vi es elunai* for *Elunai*.
+
+<a id="G18"></a>**G18** After *sena* use *kai* for an embedded why-question and *ke* for a statement of fact. Compare *Mi sena ke ti tala* (I know that you go) and *Mi sena kai ti tala* (I know why you go). Initial *ke* retains its how reading. To ask how inside reported speech, use a separate direct question for now.

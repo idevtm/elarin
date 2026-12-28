@@ -161,5 +161,26 @@
       "D45",
       "D46"
     ]
+  },
+  {
+    "id": "G17",
+    "status": "proposed",
+    "description": "docs/grammar.md#G17",
+    "examples": [
+      "D52",
+      "D53",
+      "D57",
+      "D58",
+      "D59",
+      "D61"
+    ]
+  },
+  {
+    "id": "G18",
+    "status": "proposed",
+    "description": "docs/grammar.md#G18",
+    "examples": [
+      "D62"
+    ]
   }
 ]

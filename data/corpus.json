@@ -1563,5 +1563,376 @@
       "G01",
       "G10"
     ]
+  },
+  {
+    "id": "D52",
+    "origin": "new",
+    "sources": [
+      "P01.1"
+    ],
+    "text": "Vaelora vira silen.",
+    "english": "The universe breathes quietly.",
+    "status": "proposed",
+    "words": [
+      "L110",
+      "L111",
+      "L112"
+    ],
+    "gloss": [
+      "universe",
+      "breathe",
+      "quietly"
+    ],
+    "rules": [
+      "G02",
+      "G17"
+    ]
+  },
+  {
+    "id": "D53",
+    "origin": "new",
+    "sources": [
+      "P01.2"
+    ],
+    "text": "En nor, en mir, en vel.",
+    "english": "In darkness, in light, in time.",
+    "status": "proposed",
+    "words": [
+      "L057",
+      "L006",
+      "L057",
+      "L005",
+      "L057",
+      "L009"
+    ],
+    "gloss": [
+      "LOC",
+      "darkness",
+      "LOC",
+      "light",
+      "LOC",
+      "time"
+    ],
+    "rules": [
+      "G12",
+      "G17"
+    ]
+  },
+  {
+    "id": "D54",
+    "origin": "new",
+    "sources": [
+      "P01.3"
+    ],
+    "text": "Min sol miran noren,",
+    "english": "Many stars light the void,",
+    "status": "proposed",
+    "words": [
+      "L078",
+      "L001",
+      "L113",
+      "L114"
+    ],
+    "gloss": [
+      "many",
+      "star",
+      "illuminate",
+      "void"
+    ],
+    "rules": [
+      "G01",
+      "G14",
+      "G17"
+    ]
+  },
+  {
+    "id": "D55",
+    "origin": "new",
+    "sources": [
+      "P01.4"
+    ],
+    "text": "e si talae velmir na esara.",
+    "english": "and they carry the memory of creation.",
+    "status": "proposed",
+    "words": [
+      "L100",
+      "L048",
+      "L115",
+      "L020",
+      "L044",
+      "L116"
+    ],
+    "gloss": [
+      "and",
+      "3PL",
+      "carry",
+      "memory",
+      "GEN",
+      "creation"
+    ],
+    "rules": [
+      "G10",
+      "G16",
+      "G17"
+    ]
+  },
+  {
+    "id": "D56",
+    "origin": "new",
+    "sources": [
+      "P01.5"
+    ],
+    "text": "Ala vaira, ala sera.",
+    "english": "Everything changes, everything remains.",
+    "status": "proposed",
+    "words": [
+      "L117",
+      "L119",
+      "L117",
+      "L118"
+    ],
+    "gloss": [
+      "everything",
+      "change",
+      "everything",
+      "remain"
+    ],
+    "rules": [
+      "G02",
+      "G17"
+    ]
+  },
+  {
+    "id": "D57",
+    "origin": "new",
+    "sources": [
+      "P01.6"
+    ],
+    "text": "Vi nali ta sol, vi nali ta ter.",
+    "english": "We belong to the stars, we belong to the earth.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L120",
+      "L058",
+      "L001",
+      "L026",
+      "L120",
+      "L058",
+      "L003"
+    ],
+    "gloss": [
+      "1PL",
+      "belong",
+      "ALL",
+      "star",
+      "1PL",
+      "belong",
+      "ALL",
+      "earth"
+    ],
+    "rules": [
+      "G12",
+      "G17"
+    ]
+  },
+  {
+    "id": "D58",
+    "origin": "new",
+    "sources": [
+      "P01.7"
+    ],
+    "text": "Elunai, elunai,",
+    "english": "Together, together,",
+    "status": "proposed",
+    "words": [
+      "L121",
+      "L121"
+    ],
+    "gloss": [
+      "together",
+      "together"
+    ],
+    "rules": [
+      "G17"
+    ]
+  },
+  {
+    "id": "D59",
+    "origin": "new",
+    "sources": [
+      "P01.8"
+    ],
+    "text": "saiar eternai.",
+    "english": "beyond eternity.",
+    "status": "proposed",
+    "words": [
+      "L122",
+      "L123"
+    ],
+    "gloss": [
+      "beyond",
+      "eternity"
+    ],
+    "rules": [
+      "G17"
+    ]
+  },
+  {
+    "id": "D60",
+    "origin": "new",
+    "sources": [
+      "T01.1"
+    ],
+    "text": "Aruna mi alen en ter.",
+    "english": "In the morning I stand on the earth.",
+    "status": "proposed",
+    "words": [
+      "L084",
+      "L023",
+      "L124",
+      "L057",
+      "L003"
+    ],
+    "gloss": [
+      "morning",
+      "1SG",
+      "stand",
+      "LOC",
+      "earth"
+    ],
+    "rules": [
+      "G12",
+      "G15"
+    ]
+  },
+  {
+    "id": "D61",
+    "origin": "new",
+    "sources": [
+      "T01.2"
+    ],
+    "text": "Aera vira silen, lun luma seni, e min sol thira en nor.",
+    "english": "The sky breathes quietly, the moon shines gently, and stars disappear in the dark.",
+    "status": "proposed",
+    "words": [
+      "L029",
+      "L111",
+      "L112",
+      "L002",
+      "L126",
+      "L127",
+      "L100",
+      "L078",
+      "L001",
+      "L125",
+      "L057",
+      "L006"
+    ],
+    "gloss": [
+      "sky",
+      "breathe",
+      "quietly",
+      "moon",
+      "shine",
+      "gently",
+      "and",
+      "many",
+      "star",
+      "disappear",
+      "LOC",
+      "darkness"
+    ],
+    "rules": [
+      "G14",
+      "G16",
+      "G17"
+    ]
+  },
+  {
+    "id": "D62",
+    "origin": "new",
+    "sources": [
+      "T01.3"
+    ],
+    "text": "Mi ne sena kai vir asa, ma mi sena ke vi tala soraen.",
+    "english": "I do not know why life exists, but I know that we move forward.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L027",
+      "L038",
+      "L128",
+      "L008",
+      "L129",
+      "L101",
+      "L023",
+      "L038",
+      "L041",
+      "L026",
+      "L028",
+      "L130"
+    ],
+    "gloss": [
+      "1SG",
+      "NEG",
+      "know",
+      "why",
+      "life",
+      "exist",
+      "but",
+      "1SG",
+      "know",
+      "how",
+      "1PL",
+      "go",
+      "forward"
+    ],
+    "rules": [
+      "G03",
+      "G16",
+      "G18"
+    ]
+  },
+  {
+    "id": "D63",
+    "origin": "new",
+    "sources": [
+      "T01.4"
+    ],
+    "text": "Vi es elari, vi es mir, vi es sauren en vaelora.",
+    "english": "We are thinkers, we are lights, we are sparks in the universe.",
+    "status": "proposed",
+    "words": [
+      "L026",
+      "L030",
+      "L131",
+      "L026",
+      "L030",
+      "L005",
+      "L026",
+      "L030",
+      "L132",
+      "L057",
+      "L110"
+    ],
+    "gloss": [
+      "1PL",
+      "COP",
+      "thinker",
+      "1PL",
+      "COP",
+      "light",
+      "1PL",
+      "COP",
+      "spark",
+      "LOC",
+      "universe"
+    ],
+    "rules": [
+      "G04",
+      "G12",
+      "G17"
+    ]
   }
 ]

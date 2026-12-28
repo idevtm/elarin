@@ -522,3 +522,99 @@ Do they understand you?
 I love my family.
 
 [G01](../docs/grammar.md#G01) [G10](../docs/grammar.md#G10)
+
+### D52 · new
+
+[Vaelora](elarin.md#L110) [vira](elarin.md#L111) [silen.](elarin.md#L112)  
+universe · breathe · quietly  
+The universe breathes quietly.
+
+[G02](../docs/grammar.md#G02) [G17](../docs/grammar.md#G17)
+
+### D53 · new
+
+[En](elarin.md#L057) [nor,](elarin.md#L006) [en](elarin.md#L057) [mir,](elarin.md#L005) [en](elarin.md#L057) [vel.](elarin.md#L009)  
+LOC · darkness · LOC · light · LOC · time  
+In darkness, in light, in time.
+
+[G12](../docs/grammar.md#G12) [G17](../docs/grammar.md#G17)
+
+### D54 · new
+
+[Min](elarin.md#L078) [sol](elarin.md#L001) [miran](elarin.md#L113) [noren,](elarin.md#L114)  
+many · star · illuminate · void  
+Many stars light the void,
+
+[G01](../docs/grammar.md#G01) [G14](../docs/grammar.md#G14) [G17](../docs/grammar.md#G17)
+
+### D55 · new
+
+[e](elarin.md#L100) [si](elarin.md#L048) [talae](elarin.md#L115) [velmir](elarin.md#L020) [na](elarin.md#L044) [esara.](elarin.md#L116)  
+and · 3PL · carry · memory · GEN · creation  
+and they carry the memory of creation.
+
+[G10](../docs/grammar.md#G10) [G16](../docs/grammar.md#G16) [G17](../docs/grammar.md#G17)
+
+### D56 · new
+
+[Ala](elarin.md#L117) [vaira,](elarin.md#L119) [ala](elarin.md#L117) [sera.](elarin.md#L118)  
+everything · change · everything · remain  
+Everything changes, everything remains.
+
+[G02](../docs/grammar.md#G02) [G17](../docs/grammar.md#G17)
+
+### D57 · new
+
+[Vi](elarin.md#L026) [nali](elarin.md#L120) [ta](elarin.md#L058) [sol,](elarin.md#L001) [vi](elarin.md#L026) [nali](elarin.md#L120) [ta](elarin.md#L058) [ter.](elarin.md#L003)  
+1PL · belong · ALL · star · 1PL · belong · ALL · earth  
+We belong to the stars, we belong to the earth.
+
+[G12](../docs/grammar.md#G12) [G17](../docs/grammar.md#G17)
+
+### D58 · new
+
+[Elunai,](elarin.md#L121) [elunai,](elarin.md#L121)  
+together · together  
+Together, together,
+
+[G17](../docs/grammar.md#G17)
+
+### D59 · new
+
+[saiar](elarin.md#L122) [eternai.](elarin.md#L123)  
+beyond · eternity  
+beyond eternity.
+
+[G17](../docs/grammar.md#G17)
+
+### D60 · new
+
+[Aruna](elarin.md#L084) [mi](elarin.md#L023) [alen](elarin.md#L124) [en](elarin.md#L057) [ter.](elarin.md#L003)  
+morning · 1SG · stand · LOC · earth  
+In the morning I stand on the earth.
+
+[G12](../docs/grammar.md#G12) [G15](../docs/grammar.md#G15)
+
+### D61 · new
+
+[Aera](elarin.md#L029) [vira](elarin.md#L111) [silen,](elarin.md#L112) [lun](elarin.md#L002) [luma](elarin.md#L126) [seni,](elarin.md#L127) [e](elarin.md#L100) [min](elarin.md#L078) [sol](elarin.md#L001) [thira](elarin.md#L125) [en](elarin.md#L057) [nor.](elarin.md#L006)  
+sky · breathe · quietly · moon · shine · gently · and · many · star · disappear · LOC · darkness  
+The sky breathes quietly, the moon shines gently, and stars disappear in the dark.
+
+[G14](../docs/grammar.md#G14) [G16](../docs/grammar.md#G16) [G17](../docs/grammar.md#G17)
+
+### D62 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [sena](elarin.md#L038) [kai](elarin.md#L128) [vir](elarin.md#L008) [asa,](elarin.md#L129) [ma](elarin.md#L101) [mi](elarin.md#L023) [sena](elarin.md#L038) [ke](elarin.md#L041) [vi](elarin.md#L026) [tala](elarin.md#L028) [soraen.](elarin.md#L130)  
+1SG · NEG · know · why · life · exist · but · 1SG · know · how · 1PL · go · forward  
+I do not know why life exists, but I know that we move forward.
+
+[G03](../docs/grammar.md#G03) [G16](../docs/grammar.md#G16) [G18](../docs/grammar.md#G18)
+
+### D63 · new
+
+[Vi](elarin.md#L026) [es](elarin.md#L030) [elari,](elarin.md#L131) [vi](elarin.md#L026) [es](elarin.md#L030) [mir,](elarin.md#L005) [vi](elarin.md#L026) [es](elarin.md#L030) [sauren](elarin.md#L132) [en](elarin.md#L057) [vaelora.](elarin.md#L110)  
+1PL · COP · thinker · 1PL · COP · light · 1PL · COP · spark · LOC · universe  
+We are thinkers, we are lights, we are sparks in the universe.
+
+[G04](../docs/grammar.md#G04) [G12](../docs/grammar.md#G12) [G17](../docs/grammar.md#G17)

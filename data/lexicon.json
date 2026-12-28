@@ -1438,5 +1438,303 @@
       "speak"
     ],
     "parts": null
+  },
+  {
+    "id": "L110",
+    "origin": "sketch",
+    "sources": [
+      "P01.1"
+    ],
+    "status": "proposed",
+    "form": "vaelora",
+    "kind": "word",
+    "senses": [
+      "universe"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L111",
+    "origin": "sketch",
+    "sources": [
+      "T01.2"
+    ],
+    "status": "proposed",
+    "form": "vira",
+    "kind": "word",
+    "senses": [
+      "breathe"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L112",
+    "origin": "sketch",
+    "sources": [
+      "T01.2"
+    ],
+    "status": "proposed",
+    "form": "silen",
+    "kind": "word",
+    "senses": [
+      "quietly"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L113",
+    "origin": "sketch",
+    "sources": [
+      "P01.3"
+    ],
+    "status": "proposed",
+    "form": "miran",
+    "kind": "word",
+    "senses": [
+      "illuminate"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L114",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "noren",
+    "kind": "word",
+    "senses": [
+      "void"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L115",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "talae",
+    "kind": "word",
+    "senses": [
+      "carry"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L116",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "esara",
+    "kind": "word",
+    "senses": [
+      "creation"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L117",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ala",
+    "kind": "word",
+    "senses": [
+      "everything"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L118",
+    "origin": "sketch",
+    "sources": [
+      "P01.5"
+    ],
+    "status": "proposed",
+    "form": "sera",
+    "kind": "word",
+    "senses": [
+      "remain"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L119",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vaira",
+    "kind": "word",
+    "senses": [
+      "change"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L120",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nali",
+    "kind": "word",
+    "senses": [
+      "belong"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L121",
+    "origin": "sketch",
+    "sources": [
+      "P01.7"
+    ],
+    "status": "proposed",
+    "form": "elunai",
+    "kind": "word",
+    "senses": [
+      "together"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L122",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "saiar",
+    "kind": "word",
+    "senses": [
+      "beyond"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L123",
+    "origin": "sketch",
+    "sources": [
+      "P01.8"
+    ],
+    "status": "proposed",
+    "form": "eternai",
+    "kind": "word",
+    "senses": [
+      "eternity"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L124",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "alen",
+    "kind": "word",
+    "senses": [
+      "stand"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L125",
+    "origin": "sketch",
+    "sources": [
+      "T01.2"
+    ],
+    "status": "proposed",
+    "form": "thira",
+    "kind": "word",
+    "senses": [
+      "disappear"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L126",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "luma",
+    "kind": "word",
+    "senses": [
+      "shine"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L127",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "seni",
+    "kind": "word",
+    "senses": [
+      "gently"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L128",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kai",
+    "kind": "word",
+    "senses": [
+      "why"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L129",
+    "origin": "sketch",
+    "sources": [
+      "T01.3"
+    ],
+    "status": "proposed",
+    "form": "asa",
+    "kind": "word",
+    "senses": [
+      "exist"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L130",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "soraen",
+    "kind": "word",
+    "senses": [
+      "forward"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L131",
+    "origin": "sketch",
+    "sources": [
+      "T01.4"
+    ],
+    "status": "proposed",
+    "form": "elari",
+    "kind": "word",
+    "senses": [
+      "thinker"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L132",
+    "origin": "sketch",
+    "sources": [
+      "T01.4"
+    ],
+    "status": "proposed",
+    "form": "sauren",
+    "kind": "word",
+    "senses": [
+      "spark"
+    ],
+    "parts": null
   }
 ]

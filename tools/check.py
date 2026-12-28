@@ -172,6 +172,20 @@ def check():
             require(f"D{i:02}" in corpus, "data/corpus.json", f"missing D{i:02}")
     require("althéa" in json.loads(json.dumps(corpus, ensure_ascii=False))["U16"]["text"],
             "data/corpus.json U16", "accent lost")
+    edition = Path("docs/parallel.md").read_text(encoding="utf8")
+    for group, ids in segments.items():
+        def split_source(text):
+            if group == "P01":
+                return [line for line in text.splitlines() if line]
+            return [s + "." for s in text[:-1].split(". ")]
+
+        original, translation = map(split_source, pairs[group])
+        for sid, source_text, english in zip(ids, original, translation):
+            versions = [r for r in corpus.values() if r["sources"] == [sid]]
+            require(len(versions) == 1, sid, "expected one teaching version")
+            row = versions[0]
+            cells = [sid, source_text, english, row["text"], " · ".join(row["gloss"]), row["english"]]
+            require("|" + "|".join(cells) + "|" in edition, sid, "parallel edition differs")
     output = pages(lex.values(), corpus.values())
     require(output == pages(reversed(list(lex.values())), corpus.values()), "generated/", "unstable order")
     for path, text in output.items():

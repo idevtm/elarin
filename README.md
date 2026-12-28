@@ -26,3 +26,5 @@ The checks compare the archive with the handoff, validate links and glosses, ins
 See [contributing](CONTRIBUTING.md) for editing conventions.
 
 **M2 · Independent use.** Browse [Elarin → English](generated/elarin.md), [English → Elarin](generated/english.md) and [analyzed examples](generated/examples.md). Try the [reader trial](docs/test.md). Regenerate review pages with `python3 tools/reference.py`.
+
+**M3 · Literature.** Read the [parallel edition and line notes](docs/parallel.md) or translate the [new passage](docs/blind.md) without a supplied English text.
