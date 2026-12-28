@@ -619,3 +619,147 @@ I do not know why life exists, but I know that we move forward.
 We are thinkers, we are lights, we are sparks in the universe.
 
 [G04](../docs/grammar.md#G04) [G12](../docs/grammar.md#G12) [G17](../docs/grammar.md#G17)
+
+### D64 · new
+
+[Ri](elarin.md#L133) [mira](elarin.md#L053) [lena.](elarin.md#L088)  
+plural.marker · child · read  
+The children read.
+
+[G19](../docs/grammar.md#G19) [G01](../docs/grammar.md#G01)
+
+### D65 · new
+
+[Sai](elarin.md#L098) [ri](elarin.md#L133) [teli](elarin.md#L093) [es](elarin.md#L030) [sali.](elarin.md#L095)  
+this · plural.marker · book · COP · small  
+These books are small.
+
+[G19](../docs/grammar.md#G19) [G04](../docs/grammar.md#G04)
+
+### D66 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [nu](elarin.md#L134) [lena.](elarin.md#L088)  
+1SG · PST · ongoing.action · read  
+I was reading.
+
+[G20](../docs/grammar.md#G20) [G15](../docs/grammar.md#G15)
+
+### D67 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [tei](elarin.md#L135) [lena.](elarin.md#L088)  
+1SG · PST · completed.action · read  
+I finished reading.
+
+[G20](../docs/grammar.md#G20) [G15](../docs/grammar.md#G15)
+
+### D68 · new
+
+[Ti](elarin.md#L024) [ne](elarin.md#L027) [tor](elarin.md#L137) [tala.](elarin.md#L028)  
+2SG · NEG · must · go  
+You don't have to go.
+
+[G20](../docs/grammar.md#G20) [G03](../docs/grammar.md#G03)
+
+### D69 · new
+
+[Ti](elarin.md#L024) [tor](elarin.md#L137) [ne](elarin.md#L027) [tala.](elarin.md#L028)  
+2SG · must · NEG · go  
+You must not go.
+
+[G20](../docs/grammar.md#G20) [G03](../docs/grammar.md#G03)
+
+### D70 · new
+
+[Ise](elarin.md#L138) [ti](elarin.md#L024) [tala,](elarin.md#L028) [mi](elarin.md#L023) [lu](elarin.md#L080) [tala.](elarin.md#L028)  
+if · 2SG · go · 1SG · FUT · go  
+If you go, I will go.
+
+[G21](../docs/grammar.md#G21) [G15](../docs/grammar.md#G15)
+
+### D71 · new
+
+[Ise](elarin.md#L138) [ti](elarin.md#L024) [ne](elarin.md#L027) [tala,](elarin.md#L028) [mi](elarin.md#L023) [lu](elarin.md#L080) [nima.](elarin.md#L091)  
+if · 2SG · NEG · go · 1SG · FUT · sleep  
+If you don't go, I will sleep.
+
+[G21](../docs/grammar.md#G21) [G03](../docs/grammar.md#G03)
+
+### D72 · new
+
+[Vai](elarin.md#L139) [vena](elarin.md#L087) [ti?](elarin.md#L024)  
+who · see · 2SG  
+Who sees you?
+
+[G22](../docs/grammar.md#G22) [G01](../docs/grammar.md#G01)
+
+### D73 · new
+
+[Ti](elarin.md#L024) [vena](elarin.md#L087) [vai?](elarin.md#L139)  
+2SG · see · who  
+Who do you see?
+
+[G22](../docs/grammar.md#G22) [G01](../docs/grammar.md#G01)
+
+### D74 · new
+
+[Meka](elarin.md#L140) [vi](elarin.md#L026) [tala?](elarin.md#L028)  
+when · 1PL · go  
+When are we going?
+
+[G22](../docs/grammar.md#G22)
+
+### D75 · new
+
+[Mi](elarin.md#L023) [kira](elarin.md#L073) [tu](elarin.md#L076) [ten](elarin.md#L149) [san](elarin.md#L077) [malu.](elarin.md#L068)  
+1SG · buy · two · ten · three · apple  
+I buy twenty-three apples.
+
+[G23](../docs/grammar.md#G23) [G14](../docs/grammar.md#G14)
+
+### D76 · new
+
+[Mi](elarin.md#L023) [kira](elarin.md#L073) [tu](elarin.md#L076) [litar](elarin.md#L152) [tira.](elarin.md#L066)  
+1SG · buy · two · liter · water  
+I buy two liters of water.
+
+[G23](../docs/grammar.md#G23)
+
+### D77 · new
+
+[Senu](elarin.md#L141) [mira](elarin.md#L053) [lena?](elarin.md#L088)  
+how.many · child · read  
+How many children read?
+
+[G22](../docs/grammar.md#G22) [G14](../docs/grammar.md#G14)
+
+### D78 · new
+
+[Lai](elarin.md#L074) [ne](elarin.md#L027) [tala.](elarin.md#L028)  
+please · NEG · go  
+Please don't go.
+
+[G24](../docs/grammar.md#G24) [G13](../docs/grammar.md#G13)
+
+### D79 · new
+
+[Ne](elarin.md#L027) [tala.](elarin.md#L028)  
+NEG · go  
+Don't go.
+
+[G24](../docs/grammar.md#G24) [G13](../docs/grammar.md#G13)
+
+### D80 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [mai](elarin.md#L136) [sira?](elarin.md#L089)  
+Q · 2SG · can · write  
+Can you write?
+
+[G20](../docs/grammar.md#G20) [G06](../docs/grammar.md#G06)
+
+### D81 · new
+
+[Mi](elarin.md#L023) [lu](elarin.md#L080) [ne](elarin.md#L027) [nu](elarin.md#L134) [kela.](elarin.md#L090)  
+1SG · FUT · NEG · ongoing.action · work  
+I won't be working.
+
+[G20](../docs/grammar.md#G20) [G15](../docs/grammar.md#G15)

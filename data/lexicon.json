@@ -1732,5 +1732,271 @@
       "spark"
     ],
     "parts": null
+  },
+  {
+    "id": "L133",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ri",
+    "kind": "word",
+    "senses": [
+      "plural marker"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L134",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nu",
+    "kind": "word",
+    "senses": [
+      "ongoing action"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L135",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tei",
+    "kind": "word",
+    "senses": [
+      "completed action"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L136",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "mai",
+    "kind": "word",
+    "senses": [
+      "can",
+      "be able to"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L137",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "tor",
+    "kind": "word",
+    "senses": [
+      "must",
+      "have to"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L138",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ise",
+    "kind": "word",
+    "senses": [
+      "if"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L139",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "vai",
+    "kind": "word",
+    "senses": [
+      "who"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L140",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "meka",
+    "kind": "word",
+    "senses": [
+      "when"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L141",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "senu",
+    "kind": "word",
+    "senses": [
+      "how many"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L142",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nil",
+    "kind": "word",
+    "senses": [
+      "zero"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L143",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kar",
+    "kind": "word",
+    "senses": [
+      "four"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L144",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "lem",
+    "kind": "word",
+    "senses": [
+      "five"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L145",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "sil",
+    "kind": "word",
+    "senses": [
+      "six"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L146",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nav",
+    "kind": "word",
+    "senses": [
+      "seven"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L147",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "oru",
+    "kind": "word",
+    "senses": [
+      "eight"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L148",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "nel",
+    "kind": "word",
+    "senses": [
+      "nine"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L149",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "ten",
+    "kind": "word",
+    "senses": [
+      "ten"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L150",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "saten",
+    "kind": "word",
+    "senses": [
+      "hundred"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L151",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "milen",
+    "kind": "word",
+    "senses": [
+      "thousand"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L152",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "litar",
+    "kind": "word",
+    "senses": [
+      "liter"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L153",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "metar",
+    "kind": "word",
+    "senses": [
+      "meter"
+    ],
+    "parts": null
+  },
+  {
+    "id": "L154",
+    "origin": "new",
+    "sources": [],
+    "status": "proposed",
+    "form": "kilo",
+    "kind": "word",
+    "senses": [
+      "kilogram"
+    ],
+    "parts": null
   }
 ]

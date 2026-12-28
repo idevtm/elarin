@@ -182,5 +182,65 @@
     "examples": [
       "D62"
     ]
+  },
+  {
+    "id": "G19",
+    "status": "proposed",
+    "description": "docs/grammar.md#G19",
+    "examples": [
+      "D64",
+      "D65"
+    ]
+  },
+  {
+    "id": "G20",
+    "status": "proposed",
+    "description": "docs/grammar.md#G20",
+    "examples": [
+      "D66",
+      "D67",
+      "D68",
+      "D69",
+      "D80",
+      "D81"
+    ]
+  },
+  {
+    "id": "G21",
+    "status": "proposed",
+    "description": "docs/grammar.md#G21",
+    "examples": [
+      "D70",
+      "D71"
+    ]
+  },
+  {
+    "id": "G22",
+    "status": "proposed",
+    "description": "docs/grammar.md#G22",
+    "examples": [
+      "D72",
+      "D73",
+      "D74",
+      "D77"
+    ]
+  },
+  {
+    "id": "G23",
+    "status": "proposed",
+    "description": "docs/grammar.md#G23",
+    "examples": [
+      "D75",
+      "D76"
+    ]
+  },
+  {
+    "id": "G24",
+    "status": "proposed",
+    "description": "docs/grammar.md#G24",
+    "examples": [
+      "D78",
+      "D79"
+    ]
   }
 ]

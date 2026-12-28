@@ -38,3 +38,7 @@ See [contributing](CONTRIBUTING.md) for editing conventions.
 ## Next review
 
 Four fresh AI readers completed the [translation trials and blind readings](docs/reader-results.md). Try the exercises before opening the results. Human reader feedback and timed handwriting samples remain open.
+
+## Building the working language
+
+**M5 · Grammar.** See [rules G01–G24](docs/grammar.md), the [source review](docs/open-questions.md) and [independent stress tests](docs/trials.md).

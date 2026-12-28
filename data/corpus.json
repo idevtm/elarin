@@ -1934,5 +1934,439 @@
       "G12",
       "G17"
     ]
+  },
+  {
+    "id": "D64",
+    "origin": "new",
+    "sources": [],
+    "text": "Ri mira lena.",
+    "english": "The children read.",
+    "status": "proposed",
+    "words": [
+      "L133",
+      "L053",
+      "L088"
+    ],
+    "gloss": [
+      "plural.marker",
+      "child",
+      "read"
+    ],
+    "rules": [
+      "G19",
+      "G01"
+    ]
+  },
+  {
+    "id": "D65",
+    "origin": "new",
+    "sources": [],
+    "text": "Sai ri teli es sali.",
+    "english": "These books are small.",
+    "status": "proposed",
+    "words": [
+      "L098",
+      "L133",
+      "L093",
+      "L030",
+      "L095"
+    ],
+    "gloss": [
+      "this",
+      "plural.marker",
+      "book",
+      "COP",
+      "small"
+    ],
+    "rules": [
+      "G19",
+      "G04"
+    ]
+  },
+  {
+    "id": "D66",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi ra nu lena.",
+    "english": "I was reading.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L079",
+      "L134",
+      "L088"
+    ],
+    "gloss": [
+      "1SG",
+      "PST",
+      "ongoing.action",
+      "read"
+    ],
+    "rules": [
+      "G20",
+      "G15"
+    ]
+  },
+  {
+    "id": "D67",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi ra tei lena.",
+    "english": "I finished reading.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L079",
+      "L135",
+      "L088"
+    ],
+    "gloss": [
+      "1SG",
+      "PST",
+      "completed.action",
+      "read"
+    ],
+    "rules": [
+      "G20",
+      "G15"
+    ]
+  },
+  {
+    "id": "D68",
+    "origin": "new",
+    "sources": [],
+    "text": "Ti ne tor tala.",
+    "english": "You don't have to go.",
+    "status": "proposed",
+    "words": [
+      "L024",
+      "L027",
+      "L137",
+      "L028"
+    ],
+    "gloss": [
+      "2SG",
+      "NEG",
+      "must",
+      "go"
+    ],
+    "rules": [
+      "G20",
+      "G03"
+    ]
+  },
+  {
+    "id": "D69",
+    "origin": "new",
+    "sources": [],
+    "text": "Ti tor ne tala.",
+    "english": "You must not go.",
+    "status": "proposed",
+    "words": [
+      "L024",
+      "L137",
+      "L027",
+      "L028"
+    ],
+    "gloss": [
+      "2SG",
+      "must",
+      "NEG",
+      "go"
+    ],
+    "rules": [
+      "G20",
+      "G03"
+    ]
+  },
+  {
+    "id": "D70",
+    "origin": "new",
+    "sources": [],
+    "text": "Ise ti tala, mi lu tala.",
+    "english": "If you go, I will go.",
+    "status": "proposed",
+    "words": [
+      "L138",
+      "L024",
+      "L028",
+      "L023",
+      "L080",
+      "L028"
+    ],
+    "gloss": [
+      "if",
+      "2SG",
+      "go",
+      "1SG",
+      "FUT",
+      "go"
+    ],
+    "rules": [
+      "G21",
+      "G15"
+    ]
+  },
+  {
+    "id": "D71",
+    "origin": "new",
+    "sources": [],
+    "text": "Ise ti ne tala, mi lu nima.",
+    "english": "If you don't go, I will sleep.",
+    "status": "proposed",
+    "words": [
+      "L138",
+      "L024",
+      "L027",
+      "L028",
+      "L023",
+      "L080",
+      "L091"
+    ],
+    "gloss": [
+      "if",
+      "2SG",
+      "NEG",
+      "go",
+      "1SG",
+      "FUT",
+      "sleep"
+    ],
+    "rules": [
+      "G21",
+      "G03"
+    ]
+  },
+  {
+    "id": "D72",
+    "origin": "new",
+    "sources": [],
+    "text": "Vai vena ti?",
+    "english": "Who sees you?",
+    "status": "proposed",
+    "words": [
+      "L139",
+      "L087",
+      "L024"
+    ],
+    "gloss": [
+      "who",
+      "see",
+      "2SG"
+    ],
+    "rules": [
+      "G22",
+      "G01"
+    ]
+  },
+  {
+    "id": "D73",
+    "origin": "new",
+    "sources": [],
+    "text": "Ti vena vai?",
+    "english": "Who do you see?",
+    "status": "proposed",
+    "words": [
+      "L024",
+      "L087",
+      "L139"
+    ],
+    "gloss": [
+      "2SG",
+      "see",
+      "who"
+    ],
+    "rules": [
+      "G22",
+      "G01"
+    ]
+  },
+  {
+    "id": "D74",
+    "origin": "new",
+    "sources": [],
+    "text": "Meka vi tala?",
+    "english": "When are we going?",
+    "status": "proposed",
+    "words": [
+      "L140",
+      "L026",
+      "L028"
+    ],
+    "gloss": [
+      "when",
+      "1PL",
+      "go"
+    ],
+    "rules": [
+      "G22"
+    ]
+  },
+  {
+    "id": "D75",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi kira tu ten san malu.",
+    "english": "I buy twenty-three apples.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L073",
+      "L076",
+      "L149",
+      "L077",
+      "L068"
+    ],
+    "gloss": [
+      "1SG",
+      "buy",
+      "two",
+      "ten",
+      "three",
+      "apple"
+    ],
+    "rules": [
+      "G23",
+      "G14"
+    ]
+  },
+  {
+    "id": "D76",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi kira tu litar tira.",
+    "english": "I buy two liters of water.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L073",
+      "L076",
+      "L152",
+      "L066"
+    ],
+    "gloss": [
+      "1SG",
+      "buy",
+      "two",
+      "liter",
+      "water"
+    ],
+    "rules": [
+      "G23"
+    ]
+  },
+  {
+    "id": "D77",
+    "origin": "new",
+    "sources": [],
+    "text": "Senu mira lena?",
+    "english": "How many children read?",
+    "status": "proposed",
+    "words": [
+      "L141",
+      "L053",
+      "L088"
+    ],
+    "gloss": [
+      "how.many",
+      "child",
+      "read"
+    ],
+    "rules": [
+      "G22",
+      "G14"
+    ]
+  },
+  {
+    "id": "D78",
+    "origin": "new",
+    "sources": [],
+    "text": "Lai ne tala.",
+    "english": "Please don't go.",
+    "status": "proposed",
+    "words": [
+      "L074",
+      "L027",
+      "L028"
+    ],
+    "gloss": [
+      "please",
+      "NEG",
+      "go"
+    ],
+    "rules": [
+      "G24",
+      "G13"
+    ]
+  },
+  {
+    "id": "D79",
+    "origin": "new",
+    "sources": [],
+    "text": "Ne tala.",
+    "english": "Don't go.",
+    "status": "proposed",
+    "words": [
+      "L027",
+      "L028"
+    ],
+    "gloss": [
+      "NEG",
+      "go"
+    ],
+    "rules": [
+      "G24",
+      "G13"
+    ]
+  },
+  {
+    "id": "D80",
+    "origin": "new",
+    "sources": [],
+    "text": "Li ti mai sira?",
+    "english": "Can you write?",
+    "status": "proposed",
+    "words": [
+      "L033",
+      "L024",
+      "L136",
+      "L089"
+    ],
+    "gloss": [
+      "Q",
+      "2SG",
+      "can",
+      "write"
+    ],
+    "rules": [
+      "G20",
+      "G06"
+    ]
+  },
+  {
+    "id": "D81",
+    "origin": "new",
+    "sources": [],
+    "text": "Mi lu ne nu kela.",
+    "english": "I won't be working.",
+    "status": "proposed",
+    "words": [
+      "L023",
+      "L080",
+      "L027",
+      "L134",
+      "L090"
+    ],
+    "gloss": [
+      "1SG",
+      "FUT",
+      "NEG",
+      "ongoing.action",
+      "work"
+    ],
+    "rules": [
+      "G20",
+      "G15"
+    ]
   }
 ]
