@@ -53,7 +53,7 @@ function dictionary(id){
    list.querySelector(".selected")?.classList.remove("selected");
    if(!w){detail.textContent="No match. Try another word or clear your filters.";return}
    list.querySelector('[data-id="'+w.id+'"]')?.classList.add("selected");
-   const shared=lexIndex.synonyms(w);
+   const shared=lexIndex.synonyms(w), alternatives=lexIndex.splits(w);
    const note=DATA.notes.find(n=>n.ids.includes(w.id));
    const related=lexIndex.parts.get(w.id)||[];
    const examples=lexIndex.usage.get(w.id)||[];
@@ -61,6 +61,7 @@ function dictionary(id){
    '<div class="art" aria-label="Orbit writing">'+toNative(w.form)+'</div><h3>'+rich(w.senses.join(" · "))+'</h3><p class="muted">'+safe(topic(w))+' · '+w.family+'</p>'+
    (note?'<hr><small>Compare meanings</small><p>'+safe(note.note)+'</p>'+familyLinks(note.ids.filter(id=>id!==w.id)):"")+
    (w.parts?.length?'<small>Built from</small>'+familyLinks(w.parts):"")+
+   (alternatives.length?'<details><summary>Other possible spelling splits</summary><p>These pieces also fit the spelling. Only the listed family above explains the entry.</p>'+alternatives.map(pair=>familyLinks(pair)).join("")+'</details>':"")+
    (shared.length?'<small>Shared English sense</small>'+familyLinks(shared):"")+
    (w.family==="core"&&!examples.length&&!related.length?'<p class="muted">No linked usage yet. This word needs an example.</p>':"")+
    (related.length?'<small>Word family</small>'+familyLinks(related.slice(0,12))+(related.length>12?'<details><summary>Show '+(related.length-12)+' more</summary>'+familyLinks(related.slice(12))+'</details>':""):"")+

@@ -22,3 +22,7 @@ The goal is to preserve the relationship between ideas. A fluent paraphrase can 
 Choose **Words in context** in Workshop. For conversations, tell your partner who misunderstood what and how it was resolved. For essays, identify a claim and one inference you could be tempted to add. For technical notes, check the units, order and location of each observation.
 
 Use the [unseen texts](../generated/transfer.md) before the [editorial models](../generated/transfer-key.md). The [usage guide](../generated/meanings.md) discusses words such as “file,” “field” and “key.” In the dictionary, select **Shared senses** for entries with at least one identical English lookup. Identical glosses alone do not prove interchangeability. **Needs context** finds core words that have no example and no component link. **In compounds** shows words that have at least one recorded child formation.
+
+### Test a word boundary
+
+Open *Elarin* in the dictionary. First follow *Ela* and *Rin*, then open **Other possible spelling splits**. The letters also divide into *e* and *larin*, but “and school” does not explain the name. Try *kavikivel*. Check how the listed pieces produce “training time” before trusting a familiar-looking word at the start. See the [complete spelling audit](../generated/coverage.md#competing-boundaries).

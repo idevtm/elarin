@@ -39,3 +39,8 @@ assert.ok(shared.every(w=>index.synonyms(w).every(k=>k!==w.id)));
 for(const group of data.notes){
   for(const id of group.ids)assert.ok(index.search(id)[0].id===id);
 }
+
+const ambiguous=data.words.filter(w=>index.splits(w).length).map(w=>w.id);
+const boundaries=contents("generated/coverage.md").split("## Competing boundaries")[1].split("## Shared English senses")[0];
+assert.equal(ambiguous.length,[...boundaries.matchAll(/elarin\.md#L\d+/g)].length);
+assert.ok(ambiguous.every(id=>boundaries.includes("elarin.md#"+id+")")));

@@ -441,5 +441,14 @@
       "D22368",
       "D22369"
     ]
+  },
+  {
+    "id": "G44",
+    "status": "proposed",
+    "description": "docs/grammar.md#G44",
+    "examples": [
+      "D30415",
+      "D30416"
+    ]
   }
 ]

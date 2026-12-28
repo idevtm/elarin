@@ -122,8 +122,10 @@ For alignment, split on whitespace and strip surrounding ASCII punctuation. Coun
 
 <a id="G40"></a>**G40** In listed technical compounds the last element can name a process rather than an action. Thus *lesivukevashi* names a probability calculation and *tevimthateko* a sensor test. In *viraiavore*, *ukisoavore* and *liriunavore*, the first element specifies air, thermal or wind resistance. Standalone *avore* retains its electrical sense. These extensions apply to the listed entries only.
 
-<a id="G41"></a>**G41** When reporting a promise with *nushalim ke*, name the subject of the promised action again. The outer tense dates the promise. In *Eran mi ra nushalim ke mi lu renael*, the return is future relative to the promise. To confirm that it happened, supply a separate statement. *Lusithe* names the promise itself.
+<a id="G41"></a>**G41** When reporting a promise with *nushalim ke*, name the subject of the promised action again. The outer tense dates the promise. In *Lora ra nushalim ke sa lu tavai teli*, the delivery of a book is future relative to the promise. To confirm that it happened, supply a separate statement. *Lusithe* names the promise itself.
 
 <a id="G42"></a>**G42** Use a frequency expression in the initial time slot. *Sial* means always, *tirenai* often, *velaen* sometimes and *neni* never. Avoid adding *ne* to *neni*. Place *nalen* (already) or *tair* (also) after the subject and before tense. For a limited count put *nui* immediately before the numeral.
 
 <a id="G43"></a>**G43** To locate something between two landmarks use *navel* followed by the two landmarks joined with *e*. Contrast *nai* (here) with *toiur* (there). *Torael* means straight ahead after a motion verb. Do not confuse it with *tora* (right) after *kala*.
+
+<a id="G44"></a>**G44** To contrast locations in a field note, place *umoko* (upstream) or *unava* (downstream) before the subject. A sentence-initial place frames just that observation. Repeat it when the site changes. Compare the same water description with the locations exchanged before attributing a cause.

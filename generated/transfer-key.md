@@ -26,7 +26,7 @@ Related words · [voshil](elarin.md#L579) · [lemaserai](elarin.md#L807) · [mar
 
 ## Y03 · The two files
 
-The digital file was sent in the morning. The missing hand tool will be brought to the workshop in the evening.
+A sent a digital file, then realized that B needed a hand tool. A offers to bring the hand file to the workshop in the evening.
 
 - [D22337](examples.md#d22337--new) In the morning I sent you the file.
 - [D22338](examples.md#d22338--new) I need a hand file. The toolbox is empty.
@@ -37,7 +37,7 @@ Related words · [vikusto](elarin.md#L674) · [vishes](elarin.md#L3766) · [sonu
 
 ## Y04 · The story behind a name
 
-A new map can give a current name while leaving out the story of the old one. The writer wants the children to have the story.
+A new map can give a current name while leaving out the story of the old one. The writer wants the children to have the story. The description of the neighbors can refer to their age or long residence.
 
 - [D22341](examples.md#d22341--new) We read the new street name on the map.
 - [D22342](examples.md#d22342--new) The older neighbors remember the old name.
@@ -59,7 +59,7 @@ Related words · [lusithe](elarin.md#L2027) · [nushalim](elarin.md#L901) · [re
 
 ## Y06 · The same window
 
-The room stays the same. The light changes what each reader sees. The two observers write separate stories.
+The room stays the same. The light changes what each observer sees. The two observers write separate stories.
 
 - [D22349](examples.md#d22349--new) In the morning I see a tree from the window.
 - [D22350](examples.md#d22350--new) At night you see your face in the window.
@@ -97,3 +97,36 @@ They counted the trees before and after the storm. The count changed by two. The
 - [D22361](examples.md#d22361--new) They do not know why the number changed.
 
 Related words · [tamivo](elarin.md#L913) · [ovitun](elarin.md#L915) · [karotul](elarin.md#L2014)
+
+## Y10 · Who pays?
+
+The first reply was based on a misunderstanding. The corrected agreement is an equal split of a twelve-unit bill.
+
+- [D30406](examples.md#d30406--new) Will you pay the bill?
+- [D30407](examples.md#d30407--new) Yes, I’ll pay twelve units.
+- [D30408](examples.md#d30408--new) Sorry. We’ll split the bill. I’ll pay half.
+- [D30409](examples.md#d30409--new) Yes, I’ll pay six units.
+
+Related words · [nukito](elarin.md#L698) · [kulila](elarin.md#L30532) · [mitili](elarin.md#L30533) · [kevuma](elarin.md#L30531)
+
+## Y11 · Keeping the old name
+
+The map can change while a story survives. Preserving the memory and preventing the renaming are different goals.
+
+- [D30410](examples.md#d30410--new) The neighbors discuss the renaming of the street.
+- [D30411](examples.md#d30411--new) I want the story of the street to be preserved.
+- [D30412](examples.md#d30412--new) The name will change on the map.
+- [D30413](examples.md#d30413--new) I will write the old name and the story in a new book.
+
+Related words · [somuma](elarin.md#L30993) · [ronute](elarin.md#L30994) · [vorenaresison](elarin.md#L29224)
+
+## Y12 · The water outlet
+
+The observations distinguish the two sides. Debris was present, but the report gives no proof that it caused the muddy water.
+
+- [D30414](examples.md#d30414--new) We inspected the road culvert.
+- [D30415](examples.md#d30415--new) Upstream the water was clean.
+- [D30416](examples.md#d30416--new) Downstream the water was muddy.
+- [D30417](examples.md#d30417--new) We saw debris beside the water outlet.
+
+Related words · [votoka](elarin.md#L31371) · [unava](elarin.md#L31372) · [umoko](elarin.md#L31373) · [oneta](elarin.md#L31375)

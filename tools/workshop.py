@@ -34,11 +34,13 @@ def workshop_pages(records,lex):
             seen.add(sid)
             prompts.extend([f'## {sid} · {task["field"]}',""])
             answers.extend([f'## {sid} · {task["title"]}',"",task["model"],""])
-            for rid in task["lines"]:
+            if task["field"]=="Conversation" and (len(task.get("speakers",""))!=len(task["lines"]) or set(task["speakers"])!={"A","B"}):
+                raise ValueError(f"{sid} check speaker labels")
+            for i,rid in enumerate(task["lines"]):
                 r=records[rid]
                 if not r.get("words") or not r.get("rules"):
                     raise ValueError(f"{sid} missing annotations {rid}")
-                speaker="AB"[task["lines"].index(rid)%2]+" · " if task["field"]=="Conversation" else ""
+                speaker=task["speakers"][i]+" · " if task["field"]=="Conversation" else ""
                 prompts.append(f'> {speaker}{r["text"]}<br>')
                 answers.append(f'- [{rid}](examples.md#{rid.lower()}--new) {r["english"]}')
             if task.get("terms"):

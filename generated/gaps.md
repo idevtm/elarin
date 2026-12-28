@@ -1,6 +1,6 @@
 # Core entries awaiting context
 
-1,860 active base entries have neither a direct glossed use nor a link as a component. Prioritize them in new translations. The list excludes attested components even if they have no standalone example.
+2,886 active base entries have neither a direct glossed use nor a link as a component. Prioritize them in new translations. The list excludes attested components even if they have no standalone example.
 
 |Entry|Form|First sense|Status|
 |---|---|---|---|
@@ -41,17 +41,13 @@
 |[L956](elarin.md#L956)|thuraka|crosswalk|accepted|
 |[L974](elarin.md#L974)|itholem|chin|accepted|
 |[L975](elarin.md#L975)|nusaku|cheek|accepted|
-|[L982](elarin.md#L982)|thesokun|liver|accepted|
 |[L987](elarin.md#L987)|karoshun|bruise|accepted|
 |[L989](elarin.md#L989)|nimora|itch (noun)|accepted|
 |[L990](elarin.md#L990)|theviku|flu|accepted|
 |[L991](elarin.md#L991)|lumathil|sneeze (noun)|accepted|
 |[L998](elarin.md#L998)|oshamu|crutch|accepted|
 |[L999](elarin.md#L999)|thukena|plaster cast|accepted|
-|[L1013](elarin.md#L1013)|ethakun|sponge|accepted|
 |[L1017](elarin.md#L1017)|ulashom|iron (appliance)|accepted|
-|[L1023](elarin.md#L1023)|tasumil|straw (drinking)|accepted|
-|[L1036](elarin.md#L1036)|namethin|ingredient|accepted|
 |[L1037](elarin.md#L1037)|kovasun|portion|accepted|
 |[L1038](elarin.md#L1038)|rumathon|leftovers|accepted|
 |[L1062](elarin.md#L1062)|kusheta|embarrassed|accepted|
@@ -62,7 +58,6 @@
 |[L1067](elarin.md#L1067)|sinuka|impatient|accepted|
 |[L1068](elarin.md#L1068)|valothil|confident|accepted|
 |[L1069](elarin.md#L1069)|eshomu|cheerful|accepted|
-|[L1070](elarin.md#L1070)|thirakun|serious|accepted|
 |[L1071](elarin.md#L1071)|shiroken|generous|accepted|
 |[L1072](elarin.md#L1072)|mikathu|stubborn|accepted|
 |[L1073](elarin.md#L1073)|volashin|lazy|accepted|
@@ -76,7 +71,6 @@
 |[L1086](elarin.md#L1086)|rukethan|fluent|accepted|
 |[L1088](elarin.md#L1088)|erusha|asleep|accepted|
 |[L1089](elarin.md#L1089)|nolashil|awake|accepted|
-|[L1091](elarin.md#L1091)|oluthe|ripe|accepted|
 |[L1101](elarin.md#L1101)|tamushil|century|accepted|
 |[L1261](elarin.md#L1261)|shorume|sweep|accepted|
 |[L1262](elarin.md#L1262)|kerasom|mop (verb)|accepted|
@@ -121,8 +115,6 @@
 |[L1412](elarin.md#L1412)|lukote|banknote|accepted|
 |[L1413](elarin.md#L1413)|levanu|change (money returned)|accepted|
 |[L1420](elarin.md#L1420)|rokule|transfer (money)|accepted|
-|[L1421](elarin.md#L1421)|neruso|withdrawal (money)|accepted|
-|[L1425](elarin.md#L1425)|notuvil|savings|accepted|
 |[L1428](elarin.md#L1428)|ritheka|installment (payment)|accepted|
 |[L1436](elarin.md#L1436)|rivuse|afford|accepted|
 |[L1437](elarin.md#L1437)|turisha|cost (verb)|accepted|
@@ -158,11 +150,9 @@
 |[L1554](elarin.md#L1554)|shitusam|seat belt|accepted|
 |[L1555](elarin.md#L1555)|matithon|steering wheel|accepted|
 |[L1558](elarin.md#L1558)|tanevi|windshield|accepted|
-|[L1559](elarin.md#L1559)|nusosha|horn (vehicle)|accepted|
 |[L1563](elarin.md#L1563)|thesulon|get off (vehicle)|accepted|
 |[L1565](elarin.md#L1565)|ratove|miss (transport)|accepted|
 |[L1566](elarin.md#L1566)|kithasho|overtake|accepted|
-|[L1567](elarin.md#L1567)|sherona|reverse (vehicle)|accepted|
 |[L1568](elarin.md#L1568)|rotisem|slow down|accepted|
 |[L1569](elarin.md#L1569)|kunevi|speed up|accepted|
 |[L1570](elarin.md#L1570)|vorumi|pass by|accepted|
@@ -191,13 +181,9 @@
 |[L1609](elarin.md#L1609)|sinotel|splinter|accepted|
 |[L1615](elarin.md#L1615)|shutisan|deodorant|accepted|
 |[L1621](elarin.md#L1621)|sathukin|pajamas|accepted|
-|[L1645](elarin.md#L1645)|mevasi|cracker (food)|accepted|
-|[L1660](elarin.md#L1660)|vokemi|zucchini|accepted|
-|[L1661](elarin.md#L1661)|nelusol|slice (noun)|accepted|
 |[L1664](elarin.md#L1664)|laniso|pinch (amount)|accepted|
 |[L1665](elarin.md#L1665)|mositen|bite (food)|accepted|
 |[L1666](elarin.md#L1666)|menati|sip (noun)|accepted|
-|[L1667](elarin.md#L1667)|nemusi|can (container)|accepted|
 |[L1671](elarin.md#L1671)|nathukel|teapot|accepted|
 |[L1674](elarin.md#L1674)|vimotam|spatula|accepted|
 |[L1677](elarin.md#L1677)|vasusho|toaster|accepted|
@@ -205,8 +191,6 @@
 |[L1679](elarin.md#L1679)|thutile|dishwasher|accepted|
 |[L1680](elarin.md#L1680)|nivase|raw|accepted|
 |[L1681](elarin.md#L1681)|tekulo|cooked|accepted|
-|[L1682](elarin.md#L1682)|vimasun|frozen|accepted|
-|[L1684](elarin.md#L1684)|tuvamin|bitter|accepted|
 |[L1685](elarin.md#L1685)|mulisha|stale|accepted|
 |[L1687](elarin.md#L1687)|thumevil|roast|accepted|
 |[L1688](elarin.md#L1688)|thasukin|grill (verb)|accepted|
@@ -339,10 +323,7 @@
 |[L2202](elarin.md#L2202)|nisemo|acquaintance|accepted|
 |[L2208](elarin.md#L2208)|thikeval|teammate|accepted|
 |[L2209](elarin.md#L2209)|thekiral|opponent|accepted|
-|[L2219](elarin.md#L2219)|vanetum|composer|accepted|
-|[L2220](elarin.md#L2220)|nashemon|painter (artist)|accepted|
 |[L2227](elarin.md#L2227)|theroshi|spectator|accepted|
-|[L2228](elarin.md#L2228)|thisonam|performer|accepted|
 |[L2235](elarin.md#L2235)|shemakun|youth (life stage)|accepted|
 |[L2236](elarin.md#L2236)|thikatom|adulthood|accepted|
 |[L2241](elarin.md#L2241)|laroshu|divorce (noun)|accepted|
@@ -397,7 +378,6 @@
 |[L2318](elarin.md#L2318)|ronelu|talkative|accepted|
 |[L2321](elarin.md#L2321)|vosure|sincere|accepted|
 |[L2322](elarin.md#L2322)|meruvim|favorite|accepted|
-|[L2323](elarin.md#L2323)|romithum|special|accepted|
 |[L2325](elarin.md#L2325)|kashise|rare|accepted|
 |[L2326](elarin.md#L2326)|shalitu|usual|accepted|
 |[L2327](elarin.md#L2327)|kotavum|ordinary|accepted|
@@ -406,23 +386,17 @@
 |[L2330](elarin.md#L2330)|rathishe|useless|accepted|
 |[L2332](elarin.md#L2332)|sharenu|impossible|accepted|
 |[L2334](elarin.md#L2334)|marulom|complicated|accepted|
-|[L2342](elarin.md#L2342)|thurona|hobby|accepted|
 |[L2343](elarin.md#L2343)|thenuso|passion (enthusiasm)|accepted|
 |[L2344](elarin.md#L2344)|sovati|leisure|accepted|
-|[L2345](elarin.md#L2345)|thelitan|vacation|accepted|
 |[L2347](elarin.md#L2347)|mishenu|experience (event)|accepted|
 |[L2399](elarin.md#L2399)|kishenol|chorus (song)|accepted|
 |[L2409](elarin.md#L2409)|venora|round (game)|accepted|
 |[L2413](elarin.md#L2413)|moneshum|defeat (noun)|accepted|
 |[L2414](elarin.md#L2414)|vimesa|draw (tie)|accepted|
-|[L2421](elarin.md#L2421)|neshisa|whistle (device)|accepted|
-|[L2440](elarin.md#L2440)|sholemul|skating|accepted|
 |[L2443](elarin.md#L2443)|muroki|countryside|accepted|
 |[L2453](elarin.md#L2453)|rashumil|bay (coast)|accepted|
 |[L2462](elarin.md#L2462)|thilova|sunrise|accepted|
 |[L2463](elarin.md#L2463)|koshame|rainbow|accepted|
-|[L2468](elarin.md#L2468)|thurenom|shade|accepted|
-|[L2469](elarin.md#L2469)|vaterom|sunny|accepted|
 |[L2470](elarin.md#L2470)|kevota|cloudy|accepted|
 |[L2471](elarin.md#L2471)|tathisul|windy|accepted|
 |[L2473](elarin.md#L2473)|koravul|puppy|accepted|
@@ -434,21 +408,12 @@
 |[L2491](elarin.md#L2491)|rishosum|aquarium|accepted|
 |[L2495](elarin.md#L2495)|lanuthe|binoculars|accepted|
 |[L2497](elarin.md#L2497)|lesiram|cabin (hut)|accepted|
-|[L3008](elarin.md#L3008)|ketor|cypress|accepted|
-|[L3028](elarin.md#L3028)|kulul|violet|accepted|
-|[L3029](elarin.md#L3029)|leno|daisy|accepted|
 |[L3040](elarin.md#L3040)|lonol|thistle|accepted|
-|[L3043](elarin.md#L3043)|lumal|moss|accepted|
 |[L3044](elarin.md#L3044)|kivor|lichen|accepted|
-|[L3058](elarin.md#L3058)|kare|weed|accepted|
-|[L3069](elarin.md#L3069)|lamil|thorn|accepted|
 |[L3073](elarin.md#L3073)|kimin|acorn|accepted|
-|[L3085](elarin.md#L3085)|lakor|bog|accepted|
 |[L3088](elarin.md#L3088)|luva|cove|accepted|
 |[L3090](elarin.md#L3090)|kuror|cape (land)|accepted|
 |[L3091](elarin.md#L3091)|mulan|peninsula|accepted|
-|[L3092](elarin.md#L3092)|lavel|lagoon|accepted|
-|[L3093](elarin.md#L3093)|liro|estuary|accepted|
 |[L3110](elarin.md#L3110)|lunul|boulder|accepted|
 |[L3124](elarin.md#L3124)|kushel|drizzle|accepted|
 |[L3125](elarin.md#L3125)|lethin|sleet|accepted|
@@ -465,7 +430,6 @@
 |[L3162](elarin.md#L3162)|matol|foal|accepted|
 |[L3181](elarin.md#L3181)|mosin|woodpecker|accepted|
 |[L3185](elarin.md#L3185)|kathe|toad|accepted|
-|[L3192](elarin.md#L3192)|mamar|eel|accepted|
 |[L3212](elarin.md#L3212)|lathel|grasshopper|accepted|
 |[L3244](elarin.md#L3244)|kesin|sheaf|accepted|
 |[L3247](elarin.md#L3247)|kanil|sickle|accepted|
@@ -498,9 +462,7 @@
 |[L3339](elarin.md#L3339)|sishos|accordion|accepted|
 |[L3343](elarin.md#L3343)|nithis|bassoon|accepted|
 |[L3345](elarin.md#L3345)|shinos|tuba|accepted|
-|[L3348](elarin.md#L3348)|shovin|tambourine|accepted|
 |[L3351](elarin.md#L3351)|shemun|bagpipes|accepted|
-|[L3352](elarin.md#L3352)|shishul|harmonica|accepted|
 |[L3353](elarin.md#L3353)|nanen|synthesizer|accepted|
 |[L3359](elarin.md#L3359)|roshom|tuning peg|accepted|
 |[L3360](elarin.md#L3360)|nolar|fret (instrument)|accepted|
@@ -519,7 +481,6 @@
 |[L3381](elarin.md#L3381)|nutan|chime (sound)|accepted|
 |[L3382](elarin.md#L3382)|shashem|drone (music)|accepted|
 |[L3383](elarin.md#L3383)|rumul|trill|accepted|
-|[L3384](elarin.md#L3384)|sutes|overture|accepted|
 |[L3385](elarin.md#L3385)|somor|symphony|accepted|
 |[L3399](elarin.md#L3399)|sesam|arrangement (music)|accepted|
 |[L3401](elarin.md#L3401)|rasim|dirge|accepted|
@@ -541,39 +502,28 @@
 |[L3444](elarin.md#L3444)|shosum|marionette|accepted|
 |[L3445](elarin.md#L3445)|shoshin|puppeteer|accepted|
 |[L3448](elarin.md#L3448)|shivem|farce|accepted|
-|[L3449](elarin.md#L3449)|noror|satire|accepted|
-|[L3450](elarin.md#L3450)|renur|parody|accepted|
 |[L3451](elarin.md#L3451)|nevil|musical (play)|accepted|
 |[L3452](elarin.md#L3452)|shethas|playwright|accepted|
 |[L3456](elarin.md#L3456)|susel|cast (theater)|accepted|
 |[L3457](elarin.md#L3457)|neman|understudy|accepted|
 |[L3463](elarin.md#L3463)|notor|prop (theater)|accepted|
-|[L3464](elarin.md#L3464)|shanam|backdrop|accepted|
 |[L3465](elarin.md#L3465)|sonan|spotlight|accepted|
 |[L3470](elarin.md#L3470)|runin|stanza|accepted|
-|[L3473](elarin.md#L3473)|shilas|ode|accepted|
 |[L3476](elarin.md#L3476)|sotem|haiku|accepted|
 |[L3477](elarin.md#L3477)|ranal|alliteration|accepted|
 |[L3478](elarin.md#L3478)|raran|assonance|accepted|
 |[L3481](elarin.md#L3481)|sunor|simile|accepted|
-|[L3483](elarin.md#L3483)|nurel|irony|accepted|
 |[L3484](elarin.md#L3484)|sukes|pun|accepted|
-|[L3488](elarin.md#L3488)|nemur|epitaph|accepted|
-|[L3495](elarin.md#L3495)|satun|motif|accepted|
 |[L3496](elarin.md#L3496)|setin|inspiration|accepted|
 |[L3497](elarin.md#L3497)|nolis|muse (inspiration)|accepted|
 |[L3499](elarin.md#L3499)|rothes|grace (elegance)|accepted|
 |[L3500](elarin.md#L3500)|natom|wit|accepted|
 |[L3501](elarin.md#L3501)|rimin|pathos|accepted|
-|[L3505](elarin.md#L3505)|shotes|parable|accepted|
-|[L3507](elarin.md#L3507)|shethus|folklore|accepted|
 |[L3512](elarin.md#L3512)|shamos|protagonist|accepted|
 |[L3513](elarin.md#L3513)|sheshil|rival|accepted|
 |[L3514](elarin.md#L3514)|sholal|quest|accepted|
 |[L3516](elarin.md#L3516)|shumir|suspense|accepted|
 |[L3517](elarin.md#L3517)|nisin|climax (story)|accepted|
-|[L3519](elarin.md#L3519)|sanil|prologue|accepted|
-|[L3520](elarin.md#L3520)|rishem|epilogue|accepted|
 |[L3522](elarin.md#L3522)|riren|flashback|accepted|
 |[L3523](elarin.md#L3523)|rikol|sequel|accepted|
 |[L3524](elarin.md#L3524)|ninir|setting (story)|accepted|
@@ -582,25 +532,14 @@
 |[L3540](elarin.md#L3540)|sukin|quill|accepted|
 |[L3542](elarin.md#L3542)|nerir|eraser|accepted|
 |[L3544](elarin.md#L3544)|nemis|footnote|accepted|
-|[L3548](elarin.md#L3548)|suvem|preface|accepted|
-|[L3550](elarin.md#L3550)|saras|appendix (book)|accepted|
-|[L3554](elarin.md#L3554)|rulal|bibliography|accepted|
 |[L3556](elarin.md#L3556)|natam|encyclopedia|accepted|
 |[L3573](elarin.md#L3573)|rilen|pigment|accepted|
-|[L3578](elarin.md#L3578)|ninur|mural|accepted|
-|[L3579](elarin.md#L3579)|rothis|fresco|accepted|
-|[L3582](elarin.md#L3582)|shenam|silhouette|accepted|
-|[L3583](elarin.md#L3583)|nashun|outline (shape)|accepted|
 |[L3584](elarin.md#L3584)|sothul|shading (art)|accepted|
 |[L3585](elarin.md#L3585)|nirom|perspective (drawing)|accepted|
-|[L3587](elarin.md#L3587)|ruvar|engraving|accepted|
 |[L3591](elarin.md#L3591)|shovus|glaze (ceramics)|accepted|
 |[L3599](elarin.md#L3599)|sasir|rite|accepted|
-|[L3606](elarin.md#L3606)|romul|pilgrimage|accepted|
 |[L3618](elarin.md#L3618)|nuror|taboo|accepted|
 |[L3621](elarin.md#L3621)|suthos|descendant|accepted|
-|[L3623](elarin.md#L3623)|rimul|emblem|accepted|
-|[L3627](elarin.md#L3627)|navul|fireworks|accepted|
 |[L3631](elarin.md#L3631)|shikus|wonder (emotion)|accepted|
 |[L3635](elarin.md#L3635)|shelam|despair|accepted|
 |[L3636](elarin.md#L3636)|selal|sorrow|accepted|
@@ -627,7 +566,6 @@
 |[L3674](elarin.md#L3674)|thelon|stern|accepted|
 |[L3675](elarin.md#L3675)|thuse|bow (ship)|accepted|
 |[L3697](elarin.md#L3697)|tashuk|shoal (shallow water)|accepted|
-|[L3699](elarin.md#L3699)|thirar|inlet|accepted|
 |[L3717](elarin.md#L3717)|vitis|sledgehammer|accepted|
 |[L3747](elarin.md#L3747)|tasim|boulevard|accepted|
 |[L3763](elarin.md#L3763)|vanas|metropolis|accepted|
@@ -635,11 +573,8 @@
 |[L3771](elarin.md#L3771)|turur|tanner|accepted|
 |[L3772](elarin.md#L3772)|tivim|shoemaker|accepted|
 |[L3790](elarin.md#L3790)|ilil|linen (fabric)|accepted|
-|[L3804](elarin.md#L3804)|ashes|reign|accepted|
-|[L3830](elarin.md#L3830)|thashe|alliance|accepted|
 |[L3831](elarin.md#L3831)|irol|ally (person)|accepted|
 |[L3849](elarin.md#L3849)|tuvol|republic|accepted|
-|[L3872](elarin.md#L3872)|athen|ambassador|accepted|
 |[L3930](elarin.md#L3930)|tishis|foul (sport)|accepted|
 |[L3933](elarin.md#L3933)|oshos|striker (soccer)|accepted|
 |[L3934](elarin.md#L3934)|onil|substitute (player)|accepted|
@@ -650,7 +585,6 @@
 |[L3945](elarin.md#L3945)|talan|foreshadowing|accepted|
 |[L3946](elarin.md#L3946)|rishun|cliffhanger|accepted|
 |[L3948](elarin.md#L3948)|levim|antihero|accepted|
-|[L3952](elarin.md#L3952)|tavim|novella|accepted|
 |[L3953](elarin.md#L3953)|mokan|prequel|accepted|
 |[L3956](elarin.md#L3956)|somum|pseudonym|accepted|
 |[L3959](elarin.md#L3959)|taman|soliloquy|accepted|
@@ -678,22 +612,16 @@
 |[L6016](elarin.md#L6016)|mathotho|arugula|accepted|
 |[L6017](elarin.md#L6017)|lokaki|scallion|accepted|
 |[L6018](elarin.md#L6018)|lothuse|shallot|accepted|
-|[L6019](elarin.md#L6019)|menithu|gingerbread|accepted|
 |[L6020](elarin.md#L6020)|lasulo|cilantro|accepted|
-|[L6021](elarin.md#L6021)|mesusa|oregano|accepted|
 |[L6022](elarin.md#L6022)|mirotha|chives|accepted|
 |[L6023](elarin.md#L6023)|likiru|coriander seed|accepted|
-|[L6024](elarin.md#L6024)|lishaki|cumin|accepted|
 |[L6025](elarin.md#L6025)|metheshi|turmeric|accepted|
-|[L6026](elarin.md#L6026)|loramu|paprika|accepted|
 |[L6028](elarin.md#L6028)|lethemi|cardamom|accepted|
 |[L6040](elarin.md#L6040)|kolama|horseradish|accepted|
 |[L6041](elarin.md#L6041)|mameshu|caper|accepted|
 |[L6043](elarin.md#L6043)|lushusho|tahini|accepted|
 |[L6044](elarin.md#L6044)|kenonu|wasabi|accepted|
 |[L6045](elarin.md#L6045)|kelitha|nectarine|accepted|
-|[L6047](elarin.md#L6047)|monilo|kiwi fruit|accepted|
-|[L6050](elarin.md#L6050)|monesa|date (fruit)|accepted|
 |[L6052](elarin.md#L6052)|lashusu|papaya|accepted|
 |[L6053](elarin.md#L6053)|kikushe|passion fruit|accepted|
 |[L6055](elarin.md#L6055)|kutavo|mandarin (fruit)|accepted|
@@ -702,8 +630,6 @@
 |[L6059](elarin.md#L6059)|kanota|prune|accepted|
 |[L6070](elarin.md#L6070)|likoto|granola|accepted|
 |[L6072](elarin.md#L6072)|mivisa|bagel|accepted|
-|[L6074](elarin.md#L6074)|lukathi|pretzel|accepted|
-|[L6075](elarin.md#L6075)|komotha|tortilla|accepted|
 |[L6076](elarin.md#L6076)|kutheku|pita|accepted|
 |[L6086](elarin.md#L6086)|kavuna|falafel|accepted|
 |[L6093](elarin.md#L6093)|lethimu|sardine|accepted|
@@ -712,34 +638,21 @@
 |[L6096](elarin.md#L6096)|mutoso|scallop|accepted|
 |[L6098](elarin.md#L6098)|kithishi|caviar|accepted|
 |[L6099](elarin.md#L6099)|ketasho|whey|accepted|
-|[L6100](elarin.md#L6100)|limale|curd|accepted|
-|[L6101](elarin.md#L6101)|mototi|mozzarella|accepted|
 |[L6102](elarin.md#L6102)|letutha|cheddar|accepted|
 |[L6103](elarin.md#L6103)|lashame|parmesan|accepted|
 |[L6104](elarin.md#L6104)|maleso|feta|accepted|
 |[L6105](elarin.md#L6105)|kasino|buttermilk|accepted|
 |[L6108](elarin.md#L6108)|lulevo|gelatin|accepted|
 |[L6111](elarin.md#L6111)|laleti|marshmallow|accepted|
-|[L6112](elarin.md#L6112)|mikini|fudge|accepted|
-|[L6113](elarin.md#L6113)|mutavu|donut|accepted|
-|[L6116](elarin.md#L6116)|metushu|brownie|accepted|
 |[L6118](elarin.md#L6118)|lisheta|icing|accepted|
 |[L6120](elarin.md#L6120)|mosoni|truffle (fungus)|accepted|
 |[L6134](elarin.md#L6134)|melishu|countertop|accepted|
 |[L6135](elarin.md#L6135)|mirushi|backsplash|accepted|
 |[L6138](elarin.md#L6138)|musheshe|whisk (utensil)|accepted|
-|[L6142](elarin.md#L6142)|meruku|corkscrew|accepted|
-|[L6143](elarin.md#L6143)|kolashe|cork (stopper)|accepted|
 |[L6144](elarin.md#L6144)|lororo|blender|accepted|
-|[L6146](elarin.md#L6146)|kokare|wok|accepted|
 |[L6148](elarin.md#L6148)|ketosu|mortar (bowl)|accepted|
 |[L6149](elarin.md#L6149)|lethini|pestle|accepted|
-|[L6150](elarin.md#L6150)|lovata|sieve|accepted|
-|[L6151](elarin.md#L6151)|karosho|cleaver|accepted|
-|[L6152](elarin.md#L6152)|molava|rolling pin|accepted|
-|[L6153](elarin.md#L6153)|kashotha|trivet|accepted|
 |[L6154](elarin.md#L6154)|kotota|coaster (drink mat)|accepted|
-|[L6157](elarin.md#L6157)|keshathu|colander|accepted|
 |[L6158](elarin.md#L6158)|latasha|ramekin|accepted|
 |[L6159](elarin.md#L6159)|movene|crock|accepted|
 |[L6161](elarin.md#L6161)|leruse|loft|accepted|
@@ -789,7 +702,6 @@
 |[L6239](elarin.md#L6239)|lenino|palm (hand)|accepted|
 |[L6240](elarin.md#L6240)|liveti|armpit|accepted|
 |[L6243](elarin.md#L6243)|lirure|navel|accepted|
-|[L6244](elarin.md#L6244)|katasi|thigh|accepted|
 |[L6247](elarin.md#L6247)|luraru|sole (foot)|accepted|
 |[L6248](elarin.md#L6248)|lomelo|tendon|accepted|
 |[L6249](elarin.md#L6249)|mothumi|ligament|accepted|
@@ -826,14 +738,9 @@
 |[L6302](elarin.md#L6302)|lukule|self-esteem|accepted|
 |[L6303](elarin.md#L6303)|mokasho|shyness|accepted|
 |[L6308](elarin.md#L6308)|mashashu|garnish (food)|accepted|
-|[L6317](elarin.md#L6317)|luketho|pulp (fruit)|accepted|
-|[L6318](elarin.md#L6318)|mitura|zest (citrus)|accepted|
-|[L6319](elarin.md#L6319)|mikuni|rind|accepted|
 |[L6320](elarin.md#L6320)|mosethu|pit (fruit)|accepted|
 |[L6322](elarin.md#L6322)|kivemo|sprig|accepted|
-|[L6323](elarin.md#L6323)|kikenu|wedge (portion)|accepted|
 |[L6324](elarin.md#L6324)|mathunu|scoop (portion)|accepted|
-|[L6325](elarin.md#L6325)|lunuthu|loaf|accepted|
 |[L6330](elarin.md#L6330)|lokashi|drumstick (meat)|accepted|
 |[L6335](elarin.md#L6335)|manola|bidet|accepted|
 |[L6336](elarin.md#L6336)|lasare|plunger|accepted|
@@ -841,7 +748,6 @@
 |[L6338](elarin.md#L6338)|lolano|dehumidifier|accepted|
 |[L6339](elarin.md#L6339)|monore|thermostat|accepted|
 |[L6340](elarin.md#L6340)|kaveva|intercom|accepted|
-|[L6341](elarin.md#L6341)|lenose|sprinkler|accepted|
 |[L6790](elarin.md#L6790)|totere|rigging|accepted|
 |[L6791](elarin.md#L6791)|osaku|boom (sail)|accepted|
 |[L6798](elarin.md#L6798)|tarishe|snorkel|accepted|
@@ -860,7 +766,6 @@
 |[L6915](elarin.md#L6915)|timemu|points (rail)|accepted|
 |[L6919](elarin.md#L6919)|thethema|motorway interchange|accepted|
 |[L10012](elarin.md#L10012)|kothote|alkali|accepted|
-|[L10058](elarin.md#L10058)|kesati|basalt|accepted|
 |[L10062](elarin.md#L10062)|konoli|pumice|accepted|
 |[L10067](elarin.md#L10067)|lemoro|savanna|accepted|
 |[L10068](elarin.md#L10068)|likevo|steppe|accepted|
@@ -871,7 +776,6 @@
 |[L10085](elarin.md#L10085)|kiliro|fungus|accepted|
 |[L10086](elarin.md#L10086)|kenasa|spore|accepted|
 |[L10089](elarin.md#L10089)|komisa|organism|accepted|
-|[L10106](elarin.md#L10106)|kathuvu|loam|accepted|
 |[L10108](elarin.md#L10108)|kotese|smog|accepted|
 |[L10112](elarin.md#L10112)|kikoru|vortex|accepted|
 |[L10124](elarin.md#L10124)|luruni|kangaroo|accepted|
@@ -903,7 +807,6 @@
 |[L10187](elarin.md#L10187)|lothono|gecko|accepted|
 |[L10188](elarin.md#L10188)|kisina|iguana|accepted|
 |[L10189](elarin.md#L10189)|lotume|python (snake)|accepted|
-|[L10192](elarin.md#L10192)|mosuko|tortoise|accepted|
 |[L10193](elarin.md#L10193)|mithasi|newt|accepted|
 |[L10194](elarin.md#L10194)|kitenu|salamander|accepted|
 |[L10195](elarin.md#L10195)|makali|tadpole|accepted|
@@ -912,14 +815,10 @@
 |[L10198](elarin.md#L10198)|kanosa|starfish|accepted|
 |[L10199](elarin.md#L10199)|mekolo|seahorse|accepted|
 |[L10200](elarin.md#L10200)|kovosu|ray (fish)|accepted|
-|[L10202](elarin.md#L10202)|mirose|mackerel|accepted|
 |[L10203](elarin.md#L10203)|kivoni|catfish|accepted|
 |[L10204](elarin.md#L10204)|litumu|pike (fish)|accepted|
-|[L10205](elarin.md#L10205)|lanate|bass (fish)|accepted|
 |[L10206](elarin.md#L10206)|muneki|perch (fish)|accepted|
-|[L10207](elarin.md#L10207)|lirase|halibut|accepted|
 |[L10209](elarin.md#L10209)|lalove|barnacle|accepted|
-|[L10210](elarin.md#L10210)|kithaku|sponge (animal)|accepted|
 |[L10211](elarin.md#L10211)|mosino|anemone (animal)|accepted|
 |[L10212](elarin.md#L10212)|musoro|urchin (sea animal)|accepted|
 |[L10213](elarin.md#L10213)|kuthili|crayfish|accepted|
@@ -928,31 +827,20 @@
 |[L10217](elarin.md#L10217)|manito|caterpillar|accepted|
 |[L10220](elarin.md#L10220)|loshana|slug|accepted|
 |[L10230](elarin.md#L10230)|lomusa|antenna (insect)|accepted|
-|[L10257](elarin.md#L10257)|lalora|iris (flower)|accepted|
 |[L10259](elarin.md#L10259)|kithere|carnation|accepted|
 |[L10262](elarin.md#L10262)|livalo|marigold|accepted|
 |[L10265](elarin.md#L10265)|mukese|lilac|accepted|
 |[L10266](elarin.md#L10266)|lilavu|magnolia|accepted|
-|[L10267](elarin.md#L10267)|moreke|elm|accepted|
 |[L10271](elarin.md#L10271)|letuka|ash (tree)|accepted|
 |[L10272](elarin.md#L10272)|kikane|poplar|accepted|
 |[L10273](elarin.md#L10273)|kusuka|alder|accepted|
-|[L10285](elarin.md#L10285)|mutola|taro|accepted|
-|[L10286](elarin.md#L10286)|moshomi|rhubarb|accepted|
-|[L10288](elarin.md#L10288)|lemire|persimmon|accepted|
 |[L10289](elarin.md#L10289)|koshatu|pistil|accepted|
-|[L10292](elarin.md#L10292)|mevatu|anise|accepted|
-|[L10293](elarin.md#L10293)|luthito|tarragon|accepted|
-|[L10294](elarin.md#L10294)|lakotu|marjoram|accepted|
-|[L10296](elarin.md#L10296)|limani|clove (spice)|accepted|
 |[L10298](elarin.md#L10298)|linuse|molasses|accepted|
 |[L10316](elarin.md#L10316)|keseva|platinum|accepted|
-|[L10323](elarin.md#L10323)|lurote|asphalt|accepted|
 |[L10331](elarin.md#L10331)|kiromo|felt (fabric)|accepted|
 |[L10332](elarin.md#L10332)|muvase|canvas (fabric)|accepted|
 |[L10699](elarin.md#L10699)|otaso|bitumen|accepted|
 |[L10700](elarin.md#L10700)|atire|aggregate|accepted|
-|[L10701](elarin.md#L10701)|unuva|marble stone|accepted|
 |[L10702](elarin.md#L10702)|ireru|rebar|accepted|
 |[L10707](elarin.md#L10707)|thasone|polymer|accepted|
 |[L10711](elarin.md#L10711)|vekule|polyethylene|accepted|
@@ -969,9 +857,7 @@
 |[L10749](elarin.md#L10749)|ikovo|pedestal|accepted|
 |[L10750](elarin.md#L10750)|tirike|cornice|accepted|
 |[L10751](elarin.md#L10751)|utimo|downspout|accepted|
-|[L10754](elarin.md#L10754)|tomevo|flue|accepted|
 |[L10755](elarin.md#L10755)|thoravu|manhole|accepted|
-|[L10758](elarin.md#L10758)|aleve|spillway|accepted|
 |[L10759](elarin.md#L10759)|orosu|pavement|accepted|
 |[L10760](elarin.md#L10760)|thikini|pier of a bridge|accepted|
 |[L10761](elarin.md#L10761)|thevora|abutment|accepted|
@@ -1006,16 +892,13 @@
 |[L10842](elarin.md#L10842)|thisoti|chiller|accepted|
 |[L10843](elarin.md#L10843)|asesu|condenser|accepted|
 |[L10844](elarin.md#L10844)|umili|evaporator|accepted|
-|[L10852](elarin.md#L10852)|thetela|excavator|accepted|
 |[L10853](elarin.md#L10853)|vutima|bulldozer|accepted|
-|[L10854](elarin.md#L10854)|tolavo|loader|accepted|
 |[L10858](elarin.md#L10858)|totanu|sling for lifting|accepted|
 |[L10866](elarin.md#L10866)|thamoti|batch|accepted|
 |[L10869](elarin.md#L10869)|atate|bundle|accepted|
 |[L10871](elarin.md#L10871)|themuru|reel|accepted|
 |[L10874](elarin.md#L10874)|thukino|chassis|accepted|
 |[L10876](elarin.md#L10876)|oviki|fender|accepted|
-|[L10878](elarin.md#L10878)|thusasu|steering|accepted|
 |[L10880](elarin.md#L10880)|tomula|muffler|accepted|
 |[L10900](elarin.md#L10900)|vutuke|circuit breaker|accepted|
 |[L10902](elarin.md#L10902)|tinime|electrode|accepted|
@@ -1026,7 +909,6 @@
 |[L10925](elarin.md#L10925)|umumu|buzzer|accepted|
 |[L10930](elarin.md#L10930)|thuvoso|core|accepted|
 |[L10931](elarin.md#L10931)|thunune|winding|accepted|
-|[L10975](elarin.md#L10975)|atiti|volume|accepted|
 |[L10983](elarin.md#L10983)|thulilu|clearance|accepted|
 |[L10986](elarin.md#L10986)|olate|crack|accepted|
 |[L10987](elarin.md#L10987)|etenu|corrosion|accepted|
@@ -1051,20 +933,17 @@
 |[L15040](elarin.md#L15040)|lunulo|independence|proposed|
 |[L15047](elarin.md#L15047)|kivuki|persistence|proposed|
 |[L15048](elarin.md#L15048)|mukolu|potential|proposed|
-|[L15049](elarin.md#L15049)|lerina|talent|proposed|
 |[L15053](elarin.md#L15053)|mokavo|understanding|proposed|
 |[L15054](elarin.md#L15054)|lonera|pedagogy|proposed|
 |[L15055](elarin.md#L15055)|letaso|numeracy|proposed|
 |[L15060](elarin.md#L15060)|linila|calculus|proposed|
 |[L15069](elarin.md#L15069)|litevo|business studies|proposed|
 |[L15074](elarin.md#L15074)|losure|computing|proposed|
-|[L15077](elarin.md#L15077)|kuviri|handwriting|proposed|
 |[L15089](elarin.md#L15089)|mavaro|plagiarism|proposed|
 |[L15090](elarin.md#L15090)|mikuta|cheating (academic)|proposed|
 |[L15094](elarin.md#L15094)|motemu|proofreading|proposed|
 |[L15095](elarin.md#L15095)|mavora|outline (plan)|proposed|
 |[L15096](elarin.md#L15096)|manuru|dissertation|proposed|
-|[L15097](elarin.md#L15097)|kenuvi|thesis (argument)|proposed|
 |[L15098](elarin.md#L15098)|losulo|case study|proposed|
 |[L15100](elarin.md#L15100)|lekota|coursework|proposed|
 |[L15101](elarin.md#L15101)|kotira|capstone project|proposed|
@@ -1073,12 +952,10 @@
 |[L15106](elarin.md#L15106)|latimo|major (subject)|proposed|
 |[L15107](elarin.md#L15107)|mirilu|minor (subject)|proposed|
 |[L15108](elarin.md#L15108)|liseti|prerequisite|proposed|
-|[L15117](elarin.md#L15117)|kinama|class (learners)|proposed|
 |[L15128](elarin.md#L15128)|letali|polytechnic|proposed|
 |[L15129](elarin.md#L15129)|letasa|conservatory (school)|proposed|
 |[L15131](elarin.md#L15131)|movomo|provost|proposed|
 |[L15132](elarin.md#L15132)|kesuru|registrar (academic)|proposed|
-|[L15135](elarin.md#L15135)|kimisa|scholar|proposed|
 |[L15136](elarin.md#L15136)|kusala|educator|proposed|
 |[L15139](elarin.md#L15139)|movomi|prefect (student)|proposed|
 |[L15140](elarin.md#L15140)|muvuru|guardian (child)|proposed|
@@ -1108,7 +985,6 @@
 |[L15183](elarin.md#L15183)|kalimu|justify|proposed|
 |[L15184](elarin.md#L15184)|lusunu|infer|proposed|
 |[L15188](elarin.md#L15188)|mivenu|multiply|proposed|
-|[L15189](elarin.md#L15189)|losuli|estimate (verb)|proposed|
 |[L15190](elarin.md#L15190)|mituvi|round (number)|proposed|
 |[L15191](elarin.md#L15191)|maluke|dictate|proposed|
 |[L15192](elarin.md#L15192)|molunu|conjugate|proposed|
@@ -1284,7 +1160,6 @@
 |[L15529](elarin.md#L15529)|sivolo|jurisdiction|proposed|
 |[L15531](elarin.md#L15531)|nolito|hamlet|proposed|
 |[L15532](elarin.md#L15532)|rutumo|municipal boundary|proposed|
-|[L15537](elarin.md#L15537)|rusake|decree|proposed|
 |[L15539](elarin.md#L15539)|reviro|enactment|proposed|
 |[L15545](elarin.md#L15545)|sukole|quorum|proposed|
 |[L15547](elarin.md#L15547)|sikasi|adjournment|proposed|
@@ -1304,7 +1179,6 @@
 |[L15596](elarin.md#L15596)|nimili|dependent (person)|proposed|
 |[L15598](elarin.md#L15598)|sovare|naturalization|proposed|
 |[L15602](elarin.md#L15602)|soluku|affidavit|proposed|
-|[L15603](elarin.md#L15603)|raluka|declaration (formal statement)|proposed|
 |[L15604](elarin.md#L15604)|numile|testimony|proposed|
 |[L15605](elarin.md#L15605)|nemale|summons|proposed|
 |[L15610](elarin.md#L15610)|rotire|settlement (dispute)|proposed|
@@ -1342,11 +1216,9 @@
 |[L15701](elarin.md#L15701)|setoru|margin (votes)|proposed|
 |[L15703](elarin.md#L15703)|semero|campaign button|proposed|
 |[L15709](elarin.md#L15709)|nokivi|disqualification|proposed|
-|[L15713](elarin.md#L15713)|renaso|activism|proposed|
 |[L15716](elarin.md#L15716)|rumeko|dissent|proposed|
 |[L15717](elarin.md#L15717)|nirolu|representation (political)|proposed|
 |[L15718](elarin.md#L15718)|romano|suffrage|proposed|
-|[L15727](elarin.md#L15727)|suruso|down payment|proposed|
 |[L15730](elarin.md#L15730)|nosulu|vacant|proposed|
 |[L15731](elarin.md#L15731)|serova|habitable|proposed|
 |[L15732](elarin.md#L15732)|remuli|affordable|proposed|
@@ -1387,7 +1259,6 @@
 |[L15832](elarin.md#L15832)|runola|mutual aid|proposed|
 |[L15833](elarin.md#L15833)|rokano|advocacy|proposed|
 |[L15834](elarin.md#L15834)|nuseta|partnership (collaboration)|proposed|
-|[L15835](elarin.md#L15835)|sumeva|dues|proposed|
 |[L15836](elarin.md#L15836)|remeni|contribution|proposed|
 |[L15837](elarin.md#L15837)|sakemu|bequest|proposed|
 |[L15841](elarin.md#L15841)|roliti|pantry (community food service)|proposed|
@@ -1400,12 +1271,9 @@
 |[L15855](elarin.md#L15855)|ruvora|bazaar|proposed|
 |[L15859](elarin.md#L15859)|reloku|potluck|proposed|
 |[L15860](elarin.md#L15860)|nasuli|barbecue (gathering)|proposed|
-|[L15861](elarin.md#L15861)|sukisu|cookout|proposed|
-|[L15862](elarin.md#L15862)|ronire|singalong|proposed|
 |[L15863](elarin.md#L15863)|rakavu|congress (gathering)|proposed|
 |[L15864](elarin.md#L15864)|romutu|roundtable (discussion)|proposed|
 |[L15866](elarin.md#L15866)|nivari|dedication (ceremony)|proposed|
-|[L15867](elarin.md#L15867)|setoma|tribute|proposed|
 |[L15868](elarin.md#L15868)|satuse|remembrance|proposed|
 |[L15870](elarin.md#L15870)|relino|emcee|proposed|
 |[L15873](elarin.md#L15873)|relutu|exhibitor|proposed|
@@ -1416,18 +1284,15 @@
 |[L15879](elarin.md#L15879)|noruno|delegation|proposed|
 |[L15880](elarin.md#L15880)|sunevo|entourage|proposed|
 |[L15885](elarin.md#L15885)|retoni|grandstand|proposed|
-|[L15886](elarin.md#L15886)|nomare|bleachers|proposed|
 |[L15887](elarin.md#L15887)|somuvu|bandstand|proposed|
 |[L15888](elarin.md#L15888)|nusive|marquee (tent)|proposed|
 |[L15890](elarin.md#L15890)|rutoko|bunting|proposed|
-|[L15891](elarin.md#L15891)|rivisi|streamer (decoration)|proposed|
 |[L15892](elarin.md#L15892)|ronatu|fanfare|proposed|
 |[L15896](elarin.md#L15896)|nuroku|lineup (performers)|proposed|
 |[L15897](elarin.md#L15897)|nitoku|postponement|proposed|
 |[L15898](elarin.md#L15898)|rovola|rain date|proposed|
 |[L15899](elarin.md#L15899)|rovoki|contingency|proposed|
 |[L15906](elarin.md#L15906)|rikusu|circular (notice)|proposed|
-|[L15909](elarin.md#L15909)|rakoso|billboard|proposed|
 |[L15910](elarin.md#L15910)|risume|signage|proposed|
 |[L15911](elarin.md#L15911)|nivusi|handout (printed sheet)|proposed|
 |[L15914](elarin.md#L15914)|satano|calendar (events)|proposed|
@@ -1554,13 +1419,11 @@
 |[L21848](elarin.md#L21848)|kemeto|paleontology|proposed|
 |[L21850](elarin.md#L21850)|kevovo|lithosphere|proposed|
 |[L21855](elarin.md#L21855)|memalu|fold (geology)|proposed|
-|[L21868](elarin.md#L21868)|mevuko|geyser|proposed|
 |[L21880](elarin.md#L21880)|muliru|sandbar|proposed|
 |[L21881](elarin.md#L21881)|kirile|atoll|proposed|
 |[L21882](elarin.md#L21882)|movome|fjord|proposed|
 |[L21883](elarin.md#L21883)|lakate|escarpment|proposed|
 |[L21884](elarin.md#L21884)|kamemu|mesa|proposed|
-|[L21886](elarin.md#L21886)|lurotu|iceberg|proposed|
 |[L21897](elarin.md#L21897)|losito|thermocline|proposed|
 |[L21922](elarin.md#L21922)|metako|mesosphere|proposed|
 |[L21923](elarin.md#L21923)|lesure|thermosphere|proposed|
@@ -1725,7 +1588,6 @@
 |[L22428](elarin.md#L22428)|nuvimi|camcorder|proposed|
 |[L22429](elarin.md#L22429)|nasati|viewfinder|proposed|
 |[L22431](elarin.md#L22431)|nushere|aperture (camera)|proposed|
-|[L22433](elarin.md#L22433)|sevatha|flash (camera)|proposed|
 |[L22434](elarin.md#L22434)|nothale|autofocus|proposed|
 |[L22436](elarin.md#L22436)|navemu|image stabilization|proposed|
 |[L22437](elarin.md#L22437)|rolunu|operating system|proposed|
@@ -1841,7 +1703,6 @@
 |[L22813](elarin.md#L22813)|itarel|disgust|proposed|
 |[L22815](elarin.md#L22815)|ishume|alertness|proposed|
 |[L22818](elarin.md#L22818)|utene|punishment|proposed|
-|[L22822](elarin.md#L22822)|oseter|monitoring|proposed|
 |[L22823](elarin.md#L22823)|tukukun|inhibition|proposed|
 |[L22826](elarin.md#L22826)|uvona|forgetting|proposed|
 |[L22831](elarin.md#L22831)|vosutir|heuristic|proposed|
@@ -1862,5 +1723,1170 @@
 |[L22908](elarin.md#L22908)|eshishol|political science|proposed|
 |[L22930](elarin.md#L22930)|ekuse|ethnicity|proposed|
 |[L22932](elarin.md#L22932)|akoshu|parenthood|proposed|
-|[L22934](elarin.md#L22934)|ukutur|custom (tradition)|proposed|
 |[L22948](elarin.md#L22948)|vororon|social science|proposed|
+|[L30004](elarin.md#L30004)|moseso|pancetta|proposed|
+|[L30055](elarin.md#L30055)|keteti|guacamole|proposed|
+|[L30081](elarin.md#L30081)|lavumu|salsa verde|proposed|
+|[L30084](elarin.md#L30084)|lamoto|dumpling wrapper|proposed|
+|[L30106](elarin.md#L30106)|lireku|toffee|proposed|
+|[L30109](elarin.md#L30109)|mikoli|marzipan|proposed|
+|[L30133](elarin.md#L30133)|korala|bottle opener|proposed|
+|[L30150](elarin.md#L30150)|lalosi|dishcloth|proposed|
+|[L30158](elarin.md#L30158)|memova|second helping|proposed|
+|[L30160](elarin.md#L30160)|laseko|doggy bag|proposed|
+|[L30169](elarin.md#L30169)|mukumi|barista|proposed|
+|[L30180](elarin.md#L30180)|lokaku|baking powder|proposed|
+|[L30181](elarin.md#L30181)|ketomu|breadcrumb|proposed|
+|[L30205](elarin.md#L30205)|liravu|bay leaf|proposed|
+|[L30212](elarin.md#L30212)|mekeke|jalapeño|proposed|
+|[L30213](elarin.md#L30213)|lanota|poblano|proposed|
+|[L30214](elarin.md#L30214)|lamola|habanero|proposed|
+|[L30217](elarin.md#L30217)|mukisi|collard greens|proposed|
+|[L30221](elarin.md#L30221)|latiti|beet greens|proposed|
+|[L30240](elarin.md#L30240)|lasatu|veal|proposed|
+|[L30250](elarin.md#L30250)|musasa|meat substitute|proposed|
+|[L30259](elarin.md#L30259)|maralo|tangy|proposed|
+|[L30262](elarin.md#L30262)|lorare|crumbly|proposed|
+|[L30263](elarin.md#L30263)|kimeri|fluffy|proposed|
+|[L30264](elarin.md#L30264)|memini|juicy|proposed|
+|[L30265](elarin.md#L30265)|lukeki|overripe|proposed|
+|[L30296](elarin.md#L30296)|lirame|kickoff|proposed|
+|[L30297](elarin.md#L30297)|kumiro|field goal|proposed|
+|[L30298](elarin.md#L30298)|lenoto|touchline|proposed|
+|[L30299](elarin.md#L30299)|liseru|sideline (sport)|proposed|
+|[L30303](elarin.md#L30303)|lovotu|shutout|proposed|
+|[L30305](elarin.md#L30305)|lokovu|own goal|proposed|
+|[L30310](elarin.md#L30310)|kotura|layup (basketball)|proposed|
+|[L30312](elarin.md#L30312)|metiko|assist (sport)|proposed|
+|[L30314](elarin.md#L30314)|munitu|red card (sport)|proposed|
+|[L30318](elarin.md#L30318)|munete|strikeout|proposed|
+|[L30321](elarin.md#L30321)|moloso|point guard|proposed|
+|[L30325](elarin.md#L30325)|meneso|quarterback|proposed|
+|[L30326](elarin.md#L30326)|mumasu|kicker (sport)|proposed|
+|[L30327](elarin.md#L30327)|likoma|bowler (cricket)|proposed|
+|[L30329](elarin.md#L30329)|lelavu|caddie|proposed|
+|[L30339](elarin.md#L30339)|kolila|sit-up|proposed|
+|[L30340](elarin.md#L30340)|mimumu|squat (exercise)|proposed|
+|[L30341](elarin.md#L30341)|lukive|lunge (exercise)|proposed|
+|[L30342](elarin.md#L30342)|kumemi|burpee|proposed|
+|[L30345](elarin.md#L30345)|losula|pommel horse|proposed|
+|[L30346](elarin.md#L30346)|laruvo|foam roller|proposed|
+|[L30352](elarin.md#L30352)|kinoni|swimsuit|proposed|
+|[L30353](elarin.md#L30353)|lovita|swimwear|proposed|
+|[L30360](elarin.md#L30360)|mirele|personal best|proposed|
+|[L30361](elarin.md#L30361)|lelira|sprint finish|proposed|
+|[L30374](elarin.md#L30374)|kamaka|bouldering|proposed|
+|[L30386](elarin.md#L30386)|muvonu|disc golf|proposed|
+|[L30387](elarin.md#L30387)|mivavi|miniature golf|proposed|
+|[L30390](elarin.md#L30390)|lokula|kitesurfing|proposed|
+|[L30401](elarin.md#L30401)|miveve|sabre (fencing)|proposed|
+|[L30402](elarin.md#L30402)|laloro|épée|proposed|
+|[L30403](elarin.md#L30403)|lelele|bullseye|proposed|
+|[L30406](elarin.md#L30406)|kemeta|bowling pin|proposed|
+|[L30409](elarin.md#L30409)|liresu|fairway|proposed|
+|[L30411](elarin.md#L30411)|matini|birdie (golf)|proposed|
+|[L30412](elarin.md#L30412)|kotori|bogey (golf)|proposed|
+|[L30413](elarin.md#L30413)|koselo|hole-in-one|proposed|
+|[L30422](elarin.md#L30422)|kureve|playmaker|proposed|
+|[L30423](elarin.md#L30423)|kitama|underdog|proposed|
+|[L30426](elarin.md#L30426)|keluko|fixture (match)|proposed|
+|[L30432](elarin.md#L30432)|momuku|soulmate|proposed|
+|[L30434](elarin.md#L30434)|mevone|blind date|proposed|
+|[L30435](elarin.md#L30435)|muviki|date night|proposed|
+|[L30436](elarin.md#L30436)|lareki|breakup|proposed|
+|[L30438](elarin.md#L30438)|kavino|homesickness|proposed|
+|[L30439](elarin.md#L30439)|lanuva|infatuation|proposed|
+|[L30440](elarin.md#L30440)|lovesu|companionship|proposed|
+|[L30441](elarin.md#L30441)|kavelu|fondness|proposed|
+|[L30442](elarin.md#L30442)|mokuri|fond memory|proposed|
+|[L30443](elarin.md#L30443)|kumuna|heartbreak|proposed|
+|[L30444](elarin.md#L30444)|losutu|goodwill|proposed|
+|[L30445](elarin.md#L30445)|keluke|closeness|proposed|
+|[L30446](elarin.md#L30446)|levimu|disappointment|proposed|
+|[L30447](elarin.md#L30447)|kalule|grudge|proposed|
+|[L30448](elarin.md#L30448)|movetu|rivalry|proposed|
+|[L30449](elarin.md#L30449)|loname|bickering|proposed|
+|[L30450](elarin.md#L30450)|kavuvi|falling-out|proposed|
+|[L30452](elarin.md#L30452)|mukeko|miscommunication|proposed|
+|[L30454](elarin.md#L30454)|movuna|inside joke|proposed|
+|[L30456](elarin.md#L30456)|miteri|white lie|proposed|
+|[L30457](elarin.md#L30457)|lolemu|confidant|proposed|
+|[L30458](elarin.md#L30458)|mumelu|housemate|proposed|
+|[L30459](elarin.md#L30459)|kolulo|co-parent|proposed|
+|[L30460](elarin.md#L30460)|mirono|stepchild|proposed|
+|[L30461](elarin.md#L30461)|masamu|stepparent|proposed|
+|[L30462](elarin.md#L30462)|misite|stepsibling|proposed|
+|[L30463](elarin.md#L30463)|monese|half-sibling|proposed|
+|[L30464](elarin.md#L30464)|lomale|in-law|proposed|
+|[L30465](elarin.md#L30465)|lusovu|great-grandchild|proposed|
+|[L30466](elarin.md#L30466)|kesema|sister-in-law|proposed|
+|[L30467](elarin.md#L30467)|lusimu|brother-in-law|proposed|
+|[L30468](elarin.md#L30468)|lonevi|pen pal|proposed|
+|[L30469](elarin.md#L30469)|lomera|playmate|proposed|
+|[L30470](elarin.md#L30470)|muriva|schoolmate|proposed|
+|[L30471](elarin.md#L30471)|lalali|best friend|proposed|
+|[L30472](elarin.md#L30472)|lolume|ex-partner|proposed|
+|[L30473](elarin.md#L30473)|keneka|ex-spouse|proposed|
+|[L30474](elarin.md#L30474)|moveri|bachelor|proposed|
+|[L30475](elarin.md#L30475)|kotele|bachelorette|proposed|
+|[L30476](elarin.md#L30476)|kumoso|namesake|proposed|
+|[L30477](elarin.md#L30477)|monalo|lookalike|proposed|
+|[L30478](elarin.md#L30478)|kovala|plus-one|proposed|
+|[L30479](elarin.md#L30479)|lituto|chaperone|proposed|
+|[L30480](elarin.md#L30480)|kisura|nanny|proposed|
+|[L30481](elarin.md#L30481)|mukoto|houseguest|proposed|
+|[L30482](elarin.md#L30482)|lerimu|house sitter|proposed|
+|[L30483](elarin.md#L30483)|lakira|pet sitter|proposed|
+|[L30489](elarin.md#L30489)|moresi|staycation|proposed|
+|[L30493](elarin.md#L30493)|kokeso|save-the-date|proposed|
+|[L30496](elarin.md#L30496)|katuto|brunch date|proposed|
+|[L30498](elarin.md#L30498)|lakake|bachelor party|proposed|
+|[L30499](elarin.md#L30499)|lurivo|bachelorette party|proposed|
+|[L30500](elarin.md#L30500)|luvute|best man|proposed|
+|[L30501](elarin.md#L30501)|luneva|maid of honor|proposed|
+|[L30502](elarin.md#L30502)|molime|thank-you note|proposed|
+|[L30503](elarin.md#L30503)|kamova|gift tag|proposed|
+|[L30507](elarin.md#L30507)|munive|tailgate party|proposed|
+|[L30509](elarin.md#L30509)|liruni|dance party|proposed|
+|[L30514](elarin.md#L30514)|kivula|costume party|proposed|
+|[L30515](elarin.md#L30515)|mamitu|masquerade|proposed|
+|[L30516](elarin.md#L30516)|kalomo|block party|proposed|
+|[L30517](elarin.md#L30517)|mamari|flea market|proposed|
+|[L30518](elarin.md#L30518)|mukame|yard sale|proposed|
+|[L30520](elarin.md#L30520)|misulo|swap meet|proposed|
+|[L30521](elarin.md#L30521)|levema|book signing|proposed|
+|[L30523](elarin.md#L30523)|mevana|night out|proposed|
+|[L30524](elarin.md#L30524)|musina|hangout (place)|proposed|
+|[L30526](elarin.md#L30526)|ketoka|comforter (bed)|proposed|
+|[L30527](elarin.md#L30527)|kireva|sleeper sofa|proposed|
+|[L30529](elarin.md#L30529)|latavu|walk-in guest|proposed|
+|[L30530](elarin.md#L30530)|kemena|reservation deposit|proposed|
+|[L30531](elarin.md#L30531)|kevuma|separate check|proposed|
+|[L30534](elarin.md#L30534)|losona|piggy bank|proposed|
+|[L30535](elarin.md#L30535)|molomi|cashback|proposed|
+|[L30536](elarin.md#L30536)|lokevo|payday|proposed|
+|[L30537](elarin.md#L30537)|memuku|paycheck|proposed|
+|[L30538](elarin.md#L30538)|konama|pay stub|proposed|
+|[L30539](elarin.md#L30539)|kiveka|pay raise|proposed|
+|[L30540](elarin.md#L30540)|monuri|take-home pay|proposed|
+|[L30541](elarin.md#L30541)|liveno|gross pay|proposed|
+|[L30542](elarin.md#L30542)|letika|net pay|proposed|
+|[L30543](elarin.md#L30543)|mavuve|side job|proposed|
+|[L30544](elarin.md#L30544)|keteki|earnings|proposed|
+|[L30545](elarin.md#L30545)|lanato|kitty (shared money)|proposed|
+|[L30546](elarin.md#L30546)|kevemi|windfall|proposed|
+|[L30548](elarin.md#L30548)|lolomu|overspending|proposed|
+|[L30549](elarin.md#L30549)|lekeki|outlay|proposed|
+|[L30550](elarin.md#L30550)|monose|expense tracker|proposed|
+|[L30551](elarin.md#L30551)|lokori|outgoings|proposed|
+|[L30554](elarin.md#L30554)|kurama|overpayment|proposed|
+|[L30555](elarin.md#L30555)|lalola|underpayment|proposed|
+|[L30556](elarin.md#L30556)|kisatu|service charge|proposed|
+|[L30557](elarin.md#L30557)|kolevu|cover charge|proposed|
+|[L30558](elarin.md#L30558)|kosara|subtotal|proposed|
+|[L30559](elarin.md#L30559)|manini|markdown (price)|proposed|
+|[L30560](elarin.md#L30560)|marivo|bargain (purchase)|proposed|
+|[L30561](elarin.md#L30561)|munela|promo code|proposed|
+|[L30562](elarin.md#L30562)|lulola|store credit|proposed|
+|[L30563](elarin.md#L30563)|kovese|debit card|proposed|
+|[L30564](elarin.md#L30564)|lirevo|credit card|proposed|
+|[L30565](elarin.md#L30565)|kisami|checkbook|proposed|
+|[L30566](elarin.md#L30566)|loteno|money order|proposed|
+|[L30567](elarin.md#L30567)|misute|wire transfer|proposed|
+|[L30568](elarin.md#L30568)|lakite|standing order|proposed|
+|[L30569](elarin.md#L30569)|ketimu|direct debit|proposed|
+|[L30570](elarin.md#L30570)|moralo|bank statement|proposed|
+|[L30571](elarin.md#L30571)|komoru|passbook|proposed|
+|[L30572](elarin.md#L30572)|menasi|checking account|proposed|
+|[L30573](elarin.md#L30573)|lasari|account holder|proposed|
+|[L30574](elarin.md#L30574)|metalo|autopay|proposed|
+|[L30575](elarin.md#L30575)|moneni|contactless payment|proposed|
+|[L30576](elarin.md#L30576)|lusane|mobile payment|proposed|
+|[L30577](elarin.md#L30577)|lerusa|cash register|proposed|
+|[L30578](elarin.md#L30578)|meruri|bank deposit|proposed|
+|[L30579](elarin.md#L30579)|misala|exchange rate|proposed|
+|[L30580](elarin.md#L30580)|kilavu|principal (loan)|proposed|
+|[L30581](elarin.md#L30581)|monona|lender|proposed|
+|[L30582](elarin.md#L30582)|lalumo|borrower|proposed|
+|[L30583](elarin.md#L30583)|livisa|debtor|proposed|
+|[L30584](elarin.md#L30584)|moteno|creditor|proposed|
+|[L30585](elarin.md#L30585)|kireko|co-signer|proposed|
+|[L30586](elarin.md#L30586)|kaveme|pawnshop|proposed|
+|[L30587](elarin.md#L30587)|linare|layaway|proposed|
+|[L30588](elarin.md#L30588)|muvina|tip jar|proposed|
+|[L30589](elarin.md#L30589)|memulo|return policy|proposed|
+|[L30590](elarin.md#L30590)|lomema|free sample|proposed|
+|[L30591](elarin.md#L30591)|kikuni|free trial|proposed|
+|[L30592](elarin.md#L30592)|moneta|trial period|proposed|
+|[L30593](elarin.md#L30593)|kumote|price range|proposed|
+|[L30594](elarin.md#L30594)|kasimi|impulse buy|proposed|
+|[L30595](elarin.md#L30595)|mekima|bargain hunting|proposed|
+|[L30596](elarin.md#L30596)|lonoso|window shopping|proposed|
+|[L30597](elarin.md#L30597)|lokonu|shopping spree|proposed|
+|[L30598](elarin.md#L30598)|lovuni|clearance sale|proposed|
+|[L30600](elarin.md#L30600)|kunuko|thrift store|proposed|
+|[L30601](elarin.md#L30601)|lekovo|consignment shop|proposed|
+|[L30602](elarin.md#L30602)|manate|bulk purchase|proposed|
+|[L30603](elarin.md#L30603)|karato|unit price|proposed|
+|[L30604](elarin.md#L30604)|kinisu|retail price|proposed|
+|[L30605](elarin.md#L30605)|morone|wholesale price|proposed|
+|[L30606](elarin.md#L30606)|mururi|sticker price|proposed|
+|[L30607](elarin.md#L30607)|lovisa|asking price|proposed|
+|[L30608](elarin.md#L30608)|mosomu|overpriced|proposed|
+|[L30609](elarin.md#L30609)|kasola|frugal|proposed|
+|[L30610](elarin.md#L30610)|kesuko|stingy|proposed|
+|[L30614](elarin.md#L30614)|luvamu|doodling|proposed|
+|[L30637](elarin.md#L30637)|kakemo|collectible|proposed|
+|[L30639](elarin.md#L30639)|lakenu|sticker album|proposed|
+|[L30644](elarin.md#L30644)|kireto|beachcombing|proposed|
+|[L30645](elarin.md#L30645)|manumo|foraging|proposed|
+|[L30647](elarin.md#L30647)|kumula|bonsai|proposed|
+|[L30648](elarin.md#L30648)|lusova|terrarium|proposed|
+|[L30650](elarin.md#L30650)|kivine|pet care|proposed|
+|[L30652](elarin.md#L30652)|malate|juggling|proposed|
+|[L30654](elarin.md#L30654)|movore|ventriloquism|proposed|
+|[L30666](elarin.md#L30666)|lirevu|rock-paper-scissors|proposed|
+|[L30668](elarin.md#L30668)|makiru|limbo (dance)|proposed|
+|[L30675](elarin.md#L30675)|komata|busking|proposed|
+|[L30687](elarin.md#L30687)|keronu|fandom|proposed|
+|[L30691](elarin.md#L30691)|relalu|memoirist|proposed|
+|[L30696](elarin.md#L30696)|revoti|polemicist|proposed|
+|[L30697](elarin.md#L30697)|rotule|satirist|proposed|
+|[L30698](elarin.md#L30698)|ratiki|lyricist|proposed|
+|[L30700](elarin.md#L30700)|nuvetu|copywriter|proposed|
+|[L30701](elarin.md#L30701)|noviva|proofreader|proposed|
+|[L30703](elarin.md#L30703)|rolane|bookend|proposed|
+|[L30704](elarin.md#L30704)|noveke|subsection|proposed|
+|[L30711](elarin.md#L30711)|ramuka|explication|proposed|
+|[L30716](elarin.md#L30716)|nuvoku|omnibus (book)|proposed|
+|[L30718](elarin.md#L30718)|nutese|broadside (print)|proposed|
+|[L30719](elarin.md#L30719)|nukiru|notepad|proposed|
+|[L30720](elarin.md#L30720)|nurosa|stationery|proposed|
+|[L30721](elarin.md#L30721)|ralilu|letterhead|proposed|
+|[L30723](elarin.md#L30723)|rinaki|bookkeeping|proposed|
+|[L30724](elarin.md#L30724)|nurotu|bookstall|proposed|
+|[L30725](elarin.md#L30725)|renovo|bibliophile|proposed|
+|[L30726](elarin.md#L30726)|sunuka|publisher's list|proposed|
+|[L30727](elarin.md#L30727)|satuve|royalties (author)|proposed|
+|[L30728](elarin.md#L30728)|nilati|print run|proposed|
+|[L30730](elarin.md#L30730)|risisa|newsprint|proposed|
+|[L30731](elarin.md#L30731)|silovo|newsstand|proposed|
+|[L30732](elarin.md#L30732)|sumero|typesetter|proposed|
+|[L30735](elarin.md#L30735)|remami|abridgment|proposed|
+|[L30736](elarin.md#L30736)|rosoti|abridged|proposed|
+|[L30737](elarin.md#L30737)|rirase|unabridged|proposed|
+|[L30741](elarin.md#L30741)|nukina|authentic|proposed|
+|[L30742](elarin.md#L30742)|rovene|forgery|proposed|
+|[L30743](elarin.md#L30743)|nituti|misprint|proposed|
+|[L30744](elarin.md#L30744)|seromo|misquotation|proposed|
+|[L30745](elarin.md#L30745)|reliti|pseudonymous|proposed|
+|[L30748](elarin.md#L30748)|rokeku|aside (remark)|proposed|
+|[L30749](elarin.md#L30749)|ranamu|anecdotal|proposed|
+|[L30750](elarin.md#L30750)|sotimi|understatement|proposed|
+|[L30751](elarin.md#L30751)|savase|overstatement|proposed|
+|[L30752](elarin.md#L30752)|sosito|oxymoron|proposed|
+|[L30754](elarin.md#L30754)|nilota|cliché|proposed|
+|[L30755](elarin.md#L30755)|selamo|catchphrase|proposed|
+|[L30756](elarin.md#L30756)|notali|maxim|proposed|
+|[L30757](elarin.md#L30757)|rositu|aphorism|proposed|
+|[L30758](elarin.md#L30758)|rilote|witticism|proposed|
+|[L30760](elarin.md#L30760)|ralumo|mockery|proposed|
+|[L30761](elarin.md#L30761)|savonu|ridicule|proposed|
+|[L30762](elarin.md#L30762)|nulelu|flattery|proposed|
+|[L30763](elarin.md#L30763)|nisoki|criticism|proposed|
+|[L30764](elarin.md#L30764)|susesa|concession (argument)|proposed|
+|[L30765](elarin.md#L30765)|ruretu|rejoinder|proposed|
+|[L30768](elarin.md#L30768)|nivaka|conviction (belief)|proposed|
+|[L30769](elarin.md#L30769)|saremo|nuance|proposed|
+|[L30770](elarin.md#L30770)|seteme|subtlety|proposed|
+|[L30771](elarin.md#L30771)|relisi|brevity|proposed|
+|[L30772](elarin.md#L30772)|savala|eloquence|proposed|
+|[L30773](elarin.md#L30773)|revoku|oratory|proposed|
+|[L30774](elarin.md#L30774)|saniro|orator|proposed|
+|[L30777](elarin.md#L30777)|nevoke|phraseology|proposed|
+|[L30781](elarin.md#L30781)|renava|redundancy (writing)|proposed|
+|[L30784](elarin.md#L30784)|ronuno|parallelism (writing)|proposed|
+|[L30788](elarin.md#L30788)|sesoli|western (genre)|proposed|
+|[L30789](elarin.md#L30789)|noroko|whodunit|proposed|
+|[L30790](elarin.md#L30790)|sunovu|dystopia|proposed|
+|[L30791](elarin.md#L30791)|sameke|utopia|proposed|
+|[L30792](elarin.md#L30792)|sovoka|melodrama|proposed|
+|[L30793](elarin.md#L30793)|nokoni|tragicomedy|proposed|
+|[L30794](elarin.md#L30794)|rumale|limerick|proposed|
+|[L30797](elarin.md#L30797)|suvuma|free verse|proposed|
+|[L30798](elarin.md#L30798)|nerule|blank verse|proposed|
+|[L30799](elarin.md#L30799)|sivuko|rhapsody|proposed|
+|[L30800](elarin.md#L30800)|sumomu|persona|proposed|
+|[L30801](elarin.md#L30801)|sokasu|alter ego|proposed|
+|[L30802](elarin.md#L30802)|retone|double (lookalike)|proposed|
+|[L30803](elarin.md#L30803)|rusisi|heroine|proposed|
+|[L30804](elarin.md#L30804)|roritu|beggar|proposed|
+|[L30805](elarin.md#L30805)|sisaka|servant|proposed|
+|[L30807](elarin.md#L30807)|noloku|fisherman|proposed|
+|[L30808](elarin.md#L30808)|rovevo|wanderer|proposed|
+|[L30809](elarin.md#L30809)|sonoma|hermit|proposed|
+|[L30810](elarin.md#L30810)|rulatu|robber|proposed|
+|[L30811](elarin.md#L30811)|rotito|thief|proposed|
+|[L30812](elarin.md#L30812)|sitaka|bandit|proposed|
+|[L30813](elarin.md#L30813)|ririku|smuggler|proposed|
+|[L30815](elarin.md#L30815)|noniso|squire|proposed|
+|[L30816](elarin.md#L30816)|relava|courtier|proposed|
+|[L30818](elarin.md#L30818)|resenu|minstrel|proposed|
+|[L30820](elarin.md#L30820)|numura|ogre|proposed|
+|[L30821](elarin.md#L30821)|rorela|monster|proposed|
+|[L30822](elarin.md#L30822)|soleva|demon|proposed|
+|[L30823](elarin.md#L30823)|rateme|angel|proposed|
+|[L30824](elarin.md#L30824)|rirame|spirit (supernatural being)|proposed|
+|[L30825](elarin.md#L30825)|roraru|vampire|proposed|
+|[L30826](elarin.md#L30826)|rokoku|werewolf|proposed|
+|[L30827](elarin.md#L30827)|ruselo|zombie|proposed|
+|[L30828](elarin.md#L30828)|nekusa|magician|proposed|
+|[L30829](elarin.md#L30829)|notuna|fortune teller|proposed|
+|[L30830](elarin.md#L30830)|nevima|seer|proposed|
+|[L30833](elarin.md#L30833)|riveka|sprite (folklore)|proposed|
+|[L30834](elarin.md#L30834)|sisanu|nymph|proposed|
+|[L30835](elarin.md#L30835)|sarive|centaur|proposed|
+|[L30836](elarin.md#L30836)|raroku|phoenix (myth)|proposed|
+|[L30837](elarin.md#L30837)|risuke|griffin|proposed|
+|[L30838](elarin.md#L30838)|rimaru|labyrinth|proposed|
+|[L30840](elarin.md#L30840)|nomali|fortune (wealth)|proposed|
+|[L30841](elarin.md#L30841)|rereta|hoard|proposed|
+|[L30842](elarin.md#L30842)|rekavi|ransom|proposed|
+|[L30843](elarin.md#L30843)|sosame|dagger|proposed|
+|[L30844](elarin.md#L30844)|sitiko|cauldron|proposed|
+|[L30845](elarin.md#L30845)|ramotu|crystal ball|proposed|
+|[L30847](elarin.md#L30847)|suvele|miracle|proposed|
+|[L30848](elarin.md#L30848)|sarave|fate|proposed|
+|[L30849](elarin.md#L30849)|sekeka|doom|proposed|
+|[L30850](elarin.md#L30850)|rarela|omen|proposed|
+|[L30851](elarin.md#L30851)|siseme|nightmare|proposed|
+|[L30852](elarin.md#L30852)|risore|vision (apparition)|proposed|
+|[L30853](elarin.md#L30853)|rurama|mystery (puzzle)|proposed|
+|[L30855](elarin.md#L30855)|nukoku|betrayal|proposed|
+|[L30856](elarin.md#L30856)|rokiku|revenge|proposed|
+|[L30857](elarin.md#L30857)|nisiva|deception|proposed|
+|[L30858](elarin.md#L30858)|ronike|triumph|proposed|
+|[L30859](elarin.md#L30859)|remata|rescue (noun)|proposed|
+|[L30860](elarin.md#L30860)|ruruki|capture (noun)|proposed|
+|[L30861](elarin.md#L30861)|nanume|pursuit|proposed|
+|[L30862](elarin.md#L30862)|runite|disappearance|proposed|
+|[L30864](elarin.md#L30864)|niveva|banishment|proposed|
+|[L30865](elarin.md#L30865)|niveku|transformation|proposed|
+|[L30866](elarin.md#L30866)|reteli|rebirth|proposed|
+|[L30867](elarin.md#L30867)|solame|downfall|proposed|
+|[L30868](elarin.md#L30868)|numuni|awakening|proposed|
+|[L30869](elarin.md#L30869)|niluna|ordeal|proposed|
+|[L30870](elarin.md#L30870)|revemi|temptation|proposed|
+|[L30871](elarin.md#L30871)|somili|sacrifice (personal)|proposed|
+|[L30872](elarin.md#L30872)|notavi|honor|proposed|
+|[L30873](elarin.md#L30873)|sumele|cowardice|proposed|
+|[L30874](elarin.md#L30874)|semiro|greed|proposed|
+|[L30875](elarin.md#L30875)|rirota|vanity|proposed|
+|[L30876](elarin.md#L30876)|nosini|innocence|proposed|
+|[L30877](elarin.md#L30877)|novatu|mercy|proposed|
+|[L30878](elarin.md#L30878)|rovari|folly|proposed|
+|[L30879](elarin.md#L30879)|sunoro|madness|proposed|
+|[L30880](elarin.md#L30880)|nikenu|immortality|proposed|
+|[L30883](elarin.md#L30883)|sovose|devotion|proposed|
+|[L30884](elarin.md#L30884)|numame|creed|proposed|
+|[L30887](elarin.md#L30887)|rumoto|homily|proposed|
+|[L30888](elarin.md#L30888)|rumuma|psalm|proposed|
+|[L30890](elarin.md#L30890)|rovelo|parable collection|proposed|
+|[L30891](elarin.md#L30891)|nolovi|divinity|proposed|
+|[L30892](elarin.md#L30892)|rurera|sanctity|proposed|
+|[L30893](elarin.md#L30893)|norime|sin|proposed|
+|[L30894](elarin.md#L30894)|rasako|repentance|proposed|
+|[L30895](elarin.md#L30895)|rikiso|atonement|proposed|
+|[L30896](elarin.md#L30896)|runalo|salvation (religion)|proposed|
+|[L30897](elarin.md#L30897)|rinuku|redemption|proposed|
+|[L30898](elarin.md#L30898)|sokula|grace (religion)|proposed|
+|[L30899](elarin.md#L30899)|rukiku|enlightenment (spiritual)|proposed|
+|[L30900](elarin.md#L30900)|riveso|meditation|proposed|
+|[L30901](elarin.md#L30901)|nalomu|fasting|proposed|
+|[L30902](elarin.md#L30902)|nivene|abstinence|proposed|
+|[L30903](elarin.md#L30903)|senumu|baptism|proposed|
+|[L30904](elarin.md#L30904)|rototu|communion (rite)|proposed|
+|[L30905](elarin.md#L30905)|suvula|confession (religion)|proposed|
+|[L30906](elarin.md#L30906)|sosavo|ordination|proposed|
+|[L30908](elarin.md#L30908)|nanani|consecration|proposed|
+|[L30909](elarin.md#L30909)|nelulo|purification (ritual)|proposed|
+|[L30910](elarin.md#L30910)|renuna|anointing|proposed|
+|[L30911](elarin.md#L30911)|rikura|sacrifice (ritual)|proposed|
+|[L30912](elarin.md#L30912)|nonoku|incense|proposed|
+|[L30913](elarin.md#L30913)|notivi|candlestick|proposed|
+|[L30914](elarin.md#L30914)|somavo|beads (prayer)|proposed|
+|[L30915](elarin.md#L30915)|rovove|rosary|proposed|
+|[L30916](elarin.md#L30916)|sivosu|turban|proposed|
+|[L30917](elarin.md#L30917)|sutiva|chalice|proposed|
+|[L30918](elarin.md#L30918)|romata|cross (symbol)|proposed|
+|[L30919](elarin.md#L30919)|sevalo|idol|proposed|
+|[L30921](elarin.md#L30921)|nokesa|sanctuary (religion)|proposed|
+|[L30922](elarin.md#L30922)|reriko|pulpit|proposed|
+|[L30923](elarin.md#L30923)|saketu|pew|proposed|
+|[L30924](elarin.md#L30924)|ninara|steeple|proposed|
+|[L30925](elarin.md#L30925)|niluma|spire|proposed|
+|[L30926](elarin.md#L30926)|rarosi|belfry|proposed|
+|[L30927](elarin.md#L30927)|savole|nave|proposed|
+|[L30929](elarin.md#L30929)|rovova|mausoleum|proposed|
+|[L30930](elarin.md#L30930)|sevusu|gravestone|proposed|
+|[L30931](elarin.md#L30931)|netako|pyre|proposed|
+|[L30932](elarin.md#L30932)|runeri|cremation|proposed|
+|[L30933](elarin.md#L30933)|novami|mourning|proposed|
+|[L30934](elarin.md#L30934)|sakaku|wake (funeral)|proposed|
+|[L30935](elarin.md#L30935)|sotame|shroud|proposed|
+|[L30937](elarin.md#L30937)|netave|soul|proposed|
+|[L30938](elarin.md#L30938)|rorasu|heaven|proposed|
+|[L30939](elarin.md#L30939)|nolora|hell|proposed|
+|[L30940](elarin.md#L30940)|rusatu|paradise|proposed|
+|[L30941](elarin.md#L30941)|ruvesu|reincarnation|proposed|
+|[L30942](elarin.md#L30942)|sunuko|prophet|proposed|
+|[L30943](elarin.md#L30943)|ravisu|apostle|proposed|
+|[L30944](elarin.md#L30944)|relesa|disciple|proposed|
+|[L30946](elarin.md#L30946)|neneko|priestess|proposed|
+|[L30947](elarin.md#L30947)|nenato|clergy|proposed|
+|[L30949](elarin.md#L30949)|nikuki|nun|proposed|
+|[L30950](elarin.md#L30950)|sokare|abbot|proposed|
+|[L30951](elarin.md#L30951)|nesuvo|bishop|proposed|
+|[L30952](elarin.md#L30952)|soname|pope|proposed|
+|[L30953](elarin.md#L30953)|neviva|pastor|proposed|
+|[L30954](elarin.md#L30954)|runome|rabbi|proposed|
+|[L30955](elarin.md#L30955)|rulosi|imam|proposed|
+|[L30957](elarin.md#L30957)|rekuse|missionary|proposed|
+|[L30959](elarin.md#L30959)|rukoli|worshipper|proposed|
+|[L30960](elarin.md#L30960)|resima|believer|proposed|
+|[L30961](elarin.md#L30961)|rokili|atheist|proposed|
+|[L30962](elarin.md#L30962)|somiri|convert (religion)|proposed|
+|[L30963](elarin.md#L30963)|nonivu|mystic|proposed|
+|[L30964](elarin.md#L30964)|rosevi|congregation|proposed|
+|[L30965](elarin.md#L30965)|sovula|denomination (religion)|proposed|
+|[L30966](elarin.md#L30966)|rosime|sect|proposed|
+|[L30968](elarin.md#L30968)|ratoke|convent|proposed|
+|[L30969](elarin.md#L30969)|nivato|pagoda|proposed|
+|[L30970](elarin.md#L30970)|rakero|hermitage|proposed|
+|[L30972](elarin.md#L30972)|nameva|secular|proposed|
+|[L30973](elarin.md#L30973)|sorimu|spiritual|proposed|
+|[L30974](elarin.md#L30974)|sevilo|divine|proposed|
+|[L30975](elarin.md#L30975)|namire|supernatural|proposed|
+|[L30976](elarin.md#L30976)|sevuri|superstition|proposed|
+|[L30977](elarin.md#L30977)|nuruvo|luck|proposed|
+|[L30978](elarin.md#L30978)|nakoli|etiquette|proposed|
+|[L30981](elarin.md#L30981)|resavo|clan|proposed|
+|[L30982](elarin.md#L30982)|nurota|tribe|proposed|
+|[L30983](elarin.md#L30983)|rakome|kin|proposed|
+|[L30984](elarin.md#L30984)|niluto|betrothal|proposed|
+|[L30985](elarin.md#L30985)|rumoro|matchmaker|proposed|
+|[L30986](elarin.md#L30986)|nisoku|infancy|proposed|
+|[L30987](elarin.md#L30987)|ruvulo|old age|proposed|
+|[L30989](elarin.md#L30989)|rokimu|homeland|proposed|
+|[L30990](elarin.md#L30990)|ronane|diaspora|proposed|
+|[L30991](elarin.md#L30991)|nasaka|brotherhood|proposed|
+|[L30992](elarin.md#L30992)|nuvuma|sisterhood|proposed|
+|[L30998](elarin.md#L30998)|numana|redistribution|proposed|
+|[L31001](elarin.md#L31001)|neleve|invasion|proposed|
+|[L31007](elarin.md#L31007)|revene|unrest|proposed|
+|[L31008](elarin.md#L31008)|senoto|riot|proposed|
+|[L31009](elarin.md#L31009)|nameru|blockade|proposed|
+|[L31010](elarin.md#L31010)|rulose|skirmish|proposed|
+|[L31011](elarin.md#L31011)|resate|retreat (military)|proposed|
+|[L31012](elarin.md#L31012)|soneni|surrender (noun)|proposed|
+|[L31013](elarin.md#L31013)|sakume|armistice|proposed|
+|[L31014](elarin.md#L31014)|runena|ceasefire|proposed|
+|[L31015](elarin.md#L31015)|semuri|federation|proposed|
+|[L31016](elarin.md#L31016)|nosova|union (political)|proposed|
+|[L31017](elarin.md#L31017)|setito|dictatorship|proposed|
+|[L31019](elarin.md#L31019)|sotiko|aristocracy|proposed|
+|[L31020](elarin.md#L31020)|roname|nobility|proposed|
+|[L31021](elarin.md#L31021)|nunuvi|royalty (people)|proposed|
+|[L31022](elarin.md#L31022)|rakamo|sovereignty|proposed|
+|[L31024](elarin.md#L31024)|somose|patriotism|proposed|
+|[L31025](elarin.md#L31025)|sotovu|nationalism|proposed|
+|[L31026](elarin.md#L31026)|rurela|imperialism|proposed|
+|[L31027](elarin.md#L31027)|surame|colonialism|proposed|
+|[L31028](elarin.md#L31028)|sulimi|feudalism|proposed|
+|[L31029](elarin.md#L31029)|runulo|capitalism|proposed|
+|[L31030](elarin.md#L31030)|resetu|socialism|proposed|
+|[L31031](elarin.md#L31031)|neneti|communism|proposed|
+|[L31032](elarin.md#L31032)|natono|anarchism|proposed|
+|[L31033](elarin.md#L31033)|rurova|pacifism|proposed|
+|[L31034](elarin.md#L31034)|nusele|abolition|proposed|
+|[L31036](elarin.md#L31036)|rekati|serfdom|proposed|
+|[L31037](elarin.md#L31037)|rerolu|emancipation|proposed|
+|[L31038](elarin.md#L31038)|somenu|segregation|proposed|
+|[L31039](elarin.md#L31039)|rekuso|racism|proposed|
+|[L31040](elarin.md#L31040)|sukolu|persecution|proposed|
+|[L31041](elarin.md#L31041)|senevi|atrocity|proposed|
+|[L31042](elarin.md#L31042)|seretu|famine|proposed|
+|[L31043](elarin.md#L31043)|samone|epidemic|proposed|
+|[L31044](elarin.md#L31044)|netola|plague|proposed|
+|[L31045](elarin.md#L31045)|rolume|prosperity|proposed|
+|[L31046](elarin.md#L31046)|rokisu|decline (historical)|proposed|
+|[L31047](elarin.md#L31047)|sururu|collapse (historical)|proposed|
+|[L31048](elarin.md#L31048)|sumuti|expansion (territory)|proposed|
+|[L31049](elarin.md#L31049)|surato|unification|proposed|
+|[L31050](elarin.md#L31050)|relovu|secession|proposed|
+|[L31052](elarin.md#L31052)|suromu|abdication|proposed|
+|[L31054](elarin.md#L31054)|sovero|regency|proposed|
+|[L31055](elarin.md#L31055)|susumo|coup|proposed|
+|[L31056](elarin.md#L31056)|ruviru|assassination|proposed|
+|[L31057](elarin.md#L31057)|nitine|execution (punishment)|proposed|
+|[L31058](elarin.md#L31058)|resoku|imprisonment|proposed|
+|[L31059](elarin.md#L31059)|semusi|displacement (people)|proposed|
+|[L31060](elarin.md#L31060)|neture|captivity|proposed|
+|[L31061](elarin.md#L31061)|risasi|amnesty|proposed|
+|[L31062](elarin.md#L31062)|rutasa|pardon (noun)|proposed|
+|[L31063](elarin.md#L31063)|solono|reparations|proposed|
+|[L31064](elarin.md#L31064)|norula|commerce|proposed|
+|[L31065](elarin.md#L31065)|sesile|peasantry|proposed|
+|[L31066](elarin.md#L31066)|sumuro|serf|proposed|
+|[L31067](elarin.md#L31067)|nimeme|slave|proposed|
+|[L31068](elarin.md#L31068)|ravuma|freedman|proposed|
+|[L31069](elarin.md#L31069)|numari|settler|proposed|
+|[L31070](elarin.md#L31070)|rikelo|colonist|proposed|
+|[L31071](elarin.md#L31071)|sekalo|pioneer|proposed|
+|[L31072](elarin.md#L31072)|rokilo|emigrant|proposed|
+|[L31074](elarin.md#L31074)|nituva|rebel|proposed|
+|[L31075](elarin.md#L31075)|nakiki|revolutionary (person)|proposed|
+|[L31076](elarin.md#L31076)|rovume|dissident|proposed|
+|[L31077](elarin.md#L31077)|nolore|protester|proposed|
+|[L31078](elarin.md#L31078)|sokoke|abolitionist|proposed|
+|[L31079](elarin.md#L31079)|remari|pacifist|proposed|
+|[L31080](elarin.md#L31080)|nameso|patriot|proposed|
+|[L31083](elarin.md#L31083)|selesa|commander|proposed|
+|[L31084](elarin.md#L31084)|seriru|general (army)|proposed|
+|[L31085](elarin.md#L31085)|sereva|admiral|proposed|
+|[L31087](elarin.md#L31087)|sotevu|cavalry|proposed|
+|[L31088](elarin.md#L31088)|rarana|infantry|proposed|
+|[L31089](elarin.md#L31089)|neniko|garrison|proposed|
+|[L31090](elarin.md#L31090)|nikesu|legion|proposed|
+|[L31091](elarin.md#L31091)|nuresa|regiment|proposed|
+|[L31092](elarin.md#L31092)|sitene|battalion|proposed|
+|[L31093](elarin.md#L31093)|resase|diplomat|proposed|
+|[L31094](elarin.md#L31094)|nurile|empress|proposed|
+|[L31095](elarin.md#L31095)|noluta|duke|proposed|
+|[L31096](elarin.md#L31096)|sololo|duchess|proposed|
+|[L31097](elarin.md#L31097)|sutiki|count (noble)|proposed|
+|[L31098](elarin.md#L31098)|niveri|baron|proposed|
+|[L31099](elarin.md#L31099)|numuka|lord (noble)|proposed|
+|[L31100](elarin.md#L31100)|romure|monarch|proposed|
+|[L31101](elarin.md#L31101)|navere|regent|proposed|
+|[L31102](elarin.md#L31102)|rumime|dictator|proposed|
+|[L31103](elarin.md#L31103)|niteni|tyrant|proposed|
+|[L31104](elarin.md#L31104)|ninotu|chancellor (government)|proposed|
+|[L31105](elarin.md#L31105)|sovore|premier|proposed|
+|[L31107](elarin.md#L31107)|rokoko|statesman|proposed|
+|[L31109](elarin.md#L31109)|nurula|presidency|proposed|
+|[L31111](elarin.md#L31111)|nilema|citadel|proposed|
+|[L31112](elarin.md#L31112)|roriso|stronghold|proposed|
+|[L31113](elarin.md#L31113)|rolute|rampart|proposed|
+|[L31114](elarin.md#L31114)|ninole|drawbridge|proposed|
+|[L31115](elarin.md#L31115)|rituno|keep (castle)|proposed|
+|[L31116](elarin.md#L31116)|sareru|dungeon|proposed|
+|[L31117](elarin.md#L31117)|nemura|catapult|proposed|
+|[L31118](elarin.md#L31118)|naveki|chariot|proposed|
+|[L31119](elarin.md#L31119)|riresi|cannon|proposed|
+|[L31120](elarin.md#L31120)|runisu|gunpowder|proposed|
+|[L31123](elarin.md#L31123)|nasivo|prehistory|proposed|
+|[L31124](elarin.md#L31124)|ritiri|millennium|proposed|
+|[L31125](elarin.md#L31125)|solomo|decade|proposed|
+|[L31126](elarin.md#L31126)|sesiso|epoch|proposed|
+|[L31127](elarin.md#L31127)|semeve|renaissance|proposed|
+|[L31128](elarin.md#L31128)|rosiki|civilization|proposed|
+|[L31130](elarin.md#L31130)|sasasi|prehistoric|proposed|
+|[L31136](elarin.md#L31136)|rirura|ancestral|proposed|
+|[L31138](elarin.md#L31138)|renesi|self-portrait|proposed|
+|[L31139](elarin.md#L31139)|sesilo|still life|proposed|
+|[L31140](elarin.md#L31140)|ratuva|abstract art|proposed|
+|[L31141](elarin.md#L31141)|namaru|expressionism|proposed|
+|[L31142](elarin.md#L31142)|soravo|impressionism|proposed|
+|[L31143](elarin.md#L31143)|simike|surrealism|proposed|
+|[L31144](elarin.md#L31144)|rariro|realism (art)|proposed|
+|[L31145](elarin.md#L31145)|savori|artistry|proposed|
+|[L31146](elarin.md#L31146)|rurevu|craftsmanship|proposed|
+|[L31148](elarin.md#L31148)|rusolo|engraver|proposed|
+|[L31150](elarin.md#L31150)|surove|printmaker|proposed|
+|[L31151](elarin.md#L31151)|navuni|muralist|proposed|
+|[L31153](elarin.md#L31153)|sutulu|calligrapher|proposed|
+|[L31155](elarin.md#L31155)|ninali|conservator (art)|proposed|
+|[L31160](elarin.md#L31160)|nisiru|retrospective (exhibition)|proposed|
+|[L31161](elarin.md#L31161)|sikita|atelier|proposed|
+|[L31162](elarin.md#L31162)|solima|display case|proposed|
+|[L31163](elarin.md#L31163)|raraki|plinth|proposed|
+|[L31164](elarin.md#L31164)|noreko|mannequin|proposed|
+|[L31165](elarin.md#L31165)|sekovi|firing (pottery)|proposed|
+|[L31168](elarin.md#L31168)|saruti|alleyway|proposed|
+|[L31170](elarin.md#L31170)|sasute|commercial|proposed|
+|[L31174](elarin.md#L31174)|renema|metropolitan|proposed|
+|[L31177](elarin.md#L31177)|sovosa|viewer|proposed|
+|[L31178](elarin.md#L31178)|nososa|tabloid|proposed|
+|[L31180](elarin.md#L31180)|rulima|advertiser|proposed|
+|[L31181](elarin.md#L31181)|nekoka|classified ad|proposed|
+|[L31182](elarin.md#L31182)|reveko|comic strip|proposed|
+|[L31184](elarin.md#L31184)|nakeno|photojournalism|proposed|
+|[L31186](elarin.md#L31186)|nosove|cameraman|proposed|
+|[L31187](elarin.md#L31187)|surare|stunt (film)|proposed|
+|[L31188](elarin.md#L31188)|susare|extra (actor)|proposed|
+|[L31190](elarin.md#L31190)|rarimo|cinema (art)|proposed|
+|[L31193](elarin.md#L31193)|sutone|close-up|proposed|
+|[L31194](elarin.md#L31194)|satati|still (film)|proposed|
+|[L31195](elarin.md#L31195)|nuniva|shot (film)|proposed|
+|[L31196](elarin.md#L31196)|saneki|remake|proposed|
+|[L31197](elarin.md#L31197)|nakena|spin-off|proposed|
+|[L31198](elarin.md#L31198)|rekise|blockbuster|proposed|
+|[L31199](elarin.md#L31199)|selise|feature film|proposed|
+|[L31200](elarin.md#L31200)|sarome|short film|proposed|
+|[L31201](elarin.md#L31201)|runiku|silent film|proposed|
+|[L31202](elarin.md#L31202)|nonolu|scoop (news)|proposed|
+|[L31203](elarin.md#L31203)|ranore|leak (information)|proposed|
+|[L31204](elarin.md#L31204)|sesoru|hoax|proposed|
+|[L31205](elarin.md#L31205)|nomumu|schooling|proposed|
+|[L31206](elarin.md#L31206)|noroni|schoolchild|proposed|
+|[L31208](elarin.md#L31208)|runasu|schoolyard|proposed|
+|[L31209](elarin.md#L31209)|sitate|blackboard|proposed|
+|[L31210](elarin.md#L31210)|noteve|report card|proposed|
+|[L31212](elarin.md#L31212)|sulolo|grading|proposed|
+|[L31213](elarin.md#L31213)|novila|mark (grade)|proposed|
+|[L31214](elarin.md#L31214)|nimeta|nursery (childcare)|proposed|
+|[L31215](elarin.md#L31215)|savilo|boarding school|proposed|
+|[L31216](elarin.md#L31216)|ruloto|high school|proposed|
+|[L31217](elarin.md#L31217)|sotima|elementary school|proposed|
+|[L31218](elarin.md#L31218)|risini|middle school|proposed|
+|[L31219](elarin.md#L31219)|rumumo|alumni|proposed|
+|[L31220](elarin.md#L31220)|semamu|field trip|proposed|
+|[L31221](elarin.md#L31221)|nutemo|debating|proposed|
+|[L31222](elarin.md#L31222)|namatu|composition (essay)|proposed|
+|[L31223](elarin.md#L31223)|soleta|memorization|proposed|
+|[L31224](elarin.md#L31224)|retuse|librarianship|proposed|
+|[L31226](elarin.md#L31226)|numome|cataloging|proposed|
+|[L31227](elarin.md#L31227)|serivu|indexing|proposed|
+|[L31228](elarin.md#L31228)|suteru|reference book|proposed|
+|[L31229](elarin.md#L31229)|sururo|humanities|proposed|
+|[L31230](elarin.md#L31230)|remoni|classics (subject)|proposed|
+|[L31231](elarin.md#L31231)|sivovu|religious studies|proposed|
+|[L31232](elarin.md#L31232)|rorulu|social studies|proposed|
+|[L31233](elarin.md#L31233)|ravevi|language arts|proposed|
+|[L31236](elarin.md#L31236)|rusume|literary criticism|proposed|
+|[L31237](elarin.md#L31237)|nimalo|cultural studies|proposed|
+|[L31238](elarin.md#L31238)|senoke|choirmaster|proposed|
+|[L31239](elarin.md#L31239)|severe|bandleader|proposed|
+|[L31240](elarin.md#L31240)|sesoke|orchestrator|proposed|
+|[L31241](elarin.md#L31241)|navuva|arranger (music)|proposed|
+|[L31242](elarin.md#L31242)|reroli|songwriter|proposed|
+|[L31243](elarin.md#L31243)|sataso|instrumentalist|proposed|
+|[L31246](elarin.md#L31246)|retetu|bassist|proposed|
+|[L31248](elarin.md#L31248)|novovi|percussionist|proposed|
+|[L31249](elarin.md#L31249)|nekeme|violinist|proposed|
+|[L31250](elarin.md#L31250)|sinela|cellist|proposed|
+|[L31251](elarin.md#L31251)|risuse|harpist|proposed|
+|[L31252](elarin.md#L31252)|nilile|flutist|proposed|
+|[L31253](elarin.md#L31253)|nonisi|organist|proposed|
+|[L31254](elarin.md#L31254)|siriki|saxophonist|proposed|
+|[L31255](elarin.md#L31255)|nukiso|trumpeter|proposed|
+|[L31256](elarin.md#L31256)|ruresi|fiddler|proposed|
+|[L31257](elarin.md#L31257)|susiku|accordionist|proposed|
+|[L31258](elarin.md#L31258)|naluvu|clarinetist|proposed|
+|[L31259](elarin.md#L31259)|sorovo|oboist|proposed|
+|[L31260](elarin.md#L31260)|sovuki|trombonist|proposed|
+|[L31261](elarin.md#L31261)|reralo|virtuoso|proposed|
+|[L31262](elarin.md#L31262)|sivuru|prodigy|proposed|
+|[L31263](elarin.md#L31263)|noleme|busker|proposed|
+|[L31264](elarin.md#L31264)|namase|concertgoer|proposed|
+|[L31265](elarin.md#L31265)|rosone|opera house|proposed|
+|[L31266](elarin.md#L31266)|nevumo|playhouse|proposed|
+|[L31267](elarin.md#L31267)|sokiva|ballroom|proposed|
+|[L31268](elarin.md#L31268)|rototo|nightclub|proposed|
+|[L31269](elarin.md#L31269)|sotilu|disco (music)|proposed|
+|[L31270](elarin.md#L31270)|ruvoto|swing (music)|proposed|
+|[L31271](elarin.md#L31271)|sonove|rap (music)|proposed|
+|[L31272](elarin.md#L31272)|suvito|hip-hop|proposed|
+|[L31273](elarin.md#L31273)|nimura|reggae|proposed|
+|[L31274](elarin.md#L31274)|roreru|punk (music)|proposed|
+|[L31275](elarin.md#L31275)|susine|pop music|proposed|
+|[L31276](elarin.md#L31276)|simomu|classical music|proposed|
+|[L31277](elarin.md#L31277)|sanemu|country music|proposed|
+|[L31278](elarin.md#L31278)|namovu|soul music|proposed|
+|[L31279](elarin.md#L31279)|nasura|electronic music|proposed|
+|[L31280](elarin.md#L31280)|rirete|chamber music|proposed|
+|[L31281](elarin.md#L31281)|sekele|instrumental (piece)|proposed|
+|[L31282](elarin.md#L31282)|rinona|medley|proposed|
+|[L31283](elarin.md#L31283)|sivoli|jingle|proposed|
+|[L31285](elarin.md#L31285)|sonili|hymnal|proposed|
+|[L31286](elarin.md#L31286)|sumama|sheet music|proposed|
+|[L31287](elarin.md#L31287)|raliti|single (music)|proposed|
+|[L31288](elarin.md#L31288)|nolulu|remix (noun)|proposed|
+|[L31289](elarin.md#L31289)|sanati|gig (performance)|proposed|
+|[L31290](elarin.md#L31290)|ronoma|soundstage|proposed|
+|[L31291](elarin.md#L31291)|rosusi|sound booth|proposed|
+|[L31292](elarin.md#L31292)|sonomo|drum kit|proposed|
+|[L31293](elarin.md#L31293)|rikona|keyboard (instrument)|proposed|
+|[L31294](elarin.md#L31294)|suvika|grand piano|proposed|
+|[L31295](elarin.md#L31295)|sevore|harpsichord|proposed|
+|[L31296](elarin.md#L31296)|ninatu|double bass|proposed|
+|[L31297](elarin.md#L31297)|sevisa|bugle|proposed|
+|[L31298](elarin.md#L31298)|rineta|cornet|proposed|
+|[L31299](elarin.md#L31299)|nilono|piccolo|proposed|
+|[L31300](elarin.md#L31300)|nulovu|recorder (instrument)|proposed|
+|[L31301](elarin.md#L31301)|suloma|panpipes|proposed|
+|[L31302](elarin.md#L31302)|sunela|sitar|proposed|
+|[L31303](elarin.md#L31303)|roleve|harmonium|proposed|
+|[L31304](elarin.md#L31304)|nukasu|maracas|proposed|
+|[L31305](elarin.md#L31305)|rotevi|castanets|proposed|
+|[L31306](elarin.md#L31306)|sovuvi|chimes (instrument)|proposed|
+|[L31307](elarin.md#L31307)|rikoku|tuning fork|proposed|
+|[L31308](elarin.md#L31308)|suvuku|music stand|proposed|
+|[L31309](elarin.md#L31309)|rotila|baton (music)|proposed|
+|[L31310](elarin.md#L31310)|ritive|jukebox|proposed|
+|[L31311](elarin.md#L31311)|nitoki|turntable|proposed|
+|[L31312](elarin.md#L31312)|rename|phonograph|proposed|
+|[L31313](elarin.md#L31313)|sitoso|cassette|proposed|
+|[L31314](elarin.md#L31314)|sasoto|vinyl record|proposed|
+|[L31315](elarin.md#L31315)|reluve|ballerina|proposed|
+|[L31316](elarin.md#L31316)|sakota|gymnast|proposed|
+|[L31317](elarin.md#L31317)|susevi|troupe|proposed|
+|[L31318](elarin.md#L31318)|riteni|spectacle|proposed|
+|[L31319](elarin.md#L31319)|notaku|revue|proposed|
+|[L31320](elarin.md#L31320)|rorese|skit|proposed|
+|[L31321](elarin.md#L31321)|sikisa|comedian|proposed|
+|[L31322](elarin.md#L31322)|sakini|illusionist|proposed|
+|[L31323](elarin.md#L31323)|rumivi|ringmaster|proposed|
+|[L31324](elarin.md#L31324)|nukaso|tightrope|proposed|
+|[L31325](elarin.md#L31325)|soroto|trapeze|proposed|
+|[L31326](elarin.md#L31326)|satoso|stilt|proposed|
+|[L31327](elarin.md#L31327)|sikoma|unicycle|proposed|
+|[L31328](elarin.md#L31328)|nunero|contortionist|proposed|
+|[L31329](elarin.md#L31329)|rurovu|ovation|proposed|
+|[L31330](elarin.md#L31330)|sanavu|finale|proposed|
+|[L31331](elarin.md#L31331)|sivevo|ticket holder|proposed|
+|[L31333](elarin.md#L31333)|ranila|backstage|proposed|
+|[L31334](elarin.md#L31334)|resiri|footlights|proposed|
+|[L31335](elarin.md#L31335)|rituma|limelight|proposed|
+|[L31336](elarin.md#L31336)|nulola|flamenco|proposed|
+|[L31337](elarin.md#L31337)|nitimi|samba|proposed|
+|[L31338](elarin.md#L31338)|sosasu|rumba|proposed|
+|[L31339](elarin.md#L31339)|semura|polka|proposed|
+|[L31340](elarin.md#L31340)|roruma|foxtrot|proposed|
+|[L31341](elarin.md#L31341)|ninano|square dance|proposed|
+|[L31342](elarin.md#L31342)|nikuso|dance hall|proposed|
+|[L31343](elarin.md#L31343)|nerame|pageantry|proposed|
+|[L31344](elarin.md#L31344)|rurosu|townspeople|proposed|
+|[L31345](elarin.md#L31345)|renoko|city dweller|proposed|
+|[L31346](elarin.md#L31346)|sonine|citizenry|proposed|
+|[L31347](elarin.md#L31347)|nikura|grassroots|proposed|
+|[L31348](elarin.md#L31348)|remoke|town meeting|proposed|
+|[L31349](elarin.md#L31349)|ratinu|civic duty|proposed|
+|[L31350](elarin.md#L31350)|nenuse|enfranchisement|proposed|
+|[L31351](elarin.md#L31351)|rutosu|volunteerism|proposed|
+|[L31353](elarin.md#L31353)|rosani|philanthropy|proposed|
+|[L31355](elarin.md#L31355)|sinita|fundraiser (person)|proposed|
+|[L31359](elarin.md#L31359)|seveke|partisanship|proposed|
+|[L31361](elarin.md#L31361)|nileta|sit-in|proposed|
+|[L31362](elarin.md#L31362)|narano|picket line|proposed|
+|[L31363](elarin.md#L31363)|ratumi|rally (politics)|proposed|
+|[L31364](elarin.md#L31364)|rusivo|elector|proposed|
+|[L31365](elarin.md#L31365)|susero|electioneering|proposed|
+|[L31366](elarin.md#L31366)|sesivo|ballot measure|proposed|
+|[L31367](elarin.md#L31367)|roneko|term limit|proposed|
+|[L31368](elarin.md#L31368)|sotiva|town charter|proposed|
+|[L31369](elarin.md#L31369)|rokumi|township council|proposed|
+|[L31370](elarin.md#L31370)|sikuna|capitol|proposed|
+|[L31376](elarin.md#L31376)|ereka|waterlogged|proposed|
+|[L31377](elarin.md#L31377)|ekare|watertight|proposed|
+|[L31378](elarin.md#L31378)|ukune|permeable|proposed|
+|[L31393](elarin.md#L31393)|vumota|headwater|proposed|
+|[L31396](elarin.md#L31396)|tenaka|cascade|proposed|
+|[L31403](elarin.md#L31403)|tonuso|seagrass|proposed|
+|[L31416](elarin.md#L31416)|tanuku|humus|proposed|
+|[L31417](elarin.md#L31417)|votunu|siltstone|proposed|
+|[L31418](elarin.md#L31418)|teluva|schist|proposed|
+|[L31419](elarin.md#L31419)|utava|gneiss|proposed|
+|[L31420](elarin.md#L31420)|tumute|quartzite|proposed|
+|[L31421](elarin.md#L31421)|teveso|tuff (rock)|proposed|
+|[L31422](elarin.md#L31422)|temeve|dolomite|proposed|
+|[L31423](elarin.md#L31423)|tetovo|kaolin|proposed|
+|[L31424](elarin.md#L31424)|tokuru|halite|proposed|
+|[L31425](elarin.md#L31425)|vomena|agate|proposed|
+|[L31426](elarin.md#L31426)|tasesa|jasper|proposed|
+|[L31427](elarin.md#L31427)|takemu|amethyst|proposed|
+|[L31428](elarin.md#L31428)|tinama|garnet|proposed|
+|[L31429](elarin.md#L31429)|tekesu|opal|proposed|
+|[L31430](elarin.md#L31430)|temole|talc|proposed|
+|[L31431](elarin.md#L31431)|tiroru|magnetite|proposed|
+|[L31432](elarin.md#L31432)|vunosa|hematite|proposed|
+|[L31433](elarin.md#L31433)|viloka|bauxite|proposed|
+|[L31434](elarin.md#L31434)|utunu|pyrite|proposed|
+|[L31435](elarin.md#L31435)|tetolu|fluorite|proposed|
+|[L31436](elarin.md#L31436)|vanale|conglomerate (rock)|proposed|
+|[L31439](elarin.md#L31439)|voresu|faulting|proposed|
+|[L31451](elarin.md#L31451)|tivosu|icy|proposed|
+|[L31452](elarin.md#L31452)|tolaro|foggy|proposed|
+|[L31453](elarin.md#L31453)|tamasu|overcast|proposed|
+|[L31454](elarin.md#L31454)|vinuto|frosty|proposed|
+|[L31455](elarin.md#L31455)|vilova|gusty|proposed|
+|[L31456](elarin.md#L31456)|tureke|cloudburst|proposed|
+|[L31457](elarin.md#L31457)|vavunu|hailstone|proposed|
+|[L31464](elarin.md#L31464)|vevate|waterspout|proposed|
+|[L31465](elarin.md#L31465)|toselu|inversion (weather)|proposed|
+|[L31469](elarin.md#L31469)|tevavo|leaflet (plant)|proposed|
+|[L31471](elarin.md#L31471)|vulura|catkin|proposed|
+|[L31472](elarin.md#L31472)|vamoma|sepal|proposed|
+|[L31473](elarin.md#L31473)|tenane|bract|proposed|
+|[L31474](elarin.md#L31474)|umanu|calyx|proposed|
+|[L31477](elarin.md#L31477)|etora|corm|proposed|
+|[L31486](elarin.md#L31486)|voloru|brushwood|proposed|
+|[L31488](elarin.md#L31488)|vukoma|arbor (garden)|proposed|
+|[L31489](elarin.md#L31489)|tanato|pergola|proposed|
+|[L31492](elarin.md#L31492)|ekove|farmstead|proposed|
+|[L31493](elarin.md#L31493)|tirulu|hayloft|proposed|
+|[L31494](elarin.md#L31494)|valuta|cow shed|proposed|
+|[L31495](elarin.md#L31495)|teneno|haystack|proposed|
+|[L31496](elarin.md#L31496)|tevusa|furrow|proposed|
+|[L31503](elarin.md#L31503)|toleta|thinning (plants)|proposed|
+|[L31513](elarin.md#L31513)|tekeku|dripper|proposed|
+|[L31514](elarin.md#L31514)|teneva|trowel|proposed|
+|[L31515](elarin.md#L31515)|tovuno|secateurs|proposed|
+|[L31516](elarin.md#L31516)|tutoke|reaper|proposed|
+|[L31518](elarin.md#L31518)|vuvolo|halter|proposed|
+|[L31519](elarin.md#L31519)|vosero|bridle|proposed|
+|[L31520](elarin.md#L31520)|usose|leash|proposed|
+|[L31522](elarin.md#L31522)|titole|stallion|proposed|
+|[L31523](elarin.md#L31523)|tovume|ewe|proposed|
+|[L31524](elarin.md#L31524)|vovasu|ram (sheep)|proposed|
+|[L31525](elarin.md#L31525)|teluna|piglet|proposed|
+|[L31526](elarin.md#L31526)|tukavo|sow (pig)|proposed|
+|[L31527](elarin.md#L31527)|vokevo|heifer|proposed|
+|[L31531](elarin.md#L31531)|omeno|herdsman|proposed|
+|[L31532](elarin.md#L31532)|tiloto|grower|proposed|
+|[L31533](elarin.md#L31533)|tonara|forester|proposed|
+|[L31534](elarin.md#L31534)|vumule|arborist|proposed|
+|[L31535](elarin.md#L31535)|tinuvu|rancher|proposed|
+|[L31537](elarin.md#L31537)|virato|annual (plant)|proposed|
+|[L31552](elarin.md#L31552)|velake|sycamore|proposed|
+|[L31556](elarin.md#L31556)|evetu|sequoia|proposed|
+|[L31558](elarin.md#L31558)|vakuko|banyan|proposed|
+|[L31559](elarin.md#L31559)|otuve|baobab|proposed|
+|[L31561](elarin.md#L31561)|tovete|hickory|proposed|
+|[L31565](elarin.md#L31565)|vuvalo|linden|proposed|
+|[L31566](elarin.md#L31566)|vuvelu|laurel|proposed|
+|[L31569](elarin.md#L31569)|volalo|rhododendron|proposed|
+|[L31570](elarin.md#L31570)|vakune|azalea|proposed|
+|[L31575](elarin.md#L31575)|vakelu|peony|proposed|
+|[L31576](elarin.md#L31576)|uluto|dahlia|proposed|
+|[L31577](elarin.md#L31577)|totara|crocus|proposed|
+|[L31579](elarin.md#L31579)|oresu|geological|proposed|
+|[L31588](elarin.md#L31588)|omero|chrysanthemum|proposed|
+|[L31594](elarin.md#L31594)|tevema|duckweed|proposed|
+|[L31595](elarin.md#L31595)|tarako|cress|proposed|
+|[L31596](elarin.md#L31596)|tusovo|chicory|proposed|
+|[L31598](elarin.md#L31598)|tikuta|coriander|proposed|
+|[L31599](elarin.md#L31599)|tuneva|peppermint|proposed|
+|[L31600](elarin.md#L31600)|tasura|spearmint|proposed|
+|[L31605](elarin.md#L31605)|taresa|climbing bean|proposed|
+|[L31606](elarin.md#L31606)|vonuto|tangerine|proposed|
+|[L31612](elarin.md#L31612)|esere|elderberry|proposed|
+|[L31614](elarin.md#L31614)|utama|crane fly|proposed|
+|[L31615](elarin.md#L31615)|vorosu|bumblebee|proposed|
+|[L31616](elarin.md#L31616)|votale|honeybee|proposed|
+|[L31617](elarin.md#L31617)|unemu|ladybird|proposed|
+|[L31618](elarin.md#L31618)|vimeta|lacewing|proposed|
+|[L31619](elarin.md#L31619)|vivevo|damselfly|proposed|
+|[L31620](elarin.md#L31620)|velemo|locust (insect)|proposed|
+|[L31621](elarin.md#L31621)|tetute|mantis|proposed|
+|[L31622](elarin.md#L31622)|teronu|firefly|proposed|
+|[L31623](elarin.md#L31623)|telako|stag beetle|proposed|
+|[L31624](elarin.md#L31624)|tosano|earthworm|proposed|
+|[L31627](elarin.md#L31627)|unoke|centipede|proposed|
+|[L31628](elarin.md#L31628)|vemoke|hornet|proposed|
+|[L31630](elarin.md#L31630)|venaru|weevil|proposed|
+|[L31631](elarin.md#L31631)|tevevu|porpoise|proposed|
+|[L31632](elarin.md#L31632)|vumoto|manatee|proposed|
+|[L31636](elarin.md#L31636)|umamo|sea lion|proposed|
+|[L31637](elarin.md#L31637)|vanule|manta (ray)|proposed|
+|[L31638](elarin.md#L31638)|vanara|sole (fish)|proposed|
+|[L31639](elarin.md#L31639)|toloto|flounder|proposed|
+|[L31640](elarin.md#L31640)|turuvu|mullet (fish)|proposed|
+|[L31641](elarin.md#L31641)|vutero|sturgeon|proposed|
+|[L31642](elarin.md#L31642)|vukemo|marlin|proposed|
+|[L31643](elarin.md#L31643)|vituse|barracuda|proposed|
+|[L31644](elarin.md#L31644)|tatoru|minnow|proposed|
+|[L31645](elarin.md#L31645)|usene|goldfish|proposed|
+|[L31646](elarin.md#L31646)|uvake|koi|proposed|
+|[L31647](elarin.md#L31647)|tonore|cuttlefish|proposed|
+|[L31648](elarin.md#L31648)|vavote|limpet|proposed|
+|[L31649](elarin.md#L31649)|ulona|cowrie|proposed|
+|[L31650](elarin.md#L31650)|tuvumo|mollusk|proposed|
+|[L31651](elarin.md#L31651)|tesale|crustacean|proposed|
+|[L31653](elarin.md#L31653)|osare|vertebrate|proposed|
+|[L31654](elarin.md#L31654)|vivune|marsupial|proposed|
+|[L31655](elarin.md#L31655)|vusumu|primate|proposed|
+|[L31656](elarin.md#L31656)|tulusu|scavenger|proposed|
+|[L31657](elarin.md#L31657)|vivomo|herbivore|proposed|
+|[L31658](elarin.md#L31658)|tolana|carnivore|proposed|
+|[L31659](elarin.md#L31659)|vurelo|hibernation|proposed|
+|[L31660](elarin.md#L31660)|takamo|nesting|proposed|
+|[L31661](elarin.md#L31661)|tunuva|molting|proposed|
+|[L31663](elarin.md#L31663)|tevulu|grazing animal|proposed|
+|[L31664](elarin.md#L31664)|vosuvu|pack (animals)|proposed|
+|[L31665](elarin.md#L31665)|evulu|rookery|proposed|
+|[L31666](elarin.md#L31666)|tamemo|feather tuft|proposed|
+|[L31668](elarin.md#L31668)|orame|snout|proposed|
+|[L31669](elarin.md#L31669)|orute|muzzle (animal)|proposed|
+|[L31670](elarin.md#L31670)|temene|whisker|proposed|
+|[L31671](elarin.md#L31671)|vekole|pouch (animal)|proposed|
+|[L31673](elarin.md#L31673)|vokere|flank (animal)|proposed|
+|[L31674](elarin.md#L31674)|vosaru|weaning|proposed|
+|[L31675](elarin.md#L31675)|takole|call (animal)|proposed|
+|[L31676](elarin.md#L31676)|tumeka|songbird|proposed|
+|[L31677](elarin.md#L31677)|veturo|waterfowl|proposed|
+|[L31678](elarin.md#L31678)|tanova|raptor (bird)|proposed|
+|[L31679](elarin.md#L31679)|talale|osprey|proposed|
+|[L31680](elarin.md#L31680)|titulo|kestrel|proposed|
+|[L31682](elarin.md#L31682)|tutanu|buzzard|proposed|
+|[L31683](elarin.md#L31683)|vekere|swift (bird)|proposed|
+|[L31684](elarin.md#L31684)|tuvone|warbler|proposed|
+|[L31685](elarin.md#L31685)|tenare|sandpiper|proposed|
+|[L31686](elarin.md#L31686)|orumu|plover|proposed|
+|[L31687](elarin.md#L31687)|oneto|lapwing|proposed|
+|[L31688](elarin.md#L31688)|vuvama|egret|proposed|
+|[L31689](elarin.md#L31689)|vulusa|ibis|proposed|
+|[L31690](elarin.md#L31690)|ekune|cuckoo|proposed|
+|[L31691](elarin.md#L31691)|vivaku|jay (bird)|proposed|
+|[L31692](elarin.md#L31692)|unaka|shrike|proposed|
+|[L31693](elarin.md#L31693)|vateke|toucan|proposed|
+|[L31694](elarin.md#L31694)|toseno|macaw|proposed|
+|[L31695](elarin.md#L31695)|utasa|cockatoo|proposed|
+|[L31696](elarin.md#L31696)|temuno|kiwi (bird)|proposed|
+|[L31697](elarin.md#L31697)|uloka|grouse|proposed|
+|[L31698](elarin.md#L31698)|omolo|gannet|proposed|
+|[L31699](elarin.md#L31699)|omulo|loon (bird)|proposed|
+|[L31700](elarin.md#L31700)|tename|grebe|proposed|
+|[L31701](elarin.md#L31701)|ovola|coot|proposed|
+|[L31702](elarin.md#L31702)|tereku|ptarmigan|proposed|
+|[L31703](elarin.md#L31703)|tirora|chamois (animal)|proposed|
+|[L31704](elarin.md#L31704)|tivamu|gazelle|proposed|
+|[L31706](elarin.md#L31706)|torole|wildebeest|proposed|
+|[L31708](elarin.md#L31708)|tutato|tapir|proposed|
+|[L31710](elarin.md#L31710)|oloto|wallaby|proposed|
+|[L31712](elarin.md#L31712)|virusa|platypus|proposed|
+|[L31713](elarin.md#L31713)|utena|baboon|proposed|
+|[L31715](elarin.md#L31715)|emetu|orangutan|proposed|
+|[L31716](elarin.md#L31716)|tonele|pangolin|proposed|
+|[L31719](elarin.md#L31719)|okovo|jackal|proposed|
+|[L31720](elarin.md#L31720)|vavolu|cheetah|proposed|
+|[L31721](elarin.md#L31721)|evone|stoat|proposed|
+|[L31722](elarin.md#L31722)|etesa|marten|proposed|
+|[L31723](elarin.md#L31723)|taruma|mink|proposed|
+|[L31725](elarin.md#L31725)|tesume|gerbil|proposed|
+|[L31727](elarin.md#L31727)|titula|capybara|proposed|
+|[L31729](elarin.md#L31729)|tonuno|cutting (process)|proposed|
+|[L31732](elarin.md#L31732)|elena|gutter (street)|proposed|
+|[L31733](elarin.md#L31733)|vurelu|hard shoulder|proposed|
+|[L31734](elarin.md#L31734)|viteru|roadbed|proposed|
+|[L31735](elarin.md#L31735)|erume|roadway|proposed|
+|[L31736](elarin.md#L31736)|vetera|forecourt|proposed|
+|[L31737](elarin.md#L31737)|evala|driveway|proposed|
+|[L31738](elarin.md#L31738)|takomu|turnout (rail)|proposed|
+|[L31740](elarin.md#L31740)|vevumo|tanker car|proposed|
+|[L31741](elarin.md#L31741)|utere|chainring|proposed|
+|[L31742](elarin.md#L31742)|telura|differential (vehicle)|proposed|
+|[L31744](elarin.md#L31744)|utate|speedometer|proposed|
+|[L31745](elarin.md#L31745)|tikuka|sunroof|proposed|
+|[L31746](elarin.md#L31746)|uvuro|tailgate|proposed|
+|[L31747](elarin.md#L31747)|vumunu|airbag|proposed|
+|[L31748](elarin.md#L31748)|ekoma|backrest|proposed|
+|[L31749](elarin.md#L31749)|vimate|hatch (opening)|proposed|
+|[L31750](elarin.md#L31750)|teruro|gangplank|proposed|
+|[L31753](elarin.md#L31753)|vukuve|schooner|proposed|
+|[L31754](elarin.md#L31754)|telolu|trawler|proposed|
+|[L31755](elarin.md#L31755)|tisaro|freighter|proposed|
+|[L31756](elarin.md#L31756)|emulo|airship|proposed|
+|[L31758](elarin.md#L31758)|voteku|fuselage|proposed|
+|[L31759](elarin.md#L31759)|tevanu|wingtip|proposed|
+|[L31760](elarin.md#L31760)|vakele|undercarriage|proposed|
+|[L31761](elarin.md#L31761)|vovumo|shackle|proposed|
+|[L31762](elarin.md#L31762)|viraka|capstan|proposed|
+|[L31764](elarin.md#L31764)|tolanu|cotter pin|proposed|
+|[L31765](elarin.md#L31765)|tilove|chuck (tool)|proposed|
+|[L31766](elarin.md#L31766)|vimeru|milling machine|proposed|
+|[L31767](elarin.md#L31767)|vonuru|hacksaw|proposed|
+|[L31768](elarin.md#L31768)|overo|jigsaw (tool)|proposed|
+|[L31769](elarin.md#L31769)|vanuvu|measuring tape|proposed|
+|[L31771](elarin.md#L31771)|teveko|sawmill|proposed|
+|[L31775](elarin.md#L31775)|teletu|hopper (machine)|proposed|
+|[L31776](elarin.md#L31776)|vanomo|chute|proposed|
+|[L31777](elarin.md#L31777)|oruku|auger|proposed|
+|[L31778](elarin.md#L31778)|taveva|leverage|proposed|
+|[L31779](elarin.md#L31779)|ekovo|mechanism|proposed|
+|[L31781](elarin.md#L31781)|vesule|doorknob|proposed|
+|[L31782](elarin.md#L31782)|vivome|keyhole|proposed|
+|[L31783](elarin.md#L31783)|ulovo|doorframe|proposed|
+|[L31784](elarin.md#L31784)|etulo|doorway|proposed|
+|[L31785](elarin.md#L31785)|tanotu|dormer|proposed|
+|[L31786](elarin.md#L31786)|otova|batten|proposed|
+|[L31787](elarin.md#L31787)|tetuso|shingle (roof)|proposed|
+|[L31788](elarin.md#L31788)|vetaku|ridgepole|proposed|
+|[L31789](elarin.md#L31789)|tenuse|soffit|proposed|
+|[L31790](elarin.md#L31790)|tonute|buttress|proposed|
+|[L31791](elarin.md#L31791)|vesonu|archway|proposed|
+|[L31793](elarin.md#L31793)|velasa|cupola|proposed|
+|[L31794](elarin.md#L31794)|ekolo|rotunda|proposed|
+|[L31795](elarin.md#L31795)|tanomu|mezzanine|proposed|
+|[L31797](elarin.md#L31797)|vavesu|paneling|proposed|
+|[L31798](elarin.md#L31798)|tinoku|masonry|proposed|
+|[L31799](elarin.md#L31799)|talunu|brickwork|proposed|
+|[L31800](elarin.md#L31800)|tusanu|stonework|proposed|
+|[L31801](elarin.md#L31801)|tesutu|woodwork|proposed|
+|[L31802](elarin.md#L31802)|vareko|cobblestone|proposed|
+|[L31803](elarin.md#L31803)|viromu|paver (stone)|proposed|
+|[L31804](elarin.md#L31804)|omumo|flagstone|proposed|
+|[L31805](elarin.md#L31805)|vimumo|lattice|proposed|
+|[L31806](elarin.md#L31806)|titune|trestle|proposed|
+|[L31807](elarin.md#L31807)|votele|sawhorse|proposed|
+|[L31808](elarin.md#L31808)|vevana|pipework|proposed|
+|[L31810](elarin.md#L31810)|osoro|standpipe|proposed|
+|[L31811](elarin.md#L31811)|vevura|waterwheel|proposed|
+|[L31812](elarin.md#L31812)|ulavo|casement|proposed|
+|[L31813](elarin.md#L31813)|tolelo|mullion|proposed|
+|[L31814](elarin.md#L31814)|tokuvu|transom|proposed|
+|[L31815](elarin.md#L31815)|toselo|fanlight|proposed|
+|[L31816](elarin.md#L31816)|visavo|louver|proposed|
+|[L31817](elarin.md#L31817)|venume|portico|proposed|
+|[L31818](elarin.md#L31818)|evoka|alcove|proposed|
+|[L31819](elarin.md#L31819)|vunotu|vestibule|proposed|
+|[L31820](elarin.md#L31820)|ekete|foyer|proposed|
+|[L31821](elarin.md#L31821)|vinoro|scullery|proposed|
+|[L31822](elarin.md#L31822)|tekumo|boiler room|proposed|
+|[L31823](elarin.md#L31823)|erula|breezeway|proposed|
+|[L31824](elarin.md#L31824)|tenume|terraced house|proposed|
+|[L31825](elarin.md#L31825)|temume|townhouse|proposed|
+|[L31826](elarin.md#L31826)|evare|hut|proposed|
+|[L31827](elarin.md#L31827)|oraku|outbuilding|proposed|
+|[L31828](elarin.md#L31828)|tumene|homestead|proposed|
+|[L31829](elarin.md#L31829)|evuta|gazebo|proposed|
+|[L31830](elarin.md#L31830)|tulamu|barnyard|proposed|
+|[L31831](elarin.md#L31831)|torano|bay window|proposed|
+|[L31832](elarin.md#L31832)|emosu|joist hanger|proposed|
+|[L31833](elarin.md#L31833)|tasuku|strut|proposed|
+|[L31835](elarin.md#L31835)|tomulo|tie rod|proposed|
+|[L31836](elarin.md#L31836)|tukoso|turnbuckle|proposed|
+|[L31837](elarin.md#L31837)|tisole|shim|proposed|
+|[L31838](elarin.md#L31838)|uvuko|spacer|proposed|
+|[L31839](elarin.md#L31839)|tamevu|reinforcement (building)|proposed|
+|[L31840](elarin.md#L31840)|tulame|fastening (process)|proposed|
+|[L31841](elarin.md#L31841)|vuvovu|bolting|proposed|
+|[L31842](elarin.md#L31842)|etera|riveting|proposed|
+|[L31843](elarin.md#L31843)|tisoka|brazing|proposed|
+|[L31844](elarin.md#L31844)|ulevu|welding|proposed|
+|[L31845](elarin.md#L31845)|vunoma|sanding|proposed|
+|[L31846](elarin.md#L31846)|tokara|grinding|proposed|
+|[L31847](elarin.md#L31847)|tekavo|polishing|proposed|
+|[L31848](elarin.md#L31848)|tokesa|sawing|proposed|
+|[L31850](elarin.md#L31850)|turana|forging (metal)|proposed|
+|[L31851](elarin.md#L31851)|tesuku|machining|proposed|
+|[L31852](elarin.md#L31852)|vuteme|carpentry|proposed|
+|[L31853](elarin.md#L31853)|elesa|joinery|proposed|
+|[L31854](elarin.md#L31854)|toleva|metalwork|proposed|
+|[L31855](elarin.md#L31855)|venulo|roofing|proposed|
+|[L31856](elarin.md#L31856)|vonosu|glazing (windows)|proposed|
+|[L31857](elarin.md#L31857)|vatalu|tiling|proposed|
+|[L31858](elarin.md#L31858)|vesato|clinker (construction)|proposed|
+|[L31859](elarin.md#L31859)|vamova|offcut|proposed|
+|[L31860](elarin.md#L31860)|vakenu|inlay|proposed|
+|[L31861](elarin.md#L31861)|vevuro|mortise|proposed|
+|[L31862](elarin.md#L31862)|vavero|tenon|proposed|
+|[L31863](elarin.md#L31863)|terume|dovetail (joint)|proposed|
+|[L31864](elarin.md#L31864)|tonalo|connecting rod|proposed|
+|[L31865](elarin.md#L31865)|toroke|piston ring|proposed|
+|[L31866](elarin.md#L31866)|ululo|valve seat|proposed|
+|[L31867](elarin.md#L31867)|vimore|brake pad|proposed|
+|[L31868](elarin.md#L31868)|usote|brake disc|proposed|
+|[L31869](elarin.md#L31869)|tusuvu|brake drum|proposed|
+|[L31870](elarin.md#L31870)|tuleso|brake shoe|proposed|
+|[L31871](elarin.md#L31871)|tokuro|clutch plate|proposed|
+|[L31872](elarin.md#L31872)|tasutu|grommet|proposed|
+|[L31873](elarin.md#L31873)|ekate|o-ring|proposed|
+|[L31874](elarin.md#L31874)|tokotu|spline (mechanical)|proposed|
+|[L31875](elarin.md#L31875)|titeru|chain link|proposed|
+|[L31877](elarin.md#L31877)|valuma|tensioner|proposed|
+|[L31878](elarin.md#L31878)|tunule|idler (pulley)|proposed|
+|[L31879](elarin.md#L31879)|tekosu|mandrel|proposed|
+|[L31880](elarin.md#L31880)|tareso|arbor (shaft)|proposed|
+|[L31881](elarin.md#L31881)|vinesa|carriage (machine)|proposed|
+|[L31882](elarin.md#L31882)|veluka|casing (machine)|proposed|
+|[L31884](elarin.md#L31884)|ukuva|workpiece|proposed|
+|[L31885](elarin.md#L31885)|tesave|fixture (tool)|proposed|
+|[L31886](elarin.md#L31886)|vunove|die (tool)|proposed|
+|[L31887](elarin.md#L31887)|titoso|collet|proposed|
+|[L31888](elarin.md#L31888)|tanama|tap (threading tool)|proposed|
+|[L31889](elarin.md#L31889)|esene|reamer|proposed|
+|[L31890](elarin.md#L31890)|viruve|countersink|proposed|
+|[L31891](elarin.md#L31891)|tulumo|die casting|proposed|
+|[L31892](elarin.md#L31892)|turala|abrasion|proposed|
+|[L31893](elarin.md#L31893)|tikesa|fatigue (material)|proposed|
+|[L31894](elarin.md#L31894)|vavevo|lubrication|proposed|
+|[L31895](elarin.md#L31895)|vekenu|torsion|proposed|
+|[L31896](elarin.md#L31896)|temelo|bending|proposed|
+|[L31897](elarin.md#L31897)|volesa|buckling|proposed|
+|[L31898](elarin.md#L31898)|vonusa|brittleness|proposed|
+|[L31899](elarin.md#L31899)|vuveku|toughness|proposed|
+|[L31900](elarin.md#L31900)|tonuve|roughness|proposed|
+|[L31901](elarin.md#L31901)|tikaro|imbalance|proposed|
+|[L31902](elarin.md#L31902)|vukoke|slippage|proposed|
+|[L31903](elarin.md#L31903)|vurovo|misalignment|proposed|
+|[L31904](elarin.md#L31904)|vamake|play (mechanical)|proposed|
+|[L31905](elarin.md#L31905)|evano|leakage|proposed|
+|[L31906](elarin.md#L31906)|vesuku|clogging|proposed|
+|[L31907](elarin.md#L31907)|taruva|rupture|proposed|
+|[L31908](elarin.md#L31908)|telovu|dent|proposed|
+|[L31909](elarin.md#L31909)|vasola|scratch (mark)|proposed|
+|[L31910](elarin.md#L31910)|tavota|rust|proposed|
+|[L31911](elarin.md#L31911)|umunu|scale (mineral deposit)|proposed|
+|[L31912](elarin.md#L31912)|vunelo|residue|proposed|
+|[L31913](elarin.md#L31913)|vunele|overheating|proposed|
+|[L31915](elarin.md#L31915)|tanora|landform|proposed|
+|[L31916](elarin.md#L31916)|vomuna|topography|proposed|
+|[L31917](elarin.md#L31917)|elume|cartography|proposed|
+|[L31918](elarin.md#L31918)|torene|incline (slope)|proposed|
+|[L31920](elarin.md#L31920)|vikese|geomorphology|proposed|
+|[L31921](elarin.md#L31921)|vetuse|stratigraphy|proposed|
+|[L31922](elarin.md#L31922)|tevete|mineralogy|proposed|
+|[L31923](elarin.md#L31923)|vorama|glaciology|proposed|
+|[L31924](elarin.md#L31924)|vavoro|volcanology|proposed|
+|[L31925](elarin.md#L31925)|toseku|sedimentology|proposed|
+|[L31926](elarin.md#L31926)|volasu|geodesy|proposed|
+|[L31927](elarin.md#L31927)|torese|hydrography|proposed|
+|[L31928](elarin.md#L31928)|valere|fault scarp|proposed|
+|[L31929](elarin.md#L31929)|tamulu|drumlin|proposed|
+|[L31930](elarin.md#L31930)|elato|esker|proposed|
+|[L31931](elarin.md#L31931)|visesa|kettle (glacial hollow)|proposed|
+|[L31932](elarin.md#L31932)|tavume|cirque (glacier)|proposed|
+|[L31933](elarin.md#L31933)|vamuko|tarn|proposed|
+|[L31935](elarin.md#L31935)|vukeka|stalactite|proposed|
+|[L31936](elarin.md#L31936)|tovuka|stalagmite|proposed|
+|[L31938](elarin.md#L31938)|tukoka|butte|proposed|
+|[L31939](elarin.md#L31939)|tikene|pinnacle (rock)|proposed|
+|[L31940](elarin.md#L31940)|ulete|tor (rock)|proposed|
+|[L31942](elarin.md#L31942)|tavamo|isthmus|proposed|
+|[L31945](elarin.md#L31945)|votome|seaway|proposed|
+|[L31946](elarin.md#L31946)|evune|seashore|proposed|
+|[L31947](elarin.md#L31947)|tilasa|tidal flat|proposed|
+|[L31948](elarin.md#L31948)|ovele|coastline|proposed|
+|[L31949](elarin.md#L31949)|uranu|seascape|proposed|
+|[L31951](elarin.md#L31951)|tetove|shorebird|proposed|
+|[L31952](elarin.md#L31952)|totalo|windrow|proposed|
+|[L31953](elarin.md#L31953)|vatosa|windfall (fruit)|proposed|
+|[L31954](elarin.md#L31954)|vonote|crop rotation|proposed|
+|[L31955](elarin.md#L31955)|visome|intercropping|proposed|
+|[L31956](elarin.md#L31956)|ulata|monoculture|proposed|
+|[L31957](elarin.md#L31957)|ekume|agroforestry|proposed|
+|[L31958](elarin.md#L31958)|tetano|horticulture|proposed|
+|[L31959](elarin.md#L31959)|vilevo|arboriculture|proposed|
+|[L31960](elarin.md#L31960)|varure|viticulture|proposed|
+|[L31962](elarin.md#L31962)|tokunu|animal husbandry|proposed|
+|[L31963](elarin.md#L31963)|venano|dairy farming|proposed|
+|[L31964](elarin.md#L31964)|ovula|reforestation|proposed|
+|[L31965](elarin.md#L31965)|unose|afforestation|proposed|
+|[L31966](elarin.md#L31966)|emoke|deforestation|proposed|
+|[L31967](elarin.md#L31967)|vunere|irrigator|proposed|
+|[L31968](elarin.md#L31968)|turore|mulcher|proposed|
+|[L31969](elarin.md#L31969)|tunote|cultivator (machine)|proposed|
+|[L31970](elarin.md#L31970)|tomoso|combine (harvester)|proposed|
+|[L31971](elarin.md#L31971)|vanelo|tedder|proposed|

@@ -22,7 +22,8 @@
       "D22330",
       "D22331",
       "D22332"
-    ]
+    ],
+    "speakers": "ABAB"
   },
   {
     "id": "Y02",
@@ -47,14 +48,15 @@
       "D22334",
       "D22335",
       "D22336"
-    ]
+    ],
+    "speakers": "ABAB"
   },
   {
     "id": "Y03",
     "field": "Conversation",
     "title": "The two files",
     "prompt": "Which item will the speaker bring?",
-    "model": "The digital file was sent in the morning. The missing hand tool will be brought to the workshop in the evening.",
+    "model": "A sent a digital file, then realized that B needed a hand tool. A offers to bring the hand file to the workshop in the evening.",
     "options": [
       "A computer",
       "A hand tool",
@@ -72,14 +74,15 @@
       "D22338",
       "D22339",
       "D22340"
-    ]
+    ],
+    "speakers": "ABAA"
   },
   {
     "id": "Y04",
     "field": "Essay",
     "title": "The story behind a name",
     "prompt": "What can a new map leave out?",
-    "model": "A new map can give a current name while leaving out the story of the old one. The writer wants the children to have the story.",
+    "model": "A new map can give a current name while leaving out the story of the old one. The writer wants the children to have the story. The description of the neighbors can refer to their age or long residence.",
     "options": [
       "The town’s weather",
       "The memory attached to a street",
@@ -129,7 +132,7 @@
     "field": "Essay",
     "title": "The same window",
     "prompt": "What changes between the two descriptions?",
-    "model": "The room stays the same. The light changes what each reader sees. The two observers write separate stories.",
+    "model": "The room stays the same. The light changes what each observer sees. The two observers write separate stories.",
     "options": [
       "The number of windows",
       "The room itself",
@@ -218,6 +221,84 @@
       "D22359",
       "D22360",
       "D22361"
+    ]
+  },
+  {
+    "id": "Y10",
+    "field": "Conversation",
+    "title": "Who pays?",
+    "prompt": "How much will each person pay?",
+    "model": "The first reply was based on a misunderstanding. The corrected agreement is an equal split of a twelve-unit bill.",
+    "options": [
+      "Two units",
+      "Six units",
+      "Twelve units"
+    ],
+    "correct": 1,
+    "clue": "Listen for mitili after the correction. There are two speakers.",
+    "terms": [
+      "L698",
+      "L30532",
+      "L30533",
+      "L30531"
+    ],
+    "lines": [
+      "D30406",
+      "D30407",
+      "D30408",
+      "D30409"
+    ],
+    "speakers": "ABAB"
+  },
+  {
+    "id": "Y11",
+    "field": "Essay",
+    "title": "Keeping the old name",
+    "prompt": "What does the writer want preserved?",
+    "model": "The map can change while a story survives. Preserving the memory and preventing the renaming are different goals.",
+    "options": [
+      "The previous price of the map",
+      "Every old map",
+      "The story and the former name"
+    ],
+    "correct": 2,
+    "clue": "What does the author put into the new book?",
+    "terms": [
+      "L30993",
+      "L30994",
+      "L29224"
+    ],
+    "lines": [
+      "D30410",
+      "D30411",
+      "D30412",
+      "D30413"
+    ]
+  },
+  {
+    "id": "Y12",
+    "field": "Technical note",
+    "title": "The water outlet",
+    "prompt": "What did the inspection establish?",
+    "model": "The observations distinguish the two sides. Debris was present, but the report gives no proof that it caused the muddy water.",
+    "options": [
+      "The water was muddy downstream.",
+      "Both sides were muddy.",
+      "Debris caused the change."
+    ],
+    "correct": 0,
+    "clue": "Separate what the inspectors saw from a claim about the cause.",
+    "terms": [
+      "L31371",
+      "L31372",
+      "L31373",
+      "L31375"
+    ],
+    "lines": [
+      "D30414",
+      "D30415",
+      "D30416",
+      "D30417"
     ]
   }
 ]
