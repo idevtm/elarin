@@ -130,7 +130,7 @@ function scriptPage(){
 function render(){
  stop();
  const name=location.hash.slice(1)||"dictionary";
- const pages={dictionary,grammar,lessons,quiz,review,listening,script:scriptPage};
+ const pages={dictionary,grammar,lessons,quiz,review,listening,tutor,script:scriptPage};
  const route=Object.hasOwn(pages,name)?name:"dictionary";
  document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+route?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
  pages[route](words.has(name)?name:null);

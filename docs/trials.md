@@ -83,3 +83,9 @@ In the other direction they produced *Torin rei ori es mei sali kei marenai tau 
 Coverage reviewers identified gaps in rescheduling, refunds, repairs and chores. The new dialogues put those words to use. Cross-checking two batches caught duplicate proposals for a recycling bin, a theater ticket, a movie ticket and a bicycle helmet. Replacements include train fare and a city park. The shampoo and toothbrush alternatives are linked as proposed synonyms. The M12 checkpoint has 1,500 proposed core entries, 500 documented proposals for compounds, one unresolved entry and no accepted lexical entries.
 
 Independent review corrected the glosses of equality, factual knowledge, *ke* and aspect, removed a yes/no marker from a choice, marked the goal in two pouring instructions, and removed four unsupported English possessives. Tool examples now link to G33.
+
+## M13 · Conversation tutor
+
+Fresh agents supplied missing conversation and repair vocabulary and tested 500 selected compounds in context. A separate reviewer identified seven missing possessives, three missing ability markers, tense and aspect omissions, and an ambiguous description of a hook. The revised records state the intended ownership and time explicitly. Proposed synonyms for choir, pet, kitten and puppy are linked. The checkpoint counts 2,000 proposed core entries, 1,000 documented compound proposals, one unresolved entry and no accepted lexical entries.
+
+An independent tester completed all eleven role B scenes in Chrome at 360 and 1280 pixels. The initial free mode silently merged *Mi lira? Ti*. It now preserves internal boundaries, catches repeated and reversed markers, distinguishes direct from embedded questions and uses prior-turn context. The regression tests cover ambiguity, citations, nearby spellings, conflicting tense and modality, follow-up questions and rendering untrusted text as text. Guided matching accepts the model wording. Alternative wording is left open.

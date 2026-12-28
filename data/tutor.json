@@ -1,0 +1,153 @@
+[
+  {
+    "inputs": [
+      "selai",
+      "selai rena",
+      "selai rina"
+    ],
+    "response": "U10"
+  },
+  {
+    "inputs": [
+      "ke ti vara",
+      "selai ke ti vara",
+      "selai, ke ti vara"
+    ],
+    "response": "D655"
+  },
+  {
+    "inputs": [
+      "mi vara sila",
+      "mi es miral",
+      "mi vara sila merai",
+      "mi vara sila e ti",
+      "mi vara sila, merai"
+    ],
+    "response": "D104"
+  },
+  {
+    "inputs": [
+      "mi es nelai",
+      "mi es saiul nelai"
+    ],
+    "response": "D93"
+  },
+  {
+    "inputs": [
+      "mi es rina",
+      "mi es talo",
+      "nara na mi es talo",
+      "nara na mi es rina"
+    ],
+    "response": "D663"
+  },
+  {
+    "inputs": [
+      "ke ti nara",
+      "nara na ti es mae"
+    ],
+    "response": "D1174"
+  },
+  {
+    "inputs": [
+      "mi ne sena",
+      "mi ne sena ti"
+    ],
+    "response": "D670"
+  },
+  {
+    "inputs": [
+      "li ti sena",
+      "li ti sena mi"
+    ],
+    "response": "D08"
+  },
+  {
+    "inputs": [
+      "ti vela tavi ale kavi",
+      "ti vela kavi ale tavi"
+    ],
+    "response": "D658"
+  },
+  {
+    "inputs": [
+      "mi vela tavi",
+      "tavi",
+      "tavi lai"
+    ],
+    "response": "D112"
+  },
+  {
+    "inputs": [
+      "mi vela tala",
+      "vi vela tala"
+    ],
+    "response": "D657"
+  },
+  {
+    "inputs": [
+      "mi vela tala ta mar",
+      "vi vela tala ta mar"
+    ],
+    "response": "D667"
+  },
+  {
+    "inputs": [
+      "li ti vela reni en mar",
+      "li ti vela tala ta mar"
+    ],
+    "response": "D101"
+  },
+  {
+    "inputs": [
+      "mi lira ti"
+    ],
+    "response": "U09"
+  },
+  {
+    "inputs": [
+      "ti lira mae"
+    ],
+    "response": "D661"
+  },
+  {
+    "inputs": [
+      "ti venael mae"
+    ],
+    "response": "D668"
+  },
+  {
+    "inputs": [
+      "mi nu lena"
+    ],
+    "response": "D665"
+  },
+  {
+    "inputs": [
+      "mi nu sava"
+    ],
+    "response": "D666"
+  },
+  {
+    "inputs": [
+      "merai",
+      "merai rena"
+    ],
+    "response": "D111"
+  },
+  {
+    "inputs": [
+      "vaelen",
+      "vaelen rena"
+    ],
+    "response": "U02"
+  },
+  {
+    "inputs": [
+      "mi vela kavi",
+      "kavi",
+      "kavi lai"
+    ],
+    "response": "D1173"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {"pattern":"mi vela *","reply":"Li velan ti vela *?","english":"Do you want {item} now?","rules":["G06","G07"],"slots":"objects"},
+  {"pattern":"mi lira *","reply":"Kai ti lira *?","english":"Why do you love {item}?","rules":["G01","G22"],"slots":"objects"},
+  {"pattern":"mi venael *","reply":"Li ti vela kira *?","english":"Do you want to buy {item}?","rules":["G07","G06"],"slots":"objects"},
+  {"pattern":"mi ra kira *","reply":"Ka ti ra kira *?","english":"Where did you buy {item}?","rules":["G05","G15"],"slots":"objects"},
+  {"pattern":"mi tala ta *","reply":"Kai ti tala ta *?","english":"Why are you going to {item}?","rules":["G12","G22"],"slots":"places"},
+  {"pattern":"mi vela tala ta *","reply":"Meka ti vela tala ta *?","english":"When do you want to go to {item}?","rules":["G07","G12","G22"],"slots":"places"},
+  {"pattern":"mi es en *","reply":"Li ti es en * mali rena?","english":"Are you at {item} with a friend?","rules":["G06","G12"],"slots":"places"},
+  {"pattern":"mi es *","reply":"Kai ti es *?","english":"Why are you {item}?","rules":["G22","G27"],"slots":"feelings"}
+]

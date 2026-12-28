@@ -1,0 +1,5 @@
+{
+ "objects":{"teli":"a book","tavi":"tea","kavi":"coffee","tira":"water","malu":"an apple","lomi":"a cup","tavilomi":"a teacup","kavilomi":"a coffee cup","mila":"a shirt","ran":"bread","lima":"milk","nokalirenai":"a bus ticket","tavinlirenai":"a train ticket","turi":"a bag","nava":"a boat","tinel":"a phone","renai":"a computer","selar":"a key","liri":"cake","senae":"soup","maliun":"juice"},
+ "places":{"mar":"the market","larin":"school","miren":"the hospital","relai":"the station","nokarelai":"the bus station","tavinrelai":"the train station","serai":"the shop","turan":"the hotel","varin":"the airport","selaiar":"the park","muneko":"the library","kethan":"the museum","temuro":"the restaurant","soral":"the office","kaviserai":"the coffee shop"},
+ "feelings":{"miral":"happy","norel":"sad","koral":"angry","nelai":"worried","nalai":"afraid","miraen":"calm","nirae":"tired","milaen":"hungry","tarai":"thirsty","amethi":"curious","kelumi":"confused","luren":"lonely","sama":"sick"}
+}

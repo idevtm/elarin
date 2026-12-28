@@ -5339,3 +5339,4195 @@ tomorrow · 1SG · can · arrive
 I can come tomorrow.
 
 [G15](../docs/grammar.md#G15) [G20](../docs/grammar.md#G20)
+
+### D654 · new
+
+[Nara](elarin.md#L043) [na](elarin.md#L044) [mi](elarin.md#L023) [es](elarin.md#L030) [Rina.](elarin.md#L103)  
+name · GEN · 1SG · COP · rina  
+My name is Rina.
+
+[G04](../docs/grammar.md#G04) [G10](../docs/grammar.md#G10)
+
+### D655 · new
+
+[Mi](elarin.md#L023) [vara](elarin.md#L042) [sila,](elarin.md#L046) [merai!](elarin.md#L036)  
+1SG · fare · well · thank.you  
+I am well, thank you!
+
+[G09](../docs/grammar.md#G09) [G10](../docs/grammar.md#G10)
+
+### D656 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [vela](elarin.md#L031) [tala](elarin.md#L028) [ta](elarin.md#L058) [mar?](elarin.md#L064)  
+Q · 2SG · want · go · ALL · market  
+Do you want to go to the market?
+
+[G06](../docs/grammar.md#G06) [G07](../docs/grammar.md#G07) [G12](../docs/grammar.md#G12)
+
+### D657 · new
+
+[Ka](elarin.md#L040) [ti](elarin.md#L024) [vela](elarin.md#L031) [tala?](elarin.md#L028)  
+where · 2SG · want · go  
+Where do you want to go?
+
+[G05](../docs/grammar.md#G05) [G07](../docs/grammar.md#G07)
+
+### D658 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [kavi.](elarin.md#L246)  
+1SG · want · coffee  
+I want coffee.
+
+[G07](../docs/grammar.md#G07)
+
+### D659 · new
+
+[Lai](elarin.md#L074) [vani](elarin.md#L109) [lesu.](elarin.md#L551)  
+please · speak · slowly  
+Please speak slowly.
+
+[G17](../docs/grammar.md#G17) [G24](../docs/grammar.md#G24)
+
+### D660 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [vela](elarin.md#L031) [senael](elarin.md#L108) [Elarin?](elarin.md#L019)  
+Q · 2SG · want · learn · language.of.thought  
+Do you want to learn Elarin?
+
+[G06](../docs/grammar.md#G06) [G07](../docs/grammar.md#G07)
+
+### D661 · new
+
+[Mi](elarin.md#L023) [lira](elarin.md#L025) [tavi.](elarin.md#L245)  
+1SG · love · tea  
+I love tea.
+
+[G01](../docs/grammar.md#G01)
+
+### D662 · new
+
+[Ti](elarin.md#L024) [lira](elarin.md#L025) [mae?](elarin.md#L045)  
+2SG · love · what  
+What do you love?
+
+[G22](../docs/grammar.md#G22)
+
+### D663 · new
+
+[Mi](elarin.md#L023) [es](elarin.md#L030) [miral](elarin.md#L410) [saiun](elarin.md#L528) [ti](elarin.md#L024) [es](elarin.md#L030) [nai.](elarin.md#L307)  
+1SG · COP · happy · because · 2SG · COP · here  
+I am happy because you are here.
+
+[G27](../docs/grammar.md#G27)
+
+### D664 · new
+
+[Lai](elarin.md#L074) [toria](elarin.md#L501) [lirael](elarin.md#L389) [ta](elarin.md#L058) [mi.](elarin.md#L023)  
+please · tell · story · ALL · 1SG  
+Please tell me a story.
+
+[G24](../docs/grammar.md#G24) [G28](../docs/grammar.md#G28)
+
+### D665 · new
+
+[Ti](elarin.md#L024) [nu](elarin.md#L134) [lena](elarin.md#L088) [mae?](elarin.md#L045)  
+2SG · ongoing.action · read · what  
+What are you reading?
+
+[G20](../docs/grammar.md#G20) [G22](../docs/grammar.md#G22)
+
+### D666 · new
+
+[Ti](elarin.md#L024) [nu](elarin.md#L134) [sava](elarin.md#L092) [mae?](elarin.md#L045)  
+2SG · ongoing.action · make · what  
+What are you making?
+
+[G20](../docs/grammar.md#G20) [G22](../docs/grammar.md#G22)
+
+### D667 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [vela](elarin.md#L031) [reni](elarin.md#L477) [en](elarin.md#L057) [mar?](elarin.md#L064)  
+Q · 2SG · want · meet · LOC · market  
+Would you like to meet at the market?
+
+[G06](../docs/grammar.md#G06) [G07](../docs/grammar.md#G07) [G12](../docs/grammar.md#G12)
+
+### D668 · new
+
+[Mi](elarin.md#L023) [venael](elarin.md#L493) [teli.](elarin.md#L093)  
+1SG · need · book  
+I need a book.
+
+[G01](../docs/grammar.md#G01)
+
+### D669 · new
+
+[Ti](elarin.md#L024) [venael](elarin.md#L493) [mae?](elarin.md#L045)  
+2SG · need · what  
+What do you need?
+
+[G22](../docs/grammar.md#G22)
+
+### D670 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [mai](elarin.md#L136) [suvan](elarin.md#L547) [toral?](elarin.md#L380)  
+Q · 2SG · can · repeat · question  
+Can you repeat the question?
+
+[G06](../docs/grammar.md#G06) [G20](../docs/grammar.md#G20)
+
+### D671 · new
+
+[Mi](elarin.md#L023) [es](elarin.md#L030) [nelai.](elarin.md#L416)  
+1SG · COP · worried  
+I am worried.
+
+[G04](../docs/grammar.md#G04) [G27](../docs/grammar.md#G27)
+
+### D672 · new
+
+[Nara](elarin.md#L043) [na](elarin.md#L044) [ti](elarin.md#L024) [es](elarin.md#L030) [mae?](elarin.md#L045)  
+name · GEN · 2SG · COP · what  
+What is your name?
+
+[G04](../docs/grammar.md#G04) [G10](../docs/grammar.md#G10)
+
+### D673 · new
+
+[Vai](elarin.md#L139) [ra](elarin.md#L079) [kenoshi](elarin.md#L1581) [lenaersisheko?](elarin.md#L2502)  
+who · PST · ring · doorbell  
+Who rang the doorbell?
+
+[G08](../docs/grammar.md#G08)
+
+### D674 · new
+
+[Lai](elarin.md#L074) [ralivo](elarin.md#L1364) [lenaerrukina.](elarin.md#L2503)  
+please · tighten · door.handle  
+Please tighten the door handle.
+
+[G08](../docs/grammar.md#G08)
+
+### D675 · new
+
+[Naku](elarin.md#L334) [nima](elarin.md#L091) [en](elarin.md#L057) [lenaerthoshusa.](elarin.md#L2504)  
+dog · sleep · LOC · doormat  
+The dog sleeps on the doormat.
+
+[G08](../docs/grammar.md#G08)
+
+### D676 · new
+
+[Mi](elarin.md#L023) [venael](elarin.md#L493) [tu](elarin.md#L076) [lenaerniloshul.](elarin.md#L2505)  
+1SG · need · two · door.hinge  
+I need two door hinges.
+
+[G08](../docs/grammar.md#G08)
+
+### D677 · new
+
+[Lirenrukina](elarin.md#L2506) [es](elarin.md#L030) [lunasen.](elarin.md#L1750)  
+window.handle · COP · loose  
+The window handle is loose.
+
+[G08](../docs/grammar.md#G08)
+
+### D678 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [mai](elarin.md#L136) [savirun](elarin.md#L522) [lirensokethu?](elarin.md#L2507)  
+Q · 2SG · can · repair · window.lock  
+Can you fix the window lock?
+
+[G08](../docs/grammar.md#G08)
+
+### D679 · new
+
+[Mi](elarin.md#L023) [shira](elarin.md#L208) [lirenroniku](elarin.md#L2508) [en](elarin.md#L057) [maroshel.](elarin.md#L1016)  
+1SG · wash · window.curtain · LOC · washing.machine  
+I wash the window curtains in the washing machine.
+
+[G08](../docs/grammar.md#G08)
+
+### D680 · new
+
+[Miau](elarin.md#L333) [sina](elarin.md#L470) [en](elarin.md#L057) [lirensovika.](elarin.md#L2509)  
+cat · sit · LOC · windowsill  
+The cat sits on the windowsill.
+
+[G08](../docs/grammar.md#G08)
+
+### D681 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [sorael](elarin.md#L489) [lirenselar.](elarin.md#L2510)  
+1SG · PST · lose · window.key  
+I lost the window key.
+
+[G08](../docs/grammar.md#G08)
+
+### D682 · new
+
+[Lai](elarin.md#L074) [kava](elarin.md#L484) [serinliren.](elarin.md#L2511)  
+please · open · skylight  
+Open the skylight, please.
+
+[G08](../docs/grammar.md#G08)
+
+### D683 · new
+
+[Sunal](elarin.md#L320) [ra](elarin.md#L079) [karia](elarin.md#L521) [tu](elarin.md#L076) [serinsholase.](elarin.md#L2512)  
+snow · PST · break · two · roof.tile  
+Snow broke two roof tiles.
+
+[G08](../docs/grammar.md#G08)
+
+### D684 · new
+
+[Sai](elarin.md#L098) [merasholase](elarin.md#L2513) [es](elarin.md#L030) [nalia.](elarin.md#L347)  
+this · floor.tile · COP · wet  
+This floor tile is wet.
+
+[G08](../docs/grammar.md#G08)
+
+### D685 · new
+
+[Vi](elarin.md#L026) [kesu](elarin.md#L494) [tarensholase](elarin.md#L2514) [navia.](elarin.md#L456)  
+1PL · choose · wall.tile · blue  
+We choose blue wall tiles.
+
+[G08](../docs/grammar.md#G08)
+
+### D686 · new
+
+[Mi](elarin.md#L023) [shureva](elarin.md#L1372) [meranorai.](elarin.md#L2515)  
+1SG · switch.off · floor.lamp  
+I switch off the floor lamp.
+
+[G08](../docs/grammar.md#G08)
+
+### D687 · new
+
+[Lai](elarin.md#L074) [terashum](elarin.md#L1371) [tarennorai.](elarin.md#L2516)  
+please · turn.on · wall.lamp  
+Please turn on the wall lamp.
+
+[G08](../docs/grammar.md#G08)
+
+### D688 · new
+
+[Ishenlemothul](elarin.md#L2517) [es](elarin.md#L030) [thakivu.](elarin.md#L1087)  
+ceiling.fan · COP · noisy  
+The ceiling fan is noisy.
+
+[G08](../docs/grammar.md#G08)
+
+### D689 · new
+
+[Mi](elarin.md#L023) [shureva](elarin.md#L1372) [nimaluthivol.](elarin.md#L2518)  
+1SG · switch.off · wake-up.alarm  
+I switch off the wake-up alarm.
+
+[G08](../docs/grammar.md#G08)
+
+### D690 · new
+
+[Tiralithoke](elarin.md#L2519) [na](elarin.md#L044) [vi](elarin.md#L026) [es](elarin.md#L030) [shurim.](elarin.md#L735)  
+water.heater · GEN · 1PL · COP · broken  
+Our water heater is broken.
+
+[G08](../docs/grammar.md#G08)
+
+### D691 · new
+
+[Mi](elarin.md#L023) [rethasi](elarin.md#L1279) [tirathukaro](elarin.md#L2520) [en](elarin.md#L057) [senuva.](elarin.md#L965)  
+1SG · fill · water.bucket · LOC · garden  
+I fill the water bucket in the garden.
+
+[G08](../docs/grammar.md#G08)
+
+### D692 · new
+
+[Lai](elarin.md#L074) [shureva](elarin.md#L1372) [thakerolumevo.](elarin.md#L2521)  
+please · turn.off · gas.stove  
+Please turn off the gas stove.
+
+[G08](../docs/grammar.md#G08)
+
+### D693 · new
+
+[Ka](elarin.md#L040) [mi](elarin.md#L023) [mai](elarin.md#L136) [nemovil](elarin.md#L1369) [ranilonomakul?](elarin.md#L2522)  
+where · 1SG · can · plug.in · electric.kettle  
+Where can I plug in the electric kettle?
+
+[G08](../docs/grammar.md#G08)
+
+### D694 · new
+
+[Mi](elarin.md#L023) [tavael](elarin.md#L519) [senuvanuthotal.](elarin.md#L2523)  
+1SG · use · garden.hose  
+I use the garden hose.
+
+[G08](../docs/grammar.md#G08)
+
+### D695 · new
+
+[Vi](elarin.md#L026) [sina](elarin.md#L470) [en](elarin.md#L057) [senuvashiroman.](elarin.md#L2524)  
+1PL · sit · LOC · garden.bench  
+We sit on the garden bench.
+
+[G08](../docs/grammar.md#G08)
+
+### D696 · new
+
+[Tela](elarin.md#L372) [ti](elarin.md#L024) [varelai,](elarin.md#L474) [shira](elarin.md#L208) [senuvasonutam.](elarin.md#L2525)  
+before · 2SG · leave · wash · garden.tool  
+Wash the garden tools before you leave.
+
+[G08](../docs/grammar.md#G08)
+
+### D697 · new
+
+[Kumelom](elarin.md#L1339) [es](elarin.md#L030) [en](elarin.md#L057) [sonutamsorna.](elarin.md#L2526)  
+screwdriver · COP · LOC · toolbox  
+The screwdriver is in the toolbox.
+
+[G08](../docs/grammar.md#G08)
+
+### D698 · new
+
+[Sonutamsomaki](elarin.md#L2527) [na](elarin.md#L044) [mi](elarin.md#L023) [es](elarin.md#L030) [varel.](elarin.md#L439)  
+tool.belt · GEN · 1SG · COP · heavy  
+My tool belt is heavy.
+
+[G08](../docs/grammar.md#G08)
+
+### D699 · new
+
+[Lai](elarin.md#L074) [koshuti](elarin.md#L1265) [ritakeveshko.](elarin.md#L2528)  
+please · rinse · paintbrush  
+Please rinse the paintbrush.
+
+[G08](../docs/grammar.md#G08)
+
+### D700 · new
+
+[Ne](elarin.md#L027) [istano](elarin.md#L724) [ritakethukaro!](elarin.md#L2529)  
+NEG · drop · paint.bucket  
+Don't drop the paint bucket!
+
+[G08](../docs/grammar.md#G08)
+
+### D701 · new
+
+[Natheku](elarin.md#L1278) [siralkelamu.](elarin.md#L2530)  
+empty · wastepaper.basket  
+Empty the wastepaper basket.
+
+[G08](../docs/grammar.md#G08)
+
+### D702 · new
+
+[Li](elarin.md#L033) [sorekuturi](elarin.md#L2531) [es](elarin.md#L030) [senaun?](elarin.md#L441)  
+Q · recycling.bag · COP · full  
+Is the recycling bag full?
+
+[G08](../docs/grammar.md#G08)
+
+### D703 · new
+
+[Marenaikelamu](elarin.md#L2532) [es](elarin.md#L030) [en](elarin.md#L057) [ritoka.](elarin.md#L557)  
+kitchen.bin · COP · LOC · corner  
+The kitchen bin is in the corner.
+
+[G08](../docs/grammar.md#G08)
+
+### D704 · new
+
+[Vareno](elarin.md#L1267) [marenaithoshusa](elarin.md#L2533) [rala.](elarin.md#L310)  
+dry · kitchen.mat · outside  
+Dry the kitchen mat outside.
+
+[G08](../docs/grammar.md#G08)
+
+### D705 · new
+
+[Mi](elarin.md#L023) [venael](elarin.md#L493) [luraithoshusa](elarin.md#L2534) [lunal.](elarin.md#L443)  
+1SG · need · bath.mat · clean  
+I need a clean bath mat.
+
+[G08](../docs/grammar.md#G08)
+
+### D706 · new
+
+[Ka](elarin.md#L040) [lurailavetu](elarin.md#L2535) [es?](elarin.md#L030)  
+where · bathroom.cabinet · COP  
+Where is the bathroom cabinet?
+
+[G08](../docs/grammar.md#G08)
+
+### D707 · new
+
+[Lai](elarin.md#L074) [keravo](elarin.md#L719) [lemalavetu.](elarin.md#L2536)  
+please · lock · medicine.cabinet  
+Please lock the medicine cabinet.
+
+[G08](../docs/grammar.md#G08)
+
+### D708 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [karia](elarin.md#L521) [ralinvarael.](elarin.md#L2537)  
+1SG · PST · break · soap.dish  
+I broke the soap dish.
+
+[G08](../docs/grammar.md#G08)
+
+### D709 · new
+
+[Vi](elarin.md#L026) [vosinu](elarin.md#L1361) [tu](elarin.md#L076) [merikesithal.](elarin.md#L2538)  
+1PL · install · two · towel.hook  
+We install two towel hooks.
+
+[G08](../docs/grammar.md#G08)
+
+### D710 · new
+
+[Teliarkesithal](elarin.md#L2539) [es](elarin.md#L030) [saiul](elarin.md#L531) [sinal.](elarin.md#L432)  
+coat.hook · COP · very · low  
+The coat hook is very low.
+
+[G08](../docs/grammar.md#G08)
+
+### D711 · new
+
+[Tavai](elarin.md#L480) [san](elarin.md#L077) [teliarvamoshu.](elarin.md#L2540)  
+bring · three · coat.hanger  
+Bring three coat hangers.
+
+[G08](../docs/grammar.md#G08)
+
+### D712 · new
+
+[Shutheni](elarin.md#L1274) [teliarlavetu.](elarin.md#L2541)  
+tidy.up · coat.closet  
+Tidy the coat closet.
+
+[G08](../docs/grammar.md#G08)
+
+### D713 · new
+
+[Sai](elarin.md#L098) [simarani](elarin.md#L2542) [es](elarin.md#L030) [ruviko.](elarin.md#L750)  
+this · bed.pillow · COP · soft  
+This bed pillow is soft.
+
+[G08](../docs/grammar.md#G08)
+
+### D714 · new
+
+[Mi](elarin.md#L023) [renaer](elarin.md#L488) [selar](elarin.md#L223) [en](elarin.md#L057) [thuralothiloshu.](elarin.md#L2543)  
+1SG · find · key · LOC · sofa.cushion  
+I find the key in the sofa cushion.
+
+[G08](../docs/grammar.md#G08)
+
+### D715 · new
+
+[Vaniar](elarin.md#L168) [nima](elarin.md#L091) [en](elarin.md#L057) [thuralosima.](elarin.md#L2544)  
+guest · sleep · LOC · sofa.bed  
+The guest sleeps on the sofa bed.
+
+[G08](../docs/grammar.md#G08)
+
+### D716 · new
+
+[Nareti](elarin.md#L1264) [kavitelar.](elarin.md#L2545)  
+wipe · coffee.table  
+Wipe the coffee table.
+
+[G08](../docs/grammar.md#G08)
+
+### D717 · new
+
+[Mi](elarin.md#L023) [nusitom](elarin.md#L1269) [telarvenuta](elarin.md#L2546) [miria.](elarin.md#L459)  
+1SG · iron · tablecloth · white  
+I iron the white tablecloth.
+
+[G08](../docs/grammar.md#G08)
+
+### D718 · new
+
+[Siratelar](elarin.md#L2547) [na](elarin.md#L044) [mi](elarin.md#L023) [es](elarin.md#L030) [en](elarin.md#L057) [torin.](elarin.md#L209)  
+writing.desk · GEN · 1SG · COP · LOC · room  
+My writing desk is in the room.
+
+[G08](../docs/grammar.md#G08)
+
+### D719 · new
+
+[Tishunal](elarin.md#L1622) [es](elarin.md#L030) [en](elarin.md#L057) [karosorna.](elarin.md#L2548)  
+underwear · COP · LOC · clothes.box  
+The underwear is in the clothes box.
+
+[G08](../docs/grammar.md#G08)
+
+### D720 · new
+
+[Vi](elarin.md#L026) [rethasi](elarin.md#L1279) [menilavetu.](elarin.md#L2549)  
+1PL · fill · pantry.cupboard  
+We fill the pantry cupboard.
+
+[G08](../docs/grammar.md#G08)
+
+### D721 · new
+
+[Toma](elarin.md#L106) [onthiraturi](elarin.md#L2550) [ta](elarin.md#L058) [maveron.](elarin.md#L1512)  
+take · laundry.bag · ALL · laundromat  
+Take the laundry bag to the laundromat.
+
+[G08](../docs/grammar.md#G08)
+
+### D722 · new
+
+[Mi](elarin.md#L023) [lothutem](elarin.md#L1268) [nithasuvenuta.](elarin.md#L2551)  
+1SG · fold · duvet.cover  
+I fold the duvet cover.
+
+[G08](../docs/grammar.md#G08)
+
+### D723 · new
+
+[Tavai](elarin.md#L480) [tu](elarin.md#L076) [tavitisi.](elarin.md#L2552)  
+bring · two · teaspoon  
+Bring two teaspoons.
+
+[G08](../docs/grammar.md#G08)
+
+### D724 · new
+
+[Mi](elarin.md#L023) [venael](elarin.md#L493) [senaetisi](elarin.md#L2553) [e](elarin.md#L100) [senaer.](elarin.md#L231)  
+1SG · need · soup.spoon · and · bowl  
+I need a soup spoon and a bowl.
+
+[G08](../docs/grammar.md#G08)
+
+### D725 · new
+
+[Senaeshukel](elarin.md#L2554) [es](elarin.md#L030) [lume.](elarin.md#L268)  
+soup.pot · COP · hot  
+The soup pot is hot.
+
+[G08](../docs/grammar.md#G08)
+
+### D726 · new
+
+[Koshuti](elarin.md#L1265) [tavithesoti.](elarin.md#L2555)  
+rinse · tea.strainer  
+Rinse the tea strainer.
+
+[G08](../docs/grammar.md#G08)
+
+### D727 · new
+
+[Senushan](elarin.md#L1703) [kavimoru.](elarin.md#L2556)  
+smell · coffee.bean  
+Smell the coffee beans.
+
+[G08](../docs/grammar.md#G08)
+
+### D728 · new
+
+[Rethasi](elarin.md#L1279) [limaleshivu.](elarin.md#L2557)  
+fill · milk.jug  
+Fill the milk jug.
+
+[G08](../docs/grammar.md#G08)
+
+### D729 · new
+
+[Nuvesom](elarin.md#L1277) [limashisathu.](elarin.md#L2558)  
+recycle · milk.carton  
+Recycle the milk carton.
+
+[G08](../docs/grammar.md#G08)
+
+### D730 · new
+
+[Limanamiku](elarin.md#L2559) [es](elarin.md#L030) [nilun.](elarin.md#L442)  
+milk.bottle · COP · empty  
+The milk bottle is empty.
+
+[G08](../docs/grammar.md#G08)
+
+### D731 · new
+
+[Lai](elarin.md#L074) [shira](elarin.md#L208) [vesumorasotem.](elarin.md#L2560)  
+please · wash · wine.glass  
+Please wash the wine glass.
+
+[G08](../docs/grammar.md#G08)
+
+### D732 · new
+
+[Muravokavuthi](elarin.md#L2561) [es](elarin.md#L030) [varel.](elarin.md#L439)  
+beer.mug · COP · heavy  
+The beer mug is heavy.
+
+[G08](../docs/grammar.md#G08)
+
+### D733 · new
+
+[Kava](elarin.md#L484) [molurukeno.](elarin.md#L2562)  
+open · salt.jar  
+Open the salt jar.
+
+[G08](../docs/grammar.md#G08)
+
+### D734 · new
+
+[Ka](elarin.md#L040) [saiarunsenaer](elarin.md#L2563) [es?](elarin.md#L030)  
+where · sugar.bowl · COP  
+Where is the sugar bowl?
+
+[G08](../docs/grammar.md#G08)
+
+### D735 · new
+
+[Silukolamel](elarin.md#L2564) [es](elarin.md#L030) [eshtu.](elarin.md#L752)  
+cheese.grater · COP · sharp  
+The cheese grater is sharp.
+
+[G08](../docs/grammar.md#G08)
+
+### D736 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [tashirokiri.](elarin.md#L2565)  
+1SG · want · butter.knife  
+I want a butter knife.
+
+[G08](../docs/grammar.md#G08)
+
+### D737 · new
+
+[Tavai](elarin.md#L480) [lirivarael.](elarin.md#L2566)  
+bring · cake.plate  
+Bring the cake plate.
+
+[G08](../docs/grammar.md#G08)
+
+### D738 · new
+
+[Malu](elarin.md#L068) [es](elarin.md#L030) [en](elarin.md#L057) [maraisenaer.](elarin.md#L2567)  
+apple · COP · LOC · fruit.bowl  
+An apple is in the fruit bowl.
+
+[G08](../docs/grammar.md#G08)
+
+### D739 · new
+
+[Vi](elarin.md#L026) [venael](elarin.md#L493) [varushisenaer](elarin.md#L2568) [varaen.](elarin.md#L096)  
+1PL · need · salad.bowl · large  
+We need a large salad bowl.
+
+[G08](../docs/grammar.md#G08)
+
+### D740 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [noraiar](elarin.md#L508) [lirunsorna](elarin.md#L2569) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+1SG · PST · forget · lunchbox · GEN · 1SG  
+I forgot my lunchbox.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D741 · new
+
+[Karakiri](elarin.md#L2570) [es](elarin.md#L030) [lunal.](elarin.md#L443)  
+meat.knife · COP · clean  
+The meat knife is clean.
+
+[G08](../docs/grammar.md#G08)
+
+### D742 · new
+
+[Vemosal](elarin.md#L1263) [tinasathine.](elarin.md#L2571)  
+scrub · cutting.board  
+Scrub the cutting board.
+
+[G08](../docs/grammar.md#G08)
+
+### D743 · new
+
+[Lora](elarin.md#L159) [luremi](elarin.md#L715) [malushatulo.](elarin.md#L2572)  
+grandmother · bake · apple.pie  
+Grandma bakes an apple pie.
+
+[G08](../docs/grammar.md#G08)
+
+### D744 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [vela](elarin.md#L031) [kashutonshatulo](elarin.md#L2573) [mali](elarin.md#L102) [kenuro?](elarin.md#L649)  
+Q · 2SG · want · pumpkin.pie · with · cream  
+Do you want pumpkin pie with cream?
+
+[G08](../docs/grammar.md#G08)
+
+### D745 · new
+
+[Vi](elarin.md#L026) [luniko](elarin.md#L1700) [nuveshishatulo.](elarin.md#L2574)  
+1PL · share · cherry.pie  
+We share a cherry pie.
+
+[G08](../docs/grammar.md#G08)
+
+### D746 · new
+
+[Mi](elarin.md#L023) [ruseshi](elarin.md#L1720) [lothamunakovu](elarin.md#L2575) [saiun](elarin.md#L528) [mi](elarin.md#L023) [lira](elarin.md#L025) [lothamu.](elarin.md#L1056)  
+1SG · prefer · strawberry.ice.cream · because · 1SG · love · strawberry  
+I prefer strawberry ice cream because I love strawberries.
+
+[G08](../docs/grammar.md#G08)
+
+### D747 · new
+
+[Sa](elarin.md#L047) [vasko](elarin.md#L710) [temokunakovu.](elarin.md#L2576)  
+3SG · order · chocolate.ice.cream  
+They order chocolate ice cream.
+
+[G08](../docs/grammar.md#G08)
+
+### D748 · new
+
+[Toma](elarin.md#L106) [ena](elarin.md#L075) [tishukolathen.](elarin.md#L2577)  
+take · one · oat.cookie  
+Take one oat cookie.
+
+[G08](../docs/grammar.md#G08)
+
+### D749 · new
+
+[Lai](elarin.md#L074) [muna](elarin.md#L274) [moruliri.](elarin.md#L2578)  
+please · taste · nut.cake  
+Please taste the nut cake.
+
+[G08](../docs/grammar.md#G08)
+
+### D750 · new
+
+[Shovianliri](elarin.md#L2579) [es](elarin.md#L030) [malen.](elarin.md#L267)  
+lemon.cake · COP · sour  
+The lemon cake is sour.
+
+[G08](../docs/grammar.md#G08)
+
+### D751 · new
+
+[Mi](elarin.md#L023) [luremi](elarin.md#L715) [turinavran.](elarin.md#L2580)  
+1SG · bake · cinnamon.bread  
+I bake cinnamon bread.
+
+[G08](../docs/grammar.md#G08)
+
+### D752 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [sula](elarin.md#L071) [tishukolima?](elarin.md#L2581)  
+Q · 2SG · drink · oat.milk  
+Do you drink oat milk?
+
+[G08](../docs/grammar.md#G08)
+
+### D753 · new
+
+[Ne](elarin.md#L027) [tavael](elarin.md#L519) [kethulomnarin](elarin.md#L2582) [saiun](elarin.md#L528) [mi](elarin.md#L023) [ruseshi](elarin.md#L1720) [uthelonarin.](elarin.md#L1791)  
+NEG · use · peanut.oil · because · 1SG · prefer · olive.oil  
+Don't use peanut oil because I prefer olive oil.
+
+[G08](../docs/grammar.md#G08)
+
+### D754 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [limakavi.](elarin.md#L2583)  
+1SG · want · coffee.with.milk  
+I want coffee with milk.
+
+[G08](../docs/grammar.md#G08)
+
+### D755 · new
+
+[Lothamumaliun](elarin.md#L2584) [es](elarin.md#L030) [sairen.](elarin.md#L266)  
+strawberry.juice · COP · sweet  
+The strawberry juice is sweet.
+
+[G08](../docs/grammar.md#G08)
+
+### D756 · new
+
+[Lai](elarin.md#L074) [shurek](elarin.md#L712) [melimaliun.](elarin.md#L2585)  
+please · pour · tomato.juice  
+Please pour tomato juice.
+
+[G08](../docs/grammar.md#G08)
+
+### D757 · new
+
+[Vi](elarin.md#L026) [sava](elarin.md#L092) [avunomaliun.](elarin.md#L2586)  
+1PL · make · pear.juice  
+We make pear juice.
+
+[G08](../docs/grammar.md#G08)
+
+### D758 · new
+
+[Tava](elarin.md#L072) [mirokasukavil](elarin.md#L2587) [ta](elarin.md#L058) [mi.](elarin.md#L023)  
+give · peach.jam · ALL · 1SG  
+Give me the peach jam.
+
+[G08](../docs/grammar.md#G08)
+
+### D759 · new
+
+[Mi](elarin.md#L023) [ruseshi](elarin.md#L1720) [thakoremsukavil.](elarin.md#L2588)  
+1SG · prefer · plum.jam  
+I prefer plum jam.
+
+[G08](../docs/grammar.md#G08)
+
+### D760 · new
+
+[Votusam](elarin.md#L1697) [rushelsukavil.](elarin.md#L2589)  
+spread · berry.jam  
+Spread the berry jam.
+
+[G08](../docs/grammar.md#G08)
+
+### D761 · new
+
+[Mi](elarin.md#L023) [ritusha](elarin.md#L1698) [malulenoku.](elarin.md#L2590)  
+1SG · add · applesauce  
+I add applesauce.
+
+[G08](../docs/grammar.md#G08)
+
+### D762 · new
+
+[Muna](elarin.md#L274) [kitavolenoku.](elarin.md#L2591)  
+taste · garlic.sauce  
+Taste the garlic sauce.
+
+[G08](../docs/grammar.md#G08)
+
+### D763 · new
+
+[Shethokalenoku](elarin.md#L2592) [es](elarin.md#L030) [saiul](elarin.md#L531) [okoresh.](elarin.md#L671)  
+chili.sauce · COP · very · spicy  
+The chili sauce is very spicy.
+
+[G08](../docs/grammar.md#G08)
+
+### D764 · new
+
+[Tokire](elarin.md#L1690) [kamutoshasothe.](elarin.md#L2593)  
+heat · chicken.broth  
+Heat the chicken broth.
+
+[G08](../docs/grammar.md#G08)
+
+### D765 · new
+
+[Ata](elarin.md#L051) [nu](elarin.md#L134) [kuma](elarin.md#L272) [rokathkonera.](elarin.md#L2594)  
+father · PROG · cook · beef.stew  
+Dad is cooking beef stew.
+
+[G08](../docs/grammar.md#G08)
+
+### D766 · new
+
+[Vi](elarin.md#L026) [motiru](elarin.md#L711) [torikonera.](elarin.md#L2595)  
+1PL · serve · fish.stew  
+We serve fish stew.
+
+[G08](../docs/grammar.md#G08)
+
+### D767 · new
+
+[Li](elarin.md#L033) [lasikonera](elarin.md#L2596) [es](elarin.md#L030) [turel?](elarin.md#L449)  
+Q · vegetable.stew · COP · ready  
+Is the vegetable stew ready?
+
+[G08](../docs/grammar.md#G08)
+
+### D768 · new
+
+[Vi](elarin.md#L026) [mela](elarin.md#L070) [sekarisenae.](elarin.md#L2597)  
+1PL · eat · lentil.soup  
+We eat lentil soup.
+
+[G08](../docs/grammar.md#G08)
+
+### D769 · new
+
+[Lai](elarin.md#L074) [keluvo](elarin.md#L713) [nishumisenae.](elarin.md#L2598)  
+please · stir · pea.soup  
+Please stir the pea soup.
+
+[G08](../docs/grammar.md#G08)
+
+### D770 · new
+
+[Saliarsenae](elarin.md#L2599) [es](elarin.md#L030) [ushal.](elarin.md#L755)  
+potato.soup · COP · thick  
+The potato soup is thick.
+
+[G08](../docs/grammar.md#G08)
+
+### D771 · new
+
+[Remusosenae](elarin.md#L2600) [es](elarin.md#L030) [sikushel.](elarin.md#L1683)  
+cabbage.soup · COP · salty  
+The cabbage soup is salty.
+
+[G08](../docs/grammar.md#G08)
+
+### D772 · new
+
+[Vi](elarin.md#L026) [malethon](elarin.md#L1692) [sariasenae](elarin.md#L2601) [en](elarin.md#L057) [oketha.](elarin.md#L1024)  
+1PL · freeze · carrot.soup · LOC · container  
+We freeze the carrot soup in containers.
+
+[G08](../docs/grammar.md#G08)
+
+### D773 · new
+
+[Tavai](elarin.md#L480) [vilashvarushi.](elarin.md#L2602)  
+bring · pasta.salad  
+Bring pasta salad.
+
+[G08](../docs/grammar.md#G08)
+
+### D774 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [melivarushi.](elarin.md#L2603)  
+1SG · want · tomato.salad  
+I want tomato salad.
+
+[G08](../docs/grammar.md#G08)
+
+### D775 · new
+
+[Luniko](elarin.md#L1700) [remusovarushi.](elarin.md#L2604)  
+share · cabbage.salad  
+Share the cabbage salad.
+
+[G08](../docs/grammar.md#G08)
+
+### D776 · new
+
+[Mi](elarin.md#L023) [thakim](elarin.md#L718) [rikashesukira.](elarin.md#L2605)  
+1SG · pack · turkey.sandwich  
+I pack a turkey sandwich.
+
+[G08](../docs/grammar.md#G08)
+
+### D777 · new
+
+[Li](elarin.md#L033) [vitanokonera](elarin.md#L2606) [es](elarin.md#L030) [lume?](elarin.md#L268)  
+Q · pork.stew · COP · hot  
+Is the pork stew hot?
+
+[G08](../docs/grammar.md#G08)
+
+### D778 · new
+
+[Ti](elarin.md#L024) [vela](elarin.md#L031) [lasisukira](elarin.md#L2607) [ale](elarin.md#L527) [ran?](elarin.md#L067)  
+2SG · want · vegetable.sandwich · or · bread  
+Do you want a vegetable sandwich or bread?
+
+[G08](../docs/grammar.md#G08)
+
+### D779 · new
+
+[Shurakol](elarin.md#L916) [osharimeluko.](elarin.md#L2608)  
+weigh · wheat.flour  
+Weigh the wheat flour.
+
+[G08](../docs/grammar.md#G08)
+
+### D780 · new
+
+[Mi](elarin.md#L023) [venael](elarin.md#L493) [sakuromeluko.](elarin.md#L2609)  
+1SG · need · corn.flour  
+I need corn flour.
+
+[G08](../docs/grammar.md#G08)
+
+### D781 · new
+
+[Vashan](elarin.md#L714) [lenaunnumiko.](elarin.md#L2610)  
+boil · egg.noodle  
+Boil the egg noodles.
+
+[G08](../docs/grammar.md#G08)
+
+### D782 · new
+
+[Nemaku](elarin.md#L1686) [toriliri.](elarin.md#L2611)  
+fry · fish.cake  
+Fry the fish cakes.
+
+[G08](../docs/grammar.md#G08)
+
+### D783 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [matinilethu.](elarin.md#L2612)  
+1SG · want · hand.lotion  
+I want hand lotion.
+
+[G08](../docs/grammar.md#G08)
+
+### D784 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [tavael](elarin.md#L519) [minanilethu?](elarin.md#L2613)  
+Q · 2SG · use · face.lotion  
+Do you use face lotion?
+
+[G08](../docs/grammar.md#G08)
+
+### D785 · new
+
+[Sai](elarin.md#L098) [karinnilethu](elarin.md#L2614) [es](elarin.md#L030) [linal.](elarin.md#L463)  
+this · body.lotion · COP · expensive  
+This body lotion is expensive.
+
+[G08](../docs/grammar.md#G08)
+
+### D786 · new
+
+[Lai](elarin.md#L074) [kira](elarin.md#L073) [minaralin.](elarin.md#L2615)  
+please · buy · facial.soap  
+Please buy facial soap.
+
+[G08](../docs/grammar.md#G08)
+
+### D787 · new
+
+[Rethasi](elarin.md#L1279) [ralinnamiku.](elarin.md#L2616)  
+fill · soap.bottle  
+Fill the soap bottle.
+
+[G08](../docs/grammar.md#G08)
+
+### D788 · new
+
+[Mituthonamiku](elarin.md#L2617) [es](elarin.md#L030) [nilun.](elarin.md#L442)  
+shampoo.bottle · COP · empty  
+The shampoo bottle is empty.
+
+[G08](../docs/grammar.md#G08)
+
+### D789 · new
+
+[Tavai](elarin.md#L480) [sarikuleri.](elarin.md#L2618)  
+bring · hair.scissors  
+Bring the hair scissors.
+
+[G08](../docs/grammar.md#G08)
+
+### D790 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [sorael](elarin.md#L489) [sarikirune](elarin.md#L2619) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+1SG · PST · lose · hair.tie · GEN · 1SG  
+I lost my hair tie.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D791 · new
+
+[Mi](elarin.md#L023) [tavael](elarin.md#L519) [sarinarin.](elarin.md#L2620)  
+1SG · use · hair.oil  
+I use hair oil.
+
+[G08](../docs/grammar.md#G08)
+
+### D792 · new
+
+[Sa](elarin.md#L047) [shira](elarin.md#L208) [sarivenuta](elarin.md#L2621) [mali](elarin.md#L102) [mati.](elarin.md#L189)  
+3SG · wash · head.wrap · with · hand  
+They wash the head wrap by hand.
+
+[G08](../docs/grammar.md#G08)
+
+### D793 · new
+
+[Ka](elarin.md#L040) [omakulorai](elarin.md#L2622) [es?](elarin.md#L030)  
+where · shower.cap · COP  
+Where is the shower cap?
+
+[G08](../docs/grammar.md#G08)
+
+### D794 · new
+
+[Toma](elarin.md#L106) [omakumeri](elarin.md#L2623) [lunal.](elarin.md#L443)  
+take · shower.towel · clean  
+Take a clean shower towel.
+
+[G08](../docs/grammar.md#G08)
+
+### D795 · new
+
+[Omakutalaen](elarin.md#L2624) [vithuko.](elarin.md#L1375)  
+showerhead · leak  
+The showerhead leaks.
+
+[G08](../docs/grammar.md#G08)
+
+### D796 · new
+
+[Tokuvam](elarin.md#L1377) [omakutasevu.](elarin.md#L2625)  
+unblock · shower.drain  
+Unblock the shower drain.
+
+[G08](../docs/grammar.md#G08)
+
+### D797 · new
+
+[Sari](elarin.md#L188) [vutime](elarin.md#L1376) [shokaltasevu.](elarin.md#L2626)  
+hair · clog · sink.drain  
+Hair clogs the sink drain.
+
+[G08](../docs/grammar.md#G08)
+
+### D798 · new
+
+[Koshuti](elarin.md#L1265) [shalurolthoshusa](elarin.md#L2627) [mali](elarin.md#L102) [tira.](elarin.md#L066)  
+rinse · tub.mat · with · water  
+Rinse the tub mat with water.
+
+[G08](../docs/grammar.md#G08)
+
+### D799 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [venael](elarin.md#L493) [shalurolralin?](elarin.md#L2628)  
+Q · 2SG · need · bath.soap  
+Do you need bath soap?
+
+[G08](../docs/grammar.md#G08)
+
+### D800 · new
+
+[Shaluroltushek](elarin.md#L2629) [es](elarin.md#L030) [shurim.](elarin.md#L735)  
+bathtub.faucet · COP · broken  
+The bathtub faucet is broken.
+
+[G08](../docs/grammar.md#G08)
+
+### D801 · new
+
+[Shira](elarin.md#L208) [novaluoketha.](elarin.md#L2630)  
+wash · toothbrush.holder  
+Wash the toothbrush holder.
+
+[G08](../docs/grammar.md#G08)
+
+### D802 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [mai](elarin.md#L136) [renaer](elarin.md#L488) [siramunshetoki.](elarin.md#L2631)  
+1SG · NEG · can · find · toothpaste.cap  
+I can't find the toothpaste cap.
+
+[G08](../docs/grammar.md#G08)
+
+### D803 · new
+
+[Vi](elarin.md#L026) [venael](elarin.md#L493) [kushansiral.](elarin.md#L2632)  
+1PL · need · toilet.paper  
+We need toilet paper.
+
+[G08](../docs/grammar.md#G08)
+
+### D804 · new
+
+[Sothushi](elarin.md#L1362) [kushanveshko.](elarin.md#L2633)  
+replace · toilet.brush  
+Replace the toilet brush.
+
+[G08](../docs/grammar.md#G08)
+
+### D805 · new
+
+[Lai](elarin.md#L074) [nareti](elarin.md#L1264) [kushanlokesh.](elarin.md#L2634)  
+please · wipe · toilet.seat  
+Please wipe the toilet seat.
+
+[G08](../docs/grammar.md#G08)
+
+### D806 · new
+
+[Leranolsorna](elarin.md#L2635) [es](elarin.md#L030) [en](elarin.md#L057) [telar.](elarin.md#L215)  
+tissue.box · COP · LOC · table  
+The tissue box is on the table.
+
+[G08](../docs/grammar.md#G08)
+
+### D807 · new
+
+[Kava](elarin.md#L484) [tishunalkunemo.](elarin.md#L2636)  
+open · underwear.drawer  
+Open the underwear drawer.
+
+[G08](../docs/grammar.md#G08)
+
+### D808 · new
+
+[Shutheni](elarin.md#L1274) [shulinkunemo.](elarin.md#L2637)  
+tidy.up · sock.drawer  
+Tidy the sock drawer.
+
+[G08](../docs/grammar.md#G08)
+
+### D809 · new
+
+[Mi](elarin.md#L023) [shira](elarin.md#L208) [noraomesh.](elarin.md#L2638)  
+1SG · wash · nightgown  
+I wash the nightgown.
+
+[G08](../docs/grammar.md#G08)
+
+### D810 · new
+
+[Mi](elarin.md#L023) [tavael](elarin.md#L519) [noranilethu.](elarin.md#L2639)  
+1SG · use · night.lotion  
+I use night lotion.
+
+[G08](../docs/grammar.md#G08)
+
+### D811 · new
+
+[Thevomil](elarin.md#L1449) [lonathuomesh.](elarin.md#L2640)  
+try.on · summer.dress  
+Try on the summer dress.
+
+[G08](../docs/grammar.md#G08)
+
+### D812 · new
+
+[Mi](elarin.md#L023) [venael](elarin.md#L493) [resukiteliar.](elarin.md#L2641)  
+1SG · need · winter.coat  
+I need a winter coat.
+
+[G08](../docs/grammar.md#G08)
+
+### D813 · new
+
+[Lai](elarin.md#L074) [toma](elarin.md#L106) [resukilorai.](elarin.md#L2642)  
+please · take · winter.hat  
+Please take a winter hat.
+
+[G08](../docs/grammar.md#G08)
+
+### D814 · new
+
+[Miraiarlorai](elarin.md#L2643) [na](elarin.md#L044) [mi](elarin.md#L023) [es](elarin.md#L030) [selia.](elarin.md#L458)  
+sun.hat · GEN · 1SG · COP · yellow  
+My sun hat is yellow.
+
+[G08](../docs/grammar.md#G08)
+
+### D815 · new
+
+[Vareno](elarin.md#L1267) [tiraenthenuka.](elarin.md#L2644)  
+dry · rain.boot  
+Dry the rain boots.
+
+[G08](../docs/grammar.md#G08)
+
+### D816 · new
+
+[Mi](elarin.md#L023) [shira](elarin.md#L208) [teraenthenuka.](elarin.md#L2645)  
+1SG · wash · hiking.boot  
+I wash the hiking boots.
+
+[G08](../docs/grammar.md#G08)
+
+### D817 · new
+
+[Larinisa](elarin.md#L2646) [es](elarin.md#L030) [veshira.](elarin.md#L749)  
+walking.shoe · COP · comfortable  
+The walking shoes are comfortable.
+
+[G08](../docs/grammar.md#G08)
+
+### D818 · new
+
+[Thevomil](elarin.md#L1449) [surinisa.](elarin.md#L2647)  
+try.on · running.shoe  
+Try on the running shoes.
+
+[G08](../docs/grammar.md#G08)
+
+### D819 · new
+
+[Thakim](elarin.md#L718) [naliarvashuki.](elarin.md#L2648)  
+pack · swim.shorts  
+Pack swim shorts.
+
+[G08](../docs/grammar.md#G08)
+
+### D820 · new
+
+[Naliarlorai](elarin.md#L2649) [es](elarin.md#L030) [vashone.](elarin.md#L1751)  
+swim.cap · COP · tight  
+The swim cap is tight.
+
+[G08](../docs/grammar.md#G08)
+
+### D821 · new
+
+[Senuvakamuri](elarin.md#L2650) [es](elarin.md#L030) [sairun.](elarin.md#L444)  
+gardening.glove · COP · dirty  
+The gardening gloves are dirty.
+
+[G08](../docs/grammar.md#G08)
+
+### D822 · new
+
+[Mi](elarin.md#L023) [komita](elarin.md#L1710) [teliarlekutam.](elarin.md#L2651)  
+1SG · sew · coat.collar  
+I sew the coat collar.
+
+[G08](../docs/grammar.md#G08)
+
+### D823 · new
+
+[Sinovu](elarin.md#L1094) [mi](elarin.md#L023) [lareni](elarin.md#L1573) [sairaama](elarin.md#L2652) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+weekend · 1SG · visit · partner's.mother · GEN · 1SG  
+On the weekend I visit my partner's mother.
+
+[G08](../docs/grammar.md#G08)
+
+### D824 · new
+
+[Sairaata](elarin.md#L2653) [na](elarin.md#L044) [mi](elarin.md#L023) [ra](elarin.md#L079) [salia.](elarin.md#L475)  
+partner's.father · GEN · 1SG · PST · arrive  
+My partner's father arrived.
+
+[G08](../docs/grammar.md#G08)
+
+### D825 · new
+
+[Mi](elarin.md#L023) [kushira](elarin.md#L910) [sairakeli](elarin.md#L2654) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+1SG · recognize · partner's.sister · GEN · 1SG  
+I recognize my partner's sister.
+
+[G08](../docs/grammar.md#G08)
+
+### D826 · new
+
+[Sakumi](elarin.md#L898) [sairanaro](elarin.md#L2655) [na](elarin.md#L044) [ti.](elarin.md#L024)  
+invite · partner's.brother · GEN · 2SG  
+Invite your partner's brother.
+
+[G08](../docs/grammar.md#G08)
+
+### D827 · new
+
+[Mi](elarin.md#L023) [reni](elarin.md#L477) [kelisaira](elarin.md#L2656) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+1SG · meet · sister's.partner · GEN · 1SG  
+I meet my sister's partner.
+
+[G08](../docs/grammar.md#G08)
+
+### D828 · new
+
+[Mi](elarin.md#L023) [rivetu](elarin.md#L1724) [narosaira](elarin.md#L2657) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+1SG · trust · brother's.partner · GEN · 1SG  
+I trust my brother's partner.
+
+[G08](../docs/grammar.md#G08)
+
+### D829 · new
+
+[Mi](elarin.md#L023) [suthalem](elarin.md#L894) [mirisaira](elarin.md#L2658) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+1SG · greet · daughter's.partner · GEN · 1SG  
+I greet my daughter's partner.
+
+[G08](../docs/grammar.md#G08)
+
+### D830 · new
+
+[Tarisaira](elarin.md#L2659) [na](elarin.md#L044) [mi](elarin.md#L023) [es](elarin.md#L030) [noviku.](elarin.md#L745)  
+son's.partner · GEN · 1SG · COP · shy  
+My son's partner is shy.
+
+[G08](../docs/grammar.md#G08)
+
+### D831 · new
+
+[Mi](elarin.md#L023) [shuthokil](elarin.md#L1704) [romimira](elarin.md#L2660) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+1SG · feed · cousin's.child · GEN · 1SG  
+I feed my cousin's child.
+
+[G08](../docs/grammar.md#G08)
+
+### D832 · new
+
+[Mi](elarin.md#L023) [mesir](elarin.md#L507) [loraama](elarin.md#L2661) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+1SG · remember · grandmother's.mother · GEN · 1SG  
+I remember my grandmother's mother.
+
+[G08](../docs/grammar.md#G08)
+
+### D833 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [mesir](elarin.md#L507) [toranata](elarin.md#L2662) [na](elarin.md#L044) [ti?](elarin.md#L024)  
+Q · 2SG · remember · grandfather's.father · GEN · 2SG  
+Do you remember your grandfather's father?
+
+[G08](../docs/grammar.md#G08)
+
+### D834 · new
+
+[Loraata](elarin.md#L2663) [na](elarin.md#L044) [mi](elarin.md#L023) [ra](elarin.md#L079) [es](elarin.md#L030) [thumore.](elarin.md#L1496)  
+grandmother's.father · GEN · 1SG · PST · COP · baker  
+My grandmother's father was a baker.
+
+[G08](../docs/grammar.md#G08)
+
+### D835 · new
+
+[Toranama](elarin.md#L2664) [na](elarin.md#L044) [mi](elarin.md#L023) [ra](elarin.md#L079) [es](elarin.md#L030) [maren.](elarin.md#L170)  
+grandfather's.mother · GEN · 1SG · PST · COP · teacher  
+My grandfather's mother was a teacher.
+
+[G08](../docs/grammar.md#G08)
+
+### D836 · new
+
+[Lai](elarin.md#L074) [kava](elarin.md#L484) [sorateli.](elarin.md#L2665)  
+please · open · family.record.book  
+Please open the family record book.
+
+[G08](../docs/grammar.md#G08)
+
+### D837 · new
+
+[Mi](elarin.md#L023) [nali](elarin.md#L120) [ta](elarin.md#L058) [nemisorin.](elarin.md#L2666)  
+1SG · belong · ALL · parent.group  
+I belong to a parent group.
+
+[G08](../docs/grammar.md#G08)
+
+### D838 · new
+
+[Vi](elarin.md#L026) [kemisha](elarin.md#L1732) [soraleravom.](elarin.md#L2667)  
+1PL · discuss · family.budget  
+We discuss the family budget.
+
+[G08](../docs/grammar.md#G08)
+
+### D839 · new
+
+[Vi](elarin.md#L026) [sina](elarin.md#L470) [en](elarin.md#L057) [soratorin.](elarin.md#L2668)  
+1PL · sit · LOC · family.room  
+We sit in the family room.
+
+[G08](../docs/grammar.md#G08)
+
+### D840 · new
+
+[Mi](elarin.md#L023) [senael](elarin.md#L108) [sorarin](elarin.md#L2669) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+1SG · learn · family.language · GEN · 1SG  
+I learn my family language.
+
+[G08](../docs/grammar.md#G08)
+
+### D841 · new
+
+[Lora](elarin.md#L159) [ralia](elarin.md#L514) [sorameral.](elarin.md#L2670)  
+grandmother · sing · family.song  
+Grandma sings the family song.
+
+[G08](../docs/grammar.md#G08)
+
+### D842 · new
+
+[Vi](elarin.md#L026) [kemisha](elarin.md#L1732) [soravotesal.](elarin.md#L2671)  
+1PL · discuss · family.trip  
+We discuss the family trip.
+
+[G08](../docs/grammar.md#G08)
+
+### D843 · new
+
+[Mi](elarin.md#L023) [thakim](elarin.md#L718) [linituri.](elarin.md#L2672)  
+1SG · pack · baby.bag  
+I pack the baby bag.
+
+[G08](../docs/grammar.md#G08)
+
+### D844 · new
+
+[Ka](elarin.md#L040) [shomurelturi](elarin.md#L2673) [es?](elarin.md#L030)  
+where · diaper.bag · COP  
+Where is the diaper bag?
+
+[G08](../docs/grammar.md#G08)
+
+### D845 · new
+
+[Koshuti](elarin.md#L1265) [linitisi.](elarin.md#L2674)  
+rinse · baby.spoon  
+Rinse the baby spoon.
+
+[G08](../docs/grammar.md#G08)
+
+### D846 · new
+
+[Tavai](elarin.md#L480) [linimeri.](elarin.md#L2675)  
+bring · baby.towel  
+Bring a baby towel.
+
+[G08](../docs/grammar.md#G08)
+
+### D847 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [vela](elarin.md#L031) [lininilethu?](elarin.md#L2676)  
+Q · 2SG · want · baby.lotion  
+Do you want baby lotion?
+
+[G08](../docs/grammar.md#G08)
+
+### D848 · new
+
+[Mi](elarin.md#L023) [venael](elarin.md#L493) [lininarin.](elarin.md#L2677)  
+1SG · need · baby.oil  
+I need baby oil.
+
+[G08](../docs/grammar.md#G08)
+
+### D849 · new
+
+[Liniraveni](elarin.md#L2678) [es](elarin.md#L030) [en](elarin.md#L057) [kunemo.](elarin.md#L620)  
+baby.comb · COP · LOC · drawer  
+The baby comb is in the drawer.
+
+[G08](../docs/grammar.md#G08)
+
+### D850 · new
+
+[Mi](elarin.md#L023) [kiria](elarin.md#L503) [linikemoro](elarin.md#L2679) [ta](elarin.md#L058) [ti.](elarin.md#L024)  
+1SG · show · baby.photo · ALL · 2SG  
+I show you a baby photo.
+
+[G08](../docs/grammar.md#G08)
+
+### D851 · new
+
+[Li](elarin.md#L033) [mirasevikon](elarin.md#L2680) [es](elarin.md#L030) [kuniva?](elarin.md#L733)  
+Q · children's.menu · COP · available  
+Is a children's menu available?
+
+[G08](../docs/grammar.md#G08)
+
+### D852 · new
+
+[Sa](elarin.md#L047) [lena](elarin.md#L088) [miralirael.](elarin.md#L2681)  
+3SG · read · children's.story  
+They read a children's story.
+
+[G08](../docs/grammar.md#G08)
+
+### D853 · new
+
+[Kesu](elarin.md#L494) [ena](elarin.md#L075) [soriakarel.](elarin.md#L2682)  
+choose · one · playing.card  
+Choose one playing card.
+
+[G08](../docs/grammar.md#G08)
+
+### D854 · new
+
+[Shutheni](elarin.md#L1274) [soriatorin.](elarin.md#L2683)  
+tidy.up · playroom  
+Tidy the playroom.
+
+[G08](../docs/grammar.md#G08)
+
+### D855 · new
+
+[Mira](elarin.md#L053) [tala](elarin.md#L028) [ta](elarin.md#L058) [soriasorin.](elarin.md#L2684)  
+child · go · ALL · playgroup  
+The child goes to playgroup.
+
+[G08](../docs/grammar.md#G08)
+
+### D856 · new
+
+[Soriavel](elarin.md#L2685) [es](elarin.md#L030) [litarun.](elarin.md#L430)  
+playtime · COP · short  
+Playtime is short.
+
+[G08](../docs/grammar.md#G08)
+
+### D857 · new
+
+[Vi](elarin.md#L026) [reni](elarin.md#L477) [en](elarin.md#L057) [lenasorin.](elarin.md#L2686)  
+1PL · meet · LOC · reading.group  
+We meet in the reading group.
+
+[G08](../docs/grammar.md#G08)
+
+### D858 · new
+
+[Terashum](elarin.md#L1371) [lenanorai.](elarin.md#L2687)  
+turn.on · reading.lamp  
+Turn on the reading lamp.
+
+[G08](../docs/grammar.md#G08)
+
+### D859 · new
+
+[Lenanavi](elarin.md#L2688) [es](elarin.md#L030) [veshira.](elarin.md#L749)  
+reading.chair · COP · comfortable  
+The reading chair is comfortable.
+
+[G08](../docs/grammar.md#G08)
+
+### D860 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [mora](elarin.md#L039) [lenavel.](elarin.md#L2689)  
+1SG · want · more · reading.time  
+I want more reading time.
+
+[G08](../docs/grammar.md#G08)
+
+### D861 · new
+
+[Kava](elarin.md#L484) [rumivonteli.](elarin.md#L2690)  
+open · sketchbook  
+Open the sketchbook.
+
+[G08](../docs/grammar.md#G08)
+
+### D862 · new
+
+[Meka](elarin.md#L140) [rumivonlanel](elarin.md#L2691) [teliun?](elarin.md#L517)  
+when · drawing.lesson · start  
+When does the drawing lesson start?
+
+[G08](../docs/grammar.md#G08)
+
+### D863 · new
+
+[Mi](elarin.md#L023) [reni](elarin.md#L477) [rumivonmaren.](elarin.md#L2692)  
+1SG · meet · drawing.teacher  
+I meet the drawing teacher.
+
+[G08](../docs/grammar.md#G08)
+
+### D864 · new
+
+[Ira](elarin.md#L081) [vi](elarin.md#L026) [teliun](elarin.md#L517) [komitalanel.](elarin.md#L2693)  
+today · 1PL · start · sewing.lesson  
+Today we start the sewing lesson.
+
+[G08](../docs/grammar.md#G08)
+
+### D865 · new
+
+[Maloshun](elarin.md#L1632) [es](elarin.md#L030) [en](elarin.md#L057) [komitasorna.](elarin.md#L2694)  
+needle · COP · LOC · sewing.box  
+The needle is in the sewing box.
+
+[G08](../docs/grammar.md#G08)
+
+### D866 · new
+
+[Vi](elarin.md#L026) [kela](elarin.md#L090) [en](elarin.md#L057) [komitatorin.](elarin.md#L2695)  
+1PL · work · LOC · sewing.room  
+We work in the sewing room.
+
+[G08](../docs/grammar.md#G08)
+
+### D867 · new
+
+[Nalissorin](elarin.md#L2696) [es](elarin.md#L030) [moveku.](elarin.md#L1077)  
+dance.troupe · COP · famous  
+The dance troupe is famous.
+
+[G08](../docs/grammar.md#G08)
+
+### D868 · new
+
+[Vi](elarin.md#L026) [reni](elarin.md#L477) [en](elarin.md#L057) [nalismera.](elarin.md#L2697)  
+1PL · meet · LOC · dance.floor  
+We meet on the dance floor.
+
+[G08](../docs/grammar.md#G08)
+
+### D869 · new
+
+[Mi](elarin.md#L023) [komita](elarin.md#L1710) [nalisomesh.](elarin.md#L2698)  
+1SG · sew · dance.dress  
+I sew a dance dress.
+
+[G08](../docs/grammar.md#G08)
+
+### D870 · new
+
+[Toma](elarin.md#L106) [nalisnisa.](elarin.md#L2699)  
+take · dance.shoe  
+Take dance shoes.
+
+[G08](../docs/grammar.md#G08)
+
+### D871 · new
+
+[Mi](elarin.md#L023) [ralia](elarin.md#L514) [en](elarin.md#L057) [raliasorin.](elarin.md#L2700)  
+1SG · sing · LOC · choir  
+I sing in the choir.
+
+[G08](../docs/grammar.md#G08)
+
+### D872 · new
+
+[Lai](elarin.md#L074) [kesu](elarin.md#L494) [lirameral.](elarin.md#L2701)  
+please · choose · love.song  
+Please choose a love song.
+
+[G08](../docs/grammar.md#G08)
+
+### D873 · new
+
+[Mureltorin](elarin.md#L2702) [es](elarin.md#L030) [kavel.](elarin.md#L447)  
+music.room · COP · open  
+The music room is open.
+
+[G08](../docs/grammar.md#G08)
+
+### D874 · new
+
+[Tavai](elarin.md#L480) [murelteli.](elarin.md#L2703)  
+bring · music.book  
+Bring the music book.
+
+[G08](../docs/grammar.md#G08)
+
+### D875 · new
+
+[Vi](elarin.md#L026) [sorae](elarin.md#L107) [murelverimu.](elarin.md#L2704)  
+1PL · listen · music.recording  
+We listen to the music recording.
+
+[G08](../docs/grammar.md#G08)
+
+### D876 · new
+
+[Naliarsorin](elarin.md#L2705) [kuthali.](elarin.md#L917)  
+swim.team · practice  
+The swim team practices.
+
+[G08](../docs/grammar.md#G08)
+
+### D877 · new
+
+[Mi](elarin.md#L023) [nali](elarin.md#L120) [ta](elarin.md#L058) [surisorin.](elarin.md#L2706)  
+1SG · belong · ALL · running.club  
+I belong to a running club.
+
+[G08](../docs/grammar.md#G08)
+
+### D878 · new
+
+[Larisorin](elarin.md#L2707) [reni](elarin.md#L477) [nai.](elarin.md#L307)  
+walking.group · meet · here  
+The walking group meets here.
+
+[G08](../docs/grammar.md#G08)
+
+### D879 · new
+
+[Vi](elarin.md#L026) [sakumi](elarin.md#L898) [lokisorin.](elarin.md#L2708)  
+1PL · invite · cycling.club  
+We invite the cycling club.
+
+[G08](../docs/grammar.md#G08)
+
+### D880 · new
+
+[Thakim](elarin.md#L718) [lokituri.](elarin.md#L2709)  
+pack · bicycle.bag  
+Pack the bicycle bag.
+
+[G08](../docs/grammar.md#G08)
+
+### D881 · new
+
+[Kava](elarin.md#L484) [kalenshirova.](elarin.md#L2710)  
+open · beach.umbrella  
+Open the beach umbrella.
+
+[G08](../docs/grammar.md#G08)
+
+### D882 · new
+
+[Vi](elarin.md#L026) [tavai](elarin.md#L480) [tu](elarin.md#L076) [kalennavi.](elarin.md#L2711)  
+1PL · bring · two · beach.chair  
+We bring two beach chairs.
+
+[G08](../docs/grammar.md#G08)
+
+### D883 · new
+
+[Vi](elarin.md#L026) [tavemo](elarin.md#L1706) [nuveshimilu.](elarin.md#L2712)  
+1PL · plant · cherry.tree  
+We plant a cherry tree.
+
+[G08](../docs/grammar.md#G08)
+
+### D884 · new
+
+[Tishula](elarin.md#L1705) [mirokamilu.](elarin.md#L2713)  
+water · peach.tree  
+Water the peach tree.
+
+[G08](../docs/grammar.md#G08)
+
+### D885 · new
+
+[Thakoremmilu](elarin.md#L2714) [es](elarin.md#L030) [kalar.](elarin.md#L431)  
+plum.tree · COP · tall  
+The plum tree is tall.
+
+[G08](../docs/grammar.md#G08)
+
+### D886 · new
+
+[Mi](elarin.md#L023) [shovethi](elarin.md#L1709) [shovianmilu.](elarin.md#L2715)  
+1SG · trim · lemon.tree  
+I trim the lemon tree.
+
+[G08](../docs/grammar.md#G08)
+
+### D887 · new
+
+[Sai](elarin.md#L098) [uthelomilu](elarin.md#L2716) [es](elarin.md#L030) [tanei.](elarin.md#L427)  
+this · olive.tree · COP · old  
+This olive tree is old.
+
+[G08](../docs/grammar.md#G08)
+
+### D888 · new
+
+[Senushan](elarin.md#L1703) [malulonae.](elarin.md#L2717)  
+smell · apple.blossom  
+Smell the apple blossom.
+
+[G08](../docs/grammar.md#G08)
+
+### D889 · new
+
+[Nuveshilonae](elarin.md#L2718) [es](elarin.md#L030) [venai.](elarin.md#L032)  
+cherry.blossom · COP · beautiful  
+The cherry blossoms are beautiful.
+
+[G08](../docs/grammar.md#G08)
+
+### D890 · new
+
+[Mi](elarin.md#L023) [shira](elarin.md#L208) [tavivesi.](elarin.md#L2719)  
+1SG · wash · tea.leaf  
+I wash the tea leaves.
+
+[G08](../docs/grammar.md#G08)
+
+### D891 · new
+
+[Ritusha](elarin.md#L1698) [tu](elarin.md#L076) [rumikolvesi.](elarin.md#L2720)  
+add · two · mint.leaf  
+Add two mint leaves.
+
+[G08](../docs/grammar.md#G08)
+
+### D892 · new
+
+[Vi](elarin.md#L026) [tavemo](elarin.md#L1706) [kashutonluraiar.](elarin.md#L2721)  
+1PL · plant · pumpkin.seed  
+We plant pumpkin seeds.
+
+[G08](../docs/grammar.md#G08)
+
+### D893 · new
+
+[Miraiarlonae](elarin.md#L2722) [es](elarin.md#L030) [selia.](elarin.md#L458)  
+sunflower · COP · yellow  
+The sunflower is yellow.
+
+[G08](../docs/grammar.md#G08)
+
+### D894 · new
+
+[Vi](elarin.md#L026) [vena](elarin.md#L087) [loraenkalia.](elarin.md#L2723)  
+1PL · see · forest.animal  
+We see forest animals.
+
+[G08](../docs/grammar.md#G08)
+
+### D895 · new
+
+[Mira](elarin.md#L053) [rumivon](elarin.md#L918) [navekalia.](elarin.md#L2724)  
+child · draw · marine.animal  
+The child draws a marine animal.
+
+[G08](../docs/grammar.md#G08)
+
+### D896 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [vela](elarin.md#L031) [larkalia?](elarin.md#L2725)  
+Q · 2SG · want · pet  
+Do you want a pet?
+
+[G08](../docs/grammar.md#G08)
+
+### D897 · new
+
+[Linimiau](elarin.md#L2726) [nima.](elarin.md#L091)  
+kitten · sleep  
+The kitten sleeps.
+
+[G08](../docs/grammar.md#G08)
+
+### D898 · new
+
+[Lininaku](elarin.md#L2727) [lani](elarin.md#L478) [mi.](elarin.md#L023)  
+puppy · follow · 1SG  
+The puppy follows me.
+
+[G08](../docs/grammar.md#G08)
+
+### D899 · new
+
+[Ne](elarin.md#L027) [tena](elarin.md#L487) [liniseri.](elarin.md#L2728)  
+NEG · hold · baby.bird  
+Don't hold the baby bird.
+
+[G08](../docs/grammar.md#G08)
+
+### D900 · new
+
+[Kira](elarin.md#L073) [serimeni.](elarin.md#L2729)  
+buy · bird.food  
+Buy bird food.
+
+[G08](../docs/grammar.md#G08)
+
+### D901 · new
+
+[Vi](elarin.md#L026) [vena](elarin.md#L087) [serilona.](elarin.md#L2730)  
+1PL · see · bird.colony  
+We see a bird colony.
+
+[G08](../docs/grammar.md#G08)
+
+### D902 · new
+
+[Mi](elarin.md#L023) [renaer](elarin.md#L488) [serilenaun.](elarin.md#L2731)  
+1SG · find · bird.egg  
+I find a bird egg.
+
+[G08](../docs/grammar.md#G08)
+
+### D903 · new
+
+[Nakulekutam](elarin.md#L2732) [es](elarin.md#L030) [vashone.](elarin.md#L1751)  
+dog.collar · COP · tight  
+The dog collar is tight.
+
+[G08](../docs/grammar.md#G08)
+
+### D904 · new
+
+[Tavai](elarin.md#L480) [nakumevori.](elarin.md#L2733)  
+bring · dog.leash  
+Bring the dog leash.
+
+[G08](../docs/grammar.md#G08)
+
+### D905 · new
+
+[Shira](elarin.md#L208) [miausima.](elarin.md#L2734)  
+wash · cat.bed  
+Wash the cat bed.
+
+[G08](../docs/grammar.md#G08)
+
+### D906 · new
+
+[Rethasi](elarin.md#L1279) [nakusenaer.](elarin.md#L2735)  
+fill · dog.bowl  
+Fill the dog bowl.
+
+[G08](../docs/grammar.md#G08)
+
+### D907 · new
+
+[Vi](elarin.md#L026) [kuma](elarin.md#L272) [sanaitori.](elarin.md#L2736)  
+1PL · cook · lake.fish  
+We cook lake fish.
+
+[G08](../docs/grammar.md#G08)
+
+### D908 · new
+
+[Ritusha](elarin.md#L1698) [navemolu.](elarin.md#L2737)  
+add · sea.salt  
+Add sea salt.
+
+[G08](../docs/grammar.md#G08)
+
+### D909 · new
+
+[Navesaraen](elarin.md#L2738) [es](elarin.md#L030) [mukari.](elarin.md#L756)  
+sea.ice · COP · thin  
+The sea ice is thin.
+
+[G08](../docs/grammar.md#G08)
+
+### D910 · new
+
+[Sanaisaraen](elarin.md#L2739) [es](elarin.md#L030) [kiranai.](elarin.md#L446)  
+lake.ice · COP · dangerous  
+The lake ice is dangerous.
+
+[G08](../docs/grammar.md#G08)
+
+### D911 · new
+
+[Vi](elarin.md#L026) [vena](elarin.md#L087) [teraensunal.](elarin.md#L2740)  
+1PL · see · mountain.snow  
+We see mountain snow.
+
+[G08](../docs/grammar.md#G08)
+
+### D912 · new
+
+[Mi](elarin.md#L023) [tamivo](elarin.md#L913) [tiraensashiron.](elarin.md#L2741)  
+1SG · count · raindrop  
+I count raindrops.
+
+[G08](../docs/grammar.md#G08)
+
+### D913 · new
+
+[Miraunvalai](elarin.md#L2742) [es](elarin.md#L030) [noria.](elarin.md#L460)  
+storm.cloud · COP · black  
+The storm cloud is black.
+
+[G08](../docs/grammar.md#G08)
+
+### D914 · new
+
+[Risothumiraun](elarin.md#L2743) [thilera.](elarin.md#L1571)  
+dust.storm · approach  
+A dust storm approaches.
+
+[G08](../docs/grammar.md#G08)
+
+### D915 · new
+
+[Liriunmiraun](elarin.md#L2744) [ra](elarin.md#L079) [karia](elarin.md#L521) [mariku.](elarin.md#L1006)  
+windstorm · PST · break · fence  
+A windstorm broke the fence.
+
+[G08](../docs/grammar.md#G08)
+
+### D916 · new
+
+[Vi](elarin.md#L026) [narae](elarin.md#L476) [resukimiraun.](elarin.md#L2745)  
+1PL · wait · winter.storm  
+We wait for a winter storm.
+
+[G08](../docs/grammar.md#G08)
+
+### D917 · new
+
+[Mi](elarin.md#L023) [sorae](elarin.md#L107) [lonathutiraen.](elarin.md#L2746)  
+1SG · listen · summer.rain  
+I listen to the summer rain.
+
+[G08](../docs/grammar.md#G08)
+
+### D918 · new
+
+[Arunalomir](elarin.md#L2747) [es](elarin.md#L030) [savir.](elarin.md#L429)  
+morning.shadow · COP · long  
+The morning shadow is long.
+
+[G08](../docs/grammar.md#G08)
+
+### D919 · new
+
+[Sunaltira](elarin.md#L2748) [es](elarin.md#L030) [siraen.](elarin.md#L269)  
+snowmelt · COP · cold  
+The snowmelt is cold.
+
+[G08](../docs/grammar.md#G08)
+
+### D920 · new
+
+[Vi](elarin.md#L026) [sumi](elarin.md#L206) [en](elarin.md#L057) [loraenlomir.](elarin.md#L2749)  
+1PL · rest · LOC · forest.shade  
+We rest in the forest shade.
+
+[G08](../docs/grammar.md#G08)
+
+### D921 · new
+
+[Vi](elarin.md#L026) [vena](elarin.md#L087) [solsorin.](elarin.md#L2750)  
+1PL · see · star.cluster  
+We see a star cluster.
+
+[G08](../docs/grammar.md#G08)
+
+### D922 · new
+
+[Vi](elarin.md#L026) [vena](elarin.md#L087) [lunlomir.](elarin.md#L2751)  
+1PL · see · moon's.shadow  
+We see the moon's shadow.
+
+[G08](../docs/grammar.md#G08)
+
+### D923 · new
+
+[Ka](elarin.md#L040) [sivureakuron](elarin.md#L2752) [es?](elarin.md#L030)  
+where · tram.stop · COP  
+Where is the tram stop?
+
+[G08](../docs/grammar.md#G08)
+
+### D924 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [tu](elarin.md#L076) [sivurelirenai.](elarin.md#L2753)  
+1SG · want · two · tram.ticket  
+I want two tram tickets.
+
+[G08](../docs/grammar.md#G08)
+
+### D925 · new
+
+[Lai](elarin.md#L074) [kiria](elarin.md#L503) [sivuretenai](elarin.md#L2754) [ta](elarin.md#L058) [mi.](elarin.md#L023)  
+please · show · tram.map · ALL · 1SG  
+Please show me the tram map.
+
+[G08](../docs/grammar.md#G08)
+
+### D926 · new
+
+[Si](elarin.md#L048) [ra](elarin.md#L079) [vaira](elarin.md#L119) [sivuretukano.](elarin.md#L2755)  
+3PL · PST · change · tram.route  
+They changed the tram route.
+
+[G08](../docs/grammar.md#G08)
+
+### D927 · new
+
+[Li](elarin.md#L033) [sai](elarin.md#L098) [sivureviloku](elarin.md#L2756) [es](elarin.md#L030) [luvi?](elarin.md#L426)  
+Q · this · tram.timetable · COP · new  
+Is this tram timetable new?
+
+[G08](../docs/grammar.md#G08)
+
+### D928 · new
+
+[Vi](elarin.md#L026) [narae](elarin.md#L476) [en](elarin.md#L057) [nisularelai.](elarin.md#L2757)  
+1PL · wait · LOC · ferry.terminal  
+We're waiting at the ferry terminal.
+
+[G08](../docs/grammar.md#G08)
+
+### D929 · new
+
+[Li](elarin.md#L033) [mi](elarin.md#L023) [mai](elarin.md#L136) [kira](elarin.md#L073) [nisulalirenai](elarin.md#L2758) [nai?](elarin.md#L307)  
+Q · 1SG · can · buy · ferry.ticket · here  
+Can I buy a ferry ticket here?
+
+[G08](../docs/grammar.md#G08)
+
+### D930 · new
+
+[Meka](elarin.md#L140) [nisulakathivo](elarin.md#L2759) [es?](elarin.md#L030)  
+when · ferry.departure · COP  
+When is the ferry departure?
+
+[G08](../docs/grammar.md#G08)
+
+### D931 · new
+
+[Nisulamara](elarin.md#L2760) [es](elarin.md#L030) [melaur?](elarin.md#L541)  
+ferry.fare · COP · how.much  
+How much is the ferry fare?
+
+[G08](../docs/grammar.md#G08)
+
+### D932 · new
+
+[Lai](elarin.md#L074) [vetusi](elarin.md#L705) [nisulakoshem](elarin.md#L2761) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+please · confirm · ferry.booking · GEN · 1SG  
+Please confirm my ferry booking.
+
+[G08](../docs/grammar.md#G08)
+
+### D933 · new
+
+[Mi](elarin.md#L023) [tor](elarin.md#L137) [rumekil](elarin.md#L704) [kavurukoshem.](elarin.md#L2762)  
+1SG · have.to · cancel · flight.reservation  
+I have to cancel the flight reservation.
+
+[G08](../docs/grammar.md#G08)
+
+### D934 · new
+
+[Vi](elarin.md#L026) [ne](elarin.md#L027) [mothuse](elarin.md#L1725) [kavuruoshan.](elarin.md#L2763)  
+1PL · NEG · expect · flight.delay  
+We don't expect a flight delay.
+
+[G08](../docs/grammar.md#G08)
+
+### D935 · new
+
+[Kavurulokesh](elarin.md#L2764) [es](elarin.md#L030) [veshira.](elarin.md#L749)  
+airplane.seat · COP · comfortable  
+The airplane seat is comfortable.
+
+[G08](../docs/grammar.md#G08)
+
+### D936 · new
+
+[Lai](elarin.md#L074) [shoven](elarin.md#L703) [varinkustel.](elarin.md#L2765)  
+please · reserve · airport.taxi  
+Please book an airport taxi.
+
+[G08](../docs/grammar.md#G08)
+
+### D937 · new
+
+[Li](elarin.md#L033) [varinishanu](elarin.md#L2766) [es](elarin.md#L030) [senaun?](elarin.md#L441)  
+Q · airport.parking.lot · COP · full  
+Is the airport parking lot full?
+
+[G08](../docs/grammar.md#G08)
+
+### D938 · new
+
+[Kai](elarin.md#L128) [mi](elarin.md#L023) [tor](elarin.md#L137) [kirael](elarin.md#L495) [kovenalisheval?](elarin.md#L2767)  
+why · 1SG · must · pay · baggage.fee  
+Why must I pay a baggage fee?
+
+[G08](../docs/grammar.md#G08)
+
+### D939 · new
+
+[Si](elarin.md#L048) [ra](elarin.md#L079) [rilokan](elarin.md#L912) [kovenateramu.](elarin.md#L2768)  
+3PL · PST · check · baggage.size  
+They checked the baggage size.
+
+[G08](../docs/grammar.md#G08)
+
+### D940 · new
+
+[Vi](elarin.md#L026) [reni](elarin.md#L477) [en](elarin.md#L057) [kovenashiveso.](elarin.md#L2769)  
+1PL · meet · LOC · baggage.counter  
+We'll meet at the baggage counter.
+
+[G08](../docs/grammar.md#G08)
+
+### D941 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [vela](elarin.md#L031) [kovenamuvesho?](elarin.md#L2770)  
+Q · 2SG · want · baggage.insurance  
+Do you want baggage insurance?
+
+[G08](../docs/grammar.md#G08)
+
+### D942 · new
+
+[Lai](elarin.md#L074) [rilokan](elarin.md#L912) [mishokunlerai.](elarin.md#L2771)  
+please · check · passenger.list  
+Please check the passenger list.
+
+[G08](../docs/grammar.md#G08)
+
+### D943 · new
+
+[Li](elarin.md#L033) [lokeshkoshem](elarin.md#L2772) [es](elarin.md#L030) [votishe?](elarin.md#L1737)  
+Q · seat.reservation · COP · necessary  
+Is a seat reservation necessary?
+
+[G08](../docs/grammar.md#G08)
+
+### D944 · new
+
+[Tavinrathelu](elarin.md#L2773) [ra](elarin.md#L079) [tariar](elarin.md#L479) [tavin.](elarin.md#L287)  
+train.driver · PST · stop · train  
+The train driver stopped the train.
+
+[G08](../docs/grammar.md#G08)
+
+### D945 · new
+
+[Kiria](elarin.md#L503) [tavintukano](elarin.md#L2774) [en](elarin.md#L057) [tenai.](elarin.md#L298)  
+show · train.route · LOC · map  
+Show the train route on the map.
+
+[G08](../docs/grammar.md#G08)
+
+### D946 · new
+
+[Lai](elarin.md#L074) [vetusi](elarin.md#L705) [tavinrakuni.](elarin.md#L2775)  
+please · confirm · train.arrival  
+Please confirm the train arrival.
+
+[G08](../docs/grammar.md#G08)
+
+### D947 · new
+
+[Li](elarin.md#L033) [sai](elarin.md#L098) [tavinlokesh](elarin.md#L2776) [es](elarin.md#L030) [kuniva?](elarin.md#L733)  
+Q · this · train.seat · COP · available  
+Is this train seat available?
+
+[G08](../docs/grammar.md#G08)
+
+### D948 · new
+
+[Tavin](elarin.md#L287) [nu](elarin.md#L134) [thilera](elarin.md#L1571) [shumerimnurin.](elarin.md#L2777)  
+train · PROG · approach · railway.bridge  
+The train is approaching the railway bridge.
+
+[G08](../docs/grammar.md#G08)
+
+### D949 · new
+
+[Shomaithunel](elarin.md#L2778) [es](elarin.md#L030) [savir.](elarin.md#L429)  
+subway.tunnel · COP · long  
+The subway tunnel is long.
+
+[G08](../docs/grammar.md#G08)
+
+### D950 · new
+
+[Ka](elarin.md#L040) [shomaiventuro](elarin.md#L2779) [es?](elarin.md#L030)  
+where · subway.platform · COP  
+Where is the subway platform?
+
+[G08](../docs/grammar.md#G08)
+
+### D951 · new
+
+[Li](elarin.md#L033) [shomaisemuno](elarin.md#L2780) [es](elarin.md#L030) [terukal?](elarin.md#L734)  
+Q · subway.transfer · COP · free  
+Is the subway transfer free?
+
+[G08](../docs/grammar.md#G08)
+
+### D952 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [kirael](elarin.md#L495) [shomaimara.](elarin.md#L2781)  
+1SG · PST · pay · subway.fare  
+I paid the subway fare.
+
+[G08](../docs/grammar.md#G08)
+
+### D953 · new
+
+[Vi](elarin.md#L026) [venael](elarin.md#L493) [ena](elarin.md#L075) [nokasemuno.](elarin.md#L2782)  
+1PL · need · one · bus.transfer  
+We need one bus transfer.
+
+[G08](../docs/grammar.md#G08)
+
+### D954 · new
+
+[Kai](elarin.md#L128) [nokaoshan](elarin.md#L2783) [es](elarin.md#L030) [savir?](elarin.md#L429)  
+why · bus.delay · COP · long  
+Why is the bus delay long?
+
+[G08](../docs/grammar.md#G08)
+
+### D955 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [mai](elarin.md#L136) [renaer](elarin.md#L488) [nokatenai.](elarin.md#L2784)  
+1SG · NEG · can · find · bus.network.map  
+I can't find the bus network map.
+
+[G08](../docs/grammar.md#G08) [G20](../docs/grammar.md#G20)
+
+### D956 · new
+
+[Nokalokesh](elarin.md#L2785) [es](elarin.md#L030) [sairun.](elarin.md#L444)  
+bus.seat · COP · dirty  
+The bus seat is dirty.
+
+[G08](../docs/grammar.md#G08)
+
+### D957 · new
+
+[Lai](elarin.md#L074) [kava](elarin.md#L484) [nokashithokul.](elarin.md#L2786)  
+please · open · bus.ramp  
+Please open the bus ramp.
+
+[G08](../docs/grammar.md#G08)
+
+### D958 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [sorael](elarin.md#L489) [selar](elarin.md#L223) [na](elarin.md#L044) [lokisokethu.](elarin.md#L2787)  
+1SG · PST · lose · key · GEN · bicycle.lock  
+I lost the key to the bicycle lock.
+
+[G08](../docs/grammar.md#G08) [G15](../docs/grammar.md#G15)
+
+### D959 · new
+
+[Lai](elarin.md#L074) [kenoshi](elarin.md#L1581) [lokisisheko.](elarin.md#L2788)  
+please · ring · bicycle.bell  
+Please ring the bicycle bell.
+
+[G08](../docs/grammar.md#G08)
+
+### D960 · new
+
+[Lokimuvela](elarin.md#L2789) [es](elarin.md#L030) [lunasen.](elarin.md#L1750)  
+bicycle.chain · COP · loose  
+The bicycle chain is loose.
+
+[G08](../docs/grammar.md#G08)
+
+### D961 · new
+
+[Li](elarin.md#L033) [mi](elarin.md#L023) [mai](elarin.md#L136) [kushei](elarin.md#L708) [lokirasushom](elarin.md#L2790) [na](elarin.md#L044) [ti?](elarin.md#L024)  
+Q · 1SG · can · borrow · bicycle.pump · GEN · 2SG  
+May I borrow your bicycle pump?
+
+[G08](../docs/grammar.md#G08)
+
+### D962 · new
+
+[Ne](elarin.md#L027) [letuso](elarin.md#L1561) [veri](elarin.md#L289) [en](elarin.md#L057) [lokilurakon.](elarin.md#L2791)  
+NEG · park · car · LOC · bike.lane  
+Don't park the car in the bike lane.
+
+[G08](../docs/grammar.md#G08)
+
+### D963 · new
+
+[Vi](elarin.md#L026) [tor](elarin.md#L137) [sothushi](elarin.md#L1362) [veritevuko.](elarin.md#L2792)  
+1PL · have.to · replace · car.battery  
+We have to replace the car battery.
+
+[G08](../docs/grammar.md#G08)
+
+### D964 · new
+
+[Mi](elarin.md#L023) [savia](elarin.md#L490) [verinuvaki.](elarin.md#L2793)  
+1SG · search.for · car.mechanic  
+I'm looking for a car mechanic.
+
+[G08](../docs/grammar.md#G08)
+
+### D965 · new
+
+[Mi](elarin.md#L023) [tor](elarin.md#L137) [lethuko](elarin.md#L1456) [verimuvesho](elarin.md#L2794) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+1SG · must · renew · car.insurance · GEN · 1SG  
+I need to renew my car insurance.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D966 · new
+
+[Verishenoru](elarin.md#L2795) [es](elarin.md#L030) [kimutha.](elarin.md#L1749)  
+car.tire · COP · damaged  
+The car tire is damaged.
+
+[G08](../docs/grammar.md#G08)
+
+### D967 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [laviun](elarin.md#L504) [veriluthivol?](elarin.md#L2796)  
+Q · 2SG · hear · car.alarm  
+Can you hear the car alarm?
+
+[G08](../docs/grammar.md#G08)
+
+### D968 · new
+
+[Lai](elarin.md#L074) [navael](elarin.md#L485) [verilenaer.](elarin.md#L2797)  
+please · close · car.door  
+Please shut the car door.
+
+[G08](../docs/grammar.md#G08)
+
+### D969 · new
+
+[Ka](elarin.md#L040) [mi](elarin.md#L023) [kirael](elarin.md#L495) [ishanulisheval?](elarin.md#L2798)  
+where · 1SG · pay · parking.fee  
+Where do I pay the parking fee?
+
+[G08](../docs/grammar.md#G08)
+
+### D970 · new
+
+[Ishanusanire](elarin.md#L2799) [na](elarin.md#L044) [mi](elarin.md#L023) [es](elarin.md#L030) [thatuvo.](elarin.md#L1741)  
+parking.permit · GEN · 1SG · COP · expired  
+My parking permit has expired.
+
+[G08](../docs/grammar.md#G08)
+
+### D971 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [liria](elarin.md#L482) [ishanuruthaki.](elarin.md#L2800)  
+1SG · PST · receive · parking.fine  
+I received a parking fine.
+
+[G08](../docs/grammar.md#G08)
+
+### D972 · new
+
+[Vi](elarin.md#L026) [ra](elarin.md#L079) [vena](elarin.md#L087) [mavotishiluthe](elarin.md#L2801) [en](elarin.md#L057) [luskai.](elarin.md#L558)  
+1PL · PST · see · traffic.accident · LOC · intersection  
+We saw a traffic accident at the intersection.
+
+[G08](../docs/grammar.md#G08)
+
+### D973 · new
+
+[Si](elarin.md#L048) [ra](elarin.md#L079) [voseku](elarin.md#L1717) [ustarishunori](elarin.md#L2802) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+3PL · PST · reject · visa.application · GEN · 1SG  
+They rejected my visa application.
+
+[G08](../docs/grammar.md#G08)
+
+### D974 · new
+
+[Li](elarin.md#L033) [ustarilisheval](elarin.md#L2803) [es](elarin.md#L030) [linal?](elarin.md#L463)  
+Q · visa.fee · COP · expensive  
+Is the visa fee high?
+
+[G08](../docs/grammar.md#G08)
+
+### D975 · new
+
+[Meka](elarin.md#L140) [ustarisoral](elarin.md#L2804) [es](elarin.md#L030) [kavel?](elarin.md#L447)  
+when · visa.office · COP · open  
+When is the visa office open?
+
+[G08](../docs/grammar.md#G08)
+
+### D976 · new
+
+[Lai](elarin.md#L074) [silia](elarin.md#L526) [ustariliriel](elarin.md#L2805) [nai.](elarin.md#L307)  
+please · write.down · visa.number · here  
+Please write down the visa number here.
+
+[G08](../docs/grammar.md#G08)
+
+### D977 · new
+
+[Namuroshunori](elarin.md#L2806) [rovatu](elarin.md#L1718) [kemoro](elarin.md#L684) [luvi.](elarin.md#L426)  
+passport.application · require · photo · new  
+The passport application requires a new photo.
+
+[G08](../docs/grammar.md#G08)
+
+### D978 · new
+
+[Lai](elarin.md#L074) [suriar](elarin.md#L481) [namurothemason](elarin.md#L2807) [ta](elarin.md#L058) [naviru.](elarin.md#L1521)  
+please · send · passport.copy · ALL · embassy  
+Please send a passport copy to the embassy.
+
+[G08](../docs/grammar.md#G08)
+
+### D979 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [thelatin](elarin.md#L1460) [namuroshalon](elarin.md#L2808) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+1SG · want · reschedule · passport.appointment · GEN · 1SG  
+I want to reschedule my passport appointment.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D980 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [mesir](elarin.md#L507) [navirulivar?](elarin.md#L2809)  
+Q · 2SG · remember · embassy.address  
+Do you remember the embassy address?
+
+[G08](../docs/grammar.md#G08)
+
+### D981 · new
+
+[Navirunutholi](elarin.md#L2810) [ra](elarin.md#L079) [rilokan](elarin.md#L912) [namuro.](elarin.md#L562)  
+embassy.guard · PST · check · passport  
+The embassy guard checked the passport.
+
+[G08](../docs/grammar.md#G08)
+
+### D982 · new
+
+[Vai](elarin.md#L139) [vunishe](elarin.md#L1716) [sanireshunori?](elarin.md#L2811)  
+who · approve · permit.application  
+Who approves the permit application?
+
+[G08](../docs/grammar.md#G08)
+
+### D983 · new
+
+[Eran](elarin.md#L082) [mi](elarin.md#L023) [ra](elarin.md#L079) [kirael](elarin.md#L495) [sanirelisheval.](elarin.md#L2812)  
+yesterday · 1SG · PST · pay · permit.fee  
+I paid the permit fee yesterday.
+
+[G08](../docs/grammar.md#G08)
+
+### D984 · new
+
+[Lai](elarin.md#L074) [rethasi](elarin.md#L1279) [shunorivasinol.](elarin.md#L2813)  
+please · fill · application.form  
+Please fill out the application form.
+
+[G08](../docs/grammar.md#G08)
+
+### D985 · new
+
+[Shunorilasirun](elarin.md#L2814) [es](elarin.md#L030) [lunae.](elarin.md#L083)  
+application.deadline · COP · tomorrow  
+The application deadline is tomorrow.
+
+[G08](../docs/grammar.md#G08)
+
+### D986 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [mai](elarin.md#L136) [renaer](elarin.md#L488) [shunorivusholem.](elarin.md#L2815)  
+1SG · NEG · can · find · application.reference.number  
+I can't find the application reference number.
+
+[G08](../docs/grammar.md#G08) [G20](../docs/grammar.md#G20)
+
+### D987 · new
+
+[Li](elarin.md#L033) [mi](elarin.md#L023) [mai](elarin.md#L136) [toma](elarin.md#L106) [lunavovasinol?](elarin.md#L2816)  
+Q · 1SG · can · take · complaint.form  
+May I take a complaint form?
+
+[G08](../docs/grammar.md#G08)
+
+### D988 · new
+
+[Ka](elarin.md#L040) [lunavoshiveso](elarin.md#L2817) [es?](elarin.md#L030)  
+where · complaints.desk · COP  
+Where is the complaints desk?
+
+[G08](../docs/grammar.md#G08)
+
+### D989 · new
+
+[Lai](elarin.md#L074) [okirun](elarin.md#L706) [thorekvasinol.](elarin.md#L2818)  
+please · sign · tax.form  
+Please sign the tax form.
+
+[G08](../docs/grammar.md#G08)
+
+### D990 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [venael](elarin.md#L493) [thorekliriel](elarin.md#L2819) [na](elarin.md#L044) [mi?](elarin.md#L023)  
+Q · 2SG · need · tax.identification.number · GEN · 1SG  
+Do you need my tax identification number?
+
+[G08](../docs/grammar.md#G08)
+
+### D991 · new
+
+[Meka](elarin.md#L140) [mi](elarin.md#L023) [lu](elarin.md#L080) [liria](elarin.md#L482) [thoreklutevin?](elarin.md#L2820)  
+when · 1SG · FUT · receive · tax.refund  
+When will I receive the tax refund?
+
+[G08](../docs/grammar.md#G08)
+
+### D992 · new
+
+[Vi](elarin.md#L026) [tor](elarin.md#L137) [mesir](elarin.md#L507) [thoreklasirun.](elarin.md#L2821)  
+1PL · must · remember · tax.deadline  
+We must remember the tax deadline.
+
+[G08](../docs/grammar.md#G08)
+
+### D993 · new
+
+[Lai](elarin.md#L074) [rilokan](elarin.md#L912) [thorekmotiven](elarin.md#L2822) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+please · check · tax.record · GEN · 1SG  
+Please check my tax record.
+
+[G08](../docs/grammar.md#G08)
+
+### D994 · new
+
+[Si](elarin.md#L048) [rovatu](elarin.md#L1718) [livarkuriton.](elarin.md#L2823)  
+3PL · require · proof.of.address  
+They require proof of address.
+
+[G08](../docs/grammar.md#G08)
+
+### D995 · new
+
+[Kiria](elarin.md#L503) [rushelimkuriton](elarin.md#L2824) [ta](elarin.md#L058) [mathoshu.](elarin.md#L1486)  
+show · proof.of.payment · ALL · clerk  
+Show proof of payment to the clerk.
+
+[G08](../docs/grammar.md#G08)
+
+### D996 · new
+
+[Ranilonukito](elarin.md#L2825) [es](elarin.md#L030) [nishuman.](elarin.md#L1739)  
+electricity.bill · COP · overdue  
+The electricity bill is overdue.
+
+[G08](../docs/grammar.md#G08)
+
+### D997 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [tei](elarin.md#L135) [liria](elarin.md#L482) [thakeronukito.](elarin.md#L2826)  
+1SG · NEG · COMP · receive · gas.bill  
+I haven't received the gas bill.
+
+[G08](../docs/grammar.md#G08) [G20](../docs/grammar.md#G20)
+
+### D998 · new
+
+[Tirarasushom](elarin.md#L2827) [es](elarin.md#L030) [shurim.](elarin.md#L735)  
+water.pump · COP · broken  
+The water pump is broken.
+
+[G08](../docs/grammar.md#G08)
+
+### D999 · new
+
+[Tiramakure](elarin.md#L2828) [nu](elarin.md#L134) [vithuko.](elarin.md#L1375)  
+water.pipe · PROG · leak  
+The water pipe is leaking.
+
+[G08](../docs/grammar.md#G08)
+
+### D1000 · new
+
+[Tava](elarin.md#L072) [tevuko](elarin.md#L679) [ta](elarin.md#L058) [mathoshu](elarin.md#L1486) [en](elarin.md#L057) [sorekushiveso.](elarin.md#L2829)  
+give · battery · ALL · clerk · LOC · recycling.counter  
+Give the battery to the clerk at the recycling counter.
+
+[G08](../docs/grammar.md#G08)
+
+### D1001 · new
+
+[Meka](elarin.md#L140) [sorekuvokita](elarin.md#L2830) [salia?](elarin.md#L475)  
+when · recycling.truck · arrive  
+When does the recycling truck arrive?
+
+[G08](../docs/grammar.md#G08)
+
+### D1002 · new
+
+[Vi](elarin.md#L026) [ra](elarin.md#L079) [laviun](elarin.md#L504) [sairluthivol.](elarin.md#L2831)  
+1PL · PST · hear · fire.alarm  
+We heard the fire alarm.
+
+[G08](../docs/grammar.md#G08)
+
+### D1003 · new
+
+[Sairvokita](elarin.md#L2832) [nu](elarin.md#L134) [thilera](elarin.md#L1571) [nurin.](elarin.md#L279)  
+fire.engine · PROG · approach · bridge  
+The fire engine is approaching the bridge.
+
+[G08](../docs/grammar.md#G08)
+
+### D1004 · new
+
+[Vi](elarin.md#L026) [rinomu](elarin.md#L1574) [en](elarin.md#L057) [surenallareso.](elarin.md#L2833)  
+1PL · stay.overnight · LOC · emergency.shelter  
+We're staying overnight at the emergency shelter.
+
+[G08](../docs/grammar.md#G08)
+
+### D1005 · new
+
+[Li](elarin.md#L033) [surenaltilesha](elarin.md#L2834) [es](elarin.md#L030) [kuniva](elarin.md#L733) [nai?](elarin.md#L307)  
+Q · emergency.service · COP · available · here  
+Is emergency service available here?
+
+[G08](../docs/grammar.md#G08)
+
+### D1006 · new
+
+[Shulonaveri](elarin.md#L2835) [es](elarin.md#L030) [serael](elarin.md#L315) [lar.](elarin.md#L056)  
+police.car · COP · in.front.of · house  
+The police car is in front of the house.
+
+[G08](../docs/grammar.md#G08)
+
+### D1007 · new
+
+[Mi](elarin.md#L023) [venael](elarin.md#L493) [themason](elarin.md#L1469) [na](elarin.md#L044) [shulonakinova.](elarin.md#L2836)  
+1SG · need · copy · GEN · police.report  
+I need a copy of the police report.
+
+[G08](../docs/grammar.md#G08)
+
+### D1008 · new
+
+[Lai](elarin.md#L074) [tava](elarin.md#L072) [lavan](elarin.md#L407) [ta](elarin.md#L058) [vinotumathoshu.](elarin.md#L2837)  
+please · give · document · ALL · court.clerk  
+Please give the document to the court clerk.
+
+[G08](../docs/grammar.md#G08)
+
+### D1009 · new
+
+[Vi](elarin.md#L026) [venael](elarin.md#L493) [vinotulethuna.](elarin.md#L2838)  
+1PL · need · court.interpreter  
+We need a court interpreter.
+
+[G08](../docs/grammar.md#G08)
+
+### D1010 · new
+
+[Vathusheshiveso](elarin.md#L2839) [es](elarin.md#L030) [navir.](elarin.md#L448)  
+post.office.counter · COP · closed  
+The post office counter is closed.
+
+[G08](../docs/grammar.md#G08)
+
+### D1011 · new
+
+[Ira](elarin.md#L081) [vathushenulasho](elarin.md#L2840) [es](elarin.md#L030) [savir.](elarin.md#L429)  
+today · post.office.queue · COP · long  
+Today the post office queue is long.
+
+[G08](../docs/grammar.md#G08)
+
+### D1012 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [kava](elarin.md#L484) [rimasorna.](elarin.md#L2841)  
+1SG · PST · open · mailbox  
+I opened the mailbox.
+
+[G08](../docs/grammar.md#G08)
+
+### D1013 · new
+
+[Lai](elarin.md#L074) [suvan](elarin.md#L547) [shosunilliriel](elarin.md#L2842) [lesu.](elarin.md#L551)  
+please · repeat · parcel.number · slowly  
+Please repeat the parcel number slowly.
+
+[G08](../docs/grammar.md#G08)
+
+### D1014 · new
+
+[Li](elarin.md#L033) [nokalinlivar](elarin.md#L2843) [es](elarin.md#L030) [terin?](elarin.md#L453)  
+Q · delivery.address · COP · correct  
+Is the delivery address correct?
+
+[G08](../docs/grammar.md#G08)
+
+### D1015 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [liria](elarin.md#L482) [nokalinvitoman.](elarin.md#L2844)  
+1SG · PST · receive · delivery.notification  
+I received a delivery notification.
+
+[G08](../docs/grammar.md#G08)
+
+### D1016 · new
+
+[Li](elarin.md#L033) [mi](elarin.md#L023) [mai](elarin.md#L136) [vaira](elarin.md#L119) [nokalinvelir?](elarin.md#L2845)  
+Q · 1SG · can · change · delivery.date  
+Can I change the delivery date?
+
+[G08](../docs/grammar.md#G08)
+
+### D1017 · new
+
+[Munekosoral](elarin.md#L2846) [es](elarin.md#L030) [kaviun](elarin.md#L316) [varoku.](elarin.md#L574)  
+library.office · COP · beside · entrance  
+The library office is beside the entrance.
+
+[G08](../docs/grammar.md#G08)
+
+### D1018 · new
+
+[Ka](elarin.md#L040) [mi](elarin.md#L023) [kirael](elarin.md#L495) [munekoruthaki?](elarin.md#L2847)  
+where · 1SG · pay · library.fine  
+Where do I pay the library fine?
+
+[G08](../docs/grammar.md#G08)
+
+### D1019 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [lethuko](elarin.md#L1456) [munekorelithon](elarin.md#L2848) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+1SG · want · renew · library.membership · GEN · 1SG  
+I want to renew my library membership.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D1020 · new
+
+[Lai](elarin.md#L074) [rilokan](elarin.md#L912) [munekoviloku.](elarin.md#L2849)  
+please · check · library.schedule  
+Please check the library schedule.
+
+[G08](../docs/grammar.md#G08)
+
+### D1021 · new
+
+[Lunae](elarin.md#L083) [vi](elarin.md#L026) [tala](elarin.md#L028) [ta](elarin.md#L058) [resuthotinal.](elarin.md#L2850)  
+tomorrow · 1PL · go · ALL · town.hall.meeting  
+Tomorrow we're going to the town hall meeting.
+
+[G08](../docs/grammar.md#G08)
+
+### D1022 · new
+
+[Metuthatenai](elarin.md#L2851) [kiria](elarin.md#L503) [thuseran.](elarin.md#L1529)  
+neighborhood.map · show · square  
+The neighborhood map shows the square.
+
+[G08](../docs/grammar.md#G08)
+
+### D1023 · new
+
+[Seraisuvathi](elarin.md#L2852) [ra](elarin.md#L079) [tava](elarin.md#L072) [reshanu](elarin.md#L697) [ta](elarin.md#L058) [mi.](elarin.md#L023)  
+shop.cashier · PST · give · receipt · ALL · 1SG  
+The shop cashier gave me a receipt.
+
+[G08](../docs/grammar.md#G08)
+
+### D1024 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [reni](elarin.md#L477) [seraithunorem.](elarin.md#L2853)  
+1SG · want · meet · shop.owner  
+I want to meet the shop owner.
+
+[G08](../docs/grammar.md#G08)
+
+### D1025 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [tavael](elarin.md#L519) [seraikarel?](elarin.md#L2854)  
+Q · 2SG · use · store.card  
+Do you use a store card?
+
+[G08](../docs/grammar.md#G08)
+
+### D1026 · new
+
+[Li](elarin.md#L033) [ira](elarin.md#L081) [seraivaskul](elarin.md#L2855) [es](elarin.md#L030) [nuvashim?](elarin.md#L1740)  
+Q · today · store.discount · COP · valid  
+Is the store discount valid today?
+
+[G08](../docs/grammar.md#G08)
+
+### D1027 · new
+
+[Vi](elarin.md#L026) [tor](elarin.md#L137) [tamivo](elarin.md#L913) [serainashuto.](elarin.md#L2856)  
+1PL · have.to · count · store.inventory  
+We have to count the store inventory.
+
+[G08](../docs/grammar.md#G08)
+
+### D1028 · new
+
+[Lai](elarin.md#L074) [silaen](elarin.md#L502) [seraishirotu.](elarin.md#L2857)  
+please · explain · store.policy  
+Please explain the store policy.
+
+[G08](../docs/grammar.md#G08)
+
+### D1029 · new
+
+[Serainutholi](elarin.md#L2858) [ra](elarin.md#L079) [renaer](elarin.md#L488) [turi.](elarin.md#L224)  
+store.guard · PST · find · bag  
+The store guard found the bag.
+
+[G08](../docs/grammar.md#G08)
+
+### D1030 · new
+
+[Seraisovika](elarin.md#L2859) [es](elarin.md#L030) [nilun.](elarin.md#L442)  
+store.shelf · COP · empty  
+The store shelf is empty.
+
+[G08](../docs/grammar.md#G08)
+
+### D1031 · new
+
+[Serailerai](elarin.md#L2860) [es](elarin.md#L030) [en](elarin.md#L057) [varoku.](elarin.md#L574)  
+store.directory · COP · LOC · entrance  
+The store directory is at the entrance.
+
+[G08](../docs/grammar.md#G08)
+
+### D1032 · new
+
+[Mutivanulasho](elarin.md#L2861) [es](elarin.md#L030) [litarun.](elarin.md#L430)  
+checkout.line · COP · short  
+The checkout line is short.
+
+[G08](../docs/grammar.md#G08)
+
+### D1033 · new
+
+[Runamitithuva](elarin.md#L2862) [es](elarin.md#L030) [senaun.](elarin.md#L441)  
+supermarket.cart · COP · full  
+The supermarket cart is full.
+
+[G08](../docs/grammar.md#G08)
+
+### D1034 · new
+
+[Runamikumalo](elarin.md#L2863) [es](elarin.md#L030) [lunoki.](elarin.md#L758)  
+supermarket.aisle · COP · narrow  
+The supermarket aisle is narrow.
+
+[G08](../docs/grammar.md#G08)
+
+### D1035 · new
+
+[Vi](elarin.md#L026) [reni](elarin.md#L477) [en](elarin.md#L057) [runamimutiva.](elarin.md#L2864)  
+1PL · meet · LOC · supermarket.checkout  
+Let's meet at the supermarket checkout.
+
+[G08](../docs/grammar.md#G08)
+
+### D1036 · new
+
+[Ka](elarin.md#L040) [mi](elarin.md#L023) [mai](elarin.md#L136) [renaer](elarin.md#L488) [lotametenai?](elarin.md#L2865)  
+where · 1SG · can · find · mall.directory.map  
+Where can I find a mall directory map?
+
+[G08](../docs/grammar.md#G08)
+
+### D1037 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [letuso](elarin.md#L1561) [veri](elarin.md#L289) [en](elarin.md#L057) [lotameishanu.](elarin.md#L2866)  
+1SG · PST · park · car · LOC · mall.parking.lot  
+I parked the car in the mall parking lot.
+
+[G08](../docs/grammar.md#G08)
+
+### D1038 · new
+
+[Ka](elarin.md#L040) [narokuntilesha](elarin.md#L2867) [es?](elarin.md#L030)  
+where · customer.service · COP  
+Where is customer service?
+
+[G08](../docs/grammar.md#G08)
+
+### D1039 · new
+
+[Vesaku](elarin.md#L935) [nu](elarin.md#L134) [lena](elarin.md#L088) [narokunlunavo.](elarin.md#L2868)  
+manager · PROG · read · customer.complaint  
+The manager is reading a customer complaint.
+
+[G08](../docs/grammar.md#G08)
+
+### D1040 · new
+
+[Lai](elarin.md#L074) [rinia](elarin.md#L500) [narokunliriel](elarin.md#L2869) [na](elarin.md#L044) [ti.](elarin.md#L024)  
+please · say · customer.number · GEN · 2SG  
+Please say your customer number.
+
+[G08](../docs/grammar.md#G08)
+
+### D1041 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [sena](elarin.md#L038) [veratinshirotu?](elarin.md#L2870)  
+Q · 2SG · know · exchange.policy  
+Do you know the exchange policy?
+
+[G08](../docs/grammar.md#G08)
+
+### D1042 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [lena](elarin.md#L088) [lutevinshirotu.](elarin.md#L2871)  
+1SG · PST · read · refund.policy  
+I read the refund policy.
+
+[G08](../docs/grammar.md#G08)
+
+### D1043 · new
+
+[Si](elarin.md#L048) [ra](elarin.md#L079) [vunishe](elarin.md#L1716) [lutevinsevamo](elarin.md#L2872) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+3PL · PST · approve · refund.request · GEN · 1SG  
+They approved my refund request.
+
+[G08](../docs/grammar.md#G08)
+
+### D1044 · new
+
+[Lutevinsheramo](elarin.md#L2873) [es](elarin.md#L030) [melaur?](elarin.md#L541)  
+refund.amount · COP · how.much  
+How much is the refund?
+
+[G08](../docs/grammar.md#G08)
+
+### D1045 · new
+
+[Lai](elarin.md#L074) [tavai](elarin.md#L480) [nemoralthumosham.](elarin.md#L2874)  
+please · bring · warranty.certificate  
+Please bring the warranty certificate.
+
+[G08](../docs/grammar.md#G08)
+
+### D1046 · new
+
+[Lai](elarin.md#L074) [lerano](elarin.md#L1734) [sai](elarin.md#L098) [nemoralthomuni.](elarin.md#L2875)  
+please · clarify · this · warranty.term  
+Please clarify this warranty term.
+
+[G08](../docs/grammar.md#G08)
+
+### D1047 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [mesir](elarin.md#L507) [somenamliriel.](elarin.md#L2876)  
+1SG · NEG · remember · order.number  
+I don't remember the order number.
+
+[G08](../docs/grammar.md#G08)
+
+### D1048 · new
+
+[Lai](elarin.md#L074) [rethasi](elarin.md#L1279) [somenamvasinol.](elarin.md#L2877)  
+please · fill · order.form  
+Please fill out the order form.
+
+[G08](../docs/grammar.md#G08)
+
+### D1049 · new
+
+[Sai](elarin.md#L098) [somenamlatesin](elarin.md#L2878) [es](elarin.md#L030) [vurin.](elarin.md#L454)  
+this · order.detail · COP · wrong  
+This order detail is wrong.
+
+[G08](../docs/grammar.md#G08)
+
+### D1050 · new
+
+[Li](elarin.md#L033) [nokalinlisheval](elarin.md#L2879) [es](elarin.md#L030) [nuiar?](elarin.md#L538)  
+Q · delivery.fee · COP · same  
+Is the delivery fee the same?
+
+[G08](../docs/grammar.md#G08)
+
+### D1051 · new
+
+[Nokalinserathul](elarin.md#L2880) [es](elarin.md#L030) [en](elarin.md#L057) [siran.](elarin.md#L278)  
+delivery.van · COP · LOC · street  
+The delivery van is in the street.
+
+[G08](../docs/grammar.md#G08)
+
+### D1052 · new
+
+[Nokalinrathelu](elarin.md#L2881) [ra](elarin.md#L079) [vinathum.](elarin.md#L1580)  
+delivery.driver · PST · knock  
+The delivery driver knocked.
+
+[G08](../docs/grammar.md#G08)
+
+### D1053 · new
+
+[Lai](elarin.md#L074) [lena](elarin.md#L088) [ruthasolthosashe.](elarin.md#L2882)  
+please · read · product.label  
+Please read the product label.
+
+[G08](../docs/grammar.md#G08)
+
+### D1054 · new
+
+[Li](elarin.md#L033) [ruthasolrimavol](elarin.md#L2883) [es](elarin.md#L030) [terukal?](elarin.md#L734)  
+Q · product.sample · COP · free  
+Is the product sample free?
+
+[G08](../docs/grammar.md#G08)
+
+### D1055 · new
+
+[Mi](elarin.md#L023) [nu](elarin.md#L134) [savia](elarin.md#L490) [ruthasolliriel.](elarin.md#L2884)  
+1SG · PROG · search.for · product.number  
+I'm looking for the product number.
+
+[G08](../docs/grammar.md#G08)
+
+### D1056 · new
+
+[Lai](elarin.md#L074) [suriar](elarin.md#L481) [ruthasollerai](elarin.md#L2885) [ta](elarin.md#L058) [mi.](elarin.md#L023)  
+please · send · product.catalog · ALL · 1SG  
+Please send me the product catalog.
+
+[G08](../docs/grammar.md#G08)
+
+### D1057 · new
+
+[Teramuthosashe](elarin.md#L2886) [es](elarin.md#L030) [tethora.](elarin.md#L1748)  
+size.label · COP · missing  
+The size label is missing.
+
+[G08](../docs/grammar.md#G08)
+
+### D1058 · new
+
+[Nisateramu](elarin.md#L2887) [na](elarin.md#L044) [ti](elarin.md#L024) [es](elarin.md#L030) [mae?](elarin.md#L045)  
+shoe.size · GEN · 2SG · COP · what  
+What is your shoe size?
+
+[G08](../docs/grammar.md#G08)
+
+### D1059 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [sena](elarin.md#L038) [karoteramu](elarin.md#L2888) [na](elarin.md#L044) [sa.](elarin.md#L047)  
+1SG · NEG · know · clothing.size · GEN · 3SG  
+I don't know their clothing size.
+
+[G08](../docs/grammar.md#G08)
+
+### D1060 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [saverol](elarin.md#L1363) [karothosashe.](elarin.md#L2889)  
+1SG · PST · remove · garment.label  
+I removed the garment label.
+
+[G08](../docs/grammar.md#G08)
+
+### D1061 · new
+
+[Meka](elarin.md#L140) [vaskulkinevum](elarin.md#L2890) [mitoru?](elarin.md#L1457)  
+when · discount.coupon · expire  
+When does the discount coupon expire?
+
+[G08](../docs/grammar.md#G08)
+
+### D1062 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [rumekil](elarin.md#L704) [soranmashive.](elarin.md#L2891)  
+1SG · want · cancel · annual.subscription  
+I want to cancel the annual subscription.
+
+[G08](../docs/grammar.md#G08)
+
+### D1063 · new
+
+[Larunlisheval](elarin.md#L2892) [es](elarin.md#L030) [ten](elarin.md#L149) [liraun.](elarin.md#L546)  
+monthly.fee · COP · ten · unit.of.money  
+The monthly fee is ten currency units.
+
+[G08](../docs/grammar.md#G08)
+
+### D1064 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [shilemol](elarin.md#L1711) [karelrushelim?](elarin.md#L2893)  
+Q · 2SG · accept · card.payment  
+Do you accept card payments?
+
+[G08](../docs/grammar.md#G08)
+
+### D1065 · new
+
+[Vi](elarin.md#L026) [ruseshi](elarin.md#L1720) [thashonirushelim.](elarin.md#L2894)  
+1PL · prefer · cash.payment  
+We prefer cash payment.
+
+[G08](../docs/grammar.md#G08)
+
+### D1066 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [noraiar](elarin.md#L508) [rushelimlasirun.](elarin.md#L2895)  
+1SG · PST · forget · payment.deadline  
+I forgot the payment deadline.
+
+[G08](../docs/grammar.md#G08)
+
+### D1067 · new
+
+[Lai](elarin.md#L074) [rilokan](elarin.md#L912) [somenamthukosi.](elarin.md#L2896)  
+please · check · order.total  
+Please check the order total.
+
+[G08](../docs/grammar.md#G08)
+
+### D1068 · new
+
+[Meka](elarin.md#L140) [ruthasolnemoral](elarin.md#L2897) [mitoru?](elarin.md#L1457)  
+when · product.warranty · expire  
+When does the product warranty expire?
+
+[G08](../docs/grammar.md#G08)
+
+### D1069 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [meliar](elarin.md#L486) [mukelo](elarin.md#L1025) [en](elarin.md#L057) [mutivashiveso.](elarin.md#L2898)  
+1SG · PST · put · basket · LOC · checkout.counter  
+I put the basket at the checkout counter.
+
+[G08](../docs/grammar.md#G08)
+
+### D1070 · new
+
+[Li](elarin.md#L033) [mi](elarin.md#L023) [mai](elarin.md#L136) [thevomil](elarin.md#L1449) [karorimavol?](elarin.md#L2899)  
+Q · 1SG · can · try.on · clothing.sample  
+May I try on the clothing sample?
+
+[G08](../docs/grammar.md#G08)
+
+### D1071 · new
+
+[Lai](elarin.md#L074) [vetusi](elarin.md#L705) [nukitolivar.](elarin.md#L2900)  
+please · confirm · billing.address  
+Please confirm the billing address.
+
+[G08](../docs/grammar.md#G08)
+
+### D1072 · new
+
+[Si](elarin.md#L048) [ra](elarin.md#L079) [vaira](elarin.md#L119) [nokalinviloku.](elarin.md#L2901)  
+3PL · PST · change · delivery.schedule  
+They changed the delivery schedule.
+
+[G08](../docs/grammar.md#G08)
+
+### D1073 · new
+
+[Eran](elarin.md#L082) [mi](elarin.md#L023) [ra](elarin.md#L079) [suriar](elarin.md#L481) [kelarshunori.](elarin.md#L2902)  
+yesterday · 1SG · PST · send · job.application  
+I sent a job application yesterday.
+
+[G08](../docs/grammar.md#G08)
+
+### D1074 · new
+
+[Vesaku](elarin.md#L935) [ra](elarin.md#L079) [lena](elarin.md#L088) [kelarkinova.](elarin.md#L2903)  
+manager · PST · read · job.status.report  
+The manager read the job status report.
+
+[G08](../docs/grammar.md#G08)
+
+### D1075 · new
+
+[Li](elarin.md#L033) [sai](elarin.md#L098) [kelarnilavel](elarin.md#L2904) [es](elarin.md#L030) [luvi?](elarin.md#L426)  
+Q · this · job.requirement · COP · new  
+Is this job requirement new?
+
+[G08](../docs/grammar.md#G08)
+
+### D1076 · new
+
+[Lai](elarin.md#L074) [sorea](elarin.md#L505) [kelarlerai.](elarin.md#L2905)  
+please · look.at · job.listings  
+Please look at the job listings.
+
+[G08](../docs/grammar.md#G08)
+
+### D1077 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [thelatin](elarin.md#L1460) [kelarshalon.](elarin.md#L2906)  
+1SG · want · reschedule · work.appointment  
+I want to reschedule the work appointment.
+
+[G08](../docs/grammar.md#G08)
+
+### D1078 · new
+
+[Mi](elarin.md#L023) [tor](elarin.md#L137) [lethuko](elarin.md#L1456) [kelarsanire](elarin.md#L2907) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+1SG · must · renew · work.permit · GEN · 1SG  
+I must renew my work permit.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D1079 · new
+
+[Lai](elarin.md#L074) [sira](elarin.md#L089) [kelarlivar](elarin.md#L2908) [na](elarin.md#L044) [ti.](elarin.md#L024)  
+please · write · work.address · GEN · 2SG  
+Please write your work address.
+
+[G08](../docs/grammar.md#G08)
+
+### D1080 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [tavael](elarin.md#L519) [kelarsiram](elarin.md#L2909) [en](elarin.md#L057) [lar.](elarin.md#L056)  
+1SG · NEG · use · work.email · LOC · home  
+I don't use work email at home.
+
+[G08](../docs/grammar.md#G08)
+
+### D1081 · new
+
+[Li](elarin.md#L033) [mi](elarin.md#L023) [mai](elarin.md#L136) [kushei](elarin.md#L708) [sai](elarin.md#L098) [kelasonutam?](elarin.md#L2910)  
+Q · 1SG · can · borrow · this · work.tool  
+May I borrow this work tool?
+
+[G08](../docs/grammar.md#G08)
+
+### D1082 · new
+
+[Shitonel](elarin.md#L1336) [es](elarin.md#L030) [en](elarin.md#L057) [kelatelar.](elarin.md#L2911)  
+hammer · COP · LOC · workbench  
+The hammer is at the workbench.
+
+[G08](../docs/grammar.md#G08)
+
+### D1083 · new
+
+[Lai](elarin.md#L074) [silaen](elarin.md#L502) [sai](elarin.md#L098) [kelaturetho.](elarin.md#L2912)  
+please · explain · this · work.rule  
+Please explain this work rule.
+
+[G08](../docs/grammar.md#G08)
+
+### D1084 · new
+
+[Mi](elarin.md#L023) [liraer](elarin.md#L523) [kelatorin.](elarin.md#L2913)  
+1SG · clean · workroom  
+I'm cleaning the workroom.
+
+[G08](../docs/grammar.md#G08)
+
+### D1085 · new
+
+[Lunae](elarin.md#L083) [vi](elarin.md#L026) [teliun](elarin.md#L517) [kelavotesal.](elarin.md#L2914)  
+tomorrow · 1PL · start · business.trip  
+Tomorrow we start a business trip.
+
+[G08](../docs/grammar.md#G08)
+
+### D1086 · new
+
+[Mi](elarin.md#L023) [venael](elarin.md#L493) [savokuntishavu](elarin.md#L2915) [luvi.](elarin.md#L426)  
+1SG · need · employee.uniform · new  
+I need a new employee uniform.
+
+[G08](../docs/grammar.md#G08)
+
+### D1087 · new
+
+[Lai](elarin.md#L074) [silia](elarin.md#L526) [savokunliriel.](elarin.md#L2916)  
+please · write.down · employee.number  
+Please write down the employee number.
+
+[G08](../docs/grammar.md#G08)
+
+### D1088 · new
+
+[Savokunteli](elarin.md#L2917) [silaen](elarin.md#L502) [shirotu.](elarin.md#L1476)  
+employee.handbook · explain · policy  
+The employee handbook explains the policy.
+
+[G08](../docs/grammar.md#G08)
+
+### D1089 · new
+
+[Ka](elarin.md#L040) [savokunshiveso](elarin.md#L2918) [es?](elarin.md#L030)  
+where · staff.service.desk · COP  
+Where is the staff service desk?
+
+[G08](../docs/grammar.md#G08)
+
+### D1090 · new
+
+[Narae](elarin.md#L476) [en](elarin.md#L057) [soralvaroku.](elarin.md#L2919)  
+wait · LOC · office.entrance  
+Wait at the office entrance.
+
+[G08](../docs/grammar.md#G08)
+
+### D1091 · new
+
+[Soraltukovi](elarin.md#L2920) [es](elarin.md#L030) [salen](elarin.md#L304) [relai.](elarin.md#L280)  
+office.building · COP · near · station  
+The office building is near the station.
+
+[G08](../docs/grammar.md#G08)
+
+### D1092 · new
+
+[Vai](elarin.md#L139) [es](elarin.md#L030) [soralvesaku?](elarin.md#L2921)  
+who · COP · office.manager  
+Who is the office manager?
+
+[G08](../docs/grammar.md#G08)
+
+### D1093 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [sorael](elarin.md#L489) [soralmasher.](elarin.md#L2922)  
+1SG · PST · lose · office.folder  
+I lost the office folder.
+
+[G08](../docs/grammar.md#G08)
+
+### D1094 · new
+
+[Li](elarin.md#L033) [si](elarin.md#L048) [ra](elarin.md#L079) [vaira](elarin.md#L119) [sunarlasirun?](elarin.md#L2923)  
+Q · 3PL · PST · change · project.deadline  
+Did they change the project deadline?
+
+[G08](../docs/grammar.md#G08)
+
+### D1095 · new
+
+[Vi](elarin.md#L026) [tor](elarin.md#L137) [kemisha](elarin.md#L1732) [sunarleravom.](elarin.md#L2924)  
+1PL · have.to · discuss · project.budget  
+We have to discuss the project budget.
+
+[G08](../docs/grammar.md#G08)
+
+### D1096 · new
+
+[Lai](elarin.md#L074) [sotaku](elarin.md#L919) [sunarlavan.](elarin.md#L2925)  
+please · copy · project.document  
+Please copy the project document.
+
+[G08](../docs/grammar.md#G08)
+
+### D1097 · new
+
+[Lai](elarin.md#L074) [suriar](elarin.md#L481) [tinallimathul](elarin.md#L2926) [ta](elarin.md#L058) [sorin.](elarin.md#L176)  
+please · send · meeting.reminder · ALL · group  
+Please send a meeting reminder to the group.
+
+[G08](../docs/grammar.md#G08)
+
+### D1098 · new
+
+[Lai](elarin.md#L074) [suriar](elarin.md#L481) [tinalvalen](elarin.md#L2927) [ta](elarin.md#L058) [thivolem.](elarin.md#L936)  
+please · send · meeting.notice · ALL · colleague  
+Please send the meeting notice to a colleague.
+
+[G08](../docs/grammar.md#G08)
+
+### D1099 · new
+
+[Tinalviloku](elarin.md#L2928) [es](elarin.md#L030) [senaun.](elarin.md#L441)  
+meeting.schedule · COP · full  
+The meeting schedule is full.
+
+[G08](../docs/grammar.md#G08)
+
+### D1100 · new
+
+[Sorinvesaku](elarin.md#L2929) [ra](elarin.md#L079) [sakumi](elarin.md#L898) [mi.](elarin.md#L023)  
+team.manager · PST · invite · 1SG  
+The team manager invited me.
+
+[G08](../docs/grammar.md#G08)
+
+### D1101 · new
+
+[Lusavemsavokun](elarin.md#L2930) [ra](elarin.md#L079) [avurol](elarin.md#L723) [sorna.](elarin.md#L225)  
+warehouse.worker · PST · lift · box  
+The warehouse worker lifted the box.
+
+[G08](../docs/grammar.md#G08)
+
+### D1102 · new
+
+[Nutholi](elarin.md#L1508) [es](elarin.md#L030) [en](elarin.md#L057) [shesokulvaroku.](elarin.md#L2931)  
+guard · COP · LOC · factory.entrance  
+The guard is at the factory entrance.
+
+[G08](../docs/grammar.md#G08)
+
+### D1103 · new
+
+[Ne](elarin.md#L027) [suri](elarin.md#L466) [en](elarin.md#L057) [larinvesholim.](elarin.md#L2932)  
+NEG · run · LOC · school.hallway  
+Don't run in the school hallway.
+
+[G08](../docs/grammar.md#G08)
+
+### D1104 · new
+
+[Maren](elarin.md#L170) [ra](elarin.md#L079) [silaen](elarin.md#L502) [larinturetho.](elarin.md#L2933)  
+teacher · PST · explain · school.rule  
+The teacher explained the school rule.
+
+[G08](../docs/grammar.md#G08)
+
+### D1105 · new
+
+[Neli](elarin.md#L052) [na](elarin.md#L044) [mi](elarin.md#L023) [es](elarin.md#L030) [shukamoselin.](elarin.md#L2934)  
+sibling · GEN · 1SG · COP · university.student  
+My sibling is a university student.
+
+[G08](../docs/grammar.md#G08)
+
+### D1106 · new
+
+[Mi](elarin.md#L023) [lena](elarin.md#L088) [en](elarin.md#L057) [shukamomuneko.](elarin.md#L2935)  
+1SG · read · LOC · university.library  
+I read in the university library.
+
+[G08](../docs/grammar.md#G08)
+
+### D1107 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [salis](elarin.md#L518) [shukamoshunori.](elarin.md#L2936)  
+1SG · PST · finish · university.application  
+I finished the university application.
+
+[G08](../docs/grammar.md#G08)
+
+### D1108 · new
+
+[Nara](elarin.md#L043) [na](elarin.md#L044) [mi](elarin.md#L023) [es](elarin.md#L030) [en](elarin.md#L057) [selinlerai.](elarin.md#L2937)  
+name · GEN · 1SG · COP · LOC · class.roster  
+My name is on the class roster.
+
+[G08](../docs/grammar.md#G08)
+
+### D1109 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [mesir](elarin.md#L507) [selinliriel.](elarin.md#L2938)  
+1SG · NEG · remember · student.number  
+I don't remember the student number.
+
+[G08](../docs/grammar.md#G08)
+
+### D1110 · new
+
+[Ka](elarin.md#L040) [selinsoral](elarin.md#L2939) [es?](elarin.md#L030)  
+where · student.office · COP  
+Where is the student office?
+
+[G08](../docs/grammar.md#G08)
+
+### D1111 · new
+
+[Lai](elarin.md#L074) [rilokan](elarin.md#L912) [tharuniviloku.](elarin.md#L2940)  
+please · check · exam.schedule  
+Please check the exam schedule.
+
+[G08](../docs/grammar.md#G08)
+
+### D1112 · new
+
+[Lai](elarin.md#L074) [tava](elarin.md#L072) [tharunisiral](elarin.md#L2941) [ta](elarin.md#L058) [maren.](elarin.md#L170)  
+please · give · exam.paper · ALL · teacher  
+Please give the exam paper to the teacher.
+
+[G08](../docs/grammar.md#G08)
+
+### D1113 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [sena](elarin.md#L038) [sai](elarin.md#L098) [tharunituretho.](elarin.md#L2942)  
+1SG · NEG · understand · this · exam.rule  
+I don't understand this exam rule.
+
+[G08](../docs/grammar.md#G08)
+
+### D1114 · new
+
+[Sheminalasirun](elarin.md#L2943) [es](elarin.md#L030) [lunae.](elarin.md#L083)  
+homework.deadline · COP · tomorrow  
+The homework deadline is tomorrow.
+
+[G08](../docs/grammar.md#G08)
+
+### D1115 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [noraiar](elarin.md#L508) [sheminateli](elarin.md#L2944) [na](elarin.md#L044) [mi.](elarin.md#L023)  
+1SG · PST · forget · homework.notebook · GEN · 1SG  
+I forgot my homework notebook.
+
+[G08](../docs/grammar.md#G08) [G10](../docs/grammar.md#G10)
+
+### D1116 · new
+
+[Li](elarin.md#L033) [lanelviloku](elarin.md#L2945) [es](elarin.md#L030) [terin?](elarin.md#L453)  
+Q · lesson.schedule · COP · correct  
+Is the lesson schedule correct?
+
+[G08](../docs/grammar.md#G08)
+
+### D1117 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [sena](elarin.md#L038) [sai](elarin.md#L098) [laneltoral.](elarin.md#L2946)  
+1SG · NEG · understand · this · lesson.question  
+I don't understand this lesson question.
+
+[G08](../docs/grammar.md#G08)
+
+### D1118 · new
+
+[Sa](elarin.md#L047) [kela](elarin.md#L090) [en](elarin.md#L057) [rinlarin.](elarin.md#L2947)  
+3SG · work · LOC · language.school  
+They work at a language school.
+
+[G08](../docs/grammar.md#G08)
+
+### D1119 · new
+
+[Rinkethira](elarin.md#L2948) [lunaer](elarin.md#L491) [selin.](elarin.md#L171)  
+language.guide · help · student  
+The language guide helps the student.
+
+[G08](../docs/grammar.md#G08)
+
+### D1120 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [ra](elarin.md#L079) [laviun](elarin.md#L504) [vasikuvoltek?](elarin.md#L2949)  
+Q · 2SG · PST · hear · pronunciation.error  
+Did you hear a pronunciation error?
+
+[G08](../docs/grammar.md#G08)
+
+### D1121 · new
+
+[Lunae](elarin.md#L083) [vi](elarin.md#L026) [tor](elarin.md#L137) [sava](elarin.md#L092) [eshavontharuni.](elarin.md#L2950)  
+tomorrow · 1PL · have.to · make · spelling.test  
+Tomorrow we have to do a spelling test.
+
+[G08](../docs/grammar.md#G08)
+
+### D1122 · new
+
+[Vi](elarin.md#L026) [nu](elarin.md#L134) [teliun](elarin.md#L517) [kavoshilanel.](elarin.md#L2951)  
+1PL · PROG · start · translation.lesson  
+We're starting the translation lesson.
+
+[G08](../docs/grammar.md#G08)
+
+### D1123 · new
+
+[Renaietumo](elarin.md#L2952) [es](elarin.md#L030) [lenai.](elarin.md#L434)  
+computer.network · COP · slow  
+The computer network is slow.
+
+[G08](../docs/grammar.md#G08)
+
+### D1124 · new
+
+[Lai](elarin.md#L074) [shameso](elarin.md#L1367) [renairokima.](elarin.md#L2953)  
+please · disconnect · computer.cable  
+Please disconnect the computer cable.
+
+[G08](../docs/grammar.md#G08)
+
+### D1125 · new
+
+[Renaitavoki](elarin.md#L2954) [es](elarin.md#L030) [shurim.](elarin.md#L735)  
+computer.speaker · COP · broken  
+The computer speaker is broken.
+
+[G08](../docs/grammar.md#G08)
+
+### D1126 · new
+
+[Meka](elarin.md#L140) [renailanel](elarin.md#L2955) [teliun?](elarin.md#L517)  
+when · computer.lesson · start  
+When does the computer lesson begin?
+
+[G08](../docs/grammar.md#G08)
+
+### D1127 · new
+
+[Ira](elarin.md#L081) [renaitorin](elarin.md#L2956) [es](elarin.md#L030) [kavel.](elarin.md#L447)  
+today · computer.lab · COP · open  
+The computer lab is open today.
+
+[G08](../docs/grammar.md#G08)
+
+### D1128 · new
+
+[Ka](elarin.md#L040) [renaiserai](elarin.md#L2957) [es?](elarin.md#L030)  
+where · computer.store · COP  
+Where is the computer store?
+
+[G08](../docs/grammar.md#G08)
+
+### D1129 · new
+
+[Lai](elarin.md#L074) [thateko](elarin.md#L1374) [renainuvare.](elarin.md#L2958)  
+please · test · webcam  
+Please test the webcam.
+
+[G08](../docs/grammar.md#G08)
+
+### D1130 · new
+
+[Mi](elarin.md#L023) [tor](elarin.md#L137) [rilokan](elarin.md#L912) [tineltashum.](elarin.md#L2959)  
+1SG · have.to · check · phone.account  
+I have to check the phone account.
+
+[G08](../docs/grammar.md#G08)
+
+### D1131 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [kirael](elarin.md#L495) [tinellisheval.](elarin.md#L2960)  
+1SG · PST · pay · phone.service.fee  
+I paid the phone service fee.
+
+[G08](../docs/grammar.md#G08)
+
+### D1132 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [ra](elarin.md#L079) [liria](elarin.md#L482) [tinelvalen?](elarin.md#L2961)  
+Q · 2SG · PST · receive · phone.message  
+Did you receive the phone message?
+
+[G08](../docs/grammar.md#G08)
+
+### D1133 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [noraiar](elarin.md#L508) [tinelunavo.](elarin.md#L2962)  
+1SG · PST · forget · phone.password  
+I forgot the phone password.
+
+[G08](../docs/grammar.md#G08)
+
+### D1134 · new
+
+[Lai](elarin.md#L074) [rilokan](elarin.md#L912) [tinellimathul.](elarin.md#L2963)  
+please · check · phone.reminder  
+Please check the phone reminder.
+
+[G08](../docs/grammar.md#G08)
+
+### D1135 · new
+
+[Tinelmetashu](elarin.md#L2964) [es](elarin.md#L030) [shurim.](elarin.md#L735)  
+phone.microphone · COP · broken  
+The phone microphone is broken.
+
+[G08](../docs/grammar.md#G08)
+
+### D1136 · new
+
+[Li](elarin.md#L033) [tineltavoki](elarin.md#L2965) [es](elarin.md#L030) [toraur?](elarin.md#L462)  
+Q · phone.speaker · COP · loud  
+Is the phone speaker loud?
+
+[G08](../docs/grammar.md#G08)
+
+### D1137 · new
+
+[Ka](elarin.md#L040) [mi](elarin.md#L023) [mai](elarin.md#L136) [kira](elarin.md#L073) [tinelkarel?](elarin.md#L2966)  
+where · 1SG · can · buy · phone.card  
+Where can I buy a phone card?
+
+[G08](../docs/grammar.md#G08)
+
+### D1138 · new
+
+[Teraishival](elarin.md#L2967) [es](elarin.md#L030) [saliun](elarin.md#L438) [nai.](elarin.md#L307)  
+internet.signal · COP · weak · here  
+The internet signal is weak here.
+
+[G08](../docs/grammar.md#G08)
+
+### D1139 · new
+
+[Li](elarin.md#L033) [teraitilesha](elarin.md#L2968) [es](elarin.md#L030) [kuniva](elarin.md#L733) [en](elarin.md#L057) [lona?](elarin.md#L276)  
+Q · internet.service · COP · available · LOC · village  
+Is internet service available in the village?
+
+[G08](../docs/grammar.md#G08)
+
+### D1140 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [kirael](elarin.md#L495) [terainukito.](elarin.md#L2969)  
+1SG · PST · pay · internet.bill  
+I paid the internet bill.
+
+[G08](../docs/grammar.md#G08)
+
+### D1141 · new
+
+[Terailisheval](elarin.md#L2970) [es](elarin.md#L030) [melaur?](elarin.md#L541)  
+internet.access.fee · COP · how.much  
+How much is the internet access fee?
+
+[G08](../docs/grammar.md#G08)
+
+### D1142 · new
+
+[Lai](elarin.md#L074) [thateko](elarin.md#L1374) [teraikesithu.](elarin.md#L2971)  
+please · test · internet.speed  
+Please test the internet speed.
+
+[G08](../docs/grammar.md#G08)
+
+### D1143 · new
+
+[Etumoshival](elarin.md#L2972) [ra](elarin.md#L079) [thira.](elarin.md#L125)  
+network.signal · PST · disappear  
+The network signal disappeared.
+
+[G08](../docs/grammar.md#G08)
+
+### D1144 · new
+
+[Mi](elarin.md#L023) [venael](elarin.md#L493) [etumolivar.](elarin.md#L2973)  
+1SG · need · network.address  
+I need the network address.
+
+[G08](../docs/grammar.md#G08)
+
+### D1145 · new
+
+[Etumovesaku](elarin.md#L2974) [ra](elarin.md#L079) [vaira](elarin.md#L119) [unavo.](elarin.md#L672)  
+network.manager · PST · change · password  
+The network manager changed the password.
+
+[G08](../docs/grammar.md#G08)
+
+### D1146 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [vela](elarin.md#L031) [arkuni](elarin.md#L921) [aveshitashum?](elarin.md#L2975)  
+Q · 2SG · want · delete · website.account  
+Do you want to delete the website account?
+
+[G08](../docs/grammar.md#G08)
+
+### D1147 · new
+
+[Lai](elarin.md#L074) [vaira](elarin.md#L119) [aveshiunavo.](elarin.md#L2976)  
+please · change · website.password  
+Please change the website password.
+
+[G08](../docs/grammar.md#G08)
+
+### D1148 · new
+
+[Aveshitenai](elarin.md#L2977) [kiria](elarin.md#L503) [tarin](elarin.md#L387) [luvi.](elarin.md#L426)  
+site.map · show · page · new  
+The site map shows the new page.
+
+[G08](../docs/grammar.md#G08)
+
+### D1149 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [mesir](elarin.md#L507) [aveshinara?](elarin.md#L2978)  
+Q · 2SG · remember · website.name  
+Do you remember the website name?
+
+[G08](../docs/grammar.md#G08)
+
+### D1150 · new
+
+[Lai](elarin.md#L074) [kava](elarin.md#L484) [siramlitoku.](elarin.md#L2979)  
+please · open · email.app  
+Please open the email app.
+
+[G08](../docs/grammar.md#G08)
+
+### D1151 · new
+
+[Siramamuki](elarin.md#L2980) [na](elarin.md#L044) [ti](elarin.md#L024) [es](elarin.md#L030) [tethora.](elarin.md#L1748)  
+email.signature · GEN · 2SG · COP · missing  
+Your email signature is missing.
+
+[G08](../docs/grammar.md#G08)
+
+### D1152 · new
+
+[Mi](elarin.md#L023) [nu](elarin.md#L134) [sira](elarin.md#L089) [siramsoneshi.](elarin.md#L2981)  
+1SG · PROG · write · email.reply  
+I'm writing an email reply.
+
+[G08](../docs/grammar.md#G08)
+
+### D1153 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [liria](elarin.md#L482) [tu](elarin.md#L076) [siramvitoman.](elarin.md#L2982)  
+1SG · PST · receive · two · email.notification  
+I received two email notifications.
+
+[G08](../docs/grammar.md#G08)
+
+### D1154 · new
+
+[Ne](elarin.md#L027) [kava](elarin.md#L484) [siramkurota.](elarin.md#L2983)  
+NEG · open · email.link  
+Don't open the email link.
+
+[G08](../docs/grammar.md#G08)
+
+### D1155 · new
+
+[Lai](elarin.md#L074) [rilokan](elarin.md#L912) [vikustoteramu.](elarin.md#L2984)  
+please · check · file.size  
+Please check the file size.
+
+[G08](../docs/grammar.md#G08)
+
+### D1156 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [nisharo](elarin.md#L920) [vikustothemason.](elarin.md#L2985)  
+1SG · PST · save · file.copy  
+I saved a file copy.
+
+[G08](../docs/grammar.md#G08)
+
+### D1157 · new
+
+[Vikustolerai](elarin.md#L2986) [es](elarin.md#L030) [nilun.](elarin.md#L442)  
+file.list · COP · empty  
+The file list is empty.
+
+[G08](../docs/grammar.md#G08)
+
+### D1158 · new
+
+[Mi](elarin.md#L023) [lu](elarin.md#L080) [suriar](elarin.md#L481) [vikustokurota](elarin.md#L2987) [ta](elarin.md#L058) [ti.](elarin.md#L024)  
+1SG · FUT · send · file.link · ALL · 2SG  
+I'll send you the file link.
+
+[G08](../docs/grammar.md#G08)
+
+### D1159 · new
+
+[Mi](elarin.md#L023) [vela](elarin.md#L031) [vaira](elarin.md#L119) [mashernara.](elarin.md#L2988)  
+1SG · want · change · folder.name  
+I want to change the folder name.
+
+[G08](../docs/grammar.md#G08)
+
+### D1160 · new
+
+[Li](elarin.md#L033) [ti](elarin.md#L024) [vena](elarin.md#L087) [litokuvitoman?](elarin.md#L2989)  
+Q · 2SG · see · app.notification  
+Do you see the app notification?
+
+[G08](../docs/grammar.md#G08)
+
+### D1161 · new
+
+[Lai](elarin.md#L074) [lena](elarin.md#L088) [litokushirotu.](elarin.md#L2990)  
+please · read · app.policy  
+Please read the app policy.
+
+[G08](../docs/grammar.md#G08)
+
+### D1162 · new
+
+[Mi](elarin.md#L023) [ra](elarin.md#L079) [rumekil](elarin.md#L704) [litokumashive.](elarin.md#L2991)  
+1SG · PST · cancel · app.subscription  
+I canceled the app subscription.
+
+[G08](../docs/grammar.md#G08)
+
+### D1163 · new
+
+[Mi](elarin.md#L023) [ne](elarin.md#L027) [mai](elarin.md#L136) [renaer](elarin.md#L488) [litokuserai.](elarin.md#L2992)  
+1SG · NEG · can · find · app.store  
+I can't find the app store.
+
+[G08](../docs/grammar.md#G08) [G20](../docs/grammar.md#G20)
+
+### D1164 · new
+
+[Ne](elarin.md#L027) [luniko](elarin.md#L1700) [tashumunavo.](elarin.md#L2993)  
+NEG · share · account.password  
+Don't share the account password.
+
+[G08](../docs/grammar.md#G08)
+
+### D1165 · new
+
+[Sai](elarin.md#L098) [tashumnara](elarin.md#L2994) [es](elarin.md#L030) [vurin.](elarin.md#L454)  
+this · account.name · COP · wrong  
+This account name is wrong.
+
+[G08](../docs/grammar.md#G08)
+
+### D1166 · new
+
+[Vi](elarin.md#L026) [tor](elarin.md#L137) [thelatin](elarin.md#L1460) [athikotinal.](elarin.md#L2995)  
+1PL · have.to · reschedule · video.conference  
+We have to reschedule the video conference.
+
+[G08](../docs/grammar.md#G08)
+
+### D1167 · new
+
+[Lai](elarin.md#L074) [kurethim](elarin.md#L889) [athikolanel.](elarin.md#L2996)  
+please · replay · video.lesson  
+Please replay the video lesson.
+
+[G08](../docs/grammar.md#G08)
+
+### D1168 · new
+
+[Sa](elarin.md#L047) [ra](elarin.md#L079) [kira](elarin.md#L073) [athikonuvare](elarin.md#L2997) [luvi.](elarin.md#L426)  
+3SG · PST · buy · video.camera · new  
+They bought a new video camera.
+
+[G08](../docs/grammar.md#G08)
+
+### D1169 · new
+
+[Lai](elarin.md#L074) [sashote](elarin.md#L1368) [ashlemirokima.](elarin.md#L2998)  
+please · connect · audio.cable  
+Please connect the audio cable.
+
+[G08](../docs/grammar.md#G08)
+
+### D1170 · new
+
+[Mi](elarin.md#L023) [sorae](elarin.md#L107) [ashlemilanel](elarin.md#L2999) [en](elarin.md#L057) [noka.](elarin.md#L288)  
+1SG · listen · audio.lesson · LOC · bus  
+I listen to an audio lesson on the bus.
+
+[G08](../docs/grammar.md#G08)
+
+### D1171 · new
+
+[Li](elarin.md#L033) [mi](elarin.md#L023) [mai](elarin.md#L136) [lena](elarin.md#L088) [rivakonethunol?](elarin.md#L3000)  
+Q · 1SG · can · read · podcast.transcript  
+May I read the podcast transcript?
+
+[G08](../docs/grammar.md#G08)
+
+### D1172 · new
+
+[Ka](elarin.md#L040) [metashuvokuse](elarin.md#L3001) [es?](elarin.md#L030)  
+where · microphone.switch · COP  
+Where is the microphone switch?
+
+[G08](../docs/grammar.md#G08)
+
+### D1173 · new
+
+[Mi](elarin.md#L023) [lu](elarin.md#L080) [tava](elarin.md#L072) [kavi](elarin.md#L246) [ta](elarin.md#L058) [ti.](elarin.md#L024)  
+1SG · FUT · give · coffee · ALL · 2SG  
+I’ll give you coffee.
+
+[G28](../docs/grammar.md#G28) [G15](../docs/grammar.md#G15)
+
+### D1174 · new
+
+[Nara](elarin.md#L043) [na](elarin.md#L044) [mi](elarin.md#L023) [es](elarin.md#L030) [Rina.](elarin.md#L103) [Nara](elarin.md#L043) [na](elarin.md#L044) [ti](elarin.md#L024) [es](elarin.md#L030) [mae?](elarin.md#L045)  
+name · GEN · 1SG · COP · rina · name · GEN · 2SG · COP · what  
+My name is Rina. What is your name?
+
+[G10](../docs/grammar.md#G10) [G04](../docs/grammar.md#G04)
+
+### D1175 · new
+
+[Mi](elarin.md#L023) [e](elarin.md#L100) [ti](elarin.md#L024) [es](elarin.md#L030) [Rina!](elarin.md#L103)  
+1SG · and · 2SG · COP · rina  
+We’re both called Rina!
+
+[G16](../docs/grammar.md#G16) [G04](../docs/grammar.md#G04)
+
+### D1176 · new
+
+[Lai](elarin.md#L074) [suvan.](elarin.md#L547)  
+please · repeat  
+Please repeat.
+
+[G24](../docs/grammar.md#G24) [G28](../docs/grammar.md#G28)
+
+### D1177 · new
+
+[Ti](elarin.md#L024) [vela](elarin.md#L031) [mae?](elarin.md#L045)  
+2SG · want · what  
+What do you want?
+
+[G07](../docs/grammar.md#G07) [G22](../docs/grammar.md#G22)

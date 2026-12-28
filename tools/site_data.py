@@ -27,7 +27,21 @@ def bundle():
         rid = rule["id"]
         line = grammar.split(f'id="{rid}"></a>')[1].splitlines()[0]
         rule["text"] = line.replace("**","")[len(rid):].strip(" |").split(" | ")[0]
-    content = dict(words=words,corpus=corpus,rules=rules,lessons=lessons,dialogues=rows("dialogues"),listening=rows("listening"))
+    tutor = rows("tutor")
+    ids = {x["id"] for x in corpus}
+    known = {w["form"].lower() for w in words}
+    for turn in tutor:
+        if turn["response"] not in ids or any(set(re.findall("[a-zé-]+",t))-known for t in turn["inputs"]):
+            raise ValueError(f"Unknown tutor reference {turn}")
+    slots = rows("slots")
+    practice = rows("practice")
+    for item in practice:
+        vocabulary = set((item["pattern"]+" "+item["reply"]).lower().rstrip("?").split())-{"*"}
+        if (vocabulary | set(slots[item["slots"]])) - known:
+            raise ValueError(f"Unknown tutor word {item}")
+        if not set(item["rules"]) <= {r["id"] for r in rules}:
+            raise ValueError("Unknown tutor rule")
+    content = dict(slots=slots,practice=practice,tutor=tutor,words=words,corpus=corpus,rules=rules,lessons=lessons,dialogues=rows("dialogues"),listening=rows("listening"))
     return "const DATA="+json.dumps(content,ensure_ascii=False,separators=(",",":"))+";\n"
 
 

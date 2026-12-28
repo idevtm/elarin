@@ -5,7 +5,7 @@ Its proposed name joins *ela* (thought) and *rin* (language).
 
 [Start the eight-lesson course](docs/course.md) · [Conversation practice](generated/dialogue.md) · [Dictionary](generated/elarin.md)
 
-The current edition has **1,500 proposed core words, 500 proposed compounds and one unresolved entry**, with 670 corpus records and 34 grammar rules. No lexical entries have owner approval yet.
+The current edition has **2,000 proposed core words, 1,000 proposed compounds and one unresolved entry**, with 1,194 corpus records and 34 grammar rules. No lexical entries have owner approval yet.
 
 **M1 · Speakable core.** Start with [the pronunciation guide and dialogue](docs/start.md). See the [three owner decisions](docs/decisions.md). Verb invariance is approved. Other grammatical extensions and individual entries remain under review.
 
@@ -64,3 +64,5 @@ Four fresh AI readers completed the [translation trials and blind readings](docs
 **M11 · Spoken Elarin.** Open [the listening room](web/index.html#listening) locally for a conversational recording, separated words, ten contrast drills and five role-play dialogues. All 1,251 entries have modeled audio and IPA. See [voice sources and limitations](docs/listening.md) and [test results](docs/trials.md#m11--listening).
 
 **M12 · Everyday fluency.** Practice [repairs, bookings and refunds](generated/dialogue.md) and try [comparison, relative clauses and time clauses](docs/grammar.md#G29). See the [blind trials](docs/trials.md#m12--everyday-fluency).
+
+**M13 · Conversation tutor.** Open [Tutor](web/index.html#tutor) for eleven role-play scenes and free text with local, rule-based feedback. Read the [guide and limits](docs/tutor.md).

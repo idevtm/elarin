@@ -47,6 +47,21 @@ with sync_playwright() as pw:
             find('#another').click()
         find("#restart").click()
         assert find("[data-pick]").first.is_disabled()
+        find('a[href="#tutor"]').first.click()
+        def send(text):
+            find("#reply").fill(text)
+            find("#reply").press("Enter")
+        send("Mi ra ra tala")
+        assert "G20" in find("#chat").inner_text()
+        send("Soltala")
+        assert "unresolved" in find("#chat").inner_text()
+        send("<img onerror=alert()>")
+        assert find("#chat img").count()==0
+        find("#scene").select_option("0")
+        send("Kala sela.")
+        send("Kala sela.")
+        send("Nema!")
+        assert "Scene complete" in find("#task").inner_text()
         find('a[href="#script"]').first.click()
         find(".keyboard").wait_for()
         a,b=find("textarea").all()
@@ -58,7 +73,7 @@ with sync_playwright() as pw:
         b.fill("broken")
         p.get_by_role("button",name="a",exact=True).click()
         assert b.input_value()=="broken"
-        for anchor in ["dictionary","grammar","lessons","quiz","review","listening","script"]:
+        for anchor in ["dictionary","grammar","lessons","quiz","review","listening","tutor","script"]:
             find(f'nav a[href="#{anchor}"]').click()
             p.wait_for_url("**#"+anchor)
             find(f'nav a[href="#{anchor}"][aria-current]').wait_for()
